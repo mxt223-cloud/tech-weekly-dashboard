@@ -1,0 +1,59 @@
+{
+  "summary_ja": "tradermonty/claude-trading-skillsは、株式投資家やトレーダー向けのClaude Codeスキルを活用したワークフローツールキットです。市場分析、リスク管理、取引計画、ジャーナリングなどのプロセスを構造化し、個人投資家の意思決定をサポートします。",
+  "capabilities": [
+    {
+      "text": "15分間の日次市場チェックなどの運用ワークフローの提供",
+      "evidence_section": "Recommended Starting Path"
+    },
+    {
+      "text": "長期ポートフォリオの週間レビュー機能",
+      "evidence_section": "Recommended Starting Path"
+    },
+    {
+      "text": "クローズした取引の記録と学習機能",
+      "evidence_section": "Recommended Starting Path"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "時間的制約のある個人投資家が日次の市場確認を行う",
+      "basis": "README明記",
+      "evidence_section": "Who This Is For"
+    },
+    {
+      "text": "長期投資家が規律あるスイングトレードのアップサイドを取り入れる",
+      "basis": "README明記",
+      "evidence_section": "Who This Is For"
+    },
+    {
+      "text": "配当・ETF投資家がポートフォリオの構造的なレビューを行う",
+      "basis": "README明記",
+      "evidence_section": "Who This Is For"
+    }
+  ],
+  "first_trial": {
+    "goal": "プロバイダーキーなしでオフラインクイックスタートを試す",
+    "steps": [
+      "Offline Quick Startドキュメントを参照する"
+    ],
+    "success_criteria": "架空のレポートとナビゲーターを確認できること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Disclaimer",
+    "Who This Is For",
+    "Recommended Starting Path",
+    "Getting Started",
+    "Additional Workflow Examples",
+    "API Requirements"
+  ],
+  "unconfirmed": [
+    "具体的なインストールコマンドや実行コマンドの詳細",
+    "API要件の具体的なリスト"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "197542cc6997989e9cb46292af1f0e4b61235379",
+  "generated_at": "2026-11-29T11:30:22.556314+09:00"
+}

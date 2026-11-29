@@ -1,0 +1,50 @@
+{
+  "summary_ja": "Reddit、X、YouTubeなどの複数プラットフォームを横断して情報を検索し、AIエージェントが評価・統合して要約を作成するAIエージェントスキルです。",
+  "capabilities": [
+    {
+      "text": "Reddit、X、YouTube、Hacker News、Polymarketなどの複数プラットフォームを並行して検索します。",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "アップボートやいいね、実際の資金といったユーザーのエンゲージメントに基づいて情報をスコアリングします。",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "営業の商談前に企業の直近30日間の状況を調査する。",
+      "basis": "README明記",
+      "evidence_section": "Why this exists"
+    },
+    {
+      "text": "会議の前に人物の最近のツイートやポッドキャストのトランスクリプトを読む。",
+      "basis": "README明記",
+      "evidence_section": "Why this exists"
+    },
+    {
+      "text": "旅行の前にアトラクションの状況やコミュニティの意見を調べる。",
+      "basis": "README明記",
+      "evidence_section": "Why this exists"
+    }
+  ],
+  "first_trial": {
+    "goal": "Claude Codeを使用してスキルを追加し、インストールする",
+    "steps": [
+      "/plugin marketplace add mvanhorn/last30days-skill",
+      "/plugin install last30days"
+    ],
+    "success_criteria": "Claude Code環境にプラグインが追加・インストールされること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Why this exists"
+  ],
+  "unconfirmed": [
+    "詳細な設定手順やAPIキーの具体的な入力方法（READMEの後半部分が途切れているため）"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "5eb0da9b1e8c6c39c753f4d2cfa0c73eaeee511d",
+  "generated_at": "2026-11-29T11:30:19.644401+09:00"
+}

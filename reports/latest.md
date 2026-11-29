@@ -1,6 +1,6 @@
-# Tech Daily — 2026-11-28
+# Tech Daily — 2026-11-29
 
-生成日時: 2026-11-28T12:27:12.025259+09:00  
+生成日時: 2026-11-29T11:30:23.762700+09:00  
 AI分析: 10/10件成功（gemini-3.5-flash-lite）
 
 
@@ -9,7 +9,7 @@ AI分析: 10/10件成功（gemini-3.5-flash-lite）
 **概要:** Plannotatorは、AIコーディングエージェントと人間をつなぐローカルのブラウザベースのレビュー・アノテーションツールです。プラン、仕様書、HTML、コード差分などをレビューしてフィードバックをエージェントに送り返すことができます。
 
 - 言語: TypeScript
-- 今週のスター: 1596
+- 今週のスター: 1487
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -48,7 +48,7 @@ Plannotatorのインストーラーを使用してツールをセットアップ
 **概要:** Google Stitchサーバーと連携するためのエージェントスキルおよびプラグインのコレクションです。デザイン、ビルド、ユーティリティの各カテゴリに分かれた機能を提供します。
 
 - 言語: TypeScript
-- 今週のスター: 2616
+- 今週のスター: 2587
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -89,7 +89,7 @@ Plannotatorのインストーラーを使用してツールをセットアップ
 **概要:** コーディングエージェント向けに最新のウェブ標準のベストプラクティスやブラウザ互換性データを提供するツールです。レガシーなパターンを避け、モダンなウェブプラットフォームの機能や高性能な解決策を活用できるようエージェントを誘導します。
 
 - 言語: TypeScript
-- 今週のスター: 2008
+- 今週のスター: 1866
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -128,7 +128,7 @@ Plannotatorのインストーラーを使用してツールをセットアップ
 **概要:** n8n-io/nod は、独自のコンピュータとブラウザを操作して各種タスクを自動実行できる、オープンソースのパーソナルAIエージェントです。ユーザーの選んだAIモデルと連携し、ローカル環境で動作します。
 
 - 言語: TypeScript
-- 今週のスター: 1424
+- 今週のスター: 1695
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -173,7 +173,7 @@ Plannotatorのインストーラーを使用してツールをセットアップ
 **概要:** OpenCodeReviewは、確実な決定論的パイプラインとLLMエージェントを組み合わせたハイブリッドなアーキテクチャを持つ、AIを活用したコードレビューCLIツールです。
 
 - 言語: Go
-- 今週のスター: 2335
+- 今週のスター: 2117
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -215,43 +215,41 @@ CLIツールをインストールしてモデルを設定し、レビューを�
 
 ## 6. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 
-**概要:** Reddit、X、YouTube、Hacker News、Polymarket、Webなどを横断してトピックを調査し、AIエージェントが根拠のある要約を生成する検索エンジンスキルです。
+**概要:** Reddit、X、YouTubeなどの複数プラットフォームを横断して情報を検索し、AIエージェントが評価・統合して要約を作成するAIエージェントスキルです。
 
 - 言語: Python
-- 今週のスター: 5072
+- 今週のスター: 5043
 - ライセンス: MIT
-- AI分析状態: ok（キャッシュ）
+- AI分析状態: ok
 
 ### できること
 
-- Reddit、X、YouTube、TikTok、Polymarket、GitHubなどの複数プラットフォームを並行して検索し、AIエージェントが要約を作成する（根拠: README冒頭）
+- Reddit、X、YouTube、Hacker News、Polymarketなどの複数プラットフォームを並行して検索します。（根拠: README冒頭）
 
-- アップボート、いいね、実際の資金（Polymarketなど）のスコアに基づいて情報を評価する（根拠: README冒頭）
+- アップボートやいいね、実際の資金といったユーザーのエンゲージメントに基づいて情報をスコアリングします。（根拠: README冒頭）
 
 
 ### 利用例
 
-- ビジネスの直近30日間の動向を営業活動の前に調査する（README明記／根拠: Why this exists）
+- 営業の商談前に企業の直近30日間の状況を調査する。（README明記／根拠: Why this exists）
 
-- ミーティングの前に相手の最近のツイートやポッドキャストのトランスクリプトを読み込む（README明記／根拠: Why this exists）
+- 会議の前に人物の最近のツイートやポッドキャストのトランスクリプトを読む。（README明記／根拠: Why this exists）
 
-- 何かを構築する前に、人々が実際に直面している問題を確認する（README明記／根拠: Why this exists）
+- 旅行の前にアトラクションの状況やコミュニティの意見を調べる。（README明記／根拠: Why this exists）
 
 
 ### 最初に試すこと
 
-Claude Codeを使用してスキルをインストールし、検索を実行する
+Claude Codeを使用してスキルを追加し、インストールする
 
 1. /plugin marketplace add mvanhorn/last30days-skill
 
 2. /plugin install last30days
 
-3. /last30days Peter Steinberger
 
+成功の目安: Claude Code環境にプラグインが追加・インストールされること
 
-成功の目安: 指定したトピックについての調査結果がAIエージェントによって要約されること
-
-未確認: 具体的なAPIキーの設定画面や詳細な設定手順の全容／対応している全ホスト環境の完全なリスト
+未確認: 詳細な設定手順やAPIキーの具体的な入力方法（READMEの後半部分が途切れているため）
 
 
 ## 7. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
@@ -259,7 +257,7 @@ Claude Codeを使用してスキルをインストールし、検索を実行す
 **概要:** chrome-devtools-mcpは、コーディングエージェントがライブのGoogle Chromeブラウザを制御および検査できるようにするModel-Context-Protocol（MCP）サーバーおよびCLIツールです。信頼性の高い自動化、詳細なデバッグ、パフォーマンス分析を提供します。
 
 - 言語: TypeScript
-- 今週のスター: 1150
+- 今週のスター: 1105
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -297,41 +295,41 @@ MCPクライアントからブラウザを起動し、指定したURLのパフ�
 
 ## 8. [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)
 
-**概要:** tradermonty/claude-trading-skills は、時間のない個人投資家向けに市場分析、リスク管理、取引計画、ジャーナル記録などを構造化するための Claude Skills ベースの取引ワークフローツールキットです。
+**概要:** tradermonty/claude-trading-skillsは、株式投資家やトレーダー向けのClaude Codeスキルを活用したワークフローツールキットです。市場分析、リスク管理、取引計画、ジャーナリングなどのプロセスを構造化し、個人投資家の意思決定をサポートします。
 
 - 言語: Python
-- 今週のスター: 1332
+- 今週のスター: 1279
 - ライセンス: MIT
-- AI分析状態: ok（キャッシュ）
+- AI分析状態: ok
 
 ### できること
 
-- 15分間の日次市場チェック（市場の幅や上昇トレンドの分析など）を実行できる（根拠: Recommended Starting Path）
+- 15分間の日次市場チェックなどの運用ワークフローの提供（根拠: Recommended Starting Path）
 
-- 週次の長期ポートフォリオ見直しや配当モニタリングを行うことができる（根拠: Recommended Starting Path）
+- 長期ポートフォリオの週間レビュー機能（根拠: Recommended Starting Path）
 
-- リスクが許容される場合にのみスイング取引の候補を探すことができる（根拠: Recommended Starting Path）
+- クローズした取引の記録と学習機能（根拠: Recommended Starting Path）
 
 
 ### 利用例
 
-- 日々の限られた時間の中で効率的に市場状況を確認したい（README明記／根拠: Recommended Starting Path）
+- 時間的制約のある個人投資家が日次の市場確認を行う（README明記／根拠: Who This Is For）
 
-- 長期投資や配当株・ETFを中心に据えつつ、規律あるスイング取引を行いたい（README明記／根拠: Claude Trading Skills）
+- 長期投資家が規律あるスイングトレードのアップサイドを取り入れる（README明記／根拠: Who This Is For）
 
-- 取引の記録と振り返り（ジャーナル）を通じて意思決定プロセスを改善したい（README明記／根拠: Recommended Starting Path）
+- 配当・ETF投資家がポートフォリオの構造的なレビューを行う（README明記／根拠: Who This Is For）
 
 
 ### 最初に試すこと
 
-プロバイダーのキーなしでフィクションのレポートとNavigatorを確認する
+プロバイダーキーなしでオフラインクイックスタートを試す
 
-1. Offline Quick Start (docs/en/offline-quickstart.md) を参照する
+1. Offline Quick Startドキュメントを参照する
 
 
-成功の目安: プロバイダーキーなしでフィクションのレポートとNavigatorを確認できること
+成功の目安: 架空のレポートとナビゲーターを確認できること
 
-未確認: 具体的なインストールコマンドや具体的なセットアップ手順の詳細／利用可能なすべてのAPIキーの全リストやその設定コマンド
+未確認: 具体的なインストールコマンドや実行コマンドの詳細／API要件の具体的なリスト
 
 
 ## 9. [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
@@ -339,7 +337,7 @@ MCPクライアントからブラウザを起動し、指定したURLのパフ�
 **概要:** AG-UIは、AIエージェントとユーザー向けアプリケーションを接続するためのオープンで軽量なイベントベースのプロトコルです。フレームワークに依存せず、双方向のイベントストリームを用いてエージェントの出力をクライアントで描画できるようにします。
 
 - 言語: TypeScript
-- 今週のスター: 1185
+- 今週のスター: 1105
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -380,7 +378,7 @@ CLIを使用して新しいAG-UIアプリケーションの雛形を作成する
 **概要:** Metaで開発されたオープンソースのデザインシステムであり、150以上のアクセシブルなコンポーネント、テーマ機能、CLIを提供し、人間とAIアシスタントの両方が同じツールと規約でUIを構築できるように設計されています。
 
 - 言語: TypeScript
-- 今週のスター: 2306
+- 今週のスター: 2042
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -421,23 +419,23 @@ Astryxのコアパッケージ、テーマ、ピア依存関係、およびCLI�
 
 ## Zenn
 
+- [1時間で作るPerlOS: Yet Another Perl Computer](https://zenn.dev/takesako/articles/8623cbed6c1bb6) — takesako
+
+- [パスキーは最強で美しいよ、正しく実装すればね](https://zenn.dev/kantacky/articles/b5a03eab70c7b1) — Kanta Oikawa
+
+- [古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる](https://zenn.dev/miraizuk/articles/ae8db2bc3ff561) — Kenichi Yoshida
+
 - [Leanで安全制約を書くと、ハザード候補がビルドエラーとして見つかる](https://zenn.dev/kokeshim0chi/articles/lean-safety-constraint-build-error) — kokeshiM0chi
 
 - [GitHub ActionsからPATもGitHub App Private Keyも駆逐する](https://zenn.dev/tmknom/articles/github-app-token-exchange-system) — tmknom
 
 - [禁止しても止まらないClaudeの「欲」を飼いならしてみる](https://zenn.dev/rescuenow/articles/9d1e89a941f4f1) — しもち
 
-- [止められないDBをAWS DMSで移行してハマったこと（RDS for Oracle）](https://zenn.dev/kiri0728/articles/c8d5f349b047dd) — Takuma Kiritoshi
-
-- [日本語のFull-duplex音声対話モデルを実際に動かしてみた話](https://zenn.dev/knowledgework/articles/12a80d8cd4b21f) — mine
-
 - [自宅PCを格安ファイルサーバーとして構築してみた](https://zenn.dev/nextbeat/articles/7c820845a91d7d) — HiCurl
-
-- [AIエージェントにWebのファイルを取得させるリスクについて考える](https://zenn.dev/layerx/articles/65b4828efcaee2) — Tomoya Kudo
 
 - [迷惑メール対策をしているのに、なぜ詐欺メールは届くのか](https://zenn.dev/akagumi/articles/catch-all-phishing-invisible-chars) — えだまめ
 
-- [自動運転の予測軌跡の可視化動画を誰でも高速に作れるようにする](https://zenn.dev/turing_motors/articles/cbf9872ca90166) — studio_graph
+- [「日本語で」と指示しても英語に戻るClaude Codeに、Stopフックで対処してみた](https://zenn.dev/hitori_pm/articles/cc955887656339) — ひとりPM
 
 - [作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け](https://zenn.dev/nextbeat/articles/b0ccca979da06b) — sato222
 

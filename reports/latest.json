@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T12:27:12.025259+09:00",
-  "week": "2026-11-28",
+  "generated_at": "2026-11-29T11:30:23.762700+09:00",
+  "week": "2026-11-29",
   "title": "Tech Daily",
   "github": [
     {
@@ -9,17 +9,17 @@
       "url": "https://github.com/backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
-      "stars_total": 15443,
-      "forks_total": 1479,
-      "stars_period": 1596,
+      "stars_total": 15573,
+      "forks_total": 1485,
+      "stars_period": 1487,
       "api": {
         "default_branch": "main",
         "license": "Apache-2.0",
-        "updated_at": "2026-11-28T03:26:52Z",
-        "pushed_at": "2026-11-28T03:24:14Z",
-        "open_issues": 241,
+        "updated_at": "2026-11-29T02:09:43Z",
+        "pushed_at": "2026-11-29T02:28:41Z",
+        "open_issues": 231,
         "archived": false,
-        "size_kb": 445634,
+        "size_kb": 448992,
         "topics": [
           "agents",
           "claude-code",
@@ -112,17 +112,17 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars_total": 13623,
-      "forks_total": 1631,
-      "stars_period": 2616,
+      "stars_total": 13937,
+      "forks_total": 1705,
+      "stars_period": 2587,
       "api": {
         "default_branch": "main",
         "license": "Apache-2.0",
-        "updated_at": "2026-11-28T03:25:25Z",
-        "pushed_at": "2026-11-24T21:51:04Z",
-        "open_issues": 26,
+        "updated_at": "2026-11-29T02:29:40Z",
+        "pushed_at": "2026-11-28T19:39:59Z",
+        "open_issues": 25,
         "archived": false,
-        "size_kb": 297,
+        "size_kb": 327,
         "topics": []
       },
       "readme": {
@@ -197,17 +197,17 @@
       "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
       "description": "Keep your coding agent up to date with the latest web best practices",
       "language": "TypeScript",
-      "stars_total": 11480,
-      "forks_total": 848,
-      "stars_period": 2008,
+      "stars_total": 11631,
+      "forks_total": 853,
+      "stars_period": 1866,
       "api": {
         "default_branch": "main",
         "license": "Apache-2.0",
-        "updated_at": "2026-11-28T03:22:47Z",
-        "pushed_at": "2026-11-27T19:59:25Z",
-        "open_issues": 403,
+        "updated_at": "2026-11-29T02:19:43Z",
+        "pushed_at": "2026-11-28T18:05:24Z",
+        "open_issues": 404,
         "archived": false,
-        "size_kb": 178058,
+        "size_kb": 178182,
         "topics": []
       },
       "readme": {
@@ -279,17 +279,17 @@
       "url": "https://github.com/n8n-io/nod",
       "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
       "language": "TypeScript",
-      "stars_total": 4389,
-      "forks_total": 663,
-      "stars_period": 1424,
+      "stars_total": 4891,
+      "forks_total": 729,
+      "stars_period": 1695,
       "api": {
         "default_branch": "main",
         "license": "Apache-2.0",
-        "updated_at": "2026-11-28T03:25:35Z",
-        "pushed_at": "2026-11-28T02:37:39Z",
-        "open_issues": 116,
+        "updated_at": "2026-11-29T02:20:50Z",
+        "pushed_at": "2026-11-28T15:06:25Z",
+        "open_issues": 133,
         "archived": false,
-        "size_kb": 158513,
+        "size_kb": 158112,
         "topics": [
           "agents",
           "ai-agent",
@@ -394,15 +394,15 @@
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars_total": 56926,
-      "forks_total": 4707,
-      "stars_period": 2335,
+      "stars_total": 57094,
+      "forks_total": 4723,
+      "stars_period": 2117,
       "api": {
         "default_branch": "main",
         "license": "Apache-2.0",
-        "updated_at": "2026-11-28T03:24:20Z",
+        "updated_at": "2026-11-29T02:29:26Z",
         "pushed_at": "2026-11-26T02:19:51Z",
-        "open_issues": 362,
+        "open_issues": 369,
         "archived": false,
         "size_kb": 58489,
         "topics": [
@@ -487,17 +487,17 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
-      "stars_total": 76417,
-      "forks_total": 6797,
-      "stars_period": 5072,
+      "stars_total": 76900,
+      "forks_total": 6878,
+      "stars_period": 5043,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-11-28T03:26:44Z",
-        "pushed_at": "2026-11-27T06:30:50Z",
-        "open_issues": 23,
+        "updated_at": "2026-11-29T02:25:17Z",
+        "pushed_at": "2026-11-28T18:29:07Z",
+        "open_issues": 9,
         "archived": false,
-        "size_kb": 58763,
+        "size_kb": 59293,
         "topics": [
           "agent-skills",
           "artificial-intelligence",
@@ -523,63 +523,61 @@
       },
       "readme": {
         "status": "ok",
-        "sha": "aa8f48f89de2787778df09ac48b792f1dd4e169d",
+        "sha": "5eb0da9b1e8c6c39c753f4d2cfa0c73eaeee511d",
         "path": "README.md",
         "truncated": true,
-        "original_chars": 35690,
+        "original_chars": 36037,
         "used_chars": 4000
       },
       "analysis": {
-        "summary_ja": "Reddit、X、YouTube、Hacker News、Polymarket、Webなどを横断してトピックを調査し、AIエージェントが根拠のある要約を生成する検索エンジンスキルです。",
+        "summary_ja": "Reddit、X、YouTubeなどの複数プラットフォームを横断して情報を検索し、AIエージェントが評価・統合して要約を作成するAIエージェントスキルです。",
         "capabilities": [
           {
-            "text": "Reddit、X、YouTube、TikTok、Polymarket、GitHubなどの複数プラットフォームを並行して検索し、AIエージェントが要約を作成する",
+            "text": "Reddit、X、YouTube、Hacker News、Polymarketなどの複数プラットフォームを並行して検索します。",
             "evidence_section": "README冒頭"
           },
           {
-            "text": "アップボート、いいね、実際の資金（Polymarketなど）のスコアに基づいて情報を評価する",
+            "text": "アップボートやいいね、実際の資金といったユーザーのエンゲージメントに基づいて情報をスコアリングします。",
             "evidence_section": "README冒頭"
           }
         ],
         "use_cases": [
           {
-            "text": "ビジネスの直近30日間の動向を営業活動の前に調査する",
+            "text": "営業の商談前に企業の直近30日間の状況を調査する。",
             "basis": "README明記",
             "evidence_section": "Why this exists"
           },
           {
-            "text": "ミーティングの前に相手の最近のツイートやポッドキャストのトランスクリプトを読み込む",
+            "text": "会議の前に人物の最近のツイートやポッドキャストのトランスクリプトを読む。",
             "basis": "README明記",
             "evidence_section": "Why this exists"
           },
           {
-            "text": "何かを構築する前に、人々が実際に直面している問題を確認する",
+            "text": "旅行の前にアトラクションの状況やコミュニティの意見を調べる。",
             "basis": "README明記",
             "evidence_section": "Why this exists"
           }
         ],
         "first_trial": {
-          "goal": "Claude Codeを使用してスキルをインストールし、検索を実行する",
+          "goal": "Claude Codeを使用してスキルを追加し、インストールする",
           "steps": [
             "/plugin marketplace add mvanhorn/last30days-skill",
-            "/plugin install last30days",
-            "/last30days Peter Steinberger"
+            "/plugin install last30days"
           ],
-          "success_criteria": "指定したトピックについての調査結果がAIエージェントによって要約されること"
+          "success_criteria": "Claude Code環境にプラグインが追加・インストールされること"
         },
         "evidence_sections": [
           "README冒頭",
           "Why this exists"
         ],
         "unconfirmed": [
-          "具体的なAPIキーの設定画面や詳細な設定手順の全容",
-          "対応している全ホスト環境の完全なリスト"
+          "詳細な設定手順やAPIキーの具体的な入力方法（READMEの後半部分が途切れているため）"
         ],
         "status": "ok",
         "model": "gemini-3.5-flash-lite",
-        "cached": true,
-        "readme_sha": "aa8f48f89de2787778df09ac48b792f1dd4e169d",
-        "generated_at": "2026-11-27T12:43:46.758222+09:00"
+        "cached": false,
+        "readme_sha": "5eb0da9b1e8c6c39c753f4d2cfa0c73eaeee511d",
+        "generated_at": "2026-11-29T11:30:19.644401+09:00"
       }
     },
     {
@@ -588,17 +586,17 @@
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
-      "stars_total": 59641,
-      "forks_total": 4857,
-      "stars_period": 1150,
+      "stars_total": 59735,
+      "forks_total": 4844,
+      "stars_period": 1105,
       "api": {
         "default_branch": "main",
         "license": "Apache-2.0",
-        "updated_at": "2026-11-28T02:48:56Z",
-        "pushed_at": "2026-11-27T14:34:29Z",
-        "open_issues": 112,
+        "updated_at": "2026-11-29T02:27:11Z",
+        "pushed_at": "2026-11-29T01:06:52Z",
+        "open_issues": 116,
         "archived": false,
-        "size_kb": 14614,
+        "size_kb": 14819,
         "topics": [
           "browser",
           "chrome",
@@ -679,69 +677,69 @@
       "url": "https://github.com/tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars_total": 8743,
-      "forks_total": 1573,
-      "stars_period": 1332,
+      "stars_total": 8852,
+      "forks_total": 1578,
+      "stars_period": 1279,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-11-28T03:13:52Z",
-        "pushed_at": "2026-11-28T00:18:25Z",
-        "open_issues": 53,
+        "updated_at": "2026-11-29T02:18:34Z",
+        "pushed_at": "2026-11-28T23:17:43Z",
+        "open_issues": 47,
         "archived": false,
-        "size_kb": 77393,
+        "size_kb": 80599,
         "topics": []
       },
       "readme": {
         "status": "ok",
-        "sha": "f27d11ceef114b21386b333622572513ac42e04c",
+        "sha": "197542cc6997989e9cb46292af1f0e4b61235379",
         "path": "README.md",
         "truncated": true,
-        "original_chars": 44691,
+        "original_chars": 44914,
         "used_chars": 6167
       },
       "analysis": {
-        "summary_ja": "tradermonty/claude-trading-skills は、時間のない個人投資家向けに市場分析、リスク管理、取引計画、ジャーナル記録などを構造化するための Claude Skills ベースの取引ワークフローツールキットです。",
+        "summary_ja": "tradermonty/claude-trading-skillsは、株式投資家やトレーダー向けのClaude Codeスキルを活用したワークフローツールキットです。市場分析、リスク管理、取引計画、ジャーナリングなどのプロセスを構造化し、個人投資家の意思決定をサポートします。",
         "capabilities": [
           {
-            "text": "15分間の日次市場チェック（市場の幅や上昇トレンドの分析など）を実行できる",
+            "text": "15分間の日次市場チェックなどの運用ワークフローの提供",
             "evidence_section": "Recommended Starting Path"
           },
           {
-            "text": "週次の長期ポートフォリオ見直しや配当モニタリングを行うことができる",
+            "text": "長期ポートフォリオの週間レビュー機能",
             "evidence_section": "Recommended Starting Path"
           },
           {
-            "text": "リスクが許容される場合にのみスイング取引の候補を探すことができる",
+            "text": "クローズした取引の記録と学習機能",
             "evidence_section": "Recommended Starting Path"
           }
         ],
         "use_cases": [
           {
-            "text": "日々の限られた時間の中で効率的に市場状況を確認したい",
+            "text": "時間的制約のある個人投資家が日次の市場確認を行う",
             "basis": "README明記",
-            "evidence_section": "Recommended Starting Path"
+            "evidence_section": "Who This Is For"
           },
           {
-            "text": "長期投資や配当株・ETFを中心に据えつつ、規律あるスイング取引を行いたい",
+            "text": "長期投資家が規律あるスイングトレードのアップサイドを取り入れる",
             "basis": "README明記",
-            "evidence_section": "Claude Trading Skills"
+            "evidence_section": "Who This Is For"
           },
           {
-            "text": "取引の記録と振り返り（ジャーナル）を通じて意思決定プロセスを改善したい",
+            "text": "配当・ETF投資家がポートフォリオの構造的なレビューを行う",
             "basis": "README明記",
-            "evidence_section": "Recommended Starting Path"
+            "evidence_section": "Who This Is For"
           }
         ],
         "first_trial": {
-          "goal": "プロバイダーのキーなしでフィクションのレポートとNavigatorを確認する",
+          "goal": "プロバイダーキーなしでオフラインクイックスタートを試す",
           "steps": [
-            "Offline Quick Start (docs/en/offline-quickstart.md) を参照する"
+            "Offline Quick Startドキュメントを参照する"
           ],
-          "success_criteria": "プロバイダーキーなしでフィクションのレポートとNavigatorを確認できること"
+          "success_criteria": "架空のレポートとナビゲーターを確認できること"
         },
         "evidence_sections": [
-          "Claude Trading Skills",
+          "README冒頭",
           "Disclaimer",
           "Who This Is For",
           "Recommended Starting Path",
@@ -750,14 +748,14 @@
           "API Requirements"
         ],
         "unconfirmed": [
-          "具体的なインストールコマンドや具体的なセットアップ手順の詳細",
-          "利用可能なすべてのAPIキーの全リストやその設定コマンド"
+          "具体的なインストールコマンドや実行コマンドの詳細",
+          "API要件の具体的なリスト"
         ],
         "status": "ok",
         "model": "gemini-3.5-flash-lite",
-        "cached": true,
-        "readme_sha": "f27d11ceef114b21386b333622572513ac42e04c",
-        "generated_at": "2026-11-27T12:43:51.759477+09:00"
+        "cached": false,
+        "readme_sha": "197542cc6997989e9cb46292af1f0e4b61235379",
+        "generated_at": "2026-11-29T11:30:22.556314+09:00"
       }
     },
     {
@@ -766,13 +764,13 @@
       "url": "https://github.com/ag-ui-protocol/ag-ui",
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
-      "stars_total": 21963,
-      "forks_total": 2194,
-      "stars_period": 1185,
+      "stars_total": 22080,
+      "forks_total": 2199,
+      "stars_period": 1105,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-11-28T03:26:23Z",
+        "updated_at": "2026-11-29T01:49:04Z",
         "pushed_at": "2026-11-27T22:38:34Z",
         "open_issues": 633,
         "archived": false,
@@ -864,17 +862,17 @@
       "url": "https://github.com/meta/astryx",
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
-      "stars_total": 33551,
-      "forks_total": 2614,
-      "stars_period": 2306,
+      "stars_total": 33711,
+      "forks_total": 2631,
+      "stars_period": 2042,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-11-28T03:26:20Z",
-        "pushed_at": "2026-11-28T03:12:00Z",
-        "open_issues": 803,
+        "updated_at": "2026-11-29T02:28:00Z",
+        "pushed_at": "2026-11-29T02:27:53Z",
+        "open_issues": 822,
         "archived": false,
-        "size_kb": 1394931,
+        "size_kb": 1399677,
         "topics": []
       },
       "readme": {
@@ -950,6 +948,27 @@
   ],
   "zenn": [
     {
+      "title": "1時間で作るPerlOS: Yet Another Perl Computer",
+      "url": "https://zenn.dev/takesako/articles/8623cbed6c1bb6",
+      "author": "takesako",
+      "published": "Fri, 27 Nov 2026 23:32:57 GMT",
+      "summary": "普段書いているC言語のプログラムで疑問に思ったことはないでしょうか？ #include で使われる標準ライブラリの実体は、どこにある？ main関数が呼ばれるまで、誰がどんなことをしている？ printf関数は、どうやって文字を画面に出している？ この記事では、組み込み用のPerl言語処理系「microperl」を自作OSに組み込み、起動するとPerlのシェルが使える「PerlOS」を作る手順を解説します。 最初はC言語で自作OSの数十行のコードを書いて、仮想環境QEMUを用"
+    },
+    {
+      "title": "パスキーは最強で美しいよ、正しく実装すればね",
+      "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
+      "author": "Kanta Oikawa",
+      "published": "Fri, 27 Nov 2026 23:00:52 GMT",
+      "summary": "近年、パスワード漏洩やフィッシングによる不正アクセス、さらには証券口座の乗っ取りといった認証にまつわるセキュリティ事件が後を絶ちません。こうしたニュースが出るたびに、「パスワードを使い回さないようにしよう」「SMS や認証アプリによる 2 段階認証を設定しよう」といった対策記事や呼びかけを目にします。 しかし、現在の攻撃手法はそれよりも一歩先を行っており、偽サイトを中継してリアルタイムに認証情報を奪う リアルタイムフィッシング（AiTM: Adversary-in-the-M"
+    },
+    {
+      "title": "古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる",
+      "url": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561",
+      "author": "Kenichi Yoshida",
+      "published": "Fri, 27 Nov 2026 16:15:44 GMT",
+      "summary": "「脆弱性対応をしてほしい」と頼まれたとき、古い PHP や Laravel のシステムでまずやるべきことは、個別のパッチ当てではありません。サポートが切れたバージョンには、もうセキュリティ修正が出ないからです。脆弱性対応の本体はサポートされているバージョンまで上げることです。 上げると聞くと大仕事に思えますが、今は Rector で機械的に書き換え、残りを AI に直させれば、たいていのシステムでは想像するほど大変ではありません。何から手を付ければいいかを、順に書きます。 2"
+    },
+    {
       "title": "Leanで安全制約を書くと、ハザード候補がビルドエラーとして見つかる",
       "url": "https://zenn.dev/kokeshim0chi/articles/lean-safety-constraint-build-error",
       "author": "kokeshiM0chi",
@@ -971,32 +990,11 @@
       "summary": "Claudeにコードを書かせると、頼んでもない挙動をしれっと足してくることよくあって、「頼まれていないことはやるな」って書いても全然効いている感じがしないですよね。 Claudeはどうしても頼まれていなくても自分が考える良いものにしようとする「欲」が強いように感じます。 どうも、しもちです。 こういうときによく言われるのが「プロンプトは禁止じゃなくて肯定形で書け」というやつです。本当に効くのか疑問だったので実験してみました。 Pythonの標準ライブラリだけで、CSVをグルー"
     },
     {
-      "title": "止められないDBをAWS DMSで移行してハマったこと（RDS for Oracle）",
-      "url": "https://zenn.dev/kiri0728/articles/c8d5f349b047dd",
-      "author": "Takuma Kiritoshi",
-      "published": "Fri, 27 Nov 2026 02:37:34 GMT",
-      "summary": "RDS for Oracle（約150GB）を、DMSのフルロード＋CDCで旧AWS環境から新AWS環境へ移行し、停止時間は約10分に抑えられた CDCで差分が同期されなかった原因は、移行元RDSでサプリメンタルロギングとアーカイブログ保持が未設定だったこと。RDSでは rdsadmin のプロシージャで設定する 接続テストのORA-12545は、IPアドレスを直接指定して名前解決の問題だと切り分けた。原因はホスト名のタイプミスだった 今なら、移行前のチェックリスト、ストレー"
-    },
-    {
-      "title": "日本語のFull-duplex音声対話モデルを実際に動かしてみた話",
-      "url": "https://zenn.dev/knowledgework/articles/12a80d8cd4b21f",
-      "author": "mine",
-      "published": "Fri, 27 Nov 2026 02:27:39 GMT",
-      "summary": "この記事でわかること 日本語Full-duplex音声対話モデル「J-Moshi-ext」のMLX変換版を、Apple Silicon搭載Macでローカル実行する方法 実際に13回の日本語対話を行って観察した相槌、割り込み、発話タイミングなどの挙動 約4分付近で発話内容が崩れる現象と、コンテキスト長との関係についての考察 音声対話では、何を答えるかに加えて「いつ話すか」が重要です。人間同士の会話では、相手の話の途中で相槌を打ったり、割り込んで質問したりすることがあります。こう"
-    },
-    {
       "title": "自宅PCを格安ファイルサーバーとして構築してみた",
       "url": "https://zenn.dev/nextbeat/articles/7c820845a91d7d",
       "author": "HiCurl",
       "published": "Fri, 27 Nov 2026 02:09:30 GMT",
       "summary": "ポート開放なしで、外からアクセスできる自宅ファイルサーバーを構築したので、構成をご紹介します。 この記事は、こんな人に向けています。 外部から接続できる自宅サーバーをなるべく安く構築したいが、ポート開放や認証まわりが不安な人 PC が余っていた 外から接続できるファイルサーバーが欲しかった せっかくなら認証周り（Auth0）も触ってみたかった ※ 記事執筆時点での価格 外から入る経路を作る主な手段を比べると、次のようになります。 一番の理由は Auth0 に触れてみたかった "
-    },
-    {
-      "title": "AIエージェントにWebのファイルを取得させるリスクについて考える",
-      "url": "https://zenn.dev/layerx/articles/65b4828efcaee2",
-      "author": "Tomoya Kudo",
-      "published": "Fri, 27 Nov 2026 01:48:19 GMT",
-      "summary": "こんにちは、LayerX Ai Workforce事業部でFDE（Forward Deployed Engineer）をしている工藤です。 AIエージェントに仕事を任せると、「Webにある資料を読ませたい」という要望が出てきます。例えば、IR資料、開示資料、業界レポートといったものです。人間なら検索してPDFを開くだけの作業です。 ところが、エージェントに「任意のURLからファイルを取ってきて読む」能力を持たせるのは、セキュリティの観点ではかなり危ない行為です。 この記事は、"
     },
     {
       "title": "迷惑メール対策をしているのに、なぜ詐欺メールは届くのか",
@@ -1006,11 +1004,11 @@
       "summary": "つい先日、知り合いがメールの受け取りを「キャッチオール」にしてみたそうです。 キャッチオールとは？ 特定の宛先（ローカル部）を決めず、ドメイン全体に届いたメールをまるごと受け取る設定のこと。 すると、1 時間も経たないうちに迷惑メールが数十通届き、しかもそのすべてが詐欺メールだったとのこと。 「キャッチオールでも迷惑メールフィルターや SPF などの認証は動いているはずなのに、なぜすり抜けて受信箱に入ってしまうんだろう？」 気になったので、実際に届いたデータをもとに、詐欺メー"
     },
     {
-      "title": "自動運転の予測軌跡の可視化動画を誰でも高速に作れるようにする",
-      "url": "https://zenn.dev/turing_motors/articles/cbf9872ca90166",
-      "author": "studio_graph",
-      "published": "Thu, 26 Nov 2026 08:00:08 GMT",
-      "summary": "MLOps チーム の @stu3dio_graph です。 チューリングでは，自動運転モデルが予測した軌跡を，車幅の半透明の帯として走行映像に重ねた動画を作っています。モデル開発での介入の振り返りや，広報・事業開発による社外への発信に使われています。 この動画は，もともと CTO の山口さんが書いたスクリプトで作るものでした。手元でスクリプトを順番に実行しなければならず，AWS の認証情報と GPU のある環境も必要でした。 このたび，このスクリプトを AWS Step F"
+      "title": "「日本語で」と指示しても英語に戻るClaude Codeに、Stopフックで対処してみた",
+      "url": "https://zenn.dev/hitori_pm/articles/cc955887656339",
+      "author": "ひとりPM",
+      "published": "Thu, 26 Nov 2026 13:22:44 GMT",
+      "summary": "Claude Codeの指示ファイル（CLAUDE.md）に、返答は必ず日本語にするよう書いていました。 ところが、作業を続けているうちに英語が混じるように。ルールを広げても、同じことが繰り返されました。 そこで、指示を足すだけでなく、仕組みで対処することにしました。 今回は、その失敗と対策について紹介します。 普段から、AIが失敗するたびに、何が起きたのか、原因は何か、どうすれば再発を防げるのかを記録しています。 2026年11月には、わずか2日間で同じような問題が4回も発"
     },
     {
       "title": "作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け",
@@ -1094,8 +1092,8 @@
     "code",
     "claude",
     "skills",
-    "web",
     "mcp",
+    "web",
     "personal",
     "cli",
     "meta"
