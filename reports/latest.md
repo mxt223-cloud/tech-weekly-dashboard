@@ -1,44 +1,46 @@
-# Tech Daily — 2026-11-29
+# Tech Daily — 2026-11-30
 
-生成日時: 2026-11-29T11:30:23.762700+09:00  
+生成日時: 2026-11-30T11:52:59.040199+09:00  
 AI分析: 10/10件成功（gemini-3.5-flash-lite）
 
 
 ## 1. [backnotprop/plannotator](https://github.com/backnotprop/plannotator)
 
-**概要:** Plannotatorは、AIコーディングエージェントと人間をつなぐローカルのブラウザベースのレビュー・アノテーションツールです。プラン、仕様書、HTML、コード差分などをレビューしてフィードバックをエージェントに送り返すことができます。
+**概要:** AIコーディングエージェントの作業を確認、計画、注釈づけ、コードレビューを行うためのローカルかつブラウザベースのワークスペースです。エージェントと連携してフィードバックを直接送り返すことができます。
 
 - 言語: TypeScript
-- 今週のスター: 1487
+- 今週のスター: 1370
 - ライセンス: Apache-2.0
-- AI分析状態: ok（キャッシュ）
+- AI分析状態: ok
 
 ### できること
 
-- プランや仕様書、メッセージ、HTMLなどをブラウザ上でアノテーションし、エージェントにフィードバックを送信できる。（根拠: Review documents, plans, and agent messages）
+- ローカルの変更やリモートのプルリクエストのコードレビュー、差分へのコメントやコード提案が行えます。（根拠: Code Review）
 
-- ローカルの変更やリモートのプルリクエストのコードレビューを行い、差分へのコメントやコードの提案ができる。（根拠: Code Review）
+- 計画、仕様、マークダウン、HTML、インタラクティブな成果物に注釈をつけ、エージェントにフィードバックを送信できます。（根拠: Review documents, plans, and agent messages）
 
-- エージェントのメッセージや質問、ファイル、ガイド付きレビューを受け取るローカルのインボックス機能を提供する。（根拠: Plannotator Inbox）
+- レンダリングされたHTMLファイルやマシン上で実行中のサイトを開き、ライブプロ経由で実際のページにコメントを追加できます。（根拠: Annotate HTML artifacts and live sites）
 
 
 ### 利用例
 
-- エージェントが作成したプランや提案に対してブラウザ上でコメントや承認・却下を行い、エージェントの次の動作に反映させる。（README明記／根拠: Plannotator）
+- エージェントが提案した計画や決定事項を確認し、ブラウザ上で直接注釈やフィードバックを送る。（README明記／根拠: Plannotator）
 
-- GitやGitHubなどのコード差分やプルリクエストに対してコメントやコードの提案を行う。（README明記／根拠: Code Review）
+- Gitなどのバージョン管理システムの変更差分やプルリクエストに対してコメントやコードの提案を行い、エージェントへ反映させる。（README明記／根拠: Code Review）
 
-- ローカルで稼働しているサイトやレンダリングされたHTMLファイルをブラウザ経由で直接コメント・確認する。（README明記／根拠: Annotate HTML artifacts and live sites）
+- 開発中のローカルのHTMLサイトやレンダリング済みHTMLをブラウザ上で直接プレビューしながらコメントをつける。（README明記／根拠: Annotate HTML artifacts and live sites）
 
 
 ### 最初に試すこと
 
-Plannotatorのインストーラーを使用してツールをセットアップする
+ブラウザベースのインターフェースからエージェントのメッセージや差分に対するレビューを体験する
 
-1. curl -fsSL https://plannotator.ai/install.sh | bash
+1. curl -fsSL https://plannotator.ai/install.sh | bash を実行してバイナリとエージェント連携をインストールする
+
+2. /plannotator-last コマンドを実行してエージェントの最後の返答に注釈をつける
 
 
-成功の目安: plannotatorバイナリがインストールされ、対応するエージェントの設定が自動で行われること
+成功の目安: ブラウザ上でレビュー画面が開き、エージェントへのフィードバックや注釈が送信できる状態になること
 
 
 
@@ -48,7 +50,7 @@ Plannotatorのインストーラーを使用してツールをセットアップ
 **概要:** Google Stitchサーバーと連携するためのエージェントスキルおよびプラグインのコレクションです。デザイン、ビルド、ユーティリティの各カテゴリに分かれた機能を提供します。
 
 - 言語: TypeScript
-- 今週のスター: 2587
+- 今週のスター: 2387
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -89,7 +91,7 @@ Plannotatorのインストーラーを使用してツールをセットアップ
 **概要:** コーディングエージェント向けに最新のウェブ標準のベストプラクティスやブラウザ互換性データを提供するツールです。レガシーなパターンを避け、モダンなウェブプラットフォームの機能や高性能な解決策を活用できるようエージェントを誘導します。
 
 - 言語: TypeScript
-- 今週のスター: 1866
+- 今週のスター: 1662
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -128,7 +130,7 @@ Plannotatorのインストーラーを使用してツールをセットアップ
 **概要:** n8n-io/nod は、独自のコンピュータとブラウザを操作して各種タスクを自動実行できる、オープンソースのパーソナルAIエージェントです。ユーザーの選んだAIモデルと連携し、ローカル環境で動作します。
 
 - 言語: TypeScript
-- 今週のスター: 1695
+- 今週のスター: 2065
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -173,7 +175,7 @@ Plannotatorのインストーラーを使用してツールをセットアップ
 **概要:** OpenCodeReviewは、確実な決定論的パイプラインとLLMエージェントを組み合わせたハイブリッドなアーキテクチャを持つ、AIを活用したコードレビューCLIツールです。
 
 - 言語: Go
-- 今週のスター: 2117
+- 今週のスター: 1958
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -218,9 +220,9 @@ CLIツールをインストールしてモデルを設定し、レビューを�
 **概要:** Reddit、X、YouTubeなどの複数プラットフォームを横断して情報を検索し、AIエージェントが評価・統合して要約を作成するAIエージェントスキルです。
 
 - 言語: Python
-- 今週のスター: 5043
+- 今週のスター: 4898
 - ライセンス: MIT
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -257,7 +259,7 @@ Claude Codeを使用してスキルを追加し、インストールする
 **概要:** chrome-devtools-mcpは、コーディングエージェントがライブのGoogle Chromeブラウザを制御および検査できるようにするModel-Context-Protocol（MCP）サーバーおよびCLIツールです。信頼性の高い自動化、詳細なデバッグ、パフォーマンス分析を提供します。
 
 - 言語: TypeScript
-- 今週のスター: 1105
+- 今週のスター: 1061
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -298,9 +300,9 @@ MCPクライアントからブラウザを起動し、指定したURLのパフ�
 **概要:** tradermonty/claude-trading-skillsは、株式投資家やトレーダー向けのClaude Codeスキルを活用したワークフローツールキットです。市場分析、リスク管理、取引計画、ジャーナリングなどのプロセスを構造化し、個人投資家の意思決定をサポートします。
 
 - 言語: Python
-- 今週のスター: 1279
+- 今週のスター: 1220
 - ライセンス: MIT
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -337,7 +339,7 @@ MCPクライアントからブラウザを起動し、指定したURLのパフ�
 **概要:** AG-UIは、AIエージェントとユーザー向けアプリケーションを接続するためのオープンで軽量なイベントベースのプロトコルです。フレームワークに依存せず、双方向のイベントストリームを用いてエージェントの出力をクライアントで描画できるようにします。
 
 - 言語: TypeScript
-- 今週のスター: 1105
+- 今週のスター: 1035
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -378,7 +380,7 @@ CLIを使用して新しいAG-UIアプリケーションの雛形を作成する
 **概要:** Metaで開発されたオープンソースのデザインシステムであり、150以上のアクセシブルなコンポーネント、テーマ機能、CLIを提供し、人間とAIアシスタントの両方が同じツールと規約でUIを構築できるように設計されています。
 
 - 言語: TypeScript
-- 今週のスター: 2042
+- 今週のスター: 1803
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -419,13 +421,27 @@ Astryxのコアパッケージ、テーマ、ピア依存関係、およびCLI�
 
 ## Zenn
 
+- [ECS on EC2は管理が面倒なだけだと思っていた：レガシーアプリをリプラットフォームして見えた使い道](https://zenn.dev/yoss_k3/articles/138243d2bea924) — kyoochan
+
+- [Proxmox内で802.1Xの検証を完結させよう (CML/Windows VM)](https://zenn.dev/5x4x7/articles/d02753e9a6974d) — 5x4x7
+
+- [Kiroと Lambda MicroVMs で Software Factory を作る（実践編）：IssueからPRまで任せる](https://zenn.dev/aws_japan/articles/kiro-factory-manual-first-try) — Takumi Saito
+
+- [Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ](https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup) — Takumi Saito
+
+- [Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする](https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check) — Sei
+
+- [図解でわかるOpenShift入門](https://zenn.dev/gachigachi/books/openshift-visual-guide) — ガチ丸🌟学びとシェアを大切にするPM & インフラエンジニア🚀
+
+- [ルールを増やすな、検証を自動化しろ](https://zenn.dev/karamage/articles/506ee10c5fdc59) — karamage
+
+- [Kubernetesをどれで動かすか - 選択肢を比べてみる](https://zenn.dev/r4ynode/articles/kubernetes-distributions) — Ray
+
+- [Amazon CloudFrontで固定IPあるいは証明書を持つユーザーのみのアクセスを許可する構成](https://zenn.dev/aws_japan/articles/cloudfront-mtls-ip-or-cert) — Hikotty / Hikoto Iseda
+
 - [1時間で作るPerlOS: Yet Another Perl Computer](https://zenn.dev/takesako/articles/8623cbed6c1bb6) — takesako
 
 - [パスキーは最強で美しいよ、正しく実装すればね](https://zenn.dev/kantacky/articles/b5a03eab70c7b1) — Kanta Oikawa
-
-- [古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる](https://zenn.dev/miraizuk/articles/ae8db2bc3ff561) — Kenichi Yoshida
-
-- [Leanで安全制約を書くと、ハザード候補がビルドエラーとして見つかる](https://zenn.dev/kokeshim0chi/articles/lean-safety-constraint-build-error) — kokeshiM0chi
 
 - [GitHub ActionsからPATもGitHub App Private Keyも駆逐する](https://zenn.dev/tmknom/articles/github-app-token-exchange-system) — tmknom
 
@@ -435,8 +451,6 @@ Astryxのコアパッケージ、テーマ、ピア依存関係、およびCLI�
 
 - [迷惑メール対策をしているのに、なぜ詐欺メールは届くのか](https://zenn.dev/akagumi/articles/catch-all-phishing-invisible-chars) — えだまめ
 
-- [「日本語で」と指示しても英語に戻るClaude Codeに、Stopフックで対処してみた](https://zenn.dev/hitori_pm/articles/cc955887656339) — ひとりPM
-
 - [作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け](https://zenn.dev/nextbeat/articles/b0ccca979da06b) — sato222
 
 - [アウトプットの「質」ってじゃあなんなんだよ](https://zenn.dev/watany/articles/1efe3adea67dd5) — watany
@@ -445,19 +459,7 @@ Astryxのコアパッケージ、テーマ、ピア依存関係、およびCLI�
 
 - [【自動化】Muse のサイドチャットへ Webhook を届ける MuseKnock の仕組み](https://zenn.dev/codehex/articles/33bc6ee330b880) — codehex
 
-- [Claude Code のセキュリティ、2026年11月時点のベストプラクティス（サンドボックス・権限・MCP）](https://zenn.dev/happy_elements/articles/27e14ff6754044) — ko.+
-
 - [なんとなくgrill-meしている人に伝えたい、作者本人から学んだSkillsの使い方](https://zenn.dev/mediaforce/articles/27df1f22a00546) — Kosuke Ikeda
-
-- [モデルの性能が出ないのは AI ゲートウェイのせいかもしれない](https://zenn.dev/google_cloud_jp/articles/7e29a9acf06557) — Kentaro Takiguchi
-
-- [Claude Code の /ship を図解する](https://zenn.dev/peoplex_blog/articles/claude-code-ship) — Aki 🚀 Product Engineer @ PeopleX
-
-- [Claude Code を5〜8個並べても迷わないように、自分用のダッシュボードをバイブコーディングで作った](https://zenn.dev/nexta_/articles/a3ff76a9f98f1c) — bik
-
-- [JSConf JP 2026 公開資料・Xアカウントリンクまとめ](https://zenn.dev/h_yoshikawa0724/articles/2026-11-23-jsconf-jp-2026) — よし
-
-- [著名なRust製OSSをLean 4で形式検証してみたら、めちゃめちゃバグが見つかった話](https://zenn.dev/koukyosyumei/articles/31c8fcf4da45b7) — Koukyosyumei
 
 
 > AI分析はREADMEの要約であり、実行可否・安全性・正確性を保証しません。

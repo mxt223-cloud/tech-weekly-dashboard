@@ -1,0 +1,64 @@
+{
+  "summary_ja": "AIコーディングエージェントの作業を確認、計画、注釈づけ、コードレビューを行うためのローカルかつブラウザベースのワークスペースです。エージェントと連携してフィードバックを直接送り返すことができます。",
+  "capabilities": [
+    {
+      "text": "ローカルの変更やリモートのプルリクエストのコードレビュー、差分へのコメントやコード提案が行えます。",
+      "evidence_section": "Code Review"
+    },
+    {
+      "text": "計画、仕様、マークダウン、HTML、インタラクティブな成果物に注釈をつけ、エージェントにフィードバックを送信できます。",
+      "evidence_section": "Review documents, plans, and agent messages"
+    },
+    {
+      "text": "レンダリングされたHTMLファイルやマシン上で実行中のサイトを開き、ライブプロ経由で実際のページにコメントを追加できます。",
+      "evidence_section": "Annotate HTML artifacts and live sites"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "エージェントが提案した計画や決定事項を確認し、ブラウザ上で直接注釈やフィードバックを送る。",
+      "basis": "README明記",
+      "evidence_section": "Plannotator"
+    },
+    {
+      "text": "Gitなどのバージョン管理システムの変更差分やプルリクエストに対してコメントやコードの提案を行い、エージェントへ反映させる。",
+      "basis": "README明記",
+      "evidence_section": "Code Review"
+    },
+    {
+      "text": "開発中のローカルのHTMLサイトやレンダリング済みHTMLをブラウザ上で直接プレビューしながらコメントをつける。",
+      "basis": "README明記",
+      "evidence_section": "Annotate HTML artifacts and live sites"
+    }
+  ],
+  "first_trial": {
+    "goal": "ブラウザベースのインターフェースからエージェントのメッセージや差分に対するレビューを体験する",
+    "steps": [
+      "curl -fsSL https://plannotator.ai/install.sh | bash を実行してバイナリとエージェント連携をインストールする",
+      "/plannotator-last コマンドを実行してエージェントの最後の返答に注釈をつける"
+    ],
+    "success_criteria": "ブラウザ上でレビュー画面が開き、エージェントへのフィードバックや注釈が送信できる状態になること"
+  },
+  "evidence_sections": [
+    "Plannotator",
+    "Code Review",
+    "Plannotator Inbox",
+    "Herdr Annotate: Plannotator in the Terminal",
+    "HTML artifacts, live sites, and guided reviews",
+    "Commands",
+    "Install",
+    "How it works",
+    "Integrations",
+    "Remote / SSH / devcontainer",
+    "Security",
+    "Configuration",
+    "Development",
+    "License"
+  ],
+  "unconfirmed": [],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "37dd08f8338aaae04820f0becda7736884600413",
+  "generated_at": "2026-11-30T11:52:53.365141+09:00"
+}
