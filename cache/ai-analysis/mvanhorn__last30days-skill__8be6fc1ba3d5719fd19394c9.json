@@ -1,0 +1,54 @@
+{
+  "summary_ja": "Reddit、X、YouTube、Hacker News、Polymarket、Webなどを横断してトピックを調査し、AIエージェントが根拠のあるサマリーを生成するAIエージェント向けスキルです。",
+  "capabilities": [
+    {
+      "text": "Reddit、X、YouTube、Hacker News、Polymarket、Webなどを並行して検索し調査する",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "アップボートや「いいね」、実際の資金などに基づいてスコアリングし、AIエージェントがサマリーを統合する",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "Claude Codeやその他のAgent Skillsホスト向けにプラグインとして追加・インストールできる",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "ビジネスの直近30日間の動向を営業電話の前に調べる",
+      "basis": "README明記",
+      "evidence_section": "Why this exists"
+    },
+    {
+      "text": "面会する相手の最近のツイートやポッドキャストの文字起こしを読む",
+      "basis": "README明記",
+      "evidence_section": "Why this exists"
+    },
+    {
+      "text": "何かを構築する前に、人々が実際に直面している課題を把握する",
+      "basis": "README明記",
+      "evidence_section": "Why this exists"
+    }
+  ],
+  "first_trial": {
+    "goal": "Claude Codeを使用してlast30daysスキルを追加・インストールする",
+    "steps": [
+      "/plugin marketplace add mvanhorn/last30days-skill",
+      "/plugin install last30days"
+    ],
+    "success_criteria": "Claude Code環境にlast30daysプラグインが正常に追加およびインストールされること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Why this exists"
+  ],
+  "unconfirmed": [
+    "インストール手順の全オプションや、CLIツールの具体的な実行コマンド詳細"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "b70a362403f9653a8c8d760a54b35b413f5048dd",
+  "generated_at": "2026-12-01T19:07:05.952869+09:00"
+}

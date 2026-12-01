@@ -1,0 +1,54 @@
+{
+  "summary_ja": "GoogleChrome/modern-web-guidance-src は、コーディングエージェントに最新のウェブプラットフォームの専門知識、ベストプラクティス、ブラウザ互換性データを埋め込み、古いパターンの使用を防いで最新のウェブ技術に基づいたソリューションを提案させるためのソースリポジトリです。",
+  "capabilities": [
+    {
+      "text": "インタラクティブなウィザード形式で Modern Web Guidance をインストールするコマンド提供",
+      "evidence_section": "Quickstart"
+    },
+    {
+      "text": "関連するガイドの検索やIDによるガイドの取得機能",
+      "evidence_section": "Quickstart"
+    },
+    {
+      "text": "コードベースをスキャンしてレガシーなパターンを近代化する機能",
+      "evidence_section": "Quickstart"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "コーディングエージェントが古いコードパターンを使用するのを防ぎ、最新のウェブプラットフォームの機能を活用したコードを生成させる",
+      "basis": "README明記",
+      "evidence_section": "Why?"
+    },
+    {
+      "text": "エージェントのコンテキストウィンドウに直接、専門家がキュレーションしたターゲット指向のガイドラインを返す",
+      "basis": "README明記",
+      "evidence_section": "Why?"
+    },
+    {
+      "text": "重いポリフィルやレガシーライブラリの代わりに、軽量で思慮深いフォールバックの使用をエージェントに案内する",
+      "basis": "README明記",
+      "evidence_section": "Why?"
+    }
+  ],
+  "first_trial": {
+    "goal": "インストールせずに Modern Web Guidance のガイドを検索する",
+    "steps": [
+      "npx modern-web-guidance@latest search \"animate a dialog modal backdrop\""
+    ],
+    "success_criteria": "関連するガイドが検索結果として表示されること"
+  },
+  "evidence_sections": [
+    "Quickstart",
+    "Why?",
+    "What's Included?"
+  ],
+  "unconfirmed": [
+    "詳細な内部実装アルゴリズムや具体的なカスタマイズ手順"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "fac15b2eac82db81b0d29c374e8040ea9eafea40",
+  "generated_at": "2026-12-01T19:07:01.426317+09:00"
+}

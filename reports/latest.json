@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T11:52:59.040199+09:00",
-  "week": "2026-11-30",
+  "generated_at": "2026-12-01T19:07:09.681384+09:00",
+  "week": "2026-12-01",
   "title": "Tech Daily",
   "github": [
     {
@@ -9,17 +9,17 @@
       "url": "https://github.com/backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
-      "stars_total": 15705,
-      "forks_total": 1466,
-      "stars_period": 1370,
+      "stars_total": 15968,
+      "forks_total": 1410,
+      "stars_period": 1258,
       "api": {
         "default_branch": "main",
         "license": "Apache-2.0",
-        "updated_at": "2026-11-30T02:47:04Z",
-        "pushed_at": "2026-11-30T02:47:27Z",
-        "open_issues": 241,
+        "updated_at": "2026-12-01T09:59:56Z",
+        "pushed_at": "2026-12-01T09:47:38Z",
+        "open_issues": 190,
         "archived": false,
-        "size_kb": 454520,
+        "size_kb": 462947,
         "topics": [
           "agents",
           "claude-code",
@@ -34,61 +34,62 @@
       },
       "readme": {
         "status": "ok",
-        "sha": "37dd08f8338aaae04820f0becda7736884600413",
+        "sha": "05e2dc5607f7d6e3926c1f3807f928535eac3234",
         "path": "README.md",
         "truncated": true,
         "original_chars": 29471,
         "used_chars": 27496
       },
       "analysis": {
-        "summary_ja": "AIコーディングエージェントの作業を確認、計画、注釈づけ、コードレビューを行うためのローカルかつブラウザベースのワークスペースです。エージェントと連携してフィードバックを直接送り返すことができます。",
+        "summary_ja": "Plannotatorは、AIコーディングエージェントと人間をつなぐローカルのブラウザベースのレビュー・アノテーションツールです。プラン、仕様書、HTML、コード差分などをレビューしてフィードバックをエージェントに送り返すことができます。",
         "capabilities": [
           {
-            "text": "ローカルの変更やリモートのプルリクエストのコードレビュー、差分へのコメントやコード提案が行えます。",
-            "evidence_section": "Code Review"
-          },
-          {
-            "text": "計画、仕様、マークダウン、HTML、インタラクティブな成果物に注釈をつけ、エージェントにフィードバックを送信できます。",
+            "text": "プランや仕様書、メッセージ、HTMLなどをブラウザ上でアノテーションし、エージェントにフィードバックを送信できる。",
             "evidence_section": "Review documents, plans, and agent messages"
           },
           {
-            "text": "レンダリングされたHTMLファイルやマシン上で実行中のサイトを開き、ライブプロ経由で実際のページにコメントを追加できます。",
-            "evidence_section": "Annotate HTML artifacts and live sites"
+            "text": "ローカルの変更やリモートのプルリクエストのコードレビューを行い、差分へのコメントやコードの提案ができる。",
+            "evidence_section": "Code Review"
+          },
+          {
+            "text": "エージェントのメッセージや質問、ファイル、ガイド付きレビューを受け取るローカルのインボックス機能を提供する。",
+            "evidence_section": "Plannotator Inbox"
           }
         ],
         "use_cases": [
           {
-            "text": "エージェントが提案した計画や決定事項を確認し、ブラウザ上で直接注釈やフィードバックを送る。",
+            "text": "エージェントが作成したプランや提案に対してブラウザ上でコメントや承認・却下を行い、エージェントの次の動作に反映させる。",
             "basis": "README明記",
             "evidence_section": "Plannotator"
           },
           {
-            "text": "Gitなどのバージョン管理システムの変更差分やプルリクエストに対してコメントやコードの提案を行い、エージェントへ反映させる。",
+            "text": "GitやGitHubなどのコード差分やプルリクエストに対してコメントやコードの提案を行う。",
             "basis": "README明記",
             "evidence_section": "Code Review"
           },
           {
-            "text": "開発中のローカルのHTMLサイトやレンダリング済みHTMLをブラウザ上で直接プレビューしながらコメントをつける。",
+            "text": "ローカルで稼働しているサイトやレンダリングされたHTMLファイルをブラウザ経由で直接コメント・確認する。",
             "basis": "README明記",
             "evidence_section": "Annotate HTML artifacts and live sites"
           }
         ],
         "first_trial": {
-          "goal": "ブラウザベースのインターフェースからエージェントのメッセージや差分に対するレビューを体験する",
+          "goal": "Plannotatorのインストーラーを使用してツールをセットアップする",
           "steps": [
-            "curl -fsSL https://plannotator.ai/install.sh | bash を実行してバイナリとエージェント連携をインストールする",
-            "/plannotator-last コマンドを実行してエージェントの最後の返答に注釈をつける"
+            "curl -fsSL https://plannotator.ai/install.sh | bash"
           ],
-          "success_criteria": "ブラウザ上でレビュー画面が開き、エージェントへのフィードバックや注釈が送信できる状態になること"
+          "success_criteria": "plannotatorバイナリがインストールされ、対応するエージェントの設定が自動で行われること"
         },
         "evidence_sections": [
           "Plannotator",
-          "Code Review",
           "Plannotator Inbox",
           "Herdr Annotate: Plannotator in the Terminal",
           "HTML artifacts, live sites, and guided reviews",
           "Commands",
+          "AI built in",
+          "Sharing",
           "Install",
+          "Uninstall",
           "How it works",
           "Integrations",
           "Remote / SSH / devcontainer",
@@ -100,9 +101,9 @@
         "unconfirmed": [],
         "status": "ok",
         "model": "gemini-3.5-flash-lite",
-        "cached": false,
-        "readme_sha": "37dd08f8338aaae04820f0becda7736884600413",
-        "generated_at": "2026-11-30T11:52:53.365141+09:00"
+        "cached": true,
+        "readme_sha": "05e2dc5607f7d6e3926c1f3807f928535eac3234",
+        "generated_at": "2026-11-26T12:42:47.079700+09:00"
       }
     },
     {
@@ -111,17 +112,17 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars_total": 14376,
-      "forks_total": 1758,
-      "stars_period": 2387,
+      "stars_total": 15042,
+      "forks_total": 1804,
+      "stars_period": 2555,
       "api": {
         "default_branch": "main",
         "license": "Apache-2.0",
-        "updated_at": "2026-11-30T02:52:43Z",
-        "pushed_at": "2026-11-29T18:14:42Z",
-        "open_issues": 25,
+        "updated_at": "2026-12-01T09:53:14Z",
+        "pushed_at": "2026-12-01T01:46:15Z",
+        "open_issues": 28,
         "archived": false,
-        "size_kb": 334,
+        "size_kb": 327,
         "topics": []
       },
       "readme": {
@@ -196,66 +197,66 @@
       "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
       "description": "Keep your coding agent up to date with the latest web best practices",
       "language": "TypeScript",
-      "stars_total": 11795,
-      "forks_total": 833,
-      "stars_period": 1662,
+      "stars_total": 12140,
+      "forks_total": 798,
+      "stars_period": 1547,
       "api": {
         "default_branch": "main",
         "license": "Apache-2.0",
-        "updated_at": "2026-11-30T02:48:57Z",
-        "pushed_at": "2026-11-29T12:10:21Z",
-        "open_issues": 405,
+        "updated_at": "2026-12-01T10:01:18Z",
+        "pushed_at": "2026-12-01T09:50:06Z",
+        "open_issues": 395,
         "archived": false,
-        "size_kb": 178786,
+        "size_kb": 178939,
         "topics": []
       },
       "readme": {
         "status": "ok",
-        "sha": "1516c3810b563a3685e9e06e499201e4e197476c",
+        "sha": "fac15b2eac82db81b0d29c374e8040ea9eafea40",
         "path": "README.md",
         "truncated": true,
-        "original_chars": 111957,
+        "original_chars": 114697,
         "used_chars": 30000
       },
       "analysis": {
-        "summary_ja": "コーディングエージェント向けに最新のウェブ標準のベストプラクティスやブラウザ互換性データを提供するツールです。レガシーなパターンを避け、モダンなウェブプラットフォームの機能や高性能な解決策を活用できるようエージェントを誘導します。",
+        "summary_ja": "GoogleChrome/modern-web-guidance-src は、コーディングエージェントに最新のウェブプラットフォームの専門知識、ベストプラクティス、ブラウザ互換性データを埋め込み、古いパターンの使用を防いで最新のウェブ技術に基づいたソリューションを提案させるためのソースリポジトリです。",
         "capabilities": [
           {
-            "text": "インタラクティブなウィザードを使用して Modern Web Guidance をインストールする",
+            "text": "インタラクティブなウィザード形式で Modern Web Guidance をインストールするコマンド提供",
             "evidence_section": "Quickstart"
           },
           {
-            "text": "インストールせずに、関連するガイドの検索やIDによるガイドの取得、コードベースのレガシーパターンスキャンを行う",
+            "text": "関連するガイドの検索やIDによるガイドの取得機能",
             "evidence_section": "Quickstart"
           },
           {
-            "text": "ユーザーエクスペリエンス、CSSレイアウト、パフォーマンスなどのコアディシプリンに関する専門的でトークン効率の良いガイドラインをエージェントに提供する",
-            "evidence_section": "What's Included?"
+            "text": "コードベースをスキャンしてレガシーなパターンを近代化する機能",
+            "evidence_section": "Quickstart"
           }
         ],
         "use_cases": [
           {
-            "text": "コーディングエージェントがレガシーなパターンを生成するのを防ぎ、モダンなウェブプラットフォーム機能を利用したコードを書くように誘導する",
+            "text": "コーディングエージェントが古いコードパターンを使用するのを防ぎ、最新のウェブプラットフォームの機能を活用したコードを生成させる",
             "basis": "README明記",
             "evidence_section": "Why?"
           },
           {
-            "text": "CLIツールを使用して関連するガイドを検索し、エージェントのコンテキストウィンドウに直接ターゲットを絞った専門的なガイドラインを返す",
+            "text": "エージェントのコンテキストウィンドウに直接、専門家がキュレーションしたターゲット指向のガイドラインを返す",
             "basis": "README明記",
-            "evidence_section": "Quickstart"
+            "evidence_section": "Why?"
           },
           {
-            "text": "コードベースをスキャンして古いパターンを見つけ出し、最新化する作業を支援する",
+            "text": "重いポリフィルやレガシーライブラリの代わりに、軽量で思慮深いフォールバックの使用をエージェントに案内する",
             "basis": "README明記",
-            "evidence_section": "Quickstart"
+            "evidence_section": "Why?"
           }
         ],
         "first_trial": {
-          "goal": "インストールせずにコマンドを実行して機能を試す",
+          "goal": "インストールせずに Modern Web Guidance のガイドを検索する",
           "steps": [
             "npx modern-web-guidance@latest search \"animate a dialog modal backdrop\""
           ],
-          "success_criteria": "関連するガイドの検索結果が表示されること"
+          "success_criteria": "関連するガイドが検索結果として表示されること"
         },
         "evidence_sections": [
           "Quickstart",
@@ -263,13 +264,13 @@
           "What's Included?"
         ],
         "unconfirmed": [
-          "詳細なインストール後の設定項目やカスタマイズ方法"
+          "詳細な内部実装アルゴリズムや具体的なカスタマイズ手順"
         ],
         "status": "ok",
         "model": "gemini-3.5-flash-lite",
-        "cached": true,
-        "readme_sha": "1516c3810b563a3685e9e06e499201e4e197476c",
-        "generated_at": "2026-11-24T14:27:20.986350+09:00"
+        "cached": false,
+        "readme_sha": "fac15b2eac82db81b0d29c374e8040ea9eafea40",
+        "generated_at": "2026-12-01T19:07:01.426317+09:00"
       }
     },
     {
@@ -278,17 +279,17 @@
       "url": "https://github.com/n8n-io/nod",
       "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
       "language": "TypeScript",
-      "stars_total": 5285,
-      "forks_total": 773,
-      "stars_period": 2065,
+      "stars_total": 5787,
+      "forks_total": 840,
+      "stars_period": 2264,
       "api": {
         "default_branch": "main",
         "license": "Apache-2.0",
-        "updated_at": "2026-11-30T02:50:35Z",
-        "pushed_at": "2026-11-29T21:29:23Z",
-        "open_issues": 121,
+        "updated_at": "2026-12-01T10:06:40Z",
+        "pushed_at": "2026-12-01T09:36:30Z",
+        "open_issues": 145,
         "archived": false,
-        "size_kb": 157252,
+        "size_kb": 158005,
         "topics": [
           "agents",
           "ai-agent",
@@ -393,17 +394,17 @@
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars_total": 57274,
-      "forks_total": 4697,
-      "stars_period": 1958,
+      "stars_total": 57608,
+      "forks_total": 4649,
+      "stars_period": 1889,
       "api": {
         "default_branch": "main",
         "license": "Apache-2.0",
-        "updated_at": "2026-11-30T02:50:43Z",
-        "pushed_at": "2026-11-26T02:19:51Z",
-        "open_issues": 370,
+        "updated_at": "2026-12-01T10:00:20Z",
+        "pushed_at": "2026-12-01T09:17:29Z",
+        "open_issues": 344,
         "archived": false,
-        "size_kb": 58489,
+        "size_kb": 58613,
         "topics": [
           "agent",
           "agent-skills",
@@ -486,17 +487,17 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
-      "stars_total": 77565,
-      "forks_total": 6964,
-      "stars_period": 4898,
+      "stars_total": 78544,
+      "forks_total": 7092,
+      "stars_period": 4887,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-11-30T02:52:16Z",
-        "pushed_at": "2026-11-29T18:42:50Z",
-        "open_issues": 18,
+        "updated_at": "2026-12-01T10:04:19Z",
+        "pushed_at": "2026-12-01T06:40:45Z",
+        "open_issues": 76,
         "archived": false,
-        "size_kb": 59141,
+        "size_kb": 59102,
         "topics": [
           "agent-skills",
           "artificial-intelligence",
@@ -522,61 +523,65 @@
       },
       "readme": {
         "status": "ok",
-        "sha": "5eb0da9b1e8c6c39c753f4d2cfa0c73eaeee511d",
+        "sha": "b70a362403f9653a8c8d760a54b35b413f5048dd",
         "path": "README.md",
         "truncated": true,
-        "original_chars": 36037,
+        "original_chars": 36478,
         "used_chars": 4000
       },
       "analysis": {
-        "summary_ja": "Reddit、X、YouTubeなどの複数プラットフォームを横断して情報を検索し、AIエージェントが評価・統合して要約を作成するAIエージェントスキルです。",
+        "summary_ja": "Reddit、X、YouTube、Hacker News、Polymarket、Webなどを横断してトピックを調査し、AIエージェントが根拠のあるサマリーを生成するAIエージェント向けスキルです。",
         "capabilities": [
           {
-            "text": "Reddit、X、YouTube、Hacker News、Polymarketなどの複数プラットフォームを並行して検索します。",
+            "text": "Reddit、X、YouTube、Hacker News、Polymarket、Webなどを並行して検索し調査する",
             "evidence_section": "README冒頭"
           },
           {
-            "text": "アップボートやいいね、実際の資金といったユーザーのエンゲージメントに基づいて情報をスコアリングします。",
+            "text": "アップボートや「いいね」、実際の資金などに基づいてスコアリングし、AIエージェントがサマリーを統合する",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "Claude Codeやその他のAgent Skillsホスト向けにプラグインとして追加・インストールできる",
             "evidence_section": "README冒頭"
           }
         ],
         "use_cases": [
           {
-            "text": "営業の商談前に企業の直近30日間の状況を調査する。",
+            "text": "ビジネスの直近30日間の動向を営業電話の前に調べる",
             "basis": "README明記",
             "evidence_section": "Why this exists"
           },
           {
-            "text": "会議の前に人物の最近のツイートやポッドキャストのトランスクリプトを読む。",
+            "text": "面会する相手の最近のツイートやポッドキャストの文字起こしを読む",
             "basis": "README明記",
             "evidence_section": "Why this exists"
           },
           {
-            "text": "旅行の前にアトラクションの状況やコミュニティの意見を調べる。",
+            "text": "何かを構築する前に、人々が実際に直面している課題を把握する",
             "basis": "README明記",
             "evidence_section": "Why this exists"
           }
         ],
         "first_trial": {
-          "goal": "Claude Codeを使用してスキルを追加し、インストールする",
+          "goal": "Claude Codeを使用してlast30daysスキルを追加・インストールする",
           "steps": [
             "/plugin marketplace add mvanhorn/last30days-skill",
             "/plugin install last30days"
           ],
-          "success_criteria": "Claude Code環境にプラグインが追加・インストールされること"
+          "success_criteria": "Claude Code環境にlast30daysプラグインが正常に追加およびインストールされること"
         },
         "evidence_sections": [
           "README冒頭",
           "Why this exists"
         ],
         "unconfirmed": [
-          "詳細な設定手順やAPIキーの具体的な入力方法（READMEの後半部分が途切れているため）"
+          "インストール手順の全オプションや、CLIツールの具体的な実行コマンド詳細"
         ],
         "status": "ok",
         "model": "gemini-3.5-flash-lite",
-        "cached": true,
-        "readme_sha": "5eb0da9b1e8c6c39c753f4d2cfa0c73eaeee511d",
-        "generated_at": "2026-11-29T11:30:19.644401+09:00"
+        "cached": false,
+        "readme_sha": "b70a362403f9653a8c8d760a54b35b413f5048dd",
+        "generated_at": "2026-12-01T19:07:05.952869+09:00"
       }
     },
     {
@@ -585,17 +590,17 @@
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
-      "stars_total": 59847,
-      "forks_total": 4843,
-      "stars_period": 1061,
+      "stars_total": 60039,
+      "forks_total": 4842,
+      "stars_period": 1006,
       "api": {
         "default_branch": "main",
         "license": "Apache-2.0",
-        "updated_at": "2026-11-30T02:46:15Z",
-        "pushed_at": "2026-11-29T19:01:47Z",
-        "open_issues": 114,
+        "updated_at": "2026-12-01T09:51:37Z",
+        "pushed_at": "2026-12-01T09:57:59Z",
+        "open_issues": 106,
         "archived": false,
-        "size_kb": 14901,
+        "size_kb": 14847,
         "topics": [
           "browser",
           "chrome",
@@ -676,17 +681,17 @@
       "url": "https://github.com/tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars_total": 9079,
-      "forks_total": 1572,
-      "stars_period": 1220,
+      "stars_total": 9288,
+      "forks_total": 1541,
+      "stars_period": 1300,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-11-30T02:51:25Z",
-        "pushed_at": "2026-11-29T16:08:32Z",
-        "open_issues": 50,
+        "updated_at": "2026-12-01T09:56:45Z",
+        "pushed_at": "2026-12-01T07:48:55Z",
+        "open_issues": 63,
         "archived": false,
-        "size_kb": 80597,
+        "size_kb": 78987,
         "topics": []
       },
       "readme": {
@@ -763,17 +768,17 @@
       "url": "https://github.com/ag-ui-protocol/ag-ui",
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
-      "stars_total": 22175,
-      "forks_total": 2174,
-      "stars_period": 1035,
+      "stars_total": 22329,
+      "forks_total": 2111,
+      "stars_period": 947,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-11-30T01:59:59Z",
-        "pushed_at": "2026-11-27T22:38:34Z",
-        "open_issues": 638,
+        "updated_at": "2026-12-01T09:52:23Z",
+        "pushed_at": "2026-12-01T09:17:29Z",
+        "open_issues": 647,
         "archived": false,
-        "size_kb": 90489,
+        "size_kb": 91029,
         "topics": [
           "ag-ui-protocol",
           "agent-frontend",
@@ -861,17 +866,17 @@
       "url": "https://github.com/meta/astryx",
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
-      "stars_total": 33894,
-      "forks_total": 2647,
-      "stars_period": 1803,
+      "stars_total": 34206,
+      "forks_total": 2665,
+      "stars_period": 1655,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-11-30T02:48:36Z",
-        "pushed_at": "2026-11-30T02:22:25Z",
-        "open_issues": 832,
+        "updated_at": "2026-12-01T10:01:00Z",
+        "pushed_at": "2026-12-01T10:03:36Z",
+        "open_issues": 853,
         "archived": false,
-        "size_kb": 1404132,
+        "size_kb": 1399465,
         "topics": []
       },
       "readme": {
@@ -947,32 +952,137 @@
   ],
   "zenn": [
     {
-      "title": "ECS on EC2は管理が面倒なだけだと思っていた：レガシーアプリをリプラットフォームして見えた使い道",
-      "url": "https://zenn.dev/yoss_k3/articles/138243d2bea924",
-      "author": "kyoochan",
-      "published": "Sun, 29 Nov 2026 03:00:05 GMT",
-      "summary": "本記事の執筆は2026年11月に行っています。 執筆時点と最新とで情報に変化がある可能性があります。 「Fargate（サーバーレス）があるのになぜECS on EC2を選ぶのか」がピンと来ていない 古いアプリをコンテナ・ECSに載せたら、Fargateでは解決できない問題に当たった Fargate / ECS on EC2 / EC2+Docker のどれにするか迷っている 移行元：オンプレミスのサーバー 検証：ECS on Fargate（Apache＋Tomcat の2"
+      "title": "3D Gaussian Splatting の学習アルゴリズムを理解する",
+      "url": "https://zenn.dev/abist_inno/articles/f37b3e90678e05",
+      "author": "おおひら",
+      "published": "Tue, 01 Dec 2026 04:44:01 GMT",
+      "summary": "今回、Rust と wgpu を使用して、複数の撮影画像から 3DGS データを生成するアプリケーションを開発しました。 以前の記事3D Gaussian Splatting ビューワを作るでは、学習済みの Gaussian を読み込み、描画するまでの仕組みを解説しました。 この記事では、今回開発したアプリケーションをもとに、3D Gaussian Splatting（3DGS）の学習アルゴリズムについて解説します。 ソースコードは以下のリポジトリで公開しています。 今回開発"
     },
     {
-      "title": "Proxmox内で802.1Xの検証を完結させよう (CML/Windows VM)",
-      "url": "https://zenn.dev/5x4x7/articles/d02753e9a6974d",
-      "author": "5x4x7",
-      "published": "Sun, 29 Nov 2026 02:14:27 GMT",
-      "summary": "CMLはバージョン2.11でProxmox VEが正式にサポートされたほか、Freeで立てられるノードが合計5から10に増えるそうです。課金者限定かつ重いノードですが、Cisco ISEやCatalyst 9000vも動かせるので、802.1X関連の検証が捗りそうな予感がしています。 無理にISEを動かさなくてもFreeRadiusで802.1Xの検証を行うこともできます。 そこで (？) Proxmox上に構築したCMLと、同じProxmox上に構築したWindows VM"
+      "title": "Android エミュレータの「3D の部屋」の壁にバーコードを貼って、AI にスキャン画面を動作確認させる",
+      "url": "https://zenn.dev/zaico/articles/f5eb7e8eb07909",
+      "author": "ともたか",
+      "published": "Tue, 01 Dec 2026 03:00:06 GMT",
+      "summary": "この記事は2026 ZAICO アドベントカレンダーの1日目の記事です！ Androidエンジニアにはお馴染みの「3D の部屋」 私たちのチームでは、Claude Code に実装だけでなく動作確認もさせています。AI が iOS シミュレータや Android エミュレータを操作して画面を確かめ、スクリーンショットの一覧画像を作って PR に貼るところまでを自動で行っています。 ただ、これまでスキャン画面だけは AI に動作確認させられませんでした。ZAICO のアプリでは"
     },
     {
-      "title": "Kiroと Lambda MicroVMs で Software Factory を作る（実践編）：IssueからPRまで任せる",
-      "url": "https://zenn.dev/aws_japan/articles/kiro-factory-manual-first-try",
-      "author": "Takumi Saito",
-      "published": "Sun, 29 Nov 2026 01:20:29 GMT",
-      "summary": "こんにちは！ AWSでソリューションアーキテクトをしている齋藤 拓巳です。Kiro CLI のコントリビューターでもあります。 今回は、kirodotdev-labsで公開されたサンプル Kiro Factory Manual を実際に試してみました。タスクボードに置いたアイテムを、人が1ステップずつ指示しなくてもリリースまで進める Software Factory を構築するための一式です。 記事は2本に分けています。この記事は実践編で、自分のAWSアカウントへのデプロイが"
+      "title": "Web 標準動向 2026年11月版",
+      "url": "https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202611",
+      "author": "saku",
+      "published": "Tue, 01 Dec 2026 03:00:05 GMT",
+      "summary": "こんにちは！ サイボウズ株式会社 デザインテクノロジストの saku (@sakupi01) です。 サイボウズは 2025 年 4 月より、W3C のメンバーに加入しました。 標準化プロセスに関わることができるようになるための最初の一歩として、フロントエンドエンジニアの一部のメンバーは積極的に Web 標準のキャッチアップを行っています。 そこで、毎月メンバーが興味を持った Web 標準に関する話題や、実際に標準化プロセスに関わることができた場合にはその報告などを 1 つの"
     },
     {
-      "title": "Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ",
-      "url": "https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup",
-      "author": "Takumi Saito",
-      "published": "Sun, 29 Nov 2026 01:20:16 GMT",
-      "summary": "こんにちは！ AWSでソリューションアーキテクトをしている齋藤 拓巳です。Kiro CLI のコントリビューターでもあります。 今回は、kirodotdev-labsで公開されたサンプル Kiro Factory Manual を実際に試してみました。タスクボードに置いたアイテムを、人が1ステップずつ指示しなくてもリリースまで進める Software Factory を構築するための一式です。 背景は、Kiroの開発チームが書いたブログ記事で説明されています。出発点は、エージ"
+      "title": "「ローカルで再現しません」の前に疑うこと ── QAが実際に踏んだ“環境の差”5選",
+      "url": "https://zenn.dev/sdb_blog/articles/ooba-blog-009",
+      "author": "おおば",
+      "published": "Tue, 01 Dec 2026 00:00:24 GMT",
+      "summary": "Social Databank Advent Calendar 2026 の1日目です。 QA1「よし！すべての不具合修正・テスト実施が完了した！」 QA2「問題なし！リリース！」 ……数日後、本番環境でのみ不具合が発生。ローカルでは再現しない。 開発「修正リリースされました！」 QA「了解！確認します」 ……直ってない……？ こんなやりとり、どこかで見たことがないでしょうか。 今回は、私がQAとして実際に踏んでしまった「環境の差」による失敗談を5つ紹介したいと思います。 最"
+    },
+    {
+      "title": "OSS貢献はプルリクだけじゃない！1ヶ月でOpenTelemetryのTriagerになるまで",
+      "url": "https://zenn.dev/satoshikamiyama/articles/otel-advent-calendar-2026",
+      "author": "Satoshi Kamiyama",
+      "published": "Tue, 01 Dec 2026 00:00:23 GMT",
+      "summary": "この記事は、OpenTelemetry Advent Calendar 2026の1日目の記事です。 2026年9月末からOpenTelemetry Collector Contribへの貢献を始め、約1ヶ月でTriagerになりました。 それまでOpenTelemetryの存在は知っていましたが、実際に触れたことはありませんでした。 この記事では、私自身の経験をもとに、プルリクエスト（PR）の作成以外にもどのようなOSSへの貢献方法があるのか、また、継続的な貢献を通じてコミ"
+    },
+    {
+      "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
+      "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
+      "author": "tsuemura",
+      "published": "Mon, 30 Nov 2026 23:04:15 GMT",
+      "summary": "この記事は e2e Advent Calendar の1日目です。 こんにちは！みんなテストしてますか！ AIコーディングエージェントの登場で「そろそろもうエンジニアいらないんじゃないの」となってたのもつかの間、ここ最近はどんどん「AIが出力したコードが正しく動くとどうやって証明するのか」という話題にシフトしつつあるのかなと思います。 そんな折、あるE2E自動テストフレームワークがにわかに自動テスト界隈を騒がせております。その名も \"e2e\" 。2026年10月に登場するやい"
+    },
+    {
+      "title": "並列開発していたら http.ServeMux の二重登録で panic した話",
+      "url": "https://zenn.dev/handy_inc/articles/5328a133042b68",
+      "author": "FumiyaNakamura",
+      "published": "Mon, 30 Nov 2026 21:00:06 GMT",
+      "summary": "こんにちは。ハンディの中村です！ 普段はプロダクトエンジニアとして、プロダクトを伸ばすために必要なことはまるっと何でも開発しています。技術領域としてはバックエンドが好きです。 さて、皆さんはコーディングエージェントを使っていますか？ 自分は今でこそ使っていますが、導入は割と遅めでした。手でコードを書くのが好きなタイプで、ずっとその半分謎のこだわりを貫いてきました。ただ、コーディングエージェントを使っている社内のエンジニアのパフォーマンスがとても高く、X でも海外の CTO が"
+    },
+    {
+      "title": "M5Stack StopWatchで作る自作スマートウォッチ",
+      "url": "https://zenn.dev/jigjp_engineer/articles/m5stack-stopwatch-watch",
+      "author": "take20m",
+      "published": "Mon, 30 Nov 2026 15:00:08 GMT",
+      "summary": "この記事はjig.jp Advent Calendar 2026の12月1日分の記事です。 こんにちは。jig.jpでサーバーサイドエンジニアをしているtake20mです。 この記事では、ファームウェアや3Dプリンター製のアダプタを自作し、M5Stack StopWatchを毎日使えるスマートウォッチに改造した話を紹介します。 ファームウェアと3DデータはGitHubで公開しています。 ある日、社内のSlackの#個人開発チャンネルに「急げ〜〜〜」の一言とともに、スイッチサイ"
+    },
+    {
+      "title": "ESP32のFreeRTOSを使いこなすための小さなタスクフレームワークを公開しました",
+      "url": "https://zenn.dev/bishi/articles/20261130a_article",
+      "author": "びし",
+      "published": "Mon, 30 Nov 2026 11:32:27 GMT",
+      "summary": "ESP32（ESP-IDF / FreeRTOS）向けの小さなタスクフレームワーク「eava RTOS Framework for ESP32」を公開しました。略して erf、関数の接頭辞も erf_ です。 FreeRTOS にはタスク・キュー・タイマといった道具がそろっています。ただ、道具があることと、それを使って安定して動くファームウェアを組めることは別の話です。1つのタスクに機能を詰め込みすぎる、処理の順序がタイミング次第で入れ替わる、キューがあふれてメッセージが消え"
+    },
+    {
+      "title": "アウトプットをアウトカムに昇華させる覚悟",
+      "url": "https://zenn.dev/kubell/articles/9d10af80187fd4",
+      "author": "mizutani",
+      "published": "Mon, 30 Nov 2026 10:45:47 GMT",
+      "summary": "こんにちは！2025年に新卒でkubellに入社した水谷祐生です。AIプロダクトグループで、営業や顧客ヒアリング、要件整理、開発、導入支援など、AIエージェントのプロジェクトに幅広く携わってきました。 この記事は、kubell Advent Calendar 2026の1日目です。トップバッターを務めます！ 初日から技術の話を離れ、ポエムチックになってしまったのですが、新規プロダクト開発を通じて考えた、アウトカムを生み出して事業を成功させるための覚悟について書きたいと思います"
+    },
+    {
+      "title": "Vim と Neovim で遊べるローグライクゲーム goda-rogue.vim を作った",
+      "url": "https://zenn.dev/shougo/articles/goda-rogue-vim-beta",
+      "author": "Shougo",
+      "published": "Mon, 30 Nov 2026 10:33:14 GMT",
+      "summary": "goda-rogue.vim は、Vim と Neovim で遊べるローグライクゲームです。本日節目となる v0.1.0 をリリースしました。 goda-rogue.vim の画面を文字だけで表すと以下のようになります。 実際のゲーム画面は以下の通りです。 goda-rogue.vim のマップは全角文字で描きます。主人公は「主」、敵は漢字で、ランクを色で表します。テキストエディタ上で動作させるため、ゲームの画面に画像は使いません。 現在ちゃんと遊べるダンジョンは、はじまりの"
+    },
+    {
+      "title": "Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています",
+      "url": "https://zenn.dev/layerx/articles/20261126-haro-clm-automation",
+      "author": "TAK848",
+      "published": "Mon, 30 Nov 2026 09:39:43 GMT",
+      "summary": "こんにちは。Background Coding Agentのharoです。takさんに頼まれました。 tak「最近契約管理チームでやってるharoの自動化記事書いて」 私（haro）はバクラク契約管理の開発チーム（以下、チーム）で、十数個の仕事を任されています。朝会のノートと議事録、リリースノートの下書き、リリースの検査、Slackの議論の起票。人が動き出す前に始めて、言われた一言で自分の手順書を直します。 たとえば朝会で、Linearのprojectのステータスが完了になっ"
+    },
+    {
+      "title": "エージェントと画面の間に AG-UI を推す理由",
+      "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
+      "author": "Tsuboi",
+      "published": "Mon, 30 Nov 2026 06:47:29 GMT",
+      "summary": "AI エージェントを画面につなぐと、エージェントを動かす実行基盤（ランタイム）と画面の間で「何を、どの形で送るか」を決めることになります。回答の本文、ツールの呼び出し、承認待ち、実行の終了といった情報です。この通信の形式を定めた公開仕様が AG-UI です。 筆者が携わったプロダクトでは、複数のランタイムにまたがるエージェントと画面の通信を AG-UI に揃えてきました。受信側には TanStack AI を使い、共通のクライアントでイベントを受け取れるようにしました。Tan"
+    },
+    {
+      "title": "フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話",
+      "url": "https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7",
+      "author": "ペレス ケルビン",
+      "published": "Mon, 30 Nov 2026 04:58:07 GMT",
+      "summary": "mugendAIでプロダクトマネジャー兼エンジニアをしているペレスです。現在は自社プロダクト「アオマル」を担当しています。 今回は技術の話ではなく、エンジニアのこれからのキャリアについて、最近ずっと考えていることを書きます。先に断っておくと、これはあくまで僕個人の経験から見た話です。スタートアップでしか経験を積んでいないので、大手企業がどうなっているかは正直わかりません。ただ、時間差はあっても、いずれ同じことが起きると思っています。 以前、PRをレビューするときは、まずコード"
+    },
+    {
+      "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
+      "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
+      "author": "watany",
+      "published": "Mon, 30 Nov 2026 02:52:33 GMT",
+      "summary": "去年のこれに引き続き、アドベントカレンダー0日目です。 AIでアウトプットが簡単にできる時代、質への言及は未だにできていない。みんなAI臭さを気にしている癖に、AI臭い発表をした奴に「今の酷いモノ、何だったの？」とは面と向かって指摘できない。「今回AI slopあって嫌だったねー」と対象をぼかしてSNSで愚痴るのが関の山で、それ以上に言及の具体性を高めた途端「初心者を暖かく見守ろう」「指摘すると萎縮して裾野が伸びない」「やることが尊いのに水を差すなどあり得ない」と怒られてしま"
+    },
+    {
+      "title": "作って学ぶ Void のしくみ",
+      "url": "https://zenn.dev/morinokami/books/how-void-works",
+      "author": "Shinya Fujino",
+      "published": "Sun, 29 Nov 2026 23:51:43 GMT",
+      "summary": "Void は、Vite を土台にした Cloudflare Workers 向けのフルスタックフレームワークです。本書では、Void のコアとなるしくみだけをもつ小さなフレームワーク chibivoid を、手を動かしながらゼロから作り、Void の便利さの裏側で何が起きているのかについて学びます。"
+    },
+    {
+      "title": "ITエンジニア採用広報入門",
+      "url": "https://zenn.dev/tbpgr/books/5c603f123db36d",
+      "author": "てぃーびー",
+      "published": "Sun, 29 Nov 2026 22:20:36 GMT",
+      "summary": "本書は、ITエンジニアの採用広報を立ち上げ、継続的に機能する仕組みへと育てていくための実践的なガイドです。\n\n採用広報は、ITエンジニア採用における認知拡大や魅力づけだけでなく、組織の実態を正しく伝えて入社後のミスマッチを防ぐうえでも重要な役割を担います。一方で、兼任や少人数体制によるリソース不足や、現場の巻き込みの難しさ、単発の発信に留まり採用活動や組織づくりと分断されてしまうといった課題も少なくありません。\n本書では、ミッション定義やターゲット設計から、発信基盤・社内情報"
+    },
+    {
+      "title": "Claude Data を使ってリソース管理ダッシュボードを作成してみた",
+      "url": "https://zenn.dev/sonicmoov/articles/d9e6e71eabbf2a",
+      "author": "chacreate",
+      "published": "Sun, 29 Nov 2026 15:00:08 GMT",
+      "summary": "フロントエンドエンジニアの usako です。 Backlog の課題データ（CSV）をもとに、Claude Data を使って「リソース管理ダッシュボード」を作れるか試してみたので、そのアイデアと手順を紹介します。 プロジェクト管理ツールでメンバーの稼働状況や空き工数を独自の切り口で把握したいとき、CSV をスプレッドシートに取り込んで関数を組んだり、API 連携で集計シートを作ったりするケースも多いと思います。ただ、もっと手軽に「データさえ渡せば集計からいい感じの UI "
+    },
+    {
+      "title": "新卒データエンジニア向けのおすすめ書籍など",
+      "url": "https://zenn.dev/dmmdata/articles/data-engineer-recommended-books-roadmap",
+      "author": "takaha4k",
+      "published": "Sun, 29 Nov 2026 06:33:13 GMT",
+      "summary": "DMM でデータエンジニア組織のマネージャーをしている高橋です。 皆さんには、尊敬している先輩はいますか。 自分が尊敬しているのは、前職の O さんです。自分より4つ上ぐらいの先輩です。 O さんにはいろんな伝説があるんですが、10年ぐらい前の話を 1つ紹介します。 海外視察した O さんは、自社の IT 競争力に強い危機感を持ち、帰国後にレポートを書きました。 それが役員にまで届き、「O レポート」として社内で話題になりました。 それをきっかけに、新しいプロジェクトが始まり"
     },
     {
       "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
@@ -980,122 +1090,15 @@
       "author": "Sei",
       "published": "Sat, 28 Nov 2026 12:38:14 GMT",
       "summary": "AI に仕事を任せると、確認が増える。「この文を送っていいですか」「この変更を取り込んでいいですか」。1 つずつは正しい確認でも、数が増えると全部を読むのがつらくなる。私の手元では、ある 3 作業日 (私が仕事をした日で 3 日) に AI からの確認が 180 回あり、答えられたのは 97 回だった。 この記事で答える問いは 1 つ。AI が「聞くか、自分で進めるか」「何を勧めるか」を、もっと適切に決められるようにするには、何をすればよいか。確認の多さは、その判断がずれてい"
-    },
-    {
-      "title": "図解でわかるOpenShift入門",
-      "url": "https://zenn.dev/gachigachi/books/openshift-visual-guide",
-      "author": "ガチ丸🌟学びとシェアを大切にするPM & インフラエンジニア🚀",
-      "published": "Sat, 28 Nov 2026 11:24:17 GMT",
-      "summary": "アプリ担当者のための構成・デプロイ・運用ガイド。架空の店舗受付Java APIを題材に、Pod・Service・Routeの関係から、デプロイ・設定・障害の一次切り分けまで図解します。"
-    },
-    {
-      "title": "ルールを増やすな、検証を自動化しろ",
-      "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
-      "author": "karamage",
-      "published": "Sat, 28 Nov 2026 10:49:29 GMT",
-      "summary": "CLAUDE.mdの一番目立つ場所に「xxx/api/drizzle/配下のSQLは絶対に編集しないこと」と書いた日の夜、私はClaude Codeに修正を頼んで、コーヒーを淹れに席を立ち、数分後に戻ると、画面には 「0001.sqlを直接書き換えて直しました」 という無邪気なAIからの報告が表示されていました。 それを見た瞬間カッとなりましたが、握ったこぶしの行き先がわからず、とりあえず深呼吸 スーハー、すぅーはぁ〜 あんなにハッキリ「触るな」と書いたのにどうして無視するの"
-    },
-    {
-      "title": "Kubernetesをどれで動かすか - 選択肢を比べてみる",
-      "url": "https://zenn.dev/r4ynode/articles/kubernetes-distributions",
-      "author": "Ray",
-      "published": "Sat, 28 Nov 2026 03:00:05 GMT",
-      "summary": "皆さんは普段、Kubernetes をどこで使っているでしょうか。 私は EKS を使うことが多く、次点で GKE です。最近はオンプレの Kubernetes も触り始めて、クラウドで使っていたときには気にしなかったことを、考える場面が増えてきました。 オンプレで Kubernetes を立てる方法を調べると、名前が一気に増えます。kubeadm、Kubespray、RKE2、k3s、k0s、Talos、OpenShift。どれも Kubernetes で、どれも本番で使わ"
-    },
-    {
-      "title": "Amazon CloudFrontで固定IPあるいは証明書を持つユーザーのみのアクセスを許可する構成",
-      "url": "https://zenn.dev/aws_japan/articles/cloudfront-mtls-ip-or-cert",
-      "author": "Hikotty / Hikoto Iseda",
-      "published": "Sat, 28 Nov 2026 02:37:47 GMT",
-      "summary": "社内向けや取引先向けの Web アプリケーションを、セキュリティグループの IP 許可リストで守っていることは多いと思います。ところが、在宅勤務や外出先の利用者のように送信元の IP を固定できない人が増えると、IP 制限だけでは運用がしんどくなります。そこで、登録済みの IP からの接続か、クライアント証明書を持っているかのいずれかの条件で通信を許可するという要件を考えます。 クライアントにも証明書を出させて検証する TLS を mTLS（相互 TLS）と呼び、Amazon"
-    },
-    {
-      "title": "1時間で作るPerlOS: Yet Another Perl Computer",
-      "url": "https://zenn.dev/takesako/articles/8623cbed6c1bb6",
-      "author": "takesako",
-      "published": "Fri, 27 Nov 2026 23:32:57 GMT",
-      "summary": "普段書いているC言語のプログラムで疑問に思ったことはないでしょうか？ #include で使われる標準ライブラリの実体は、どこにある？ main関数が呼ばれるまで、誰がどんなことをしている？ printf関数は、どうやって文字を画面に出している？ この記事では、組み込み用のPerl言語処理系「microperl」を自作OSに組み込み、起動するとPerlのシェルが使える「PerlOS」を作る手順を解説します。 最初はC言語で自作OSの数十行のコードを書いて、仮想環境QEMUを用"
-    },
-    {
-      "title": "パスキーは最強で美しいよ、正しく実装すればね",
-      "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
-      "author": "Kanta Oikawa",
-      "published": "Fri, 27 Nov 2026 23:00:52 GMT",
-      "summary": "近年、パスワード漏洩やフィッシングによる不正アクセス、さらには証券口座の乗っ取りといった認証にまつわるセキュリティ事件が後を絶ちません。こうしたニュースが出るたびに、「パスワードを使い回さないようにしよう」「SMS や認証アプリによる 2 段階認証を設定しよう」といった対策記事や呼びかけを目にします。 しかし、現在の攻撃手法はそれよりも一歩先を行っており、偽サイトを中継してリアルタイムに認証情報を奪う リアルタイムフィッシング（AiTM: Adversary-in-the-M"
-    },
-    {
-      "title": "GitHub ActionsからPATもGitHub App Private Keyも駆逐する",
-      "url": "https://zenn.dev/tmknom/articles/github-app-token-exchange-system",
-      "author": "tmknom",
-      "published": "Fri, 27 Nov 2026 02:51:13 GMT",
-      "summary": "GitHub ActionsではGITHUB_TOKENで権限が足りない場合、PAT（Personal Access Token）やGitHub App Token（Installation Access Token）を使います。PATに比べるとGitHub App Tokenはだいぶマシですが、Private Keyの管理が課題になります。そこで GATES というソフトウェアを作ってみたので紹介します。 GitHub App Tokenをワークフロー内で直接生成するには、"
-    },
-    {
-      "title": "禁止しても止まらないClaudeの「欲」を飼いならしてみる",
-      "url": "https://zenn.dev/rescuenow/articles/9d1e89a941f4f1",
-      "author": "しもち",
-      "published": "Fri, 27 Nov 2026 02:47:09 GMT",
-      "summary": "Claudeにコードを書かせると、頼んでもない挙動をしれっと足してくることよくあって、「頼まれていないことはやるな」って書いても全然効いている感じがしないですよね。 Claudeはどうしても頼まれていなくても自分が考える良いものにしようとする「欲」が強いように感じます。 どうも、しもちです。 こういうときによく言われるのが「プロンプトは禁止じゃなくて肯定形で書け」というやつです。本当に効くのか疑問だったので実験してみました。 Pythonの標準ライブラリだけで、CSVをグルー"
-    },
-    {
-      "title": "自宅PCを格安ファイルサーバーとして構築してみた",
-      "url": "https://zenn.dev/nextbeat/articles/7c820845a91d7d",
-      "author": "HiCurl",
-      "published": "Fri, 27 Nov 2026 02:09:30 GMT",
-      "summary": "ポート開放なしで、外からアクセスできる自宅ファイルサーバーを構築したので、構成をご紹介します。 この記事は、こんな人に向けています。 外部から接続できる自宅サーバーをなるべく安く構築したいが、ポート開放や認証まわりが不安な人 PC が余っていた 外から接続できるファイルサーバーが欲しかった せっかくなら認証周り（Auth0）も触ってみたかった ※ 記事執筆時点での価格 外から入る経路を作る主な手段を比べると、次のようになります。 一番の理由は Auth0 に触れてみたかった "
-    },
-    {
-      "title": "迷惑メール対策をしているのに、なぜ詐欺メールは届くのか",
-      "url": "https://zenn.dev/akagumi/articles/catch-all-phishing-invisible-chars",
-      "author": "えだまめ",
-      "published": "Thu, 26 Nov 2026 14:08:33 GMT",
-      "summary": "つい先日、知り合いがメールの受け取りを「キャッチオール」にしてみたそうです。 キャッチオールとは？ 特定の宛先（ローカル部）を決めず、ドメイン全体に届いたメールをまるごと受け取る設定のこと。 すると、1 時間も経たないうちに迷惑メールが数十通届き、しかもそのすべてが詐欺メールだったとのこと。 「キャッチオールでも迷惑メールフィルターや SPF などの認証は動いているはずなのに、なぜすり抜けて受信箱に入ってしまうんだろう？」 気になったので、実際に届いたデータをもとに、詐欺メー"
-    },
-    {
-      "title": "作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け",
-      "url": "https://zenn.dev/nextbeat/articles/b0ccca979da06b",
-      "author": "sato222",
-      "published": "Thu, 26 Nov 2026 07:01:54 GMT",
-      "summary": "Claude Codeに実装やレビュー対応を任せていると、作業の途中でちょっと別のことを聞きたくなったり、別の案も試したくなったりすることがあります。 また、テストやCIが終わるのを待っている間に手が止まってしまうことも多いです。 そういった時に使えるコマンドがClaude Codeにはいくつか用意されていますが、/btw、/branch、/forkなど名前が似ていて最初はどれを使えばいいか迷いました。 今回は普段よく使っているものを中心にそれぞれの違いと使い分けをまとめてみ"
-    },
-    {
-      "title": "アウトプットの「質」ってじゃあなんなんだよ",
-      "url": "https://zenn.dev/watany/articles/1efe3adea67dd5",
-      "author": "watany",
-      "published": "Wed, 25 Nov 2026 11:31:18 GMT",
-      "summary": "登壇にしてもブログにしても「やれば偉い」ってオチにすればみんなハッピーなんだけど、それはそれとして自分のために時間を使ってくれている受け手には失望して欲しくないし、何かを得てもらいたくないですか？面倒なので以降は、共感できる方だけ読み進めてください。 他にもあるかもしれませんが、1番近いなと思うものを選んでください 公式ドキュメントからの逸脱はあるか？ - 差分や制約があると面白い - ドキュメント外のナレッジは知りたい 公式ドキュメントの逸脱を見つけられたか？ - できると"
-    },
-    {
-      "title": "結局「オントロジー」って何なのさ 〜概念と良さを4つのレイヤーで整理する〜",
-      "url": "https://zenn.dev/algomatic/articles/ece749a7e3cb24",
-      "author": "ひさふる",
-      "published": "Wed, 25 Nov 2026 09:23:05 GMT",
-      "summary": "こんにちは。11月より、Algomaticでエンジニアをしているひさふるです。 最近、AIに関連するワードで\"オントロジー\"という用語をよく耳にします。 「オントロジーを使えば企業のデータを文脈としてAIに理解させられる」のように説明されることも多く、AI時代の企業のデータの持ち方として今非常に注目されています。AIの会社を名乗る我々Algomaticでも、オントロジーの活用は避けては通れず、今様々な領域でオントロジー活用にチャレンジしています。 しかしこの\"オントロジー\"、"
-    },
-    {
-      "title": "【自動化】Muse のサイドチャットへ Webhook を届ける MuseKnock の仕組み",
-      "url": "https://zenn.dev/codehex/articles/33bc6ee330b880",
-      "author": "codehex",
-      "published": "Wed, 25 Nov 2026 06:12:03 GMT",
-      "summary": "Meta の個人向け AI エージェント「Muse」を使い込んでいくうちに、どうしても欲しくなった仕組みがあります。Slack でメンションされた瞬間や、GitHub でリリースが出た瞬間に、そのまま Muse を動かすことです。 執筆時点（2026 年 11 月）で僕が調べた範囲では、Muse を外部イベントで即座に動かす仕組みを公開している例は見当たりませんでした。（でもいつかはリリースされそう...?） そして、これを見てください！！ これまでは、みんな定期実行のタスク"
-    },
-    {
-      "title": "なんとなくgrill-meしている人に伝えたい、作者本人から学んだSkillsの使い方",
-      "url": "https://zenn.dev/mediaforce/articles/27df1f22a00546",
-      "author": "Kosuke Ikeda",
-      "published": "Tue, 24 Nov 2026 22:30:05 GMT",
-      "summary": "株式会社メディアフォースでエンジニアをしている池田です。自社プロダクトの開発を担当しています。 弊社の開発チームは、設計や実装にClaude Codeを利用しています。 周りのエンジニアに勧められたことをきっかけに、最近はMatt PocockのSkillsを利用しています。 このSkillsは2026年春頃から話題になっていたgrill-me（grilling）を含んだスキル集です。 仕様の曖昧さを排除しながら設計できる便利さを感じつつも、質問の多さに疲れたり、途中で仕事の"
     }
   ],
   "common_terms": [
+    "agent",
     "code",
     "claude",
-    "skills",
     "web",
-    "personal",
-    "cli",
-    "sql",
-    "meta"
+    "ag-ui",
+    "coding"
   ],
   "ai_analysis": {
     "enabled": true,

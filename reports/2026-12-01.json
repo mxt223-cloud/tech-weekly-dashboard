@@ -1,0 +1,1115 @@
+{
+  "generated_at": "2026-12-01T19:07:09.681384+09:00",
+  "week": "2026-12-01",
+  "title": "Tech Daily",
+  "github": [
+    {
+      "rank": 1,
+      "full_name": "backnotprop/plannotator",
+      "url": "https://github.com/backnotprop/plannotator",
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+      "language": "TypeScript",
+      "stars_total": 15968,
+      "forks_total": 1410,
+      "stars_period": 1258,
+      "api": {
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "updated_at": "2026-12-01T09:59:56Z",
+        "pushed_at": "2026-12-01T09:47:38Z",
+        "open_issues": 190,
+        "archived": false,
+        "size_kb": 462947,
+        "topics": [
+          "agents",
+          "claude-code",
+          "code-review",
+          "codex",
+          "obsidian",
+          "opencode",
+          "pi-mono",
+          "plan-mode",
+          "skills"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "05e2dc5607f7d6e3926c1f3807f928535eac3234",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 29471,
+        "used_chars": 27496
+      },
+      "analysis": {
+        "summary_ja": "Plannotatorは、AIコーディングエージェントと人間をつなぐローカルのブラウザベースのレビュー・アノテーションツールです。プラン、仕様書、HTML、コード差分などをレビューしてフィードバックをエージェントに送り返すことができます。",
+        "capabilities": [
+          {
+            "text": "プランや仕様書、メッセージ、HTMLなどをブラウザ上でアノテーションし、エージェントにフィードバックを送信できる。",
+            "evidence_section": "Review documents, plans, and agent messages"
+          },
+          {
+            "text": "ローカルの変更やリモートのプルリクエストのコードレビューを行い、差分へのコメントやコードの提案ができる。",
+            "evidence_section": "Code Review"
+          },
+          {
+            "text": "エージェントのメッセージや質問、ファイル、ガイド付きレビューを受け取るローカルのインボックス機能を提供する。",
+            "evidence_section": "Plannotator Inbox"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "エージェントが作成したプランや提案に対してブラウザ上でコメントや承認・却下を行い、エージェントの次の動作に反映させる。",
+            "basis": "README明記",
+            "evidence_section": "Plannotator"
+          },
+          {
+            "text": "GitやGitHubなどのコード差分やプルリクエストに対してコメントやコードの提案を行う。",
+            "basis": "README明記",
+            "evidence_section": "Code Review"
+          },
+          {
+            "text": "ローカルで稼働しているサイトやレンダリングされたHTMLファイルをブラウザ経由で直接コメント・確認する。",
+            "basis": "README明記",
+            "evidence_section": "Annotate HTML artifacts and live sites"
+          }
+        ],
+        "first_trial": {
+          "goal": "Plannotatorのインストーラーを使用してツールをセットアップする",
+          "steps": [
+            "curl -fsSL https://plannotator.ai/install.sh | bash"
+          ],
+          "success_criteria": "plannotatorバイナリがインストールされ、対応するエージェントの設定が自動で行われること"
+        },
+        "evidence_sections": [
+          "Plannotator",
+          "Plannotator Inbox",
+          "Herdr Annotate: Plannotator in the Terminal",
+          "HTML artifacts, live sites, and guided reviews",
+          "Commands",
+          "AI built in",
+          "Sharing",
+          "Install",
+          "Uninstall",
+          "How it works",
+          "Integrations",
+          "Remote / SSH / devcontainer",
+          "Security",
+          "Configuration",
+          "Development",
+          "License"
+        ],
+        "unconfirmed": [],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": true,
+        "readme_sha": "05e2dc5607f7d6e3926c1f3807f928535eac3234",
+        "generated_at": "2026-11-26T12:42:47.079700+09:00"
+      }
+    },
+    {
+      "rank": 2,
+      "full_name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars_total": 15042,
+      "forks_total": 1804,
+      "stars_period": 2555,
+      "api": {
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "updated_at": "2026-12-01T09:53:14Z",
+        "pushed_at": "2026-12-01T01:46:15Z",
+        "open_issues": 28,
+        "archived": false,
+        "size_kb": 327,
+        "topics": []
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "e04cc601676a772474a023ba30e7064e6cf23dab",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 11129,
+        "used_chars": 11128
+      },
+      "analysis": {
+        "summary_ja": "Google Stitchサーバーと連携するためのエージェントスキルおよびプラグインのコレクションです。デザイン、ビルド、ユーティリティの各カテゴリに分かれた機能を提供します。",
+        "capabilities": [
+          {
+            "text": "フロントエンドコードをHTML抽出やデザインシステム適用を通じてStitchデザインに変換・アップロードする",
+            "evidence_section": "Design (stitch-design)"
+          },
+          {
+            "text": "Stitchの画面をReactコンポーネントやReact Nativeコンポーネントに変換する",
+            "evidence_section": "Build (stitch-build)"
+          },
+          {
+            "text": "曖昧なUIのアイデアを洗練されたStitch最適化プロンプトに変換したり、DESIGN.mdファイルを生成・検証したりする",
+            "evidence_section": "Utilities (stitch-utilities)"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "フロントエンドのコードからデザインシステムを抽出し、DESIGN.mdファイルを作成する",
+            "basis": "README明記",
+            "evidence_section": "Design (stitch-design)"
+          },
+          {
+            "text": "Stitchプロジェクトの画面からRemotionを使用してウォークスルー動画を生成する",
+            "basis": "README明記",
+            "evidence_section": "Build (stitch-build)"
+          },
+          {
+            "text": "設定ページなどのあいまいなUI作成の指示を、詳細なUI/UXキーワードを含むプロンプトに拡張する",
+            "basis": "README明記",
+            "evidence_section": "Utilities (stitch-utilities)"
+          }
+        ],
+        "first_trial": {
+          "goal": "プラグインのヘルプドキュメントを表示して導入を確認する",
+          "steps": [
+            "npx plugins --help",
+            "npx skills --help"
+          ],
+          "success_criteria": "プラグインやスキルのヘルプドキュメントが表示されること"
+        },
+        "evidence_sections": [
+          "Design (stitch-design)",
+          "Build (stitch-build)",
+          "Utilities (stitch-utilities)",
+          "Quick Start"
+        ],
+        "unconfirmed": [
+          "対応するコーディングエージェントのうちCodexやOpenCode以外の詳細な内部動作",
+          "Stitch MCPサーバーの具体的なセットアップ手順の詳細"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": true,
+        "readme_sha": "e04cc601676a772474a023ba30e7064e6cf23dab",
+        "generated_at": "2026-11-19T11:44:33.356605+09:00"
+      }
+    },
+    {
+      "rank": 3,
+      "full_name": "GoogleChrome/modern-web-guidance-src",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+      "description": "Keep your coding agent up to date with the latest web best practices",
+      "language": "TypeScript",
+      "stars_total": 12140,
+      "forks_total": 798,
+      "stars_period": 1547,
+      "api": {
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "updated_at": "2026-12-01T10:01:18Z",
+        "pushed_at": "2026-12-01T09:50:06Z",
+        "open_issues": 395,
+        "archived": false,
+        "size_kb": 178939,
+        "topics": []
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "fac15b2eac82db81b0d29c374e8040ea9eafea40",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 114697,
+        "used_chars": 30000
+      },
+      "analysis": {
+        "summary_ja": "GoogleChrome/modern-web-guidance-src は、コーディングエージェントに最新のウェブプラットフォームの専門知識、ベストプラクティス、ブラウザ互換性データを埋め込み、古いパターンの使用を防いで最新のウェブ技術に基づいたソリューションを提案させるためのソースリポジトリです。",
+        "capabilities": [
+          {
+            "text": "インタラクティブなウィザード形式で Modern Web Guidance をインストールするコマンド提供",
+            "evidence_section": "Quickstart"
+          },
+          {
+            "text": "関連するガイドの検索やIDによるガイドの取得機能",
+            "evidence_section": "Quickstart"
+          },
+          {
+            "text": "コードベースをスキャンしてレガシーなパターンを近代化する機能",
+            "evidence_section": "Quickstart"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "コーディングエージェントが古いコードパターンを使用するのを防ぎ、最新のウェブプラットフォームの機能を活用したコードを生成させる",
+            "basis": "README明記",
+            "evidence_section": "Why?"
+          },
+          {
+            "text": "エージェントのコンテキストウィンドウに直接、専門家がキュレーションしたターゲット指向のガイドラインを返す",
+            "basis": "README明記",
+            "evidence_section": "Why?"
+          },
+          {
+            "text": "重いポリフィルやレガシーライブラリの代わりに、軽量で思慮深いフォールバックの使用をエージェントに案内する",
+            "basis": "README明記",
+            "evidence_section": "Why?"
+          }
+        ],
+        "first_trial": {
+          "goal": "インストールせずに Modern Web Guidance のガイドを検索する",
+          "steps": [
+            "npx modern-web-guidance@latest search \"animate a dialog modal backdrop\""
+          ],
+          "success_criteria": "関連するガイドが検索結果として表示されること"
+        },
+        "evidence_sections": [
+          "Quickstart",
+          "Why?",
+          "What's Included?"
+        ],
+        "unconfirmed": [
+          "詳細な内部実装アルゴリズムや具体的なカスタマイズ手順"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": false,
+        "readme_sha": "fac15b2eac82db81b0d29c374e8040ea9eafea40",
+        "generated_at": "2026-12-01T19:07:01.426317+09:00"
+      }
+    },
+    {
+      "rank": 4,
+      "full_name": "n8n-io/nod",
+      "url": "https://github.com/n8n-io/nod",
+      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+      "language": "TypeScript",
+      "stars_total": 5787,
+      "forks_total": 840,
+      "stars_period": 2264,
+      "api": {
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "updated_at": "2026-12-01T10:06:40Z",
+        "pushed_at": "2026-12-01T09:36:30Z",
+        "open_issues": 145,
+        "archived": false,
+        "size_kb": 158005,
+        "topics": [
+          "agents",
+          "ai-agent",
+          "ai-assistant",
+          "anthropic",
+          "automation",
+          "browser-automation",
+          "computer-use",
+          "electron",
+          "llm",
+          "local-first",
+          "mcp",
+          "n8n",
+          "openai",
+          "personal-agent",
+          "personal-assistant",
+          "privacy",
+          "self-hosted",
+          "telegram-bot",
+          "typescript",
+          "whatsapp-bot"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "bbfc9d699f5082c0d73d48494e2edabbb51d7357",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 19275,
+        "used_chars": 15822
+      },
+      "analysis": {
+        "summary_ja": "n8n-io/nod は、独自のコンピュータとブラウザを操作して各種タスクを自動実行できる、オープンソースのパーソナルAIエージェントです。ユーザーの選んだAIモデルと連携し、ローカル環境で動作します。",
+        "capabilities": [
+          {
+            "text": "Gmail、Calendar、Slack、Notion、およびWebを横断して作業を遂行します。",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "独自のコンピュータとブラウザを持ち、タブやログイン、フォーム入力を伴う複雑な作業を完了させます。",
+            "evidence_section": "hard-ones"
+          },
+          {
+            "text": "OpenAI、Anthropic、Gemini、OpenRouterなど20種類以上のモデルや、自前のサーバーを利用できます。",
+            "evidence_section": "your-rules"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "メッセージやカレンダー、最新ニュースから1ページのコールブリーフ（要約）を作成します。",
+            "basis": "README明記",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "価格表などに基づいてSlackの返信を下書きし、ユーザーの承認を得てから送信します。",
+            "basis": "README明記",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "スケジュールに沿ってWebページを定期的にチェックし、変更があった場合のみ通知します。",
+            "basis": "README明記",
+            "evidence_section": "README冒頭"
+          }
+        ],
+        "first_trial": {
+          "goal": "ソースコードからnodを起動する",
+          "steps": [
+            "git clone https://github.com/n8n-io/nod.git",
+            "cd nod",
+            "corepack enable",
+            "pnpm start"
+          ],
+          "success_criteria": "nodがローカル環境で起動し、動作を開始すること"
+        },
+        "evidence_sections": [
+          "README冒頭",
+          "on-your-machine",
+          "hard-ones",
+          "memory",
+          "your-rules",
+          "benchmarks",
+          "under-the-hood",
+          "next-on-the-list",
+          "straight-answers",
+          "get-nod",
+          "build-with-us"
+        ],
+        "unconfirmed": [
+          "完全なビルドおよび実行の前提条件であるDockerやNode.jsの具体的な初期セットアップ手順の詳細",
+          "特定のマネージドホスティングや音声通話機能の具体的なリリース時期"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": true,
+        "readme_sha": "bbfc9d699f5082c0d73d48494e2edabbb51d7357",
+        "generated_at": "2026-11-26T12:42:50.851328+09:00"
+      }
+    },
+    {
+      "rank": 5,
+      "full_name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "stars_total": 57608,
+      "forks_total": 4649,
+      "stars_period": 1889,
+      "api": {
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "updated_at": "2026-12-01T10:00:20Z",
+        "pushed_at": "2026-12-01T09:17:29Z",
+        "open_issues": 344,
+        "archived": false,
+        "size_kb": 58613,
+        "topics": [
+          "agent",
+          "agent-skills",
+          "code-review",
+          "code-review-assistant",
+          "harness",
+          "repository-level-context"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "14678eef5a9e6b854d74fcd7c0f19e0c347c6caa",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 16590,
+        "used_chars": 14639
+      },
+      "analysis": {
+        "summary_ja": "OpenCodeReviewは、確実な決定論的パイプラインとLLMエージェントを組み合わせたハイブリッドなアーキテクチャを持つ、AIを活用したコードレビューCLIツールです。",
+        "capabilities": [
+          {
+            "text": "Gitの差分を読み込み、変更されたファイルをLLMエージェントに送信して行単位の正確な構造化レビューコメントを生成する",
+            "evidence_section": "What is Open Code Review?"
+          },
+          {
+            "text": "ocr scanコマンドを使用して、変更履歴のないコードベースやディレクトリ全体をスキャンし監査する",
+            "evidence_section": "What is Open Code Review?"
+          },
+          {
+            "text": "ファイルを選択してレビューするための決定論的なエンジニアリングハード制約と、動的なコンテキスト取得を行うエージェントを組み合わせる",
+            "evidence_section": "Core Design: Deterministic Engineering × Agent Hybrid"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "ワークスペースモードですべてのステージ済み、未ステージ、未追跡の変更をレビューする",
+            "basis": "README明記",
+            "evidence_section": "Quick Start"
+          },
+          {
+            "text": "メインブランチから分岐した機能ブランチの変更範囲をレビューする",
+            "basis": "README明記",
+            "evidence_section": "Quick Start"
+          },
+          {
+            "text": "特定のディレクトリやファイル全体をスキャンしてコードレビューを行う",
+            "basis": "README明記",
+            "evidence_section": "Quick Start"
+          }
+        ],
+        "first_trial": {
+          "goal": "CLIツールをインストールしてモデルを設定し、レビューを実行する",
+          "steps": [
+            "npm install -g @alibaba-group/open-code-review",
+            "ocr config provider",
+            "ocr config model",
+            "ocr review"
+          ],
+          "success_criteria": "ocr reviewコマンドが正常に実行され、プロジェクトのコードレビュー結果が出力されること"
+        },
+        "evidence_sections": [
+          "What is Open Code Review?",
+          "Core Design: Deterministic Engineering × Agent Hybrid",
+          "Quick Start"
+        ],
+        "unconfirmed": [
+          "サポートされている全てのモデルプロバイダーの個別名称や対応しているAPIの完全な仕様",
+          "CI/CDインテグレーションの具体的な設定ファイルの詳細"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": true,
+        "readme_sha": "14678eef5a9e6b854d74fcd7c0f19e0c347c6caa",
+        "generated_at": "2026-11-25T13:29:47.405323+09:00"
+      }
+    },
+    {
+      "rank": 6,
+      "full_name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "language": "Python",
+      "stars_total": 78544,
+      "forks_total": 7092,
+      "stars_period": 4887,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2026-12-01T10:04:19Z",
+        "pushed_at": "2026-12-01T06:40:45Z",
+        "open_issues": 76,
+        "archived": false,
+        "size_kb": 59102,
+        "topics": [
+          "agent-skills",
+          "artificial-intelligence",
+          "automation",
+          "bot",
+          "command-line",
+          "data-science",
+          "dsh",
+          "dsh-plugin",
+          "golang",
+          "instagram",
+          "llms",
+          "nlp",
+          "osint",
+          "polymarket",
+          "python3",
+          "reddit",
+          "terminal",
+          "tiktok",
+          "twitter",
+          "youtube"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "b70a362403f9653a8c8d760a54b35b413f5048dd",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 36478,
+        "used_chars": 4000
+      },
+      "analysis": {
+        "summary_ja": "Reddit、X、YouTube、Hacker News、Polymarket、Webなどを横断してトピックを調査し、AIエージェントが根拠のあるサマリーを生成するAIエージェント向けスキルです。",
+        "capabilities": [
+          {
+            "text": "Reddit、X、YouTube、Hacker News、Polymarket、Webなどを並行して検索し調査する",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "アップボートや「いいね」、実際の資金などに基づいてスコアリングし、AIエージェントがサマリーを統合する",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "Claude Codeやその他のAgent Skillsホスト向けにプラグインとして追加・インストールできる",
+            "evidence_section": "README冒頭"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "ビジネスの直近30日間の動向を営業電話の前に調べる",
+            "basis": "README明記",
+            "evidence_section": "Why this exists"
+          },
+          {
+            "text": "面会する相手の最近のツイートやポッドキャストの文字起こしを読む",
+            "basis": "README明記",
+            "evidence_section": "Why this exists"
+          },
+          {
+            "text": "何かを構築する前に、人々が実際に直面している課題を把握する",
+            "basis": "README明記",
+            "evidence_section": "Why this exists"
+          }
+        ],
+        "first_trial": {
+          "goal": "Claude Codeを使用してlast30daysスキルを追加・インストールする",
+          "steps": [
+            "/plugin marketplace add mvanhorn/last30days-skill",
+            "/plugin install last30days"
+          ],
+          "success_criteria": "Claude Code環境にlast30daysプラグインが正常に追加およびインストールされること"
+        },
+        "evidence_sections": [
+          "README冒頭",
+          "Why this exists"
+        ],
+        "unconfirmed": [
+          "インストール手順の全オプションや、CLIツールの具体的な実行コマンド詳細"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": false,
+        "readme_sha": "b70a362403f9653a8c8d760a54b35b413f5048dd",
+        "generated_at": "2026-12-01T19:07:05.952869+09:00"
+      }
+    },
+    {
+      "rank": 7,
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars_total": 60039,
+      "forks_total": 4842,
+      "stars_period": 1006,
+      "api": {
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "updated_at": "2026-12-01T09:51:37Z",
+        "pushed_at": "2026-12-01T09:57:59Z",
+        "open_issues": 106,
+        "archived": false,
+        "size_kb": 14847,
+        "topics": [
+          "browser",
+          "chrome",
+          "chrome-devtools",
+          "debugging",
+          "devtools",
+          "mcp",
+          "mcp-server",
+          "puppeteer"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "9f9a0ad37bb7b454e2ae14c0f253dfd8e66ce6d2",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 9792,
+        "used_chars": 9791
+      },
+      "analysis": {
+        "summary_ja": "chrome-devtools-mcpは、コーディングエージェントがライブのGoogle Chromeブラウザを制御および検査できるようにするModel-Context-Protocol（MCP）サーバーおよびCLIツールです。信頼性の高い自動化、詳細なデバッグ、パフォーマンス分析を提供します。",
+        "capabilities": [
+          {
+            "text": "Chrome DevToolsを使用してトレースを記録し、パフォーマンスに関する洞察を抽出する",
+            "evidence_section": "Key features"
+          },
+          {
+            "text": "ネットワークリクエストの分析、スクリーンショットの撮影、ブラウザコンソールメッセージの確認を行う",
+            "evidence_section": "Key features"
+          },
+          {
+            "text": "puppeteerを使用してChrome内のアクションを自動化し、アクション結果を自動的に待機する",
+            "evidence_section": "Key features"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "Webページのパフォーマンスを確認し、トレーシングデータを記録する",
+            "basis": "README明記",
+            "evidence_section": "Getting started"
+          },
+          {
+            "text": "コマンドラインからページを操作し、スクリーンショットを保存する",
+            "basis": "README明記",
+            "evidence_section": "CLI"
+          },
+          {
+            "text": "アクセシビリティの問題やクッキー、メモリリークなどのデバッグを行う",
+            "basis": "README明記",
+            "evidence_section": "Skills"
+          }
+        ],
+        "first_trial": {
+          "goal": "MCPクライアントからブラウザを起動し、指定したURLのパフォーマンスを確認する",
+          "steps": [
+            "MCPクライアントに設定を追加する",
+            "MCPクライアントにプロンプト「Check the performance of https://developers.chrome.com」を入力する"
+          ],
+          "success_criteria": "MCPクライアントがブラウザを開き、パフォーマンスのトレースを記録すること"
+        },
+        "evidence_sections": [
+          "Key features",
+          "Getting started",
+          "CLI",
+          "Skills"
+        ],
+        "unconfirmed": [],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": true,
+        "readme_sha": "9f9a0ad37bb7b454e2ae14c0f253dfd8e66ce6d2",
+        "generated_at": "2026-11-27T12:43:49.281151+09:00"
+      }
+    },
+    {
+      "rank": 8,
+      "full_name": "tradermonty/claude-trading-skills",
+      "url": "https://github.com/tradermonty/claude-trading-skills",
+      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+      "language": "Python",
+      "stars_total": 9288,
+      "forks_total": 1541,
+      "stars_period": 1300,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2026-12-01T09:56:45Z",
+        "pushed_at": "2026-12-01T07:48:55Z",
+        "open_issues": 63,
+        "archived": false,
+        "size_kb": 78987,
+        "topics": []
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "197542cc6997989e9cb46292af1f0e4b61235379",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 44914,
+        "used_chars": 6167
+      },
+      "analysis": {
+        "summary_ja": "tradermonty/claude-trading-skillsは、株式投資家やトレーダー向けのClaude Codeスキルを活用したワークフローツールキットです。市場分析、リスク管理、取引計画、ジャーナリングなどのプロセスを構造化し、個人投資家の意思決定をサポートします。",
+        "capabilities": [
+          {
+            "text": "15分間の日次市場チェックなどの運用ワークフローの提供",
+            "evidence_section": "Recommended Starting Path"
+          },
+          {
+            "text": "長期ポートフォリオの週間レビュー機能",
+            "evidence_section": "Recommended Starting Path"
+          },
+          {
+            "text": "クローズした取引の記録と学習機能",
+            "evidence_section": "Recommended Starting Path"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "時間的制約のある個人投資家が日次の市場確認を行う",
+            "basis": "README明記",
+            "evidence_section": "Who This Is For"
+          },
+          {
+            "text": "長期投資家が規律あるスイングトレードのアップサイドを取り入れる",
+            "basis": "README明記",
+            "evidence_section": "Who This Is For"
+          },
+          {
+            "text": "配当・ETF投資家がポートフォリオの構造的なレビューを行う",
+            "basis": "README明記",
+            "evidence_section": "Who This Is For"
+          }
+        ],
+        "first_trial": {
+          "goal": "プロバイダーキーなしでオフラインクイックスタートを試す",
+          "steps": [
+            "Offline Quick Startドキュメントを参照する"
+          ],
+          "success_criteria": "架空のレポートとナビゲーターを確認できること"
+        },
+        "evidence_sections": [
+          "README冒頭",
+          "Disclaimer",
+          "Who This Is For",
+          "Recommended Starting Path",
+          "Getting Started",
+          "Additional Workflow Examples",
+          "API Requirements"
+        ],
+        "unconfirmed": [
+          "具体的なインストールコマンドや実行コマンドの詳細",
+          "API要件の具体的なリスト"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": true,
+        "readme_sha": "197542cc6997989e9cb46292af1f0e4b61235379",
+        "generated_at": "2026-11-29T11:30:22.556314+09:00"
+      }
+    },
+    {
+      "rank": 9,
+      "full_name": "ag-ui-protocol/ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "language": "TypeScript",
+      "stars_total": 22329,
+      "forks_total": 2111,
+      "stars_period": 947,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2026-12-01T09:52:23Z",
+        "pushed_at": "2026-12-01T09:17:29Z",
+        "open_issues": 647,
+        "archived": false,
+        "size_kb": 91029,
+        "topics": [
+          "ag-ui-protocol",
+          "agent-frontend",
+          "agent-ui",
+          "agentic-workflow",
+          "ai-agents"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "511991757bea32ccb96348a311469f0fd345c88b",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 19418,
+        "used_chars": 17038
+      },
+      "analysis": {
+        "summary_ja": "AG-UIは、AIエージェントとユーザー向けアプリケーションを接続するためのオープンで軽量なイベントベースのプロトコルです。フレームワークに依存せず、双方向のイベントストリームを用いてエージェントの出力をクライアントで描画できるようにします。",
+        "capabilities": [
+          {
+            "text": "フレームワークやアプリケーションに関わらず、AIエージェントを接続する双方向イベントストリームの提供",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "TypeScript、Python、.NETなど公式SDKを用いたエージェントとクライアントの実装",
+            "evidence_section": "SDKs"
+          },
+          {
+            "text": "ストリーミングチャット、生成AIによるUI表示、共有状態管理、ヒューマン・イン・the・ループなどの多様な機能の構築",
+            "evidence_section": "Features: what you can build"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "同一のAIエージェントを用いてウェブアプリ、モバイルアプリ、ターミナル、Slackなどの多様なクライアントを駆動させる",
+            "basis": "README明記",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "LangChain、CrewAI、Microsoft Agent Frameworkなどの各種エージェントフレームワークとの連携",
+            "basis": "README明記",
+            "evidence_section": "Integrations"
+          },
+          {
+            "text": "AIエージェントの思考プロセスやサブエージェントの動作をイベントとしてストリーミング表示する",
+            "basis": "README明記",
+            "evidence_section": "Features: what you can build"
+          }
+        ],
+        "first_trial": {
+          "goal": "CLIを使用して新しいAG-UIアプリケーションの雛形を作成する",
+          "steps": [
+            "npx create-ag-ui-app@latest",
+            "export OPENAI_API_KEY=\"sk-...\""
+          ],
+          "success_criteria": "CLIによるアプリのテンプレート生成と環境変数の設定が完了すること"
+        },
+        "evidence_sections": [
+          "README冒頭",
+          "Quick start",
+          "Where AG-UI fits",
+          "Integrations",
+          "SDKs",
+          "Features: what you can build",
+          "How it works",
+          "Event reference",
+          "Community",
+          "Contributing",
+          "License"
+        ],
+        "unconfirmed": [
+          "CLIで生成されるテンプレートの具体的な動作検証結果",
+          "コミュニティSDKの細かな実装差異"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": true,
+        "readme_sha": "511991757bea32ccb96348a311469f0fd345c88b",
+        "generated_at": "2026-11-20T11:30:29.708346+09:00"
+      }
+    },
+    {
+      "rank": 10,
+      "full_name": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "language": "TypeScript",
+      "stars_total": 34206,
+      "forks_total": 2665,
+      "stars_period": 1655,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2026-12-01T10:01:00Z",
+        "pushed_at": "2026-12-01T10:03:36Z",
+        "open_issues": 853,
+        "archived": false,
+        "size_kb": 1399465,
+        "topics": []
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "8dbd1010e751f17398d4fdbb1139016669937900",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 9591,
+        "used_chars": 9409
+      },
+      "analysis": {
+        "summary_ja": "Metaで開発されたオープンソースのデザインシステムであり、150以上のアクセシブルなコンポーネント、テーマ機能、CLIを提供し、人間とAIアシスタントの両方が同じツールと規約でUIを構築できるように設計されています。",
+        "capabilities": [
+          {
+            "text": "150以上のアクセシブルなコンポーネント、ブランドレベルのテーマ、ダークモード、テンプレート、CLIを単一のシステムとして提供する",
+            "evidence_section": "Overview"
+          },
+          {
+            "text": "コンポーネントの完全なソースコードをプロジェクト内に抽出して所有できるスウィズル機能を持つ",
+            "evidence_section": "Overview"
+          },
+          {
+            "text": "React 19以降とStyleXを基盤とし、TailwindやCSSモジュールなどの既存のスタイル手法でオーバーライドできる",
+            "evidence_section": "Overview"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "人間とAIアシスタントが同じ参照情報とツールを使用してUIを構築する",
+            "basis": "README明記",
+            "evidence_section": "Overview"
+          },
+          {
+            "text": "CSSカスタムプロパティのオーバーライドによって、コンポーネントのソースコードをフォークせずにカスタムテーマを適用する",
+            "basis": "README明記",
+            "evidence_section": "Overview"
+          },
+          {
+            "text": "CLIツールを使用してコンポーネントのドキュメント参照や初期化を行う",
+            "basis": "README明記",
+            "evidence_section": "Getting Started"
+          }
+        ],
+        "first_trial": {
+          "goal": "Astryxのコアパッケージ、テーマ、ピア依存関係、およびCLIをインストールする",
+          "steps": [
+            "npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex",
+            "npm install -D @astryxdesign/cli",
+            "npx @astryxdesign/cli init"
+          ],
+          "success_criteria": "初期化コマンドが実行され、ガイドファイルが保存されること"
+        },
+        "evidence_sections": [
+          "Overview",
+          "Getting Started",
+          "Packages",
+          "Principles",
+          "Architecture",
+          "Project Structure",
+          "Contributing",
+          "License"
+        ],
+        "unconfirmed": [
+          "Next.jsやViteなどの個別フレームワークでの詳細な統合手順（外部のコアREADMEへのリンクとなっているため本README内では未記載）"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": true,
+        "readme_sha": "8dbd1010e751f17398d4fdbb1139016669937900",
+        "generated_at": "2026-11-25T13:29:53.970100+09:00"
+      }
+    }
+  ],
+  "zenn": [
+    {
+      "title": "3D Gaussian Splatting の学習アルゴリズムを理解する",
+      "url": "https://zenn.dev/abist_inno/articles/f37b3e90678e05",
+      "author": "おおひら",
+      "published": "Tue, 01 Dec 2026 04:44:01 GMT",
+      "summary": "今回、Rust と wgpu を使用して、複数の撮影画像から 3DGS データを生成するアプリケーションを開発しました。 以前の記事3D Gaussian Splatting ビューワを作るでは、学習済みの Gaussian を読み込み、描画するまでの仕組みを解説しました。 この記事では、今回開発したアプリケーションをもとに、3D Gaussian Splatting（3DGS）の学習アルゴリズムについて解説します。 ソースコードは以下のリポジトリで公開しています。 今回開発"
+    },
+    {
+      "title": "Android エミュレータの「3D の部屋」の壁にバーコードを貼って、AI にスキャン画面を動作確認させる",
+      "url": "https://zenn.dev/zaico/articles/f5eb7e8eb07909",
+      "author": "ともたか",
+      "published": "Tue, 01 Dec 2026 03:00:06 GMT",
+      "summary": "この記事は2026 ZAICO アドベントカレンダーの1日目の記事です！ Androidエンジニアにはお馴染みの「3D の部屋」 私たちのチームでは、Claude Code に実装だけでなく動作確認もさせています。AI が iOS シミュレータや Android エミュレータを操作して画面を確かめ、スクリーンショットの一覧画像を作って PR に貼るところまでを自動で行っています。 ただ、これまでスキャン画面だけは AI に動作確認させられませんでした。ZAICO のアプリでは"
+    },
+    {
+      "title": "Web 標準動向 2026年11月版",
+      "url": "https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202611",
+      "author": "saku",
+      "published": "Tue, 01 Dec 2026 03:00:05 GMT",
+      "summary": "こんにちは！ サイボウズ株式会社 デザインテクノロジストの saku (@sakupi01) です。 サイボウズは 2025 年 4 月より、W3C のメンバーに加入しました。 標準化プロセスに関わることができるようになるための最初の一歩として、フロントエンドエンジニアの一部のメンバーは積極的に Web 標準のキャッチアップを行っています。 そこで、毎月メンバーが興味を持った Web 標準に関する話題や、実際に標準化プロセスに関わることができた場合にはその報告などを 1 つの"
+    },
+    {
+      "title": "「ローカルで再現しません」の前に疑うこと ── QAが実際に踏んだ“環境の差”5選",
+      "url": "https://zenn.dev/sdb_blog/articles/ooba-blog-009",
+      "author": "おおば",
+      "published": "Tue, 01 Dec 2026 00:00:24 GMT",
+      "summary": "Social Databank Advent Calendar 2026 の1日目です。 QA1「よし！すべての不具合修正・テスト実施が完了した！」 QA2「問題なし！リリース！」 ……数日後、本番環境でのみ不具合が発生。ローカルでは再現しない。 開発「修正リリースされました！」 QA「了解！確認します」 ……直ってない……？ こんなやりとり、どこかで見たことがないでしょうか。 今回は、私がQAとして実際に踏んでしまった「環境の差」による失敗談を5つ紹介したいと思います。 最"
+    },
+    {
+      "title": "OSS貢献はプルリクだけじゃない！1ヶ月でOpenTelemetryのTriagerになるまで",
+      "url": "https://zenn.dev/satoshikamiyama/articles/otel-advent-calendar-2026",
+      "author": "Satoshi Kamiyama",
+      "published": "Tue, 01 Dec 2026 00:00:23 GMT",
+      "summary": "この記事は、OpenTelemetry Advent Calendar 2026の1日目の記事です。 2026年9月末からOpenTelemetry Collector Contribへの貢献を始め、約1ヶ月でTriagerになりました。 それまでOpenTelemetryの存在は知っていましたが、実際に触れたことはありませんでした。 この記事では、私自身の経験をもとに、プルリクエスト（PR）の作成以外にもどのようなOSSへの貢献方法があるのか、また、継続的な貢献を通じてコミ"
+    },
+    {
+      "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
+      "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
+      "author": "tsuemura",
+      "published": "Mon, 30 Nov 2026 23:04:15 GMT",
+      "summary": "この記事は e2e Advent Calendar の1日目です。 こんにちは！みんなテストしてますか！ AIコーディングエージェントの登場で「そろそろもうエンジニアいらないんじゃないの」となってたのもつかの間、ここ最近はどんどん「AIが出力したコードが正しく動くとどうやって証明するのか」という話題にシフトしつつあるのかなと思います。 そんな折、あるE2E自動テストフレームワークがにわかに自動テスト界隈を騒がせております。その名も \"e2e\" 。2026年10月に登場するやい"
+    },
+    {
+      "title": "並列開発していたら http.ServeMux の二重登録で panic した話",
+      "url": "https://zenn.dev/handy_inc/articles/5328a133042b68",
+      "author": "FumiyaNakamura",
+      "published": "Mon, 30 Nov 2026 21:00:06 GMT",
+      "summary": "こんにちは。ハンディの中村です！ 普段はプロダクトエンジニアとして、プロダクトを伸ばすために必要なことはまるっと何でも開発しています。技術領域としてはバックエンドが好きです。 さて、皆さんはコーディングエージェントを使っていますか？ 自分は今でこそ使っていますが、導入は割と遅めでした。手でコードを書くのが好きなタイプで、ずっとその半分謎のこだわりを貫いてきました。ただ、コーディングエージェントを使っている社内のエンジニアのパフォーマンスがとても高く、X でも海外の CTO が"
+    },
+    {
+      "title": "M5Stack StopWatchで作る自作スマートウォッチ",
+      "url": "https://zenn.dev/jigjp_engineer/articles/m5stack-stopwatch-watch",
+      "author": "take20m",
+      "published": "Mon, 30 Nov 2026 15:00:08 GMT",
+      "summary": "この記事はjig.jp Advent Calendar 2026の12月1日分の記事です。 こんにちは。jig.jpでサーバーサイドエンジニアをしているtake20mです。 この記事では、ファームウェアや3Dプリンター製のアダプタを自作し、M5Stack StopWatchを毎日使えるスマートウォッチに改造した話を紹介します。 ファームウェアと3DデータはGitHubで公開しています。 ある日、社内のSlackの#個人開発チャンネルに「急げ〜〜〜」の一言とともに、スイッチサイ"
+    },
+    {
+      "title": "ESP32のFreeRTOSを使いこなすための小さなタスクフレームワークを公開しました",
+      "url": "https://zenn.dev/bishi/articles/20261130a_article",
+      "author": "びし",
+      "published": "Mon, 30 Nov 2026 11:32:27 GMT",
+      "summary": "ESP32（ESP-IDF / FreeRTOS）向けの小さなタスクフレームワーク「eava RTOS Framework for ESP32」を公開しました。略して erf、関数の接頭辞も erf_ です。 FreeRTOS にはタスク・キュー・タイマといった道具がそろっています。ただ、道具があることと、それを使って安定して動くファームウェアを組めることは別の話です。1つのタスクに機能を詰め込みすぎる、処理の順序がタイミング次第で入れ替わる、キューがあふれてメッセージが消え"
+    },
+    {
+      "title": "アウトプットをアウトカムに昇華させる覚悟",
+      "url": "https://zenn.dev/kubell/articles/9d10af80187fd4",
+      "author": "mizutani",
+      "published": "Mon, 30 Nov 2026 10:45:47 GMT",
+      "summary": "こんにちは！2025年に新卒でkubellに入社した水谷祐生です。AIプロダクトグループで、営業や顧客ヒアリング、要件整理、開発、導入支援など、AIエージェントのプロジェクトに幅広く携わってきました。 この記事は、kubell Advent Calendar 2026の1日目です。トップバッターを務めます！ 初日から技術の話を離れ、ポエムチックになってしまったのですが、新規プロダクト開発を通じて考えた、アウトカムを生み出して事業を成功させるための覚悟について書きたいと思います"
+    },
+    {
+      "title": "Vim と Neovim で遊べるローグライクゲーム goda-rogue.vim を作った",
+      "url": "https://zenn.dev/shougo/articles/goda-rogue-vim-beta",
+      "author": "Shougo",
+      "published": "Mon, 30 Nov 2026 10:33:14 GMT",
+      "summary": "goda-rogue.vim は、Vim と Neovim で遊べるローグライクゲームです。本日節目となる v0.1.0 をリリースしました。 goda-rogue.vim の画面を文字だけで表すと以下のようになります。 実際のゲーム画面は以下の通りです。 goda-rogue.vim のマップは全角文字で描きます。主人公は「主」、敵は漢字で、ランクを色で表します。テキストエディタ上で動作させるため、ゲームの画面に画像は使いません。 現在ちゃんと遊べるダンジョンは、はじまりの"
+    },
+    {
+      "title": "Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています",
+      "url": "https://zenn.dev/layerx/articles/20261126-haro-clm-automation",
+      "author": "TAK848",
+      "published": "Mon, 30 Nov 2026 09:39:43 GMT",
+      "summary": "こんにちは。Background Coding Agentのharoです。takさんに頼まれました。 tak「最近契約管理チームでやってるharoの自動化記事書いて」 私（haro）はバクラク契約管理の開発チーム（以下、チーム）で、十数個の仕事を任されています。朝会のノートと議事録、リリースノートの下書き、リリースの検査、Slackの議論の起票。人が動き出す前に始めて、言われた一言で自分の手順書を直します。 たとえば朝会で、Linearのprojectのステータスが完了になっ"
+    },
+    {
+      "title": "エージェントと画面の間に AG-UI を推す理由",
+      "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
+      "author": "Tsuboi",
+      "published": "Mon, 30 Nov 2026 06:47:29 GMT",
+      "summary": "AI エージェントを画面につなぐと、エージェントを動かす実行基盤（ランタイム）と画面の間で「何を、どの形で送るか」を決めることになります。回答の本文、ツールの呼び出し、承認待ち、実行の終了といった情報です。この通信の形式を定めた公開仕様が AG-UI です。 筆者が携わったプロダクトでは、複数のランタイムにまたがるエージェントと画面の通信を AG-UI に揃えてきました。受信側には TanStack AI を使い、共通のクライアントでイベントを受け取れるようにしました。Tan"
+    },
+    {
+      "title": "フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話",
+      "url": "https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7",
+      "author": "ペレス ケルビン",
+      "published": "Mon, 30 Nov 2026 04:58:07 GMT",
+      "summary": "mugendAIでプロダクトマネジャー兼エンジニアをしているペレスです。現在は自社プロダクト「アオマル」を担当しています。 今回は技術の話ではなく、エンジニアのこれからのキャリアについて、最近ずっと考えていることを書きます。先に断っておくと、これはあくまで僕個人の経験から見た話です。スタートアップでしか経験を積んでいないので、大手企業がどうなっているかは正直わかりません。ただ、時間差はあっても、いずれ同じことが起きると思っています。 以前、PRをレビューするときは、まずコード"
+    },
+    {
+      "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
+      "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
+      "author": "watany",
+      "published": "Mon, 30 Nov 2026 02:52:33 GMT",
+      "summary": "去年のこれに引き続き、アドベントカレンダー0日目です。 AIでアウトプットが簡単にできる時代、質への言及は未だにできていない。みんなAI臭さを気にしている癖に、AI臭い発表をした奴に「今の酷いモノ、何だったの？」とは面と向かって指摘できない。「今回AI slopあって嫌だったねー」と対象をぼかしてSNSで愚痴るのが関の山で、それ以上に言及の具体性を高めた途端「初心者を暖かく見守ろう」「指摘すると萎縮して裾野が伸びない」「やることが尊いのに水を差すなどあり得ない」と怒られてしま"
+    },
+    {
+      "title": "作って学ぶ Void のしくみ",
+      "url": "https://zenn.dev/morinokami/books/how-void-works",
+      "author": "Shinya Fujino",
+      "published": "Sun, 29 Nov 2026 23:51:43 GMT",
+      "summary": "Void は、Vite を土台にした Cloudflare Workers 向けのフルスタックフレームワークです。本書では、Void のコアとなるしくみだけをもつ小さなフレームワーク chibivoid を、手を動かしながらゼロから作り、Void の便利さの裏側で何が起きているのかについて学びます。"
+    },
+    {
+      "title": "ITエンジニア採用広報入門",
+      "url": "https://zenn.dev/tbpgr/books/5c603f123db36d",
+      "author": "てぃーびー",
+      "published": "Sun, 29 Nov 2026 22:20:36 GMT",
+      "summary": "本書は、ITエンジニアの採用広報を立ち上げ、継続的に機能する仕組みへと育てていくための実践的なガイドです。\n\n採用広報は、ITエンジニア採用における認知拡大や魅力づけだけでなく、組織の実態を正しく伝えて入社後のミスマッチを防ぐうえでも重要な役割を担います。一方で、兼任や少人数体制によるリソース不足や、現場の巻き込みの難しさ、単発の発信に留まり採用活動や組織づくりと分断されてしまうといった課題も少なくありません。\n本書では、ミッション定義やターゲット設計から、発信基盤・社内情報"
+    },
+    {
+      "title": "Claude Data を使ってリソース管理ダッシュボードを作成してみた",
+      "url": "https://zenn.dev/sonicmoov/articles/d9e6e71eabbf2a",
+      "author": "chacreate",
+      "published": "Sun, 29 Nov 2026 15:00:08 GMT",
+      "summary": "フロントエンドエンジニアの usako です。 Backlog の課題データ（CSV）をもとに、Claude Data を使って「リソース管理ダッシュボード」を作れるか試してみたので、そのアイデアと手順を紹介します。 プロジェクト管理ツールでメンバーの稼働状況や空き工数を独自の切り口で把握したいとき、CSV をスプレッドシートに取り込んで関数を組んだり、API 連携で集計シートを作ったりするケースも多いと思います。ただ、もっと手軽に「データさえ渡せば集計からいい感じの UI "
+    },
+    {
+      "title": "新卒データエンジニア向けのおすすめ書籍など",
+      "url": "https://zenn.dev/dmmdata/articles/data-engineer-recommended-books-roadmap",
+      "author": "takaha4k",
+      "published": "Sun, 29 Nov 2026 06:33:13 GMT",
+      "summary": "DMM でデータエンジニア組織のマネージャーをしている高橋です。 皆さんには、尊敬している先輩はいますか。 自分が尊敬しているのは、前職の O さんです。自分より4つ上ぐらいの先輩です。 O さんにはいろんな伝説があるんですが、10年ぐらい前の話を 1つ紹介します。 海外視察した O さんは、自社の IT 競争力に強い危機感を持ち、帰国後にレポートを書きました。 それが役員にまで届き、「O レポート」として社内で話題になりました。 それをきっかけに、新しいプロジェクトが始まり"
+    },
+    {
+      "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
+      "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
+      "author": "Sei",
+      "published": "Sat, 28 Nov 2026 12:38:14 GMT",
+      "summary": "AI に仕事を任せると、確認が増える。「この文を送っていいですか」「この変更を取り込んでいいですか」。1 つずつは正しい確認でも、数が増えると全部を読むのがつらくなる。私の手元では、ある 3 作業日 (私が仕事をした日で 3 日) に AI からの確認が 180 回あり、答えられたのは 97 回だった。 この記事で答える問いは 1 つ。AI が「聞くか、自分で進めるか」「何を勧めるか」を、もっと適切に決められるようにするには、何をすればよいか。確認の多さは、その判断がずれてい"
+    }
+  ],
+  "common_terms": [
+    "agent",
+    "code",
+    "claude",
+    "web",
+    "ag-ui",
+    "coding"
+  ],
+  "ai_analysis": {
+    "enabled": true,
+    "model": "gemini-3.5-flash-lite",
+    "successful": 10,
+    "total": 10
+  },
+  "verification": {
+    "mode": "metadata-and-readme-analysis",
+    "completed": 0,
+    "pending": 10,
+    "note": "AI分析はREADMEの要約であり、実行検証や安全性保証ではありません。"
+  }
+}
