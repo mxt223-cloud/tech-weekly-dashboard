@@ -1,0 +1,45 @@
+{
+  "summary_ja": "Reddit、X、YouTube、Hacker News、Polymarket、Webなどから指定したトピックを横断的に検索し、AIエージェントが根拠のある要約を作成するAIエージェント向けスキルです。",
+  "capabilities": [
+    {
+      "text": "Reddit、X、YouTube、TikTok、Polymarket、GitHubなどの複数プラットフォームを並行して検索し、AIエージェントが要約を作成する。",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "Claude Code向けプラグインや、npx skillsコマンドを通じてインストールできる。",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "商談の前に企業の最近の動向や現状を調査する。",
+      "basis": "README明記",
+      "evidence_section": "Why this exists"
+    },
+    {
+      "text": "会議の前に人物の最近のツイートやポッドキャストのトランスクリプトを確認する。",
+      "basis": "README明記",
+      "evidence_section": "Why this exists"
+    }
+  ],
+  "first_trial": {
+    "goal": "Claude Code環境にlast30daysスキルをインストールする",
+    "steps": [
+      "/plugin marketplace add mvanhorn/last30days-skill",
+      "/plugin install last30days"
+    ],
+    "success_criteria": "プラグインが正常にインストールされ、スキルが利用可能になること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Why this exists"
+  ],
+  "unconfirmed": [
+    "READMEの続きのセクションに記載されている詳細な使い方や、他のインストール方法の完全な手順"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "d4f80d70d522f3800777bc2e30ba420f9ba98ef1",
+  "generated_at": "2026-12-03T01:58:25.229412+09:00"
+}

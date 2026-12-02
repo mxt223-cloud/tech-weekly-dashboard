@@ -1,0 +1,59 @@
+{
+  "summary_ja": "tradermonty/claude-trading-skillsは、時間のない個人投資家が市場分析、リスク管理、取引計画、振り返りのプロセスを構造化するためのClaude Skillsベースのツールキットです。",
+  "capabilities": [
+    {
+      "text": "15分間の日次市場チェックなどの運用ワークフローを提供します。",
+      "evidence_section": "Recommended Starting Path"
+    },
+    {
+      "text": "コアポートフォリオの週次レビューをサポートします。",
+      "evidence_section": "Recommended Starting Path"
+    },
+    {
+      "text": "取引ごとの記録や月次パフォーマンスのレビュー機能を提供します。",
+      "evidence_section": "Recommended Starting Path"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "長期投資家や配当・ETF投資家が規律あるスイング取引やポートフォリオの見直しを行うために活用できます。",
+      "basis": "README明記",
+      "evidence_section": "Who This Is For"
+    },
+    {
+      "text": "取引候補を探す前にリスク管理を行いたいトレーダーが利用できます。",
+      "basis": "README明記",
+      "evidence_section": "Who This Is For"
+    },
+    {
+      "text": "売買の判断をAIに丸投げするのではなく、意思決定プロセスを改善するための振り返りを行うために活用できます。",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "first_trial": {
+    "goal": "プロバイダキーなしで架空のレポートとナビゲーターを試す",
+    "steps": [
+      "Offline Quick Startを確認する"
+    ],
+    "success_criteria": "架空のレポートを確認し、ナビゲーターを利用できるようになること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Disclaimer",
+    "Who This Is For",
+    "Recommended Starting Path",
+    "Getting Started",
+    "Additional Workflow Examples",
+    "API Requirements"
+  ],
+  "unconfirmed": [
+    "具体的なインストールコマンドやセットアップの全手順",
+    "APIキーが必要なスキルにおける詳細な設定手順"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "6793e6c71c56f522e92ac2b4b73606fc58deced0",
+  "generated_at": "2026-12-03T01:58:32.285469+09:00"
+}

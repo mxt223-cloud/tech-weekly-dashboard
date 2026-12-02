@@ -1,0 +1,57 @@
+{
+  "summary_ja": "Open Code Reviewは、確定的なエンジニアリングとLLMエージェントを組み合わせたハイブリッドアーキテクチャを採用する、AI駆動型のコードレビューCLIツールです。",
+  "capabilities": [
+    {
+      "text": "Gitの差分を読み込み、設定したLLMを利用して行単位の精度で構造化されたレビューコメントを生成する",
+      "evidence_section": "What is Open Code Review?"
+    },
+    {
+      "text": "変更の無いファイルや不慣れなコードベースを監査するためのファイル全体のスキャン機能を提供する",
+      "evidence_section": "What is Open Code Review?"
+    },
+    {
+      "text": "OpenAIやAnthropic互換のモデルエンドポイントに対応する",
+      "evidence_section": "What is Open Code Review?"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "ワークスペース内の変更（ステージ済み、未ステージ、未追跡の変更）をレビューする",
+      "basis": "README明記",
+      "evidence_section": "Quick Start"
+    },
+    {
+      "text": "フィーチャーブランチとメインブランチの差分範囲を指定してレビューを実行する",
+      "basis": "README明記",
+      "evidence_section": "Quick Start"
+    },
+    {
+      "text": "Gitの履歴を必要とせず、リポジトリ全体や特定ディレクトリを対象にファイル全体のスキャンを行う",
+      "basis": "README明記",
+      "evidence_section": "Quick Start"
+    }
+  ],
+  "first_trial": {
+    "goal": "CLIツールをインストールしてLLMを設定し、レビューを実行する",
+    "steps": [
+      "npm install -g @alibaba-group/open-code-review",
+      "ocr config provider",
+      "ocr config model",
+      "ocr review"
+    ],
+    "success_criteria": "ocrコマンドによってコードレビューが正常に実行されること"
+  },
+  "evidence_sections": [
+    "What is Open Code Review?",
+    "Quick Start"
+  ],
+  "unconfirmed": [
+    "詳細な内部プロンプトの実装内容",
+    "対応しているすべてのモデルの完全なリスト"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "ae612468bd00905ad502056f3914e7de23c2d054",
+  "generated_at": "2026-12-03T01:58:14.051898+09:00"
+}

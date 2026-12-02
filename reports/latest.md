@@ -1,6 +1,6 @@
-# Tech Daily — 2026-12-01
+# Tech Daily — 2026-12-03
 
-生成日時: 2026-12-01T19:07:09.681384+09:00  
+生成日時: 2026-12-03T01:58:34.124826+09:00  
 AI分析: 10/10件成功（gemini-3.5-flash-lite）
 
 
@@ -9,7 +9,7 @@ AI分析: 10/10件成功（gemini-3.5-flash-lite）
 **概要:** Plannotatorは、AIコーディングエージェントと人間をつなぐローカルのブラウザベースのレビュー・アノテーションツールです。プラン、仕様書、HTML、コード差分などをレビューしてフィードバックをエージェントに送り返すことができます。
 
 - 言語: TypeScript
-- 今週のスター: 1258
+- 今週のスター: 1222
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -45,43 +45,43 @@ Plannotatorのインストーラーを使用してツールをセットアップ
 
 ## 2. [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
 
-**概要:** Google Stitchサーバーと連携するためのエージェントスキルおよびプラグインのコレクションです。デザイン、ビルド、ユーティリティの各カテゴリに分かれた機能を提供します。
+**概要:** Google Stitch MCPサーバーおよびAgent Skillsオープン標準に対応した、エージェントスキルとプラグインのコレクションです。デザイン作成、コード生成、ユーティリティツールなどのスキルをまとめた16のスキルが含まれています。
 
 - 言語: TypeScript
-- 今週のスター: 2555
+- 今週のスター: 2622
 - ライセンス: Apache-2.0
-- AI分析状態: ok（キャッシュ）
+- AI分析状態: ok
 
 ### できること
 
-- フロントエンドコードをHTML抽出やデザインシステム適用を通じてStitchデザインに変換・アップロードする（根拠: Design (stitch-design)）
+- Stitch上で画面の生成、編集、バリエーション作成を行うデザインワークフロー機能（根拠: Design (stitch-design)）
 
-- Stitchの画面をReactコンポーネントやReact Nativeコンポーネントに変換する（根拠: Build (stitch-build)）
+- Stitchの画面をReactやReact Nativeなどのコンポーネントに変換するビルド機能（根拠: Build (stitch-build)）
 
-- 曖昧なUIのアイデアを洗練されたStitch最適化プロンプトに変換したり、DESIGN.mdファイルを生成・検証したりする（根拠: Utilities (stitch-utilities)）
+- プロンプトの改善やデザインシステム用のDESIGN.mdファイルを生成するユーティリティ機能（根拠: Utilities (stitch-utilities)）
 
 
 ### 利用例
 
-- フロントエンドのコードからデザインシステムを抽出し、DESIGN.mdファイルを作成する（README明記／根拠: Design (stitch-design)）
+- フロントエンドのコードをHTML抽出やデザインシステム適用を経てStitchのデザインに変換する（README明記／根拠: Design (stitch-design)）
 
-- Stitchプロジェクトの画面からRemotionを使用してウォークスルー動画を生成する（README明記／根拠: Build (stitch-build)）
+- StitchのデザインからRemotionを使用してウォークスルー動画を生成する（README明記／根拠: Build (stitch-build)）
 
-- 設定ページなどのあいまいなUI作成の指示を、詳細なUI/UXキーワードを含むプロンプトに拡張する（README明記／根拠: Utilities (stitch-utilities)）
+- あいまいなUIアイデアをUI/UXキーワードを含む洗練されたプロンプトに変換する（README明記／根拠: Utilities (stitch-utilities)）
 
 
 ### 最初に試すこと
 
-プラグインのヘルプドキュメントを表示して導入を確認する
+コーディングエージェントを使用してStitch Design Skillsをインストールする
 
-1. npx plugins --help
+1. Stitch MCPサーバー（https://stitch.googleapis.com/mcp）とAPIキーを設定する
 
-2. npx skills --help
+2. 対応するコーディングエージェントにクイックスタート用のプロンプトを貼り付けてインストールを実行する
 
 
-成功の目安: プラグインやスキルのヘルプドキュメントが表示されること
+成功の目安: エージェントによりStitch Design Skillsがインストールされ、Stitch MCPサーバーの設定が確認できること
 
-未確認: 対応するコーディングエージェントのうちCodexやOpenCode以外の詳細な内部動作／Stitch MCPサーバーの具体的なセットアップ手順の詳細
+未確認: リポジトリ内のTopics情報／各スキルの詳細な内部スクリプトの動作内容
 
 
 ## 3. [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)
@@ -89,9 +89,9 @@ Plannotatorのインストーラーを使用してツールをセットアップ
 **概要:** GoogleChrome/modern-web-guidance-src は、コーディングエージェントに最新のウェブプラットフォームの専門知識、ベストプラクティス、ブラウザ互換性データを埋め込み、古いパターンの使用を防いで最新のウェブ技術に基づいたソリューションを提案させるためのソースリポジトリです。
 
 - 言語: TypeScript
-- 今週のスター: 1547
+- 今週のスター: 1487
 - ライセンス: Apache-2.0
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -128,7 +128,7 @@ Plannotatorのインストーラーを使用してツールをセットアップ
 **概要:** n8n-io/nod は、独自のコンピュータとブラウザを操作して各種タスクを自動実行できる、オープンソースのパーソナルAIエージェントです。ユーザーの選んだAIモデルと連携し、ローカル環境で動作します。
 
 - 言語: TypeScript
-- 今週のスター: 2264
+- 今週のスター: 2504
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -170,34 +170,34 @@ Plannotatorのインストーラーを使用してツールをセットアップ
 
 ## 5. [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
 
-**概要:** OpenCodeReviewは、確実な決定論的パイプラインとLLMエージェントを組み合わせたハイブリッドなアーキテクチャを持つ、AIを活用したコードレビューCLIツールです。
+**概要:** Open Code Reviewは、確定的なエンジニアリングとLLMエージェントを組み合わせたハイブリッドアーキテクチャを採用する、AI駆動型のコードレビューCLIツールです。
 
 - 言語: Go
-- 今週のスター: 1889
+- 今週のスター: 1761
 - ライセンス: Apache-2.0
-- AI分析状態: ok（キャッシュ）
+- AI分析状態: ok
 
 ### できること
 
-- Gitの差分を読み込み、変更されたファイルをLLMエージェントに送信して行単位の正確な構造化レビューコメントを生成する（根拠: What is Open Code Review?）
+- Gitの差分を読み込み、設定したLLMを利用して行単位の精度で構造化されたレビューコメントを生成する（根拠: What is Open Code Review?）
 
-- ocr scanコマンドを使用して、変更履歴のないコードベースやディレクトリ全体をスキャンし監査する（根拠: What is Open Code Review?）
+- 変更の無いファイルや不慣れなコードベースを監査するためのファイル全体のスキャン機能を提供する（根拠: What is Open Code Review?）
 
-- ファイルを選択してレビューするための決定論的なエンジニアリングハード制約と、動的なコンテキスト取得を行うエージェントを組み合わせる（根拠: Core Design: Deterministic Engineering × Agent Hybrid）
+- OpenAIやAnthropic互換のモデルエンドポイントに対応する（根拠: What is Open Code Review?）
 
 
 ### 利用例
 
-- ワークスペースモードですべてのステージ済み、未ステージ、未追跡の変更をレビューする（README明記／根拠: Quick Start）
+- ワークスペース内の変更（ステージ済み、未ステージ、未追跡の変更）をレビューする（README明記／根拠: Quick Start）
 
-- メインブランチから分岐した機能ブランチの変更範囲をレビューする（README明記／根拠: Quick Start）
+- フィーチャーブランチとメインブランチの差分範囲を指定してレビューを実行する（README明記／根拠: Quick Start）
 
-- 特定のディレクトリやファイル全体をスキャンしてコードレビューを行う（README明記／根拠: Quick Start）
+- Gitの履歴を必要とせず、リポジトリ全体や特定ディレクトリを対象にファイル全体のスキャンを行う（README明記／根拠: Quick Start）
 
 
 ### 最初に試すこと
 
-CLIツールをインストールしてモデルを設定し、レビューを実行する
+CLIツールをインストールしてLLMを設定し、レビューを実行する
 
 1. npm install -g @alibaba-group/open-code-review
 
@@ -208,50 +208,46 @@ CLIツールをインストールしてモデルを設定し、レビューを�
 4. ocr review
 
 
-成功の目安: ocr reviewコマンドが正常に実行され、プロジェクトのコードレビュー結果が出力されること
+成功の目安: ocrコマンドによってコードレビューが正常に実行されること
 
-未確認: サポートされている全てのモデルプロバイダーの個別名称や対応しているAPIの完全な仕様／CI/CDインテグレーションの具体的な設定ファイルの詳細
+未確認: 詳細な内部プロンプトの実装内容／対応しているすべてのモデルの完全なリスト
 
 
 ## 6. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 
-**概要:** Reddit、X、YouTube、Hacker News、Polymarket、Webなどを横断してトピックを調査し、AIエージェントが根拠のあるサマリーを生成するAIエージェント向けスキルです。
+**概要:** Reddit、X、YouTube、Hacker News、Polymarket、Webなどから指定したトピックを横断的に検索し、AIエージェントが根拠のある要約を作成するAIエージェント向けスキルです。
 
 - 言語: Python
-- 今週のスター: 4887
+- 今週のスター: 4939
 - ライセンス: MIT
 - AI分析状態: ok
 
 ### できること
 
-- Reddit、X、YouTube、Hacker News、Polymarket、Webなどを並行して検索し調査する（根拠: README冒頭）
+- Reddit、X、YouTube、TikTok、Polymarket、GitHubなどの複数プラットフォームを並行して検索し、AIエージェントが要約を作成する。（根拠: README冒頭）
 
-- アップボートや「いいね」、実際の資金などに基づいてスコアリングし、AIエージェントがサマリーを統合する（根拠: README冒頭）
-
-- Claude Codeやその他のAgent Skillsホスト向けにプラグインとして追加・インストールできる（根拠: README冒頭）
+- Claude Code向けプラグインや、npx skillsコマンドを通じてインストールできる。（根拠: README冒頭）
 
 
 ### 利用例
 
-- ビジネスの直近30日間の動向を営業電話の前に調べる（README明記／根拠: Why this exists）
+- 商談の前に企業の最近の動向や現状を調査する。（README明記／根拠: Why this exists）
 
-- 面会する相手の最近のツイートやポッドキャストの文字起こしを読む（README明記／根拠: Why this exists）
-
-- 何かを構築する前に、人々が実際に直面している課題を把握する（README明記／根拠: Why this exists）
+- 会議の前に人物の最近のツイートやポッドキャストのトランスクリプトを確認する。（README明記／根拠: Why this exists）
 
 
 ### 最初に試すこと
 
-Claude Codeを使用してlast30daysスキルを追加・インストールする
+Claude Code環境にlast30daysスキルをインストールする
 
 1. /plugin marketplace add mvanhorn/last30days-skill
 
 2. /plugin install last30days
 
 
-成功の目安: Claude Code環境にlast30daysプラグインが正常に追加およびインストールされること
+成功の目安: プラグインが正常にインストールされ、スキルが利用可能になること
 
-未確認: インストール手順の全オプションや、CLIツールの具体的な実行コマンド詳細
+未確認: READMEの続きのセクションに記載されている詳細な使い方や、他のインストール方法の完全な手順
 
 
 ## 7. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
@@ -259,7 +255,7 @@ Claude Codeを使用してlast30daysスキルを追加・インストールす�
 **概要:** chrome-devtools-mcpは、コーディングエージェントがライブのGoogle Chromeブラウザを制御および検査できるようにするModel-Context-Protocol（MCP）サーバーおよびCLIツールです。信頼性の高い自動化、詳細なデバッグ、パフォーマンス分析を提供します。
 
 - 言語: TypeScript
-- 今週のスター: 1006
+- 今週のスター: 969
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -297,41 +293,41 @@ MCPクライアントからブラウザを起動し、指定したURLのパフ�
 
 ## 8. [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)
 
-**概要:** tradermonty/claude-trading-skillsは、株式投資家やトレーダー向けのClaude Codeスキルを活用したワークフローツールキットです。市場分析、リスク管理、取引計画、ジャーナリングなどのプロセスを構造化し、個人投資家の意思決定をサポートします。
+**概要:** tradermonty/claude-trading-skillsは、時間のない個人投資家が市場分析、リスク管理、取引計画、振り返りのプロセスを構造化するためのClaude Skillsベースのツールキットです。
 
 - 言語: Python
-- 今週のスター: 1300
+- 今週のスター: 1116
 - ライセンス: MIT
-- AI分析状態: ok（キャッシュ）
+- AI分析状態: ok
 
 ### できること
 
-- 15分間の日次市場チェックなどの運用ワークフローの提供（根拠: Recommended Starting Path）
+- 15分間の日次市場チェックなどの運用ワークフローを提供します。（根拠: Recommended Starting Path）
 
-- 長期ポートフォリオの週間レビュー機能（根拠: Recommended Starting Path）
+- コアポートフォリオの週次レビューをサポートします。（根拠: Recommended Starting Path）
 
-- クローズした取引の記録と学習機能（根拠: Recommended Starting Path）
+- 取引ごとの記録や月次パフォーマンスのレビュー機能を提供します。（根拠: Recommended Starting Path）
 
 
 ### 利用例
 
-- 時間的制約のある個人投資家が日次の市場確認を行う（README明記／根拠: Who This Is For）
+- 長期投資家や配当・ETF投資家が規律あるスイング取引やポートフォリオの見直しを行うために活用できます。（README明記／根拠: Who This Is For）
 
-- 長期投資家が規律あるスイングトレードのアップサイドを取り入れる（README明記／根拠: Who This Is For）
+- 取引候補を探す前にリスク管理を行いたいトレーダーが利用できます。（README明記／根拠: Who This Is For）
 
-- 配当・ETF投資家がポートフォリオの構造的なレビューを行う（README明記／根拠: Who This Is For）
+- 売買の判断をAIに丸投げするのではなく、意思決定プロセスを改善するための振り返りを行うために活用できます。（README明記／根拠: README冒頭）
 
 
 ### 最初に試すこと
 
-プロバイダーキーなしでオフラインクイックスタートを試す
+プロバイダキーなしで架空のレポートとナビゲーターを試す
 
-1. Offline Quick Startドキュメントを参照する
+1. Offline Quick Startを確認する
 
 
-成功の目安: 架空のレポートとナビゲーターを確認できること
+成功の目安: 架空のレポートを確認し、ナビゲーターを利用できるようになること
 
-未確認: 具体的なインストールコマンドや実行コマンドの詳細／API要件の具体的なリスト
+未確認: 具体的なインストールコマンドやセットアップの全手順／APIキーが必要なスキルにおける詳細な設定手順
 
 
 ## 9. [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
@@ -339,7 +335,7 @@ MCPクライアントからブラウザを起動し、指定したURLのパフ�
 **概要:** AG-UIは、AIエージェントとユーザー向けアプリケーションを接続するためのオープンで軽量なイベントベースのプロトコルです。フレームワークに依存せず、双方向のイベントストリームを用いてエージェントの出力をクライアントで描画できるようにします。
 
 - 言語: TypeScript
-- 今週のスター: 947
+- 今週のスター: 883
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -380,7 +376,7 @@ CLIを使用して新しいAG-UIアプリケーションの雛形を作成する
 **概要:** Metaで開発されたオープンソースのデザインシステムであり、150以上のアクセシブルなコンポーネント、テーマ機能、CLIを提供し、人間とAIアシスタントの両方が同じツールと規約でUIを構築できるように設計されています。
 
 - 言語: TypeScript
-- 今週のスター: 1655
+- 今週のスター: 1529
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -421,29 +417,37 @@ Astryxのコアパッケージ、テーマ、ピア依存関係、およびCLI�
 
 ## Zenn
 
-- [3D Gaussian Splatting の学習アルゴリズムを理解する](https://zenn.dev/abist_inno/articles/f37b3e90678e05) — おおひら
+- [マネジメントされる側の仕事は「文句」を言うこと](https://zenn.dev/dinii/articles/890aaffdf0dfeb) — Riya Amemiya
+
+- [状態を上書きするか、操作を記録するかで変わるデータモデリング](https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling) — ほりしょー
+
+- [android CLIを使って、Compose PreviewのUI差分をスクショテストなしでASを開かずにPR上で確認する](https://zenn.dev/syarihu/articles/0fc1c752ced34b) — syarihu
+
+- [AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話](https://zenn.dev/koukyosyumei/articles/c12422d128b9c6) — Koukyosyumei
+
+- [LLMアプリケーション評価のアンチパターン7選](https://zenn.dev/aishift/articles/7246500ac3064f) — u-hyszk
+
+- [JavaScript ゼロ！body も空っぽ！CSS だけで作るリバーシゲーム](https://zenn.dev/jigjp_engineer/articles/0e3b2336d9f95a) — すらほとけ
+
+- [無料のCloudflareでMinecraftサーバーを動かす](https://zenn.dev/yadokani389/articles/workers-ws-minecraft-20261202) — yadokani
+
+- [踏み台 EC2 を使い捨てにしてメンテナンスを減らす](https://zenn.dev/babyjob/articles/ephemeral-bastion-ec2) — y___u
+
+- [管理画面の Markdown プレビューを公開サイトと同じ見た目にする（iframe + createPortal）](https://zenn.dev/my_vision/articles/b6a59833ef2356) — オクムラダイキ
+
+- [【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した](https://zenn.dev/happy_elements/articles/ba33693ccc1228) — ko.+
 
 - [Android エミュレータの「3D の部屋」の壁にバーコードを貼って、AI にスキャン画面を動作確認させる](https://zenn.dev/zaico/articles/f5eb7e8eb07909) — ともたか
 
 - [Web 標準動向 2026年11月版](https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202611) — saku
 
-- [「ローカルで再現しません」の前に疑うこと ── QAが実際に踏んだ“環境の差”5選](https://zenn.dev/sdb_blog/articles/ooba-blog-009) — おおば
-
-- [OSS貢献はプルリクだけじゃない！1ヶ月でOpenTelemetryのTriagerになるまで](https://zenn.dev/satoshikamiyama/articles/otel-advent-calendar-2026) — Satoshi Kamiyama
+- [Orca Botsが便利すぎたので色々作ってみた](https://zenn.dev/contrea/articles/8f46067b3071da) — てるてる
 
 - [AIエージェント時代のE2E自動テストフレームワーク "e2e" について](https://zenn.dev/tsuemura/articles/81194bee65de6a) — tsuemura
 
-- [並列開発していたら http.ServeMux の二重登録で panic した話](https://zenn.dev/handy_inc/articles/5328a133042b68) — FumiyaNakamura
-
 - [M5Stack StopWatchで作る自作スマートウォッチ](https://zenn.dev/jigjp_engineer/articles/m5stack-stopwatch-watch) — take20m
 
-- [ESP32のFreeRTOSを使いこなすための小さなタスクフレームワークを公開しました](https://zenn.dev/bishi/articles/20261130a_article) — びし
-
-- [アウトプットをアウトカムに昇華させる覚悟](https://zenn.dev/kubell/articles/9d10af80187fd4) — mizutani
-
 - [Vim と Neovim で遊べるローグライクゲーム goda-rogue.vim を作った](https://zenn.dev/shougo/articles/goda-rogue-vim-beta) — Shougo
-
-- [Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています](https://zenn.dev/layerx/articles/20261126-haro-clm-automation) — TAK848
 
 - [エージェントと画面の間に AG-UI を推す理由](https://zenn.dev/chot/articles/agui-between-agent-and-ui) — Tsuboi
 
@@ -452,14 +456,6 @@ Astryxのコアパッケージ、テーマ、ピア依存関係、およびCLI�
 - [AI Slop登壇を、温かく見守ると状況が良くなるのだろうか](https://zenn.dev/watany/articles/c71f53f8c99002) — watany
 
 - [作って学ぶ Void のしくみ](https://zenn.dev/morinokami/books/how-void-works) — Shinya Fujino
-
-- [ITエンジニア採用広報入門](https://zenn.dev/tbpgr/books/5c603f123db36d) — てぃーびー
-
-- [Claude Data を使ってリソース管理ダッシュボードを作成してみた](https://zenn.dev/sonicmoov/articles/d9e6e71eabbf2a) — chacreate
-
-- [新卒データエンジニア向けのおすすめ書籍など](https://zenn.dev/dmmdata/articles/data-engineer-recommended-books-roadmap) — takaha4k
-
-- [Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする](https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check) — Sei
 
 
 > AI分析はREADMEの要約であり、実行可否・安全性・正確性を保証しません。

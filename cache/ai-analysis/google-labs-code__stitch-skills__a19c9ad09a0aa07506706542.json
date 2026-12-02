@@ -1,0 +1,58 @@
+{
+  "summary_ja": "Google Stitch MCPサーバーおよびAgent Skillsオープン標準に対応した、エージェントスキルとプラグインのコレクションです。デザイン作成、コード生成、ユーティリティツールなどのスキルをまとめた16のスキルが含まれています。",
+  "capabilities": [
+    {
+      "text": "Stitch上で画面の生成、編集、バリエーション作成を行うデザインワークフロー機能",
+      "evidence_section": "Design (stitch-design)"
+    },
+    {
+      "text": "Stitchの画面をReactやReact Nativeなどのコンポーネントに変換するビルド機能",
+      "evidence_section": "Build (stitch-build)"
+    },
+    {
+      "text": "プロンプトの改善やデザインシステム用のDESIGN.mdファイルを生成するユーティリティ機能",
+      "evidence_section": "Utilities (stitch-utilities)"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "フロントエンドのコードをHTML抽出やデザインシステム適用を経てStitchのデザインに変換する",
+      "basis": "README明記",
+      "evidence_section": "Design (stitch-design)"
+    },
+    {
+      "text": "StitchのデザインからRemotionを使用してウォークスルー動画を生成する",
+      "basis": "README明記",
+      "evidence_section": "Build (stitch-build)"
+    },
+    {
+      "text": "あいまいなUIアイデアをUI/UXキーワードを含む洗練されたプロンプトに変換する",
+      "basis": "README明記",
+      "evidence_section": "Utilities (stitch-utilities)"
+    }
+  ],
+  "first_trial": {
+    "goal": "コーディングエージェントを使用してStitch Design Skillsをインストールする",
+    "steps": [
+      "Stitch MCPサーバー（https://stitch.googleapis.com/mcp）とAPIキーを設定する",
+      "対応するコーディングエージェントにクイックスタート用のプロンプトを貼り付けてインストールを実行する"
+    ],
+    "success_criteria": "エージェントによりStitch Design Skillsがインストールされ、Stitch MCPサーバーの設定が確認できること"
+  },
+  "evidence_sections": [
+    "Prerequisites",
+    "Quick Start",
+    "Available Plugins",
+    "Repository Structure",
+    "Adding New Skills"
+  ],
+  "unconfirmed": [
+    "リポジトリ内のTopics情報",
+    "各スキルの詳細な内部スクリプトの動作内容"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "95ff2de416966107e224272a179deb689a60b51e",
+  "generated_at": "2026-12-03T01:58:09.737340+09:00"
+}
