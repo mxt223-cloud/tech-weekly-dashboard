@@ -1,0 +1,65 @@
+{
+  "summary_ja": "AIコーディングエージェントの作業や計画、コードレビュー、HTML成果物の確認をブラウザ上で行い、フィードバックを直接エージェントに送り返すためのローカルツールです。",
+  "capabilities": [
+    {
+      "text": "プランやスペック、マークダウン、HTMLなどのインタラクティブな成果物に注釈をつけ、エージェントへフィードバックを送信できる。",
+      "evidence_section": "Plannotator"
+    },
+    {
+      "text": "ローカルの変更やリモートのプルリクエストのコードレビューを行い、差分へのコメントやコードの提案ができる。",
+      "evidence_section": "Plannotator"
+    },
+    {
+      "text": "プラグイン、フック、コマンドを通じてエージェントと直接連携し、決定事項やメッセージを受け取ってブラウザで確認できる。",
+      "evidence_section": "Plannotator"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "AIコーディングエージェントが提案した計画や決定事項を確認し、ブラウザ上で注釈やコメントをつけて差し戻す。",
+      "basis": "README明記",
+      "evidence_section": "Plannotator Inbox"
+    },
+    {
+      "text": "Gitなどのリポジトリの変更差分やプルリクエストに対してコメントやコード提案を行い、エージェントに対応を促す。",
+      "basis": "README明記",
+      "evidence_section": "Plannotator"
+    },
+    {
+      "text": "ローカルや稼働中のHTMLサイトをブラウザ経由でプロキシ表示し、実際のページを見ながらコメントを残す。",
+      "basis": "README明記",
+      "evidence_section": "HTML artifacts, live sites, and guided reviews"
+    }
+  ],
+  "first_trial": {
+    "goal": "Plannotatorをインストールして動作確認を行う",
+    "steps": [
+      "curl -fsSL https://plannotator.ai/install.sh | bash"
+    ],
+    "success_criteria": "plannotatorバイナリがインストールされ、各エージェント向けのフックやコマンドが設定されること"
+  },
+  "evidence_sections": [
+    "Plannotator",
+    "Plannotator Inbox",
+    "Herdr Annotate: Plannotator in the Terminal",
+    "HTML artifacts, live sites, and guided reviews",
+    "Commands",
+    "AI built in",
+    "Sharing",
+    "Install",
+    "Uninstall",
+    "How it works",
+    "Integrations",
+    "Remote / SSH / devcontainer",
+    "Security",
+    "Configuration",
+    "Development",
+    "License"
+  ],
+  "unconfirmed": [],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "5f180104d3a4e26054fd9f0a986814c70eaf68f0",
+  "generated_at": "2026-12-04T06:07:14.394298+09:00"
+}

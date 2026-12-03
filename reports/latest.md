@@ -1,44 +1,44 @@
-# Tech Daily — 2026-12-03
+# Tech Daily — 2026-12-04
 
-生成日時: 2026-12-03T01:58:34.124826+09:00  
+生成日時: 2026-12-04T06:07:22.049546+09:00  
 AI分析: 10/10件成功（gemini-3.5-flash-lite）
 
 
 ## 1. [backnotprop/plannotator](https://github.com/backnotprop/plannotator)
 
-**概要:** Plannotatorは、AIコーディングエージェントと人間をつなぐローカルのブラウザベースのレビュー・アノテーションツールです。プラン、仕様書、HTML、コード差分などをレビューしてフィードバックをエージェントに送り返すことができます。
+**概要:** AIコーディングエージェントの作業や計画、コードレビュー、HTML成果物の確認をブラウザ上で行い、フィードバックを直接エージェントに送り返すためのローカルツールです。
 
 - 言語: TypeScript
-- 今週のスター: 1222
+- 今週のスター: 1177
 - ライセンス: Apache-2.0
-- AI分析状態: ok（キャッシュ）
+- AI分析状態: ok
 
 ### できること
 
-- プランや仕様書、メッセージ、HTMLなどをブラウザ上でアノテーションし、エージェントにフィードバックを送信できる。（根拠: Review documents, plans, and agent messages）
+- プランやスペック、マークダウン、HTMLなどのインタラクティブな成果物に注釈をつけ、エージェントへフィードバックを送信できる。（根拠: Plannotator）
 
-- ローカルの変更やリモートのプルリクエストのコードレビューを行い、差分へのコメントやコードの提案ができる。（根拠: Code Review）
+- ローカルの変更やリモートのプルリクエストのコードレビューを行い、差分へのコメントやコードの提案ができる。（根拠: Plannotator）
 
-- エージェントのメッセージや質問、ファイル、ガイド付きレビューを受け取るローカルのインボックス機能を提供する。（根拠: Plannotator Inbox）
+- プラグイン、フック、コマンドを通じてエージェントと直接連携し、決定事項やメッセージを受け取ってブラウザで確認できる。（根拠: Plannotator）
 
 
 ### 利用例
 
-- エージェントが作成したプランや提案に対してブラウザ上でコメントや承認・却下を行い、エージェントの次の動作に反映させる。（README明記／根拠: Plannotator）
+- AIコーディングエージェントが提案した計画や決定事項を確認し、ブラウザ上で注釈やコメントをつけて差し戻す。（README明記／根拠: Plannotator Inbox）
 
-- GitやGitHubなどのコード差分やプルリクエストに対してコメントやコードの提案を行う。（README明記／根拠: Code Review）
+- Gitなどのリポジトリの変更差分やプルリクエストに対してコメントやコード提案を行い、エージェントに対応を促す。（README明記／根拠: Plannotator）
 
-- ローカルで稼働しているサイトやレンダリングされたHTMLファイルをブラウザ経由で直接コメント・確認する。（README明記／根拠: Annotate HTML artifacts and live sites）
+- ローカルや稼働中のHTMLサイトをブラウザ経由でプロキシ表示し、実際のページを見ながらコメントを残す。（README明記／根拠: HTML artifacts, live sites, and guided reviews）
 
 
 ### 最初に試すこと
 
-Plannotatorのインストーラーを使用してツールをセットアップする
+Plannotatorをインストールして動作確認を行う
 
 1. curl -fsSL https://plannotator.ai/install.sh | bash
 
 
-成功の目安: plannotatorバイナリがインストールされ、対応するエージェントの設定が自動で行われること
+成功の目安: plannotatorバイナリがインストールされ、各エージェント向けのフックやコマンドが設定されること
 
 
 
@@ -48,9 +48,9 @@ Plannotatorのインストーラーを使用してツールをセットアップ
 **概要:** Google Stitch MCPサーバーおよびAgent Skillsオープン標準に対応した、エージェントスキルとプラグインのコレクションです。デザイン作成、コード生成、ユーティリティツールなどのスキルをまとめた16のスキルが含まれています。
 
 - 言語: TypeScript
-- 今週のスター: 2622
+- 今週のスター: 2668
 - ライセンス: Apache-2.0
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -89,7 +89,7 @@ Plannotatorのインストーラーを使用してツールをセットアップ
 **概要:** GoogleChrome/modern-web-guidance-src は、コーディングエージェントに最新のウェブプラットフォームの専門知識、ベストプラクティス、ブラウザ互換性データを埋め込み、古いパターンの使用を防いで最新のウェブ技術に基づいたソリューションを提案させるためのソースリポジトリです。
 
 - 言語: TypeScript
-- 今週のスター: 1487
+- 今週のスター: 1420
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -128,7 +128,7 @@ Plannotatorのインストーラーを使用してツールをセットアップ
 **概要:** n8n-io/nod は、独自のコンピュータとブラウザを操作して各種タスクを自動実行できる、オープンソースのパーソナルAIエージェントです。ユーザーの選んだAIモデルと連携し、ローカル環境で動作します。
 
 - 言語: TypeScript
-- 今週のスター: 2504
+- 今週のスター: 2709
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -173,9 +173,9 @@ Plannotatorのインストーラーを使用してツールをセットアップ
 **概要:** Open Code Reviewは、確定的なエンジニアリングとLLMエージェントを組み合わせたハイブリッドアーキテクチャを採用する、AI駆動型のコードレビューCLIツールです。
 
 - 言語: Go
-- 今週のスター: 1761
+- 今週のスター: 1678
 - ライセンス: Apache-2.0
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -215,39 +215,43 @@ CLIツールをインストールしてLLMを設定し、レビューを実行�
 
 ## 6. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 
-**概要:** Reddit、X、YouTube、Hacker News、Polymarket、Webなどから指定したトピックを横断的に検索し、AIエージェントが根拠のある要約を作成するAIエージェント向けスキルです。
+**概要:** last30days-skillは、Reddit、X、YouTube、TikTok、Hacker News、Polymarketなど複数のプラットフォームを横断して並行検索し、AIエージェントが情報を統合するソーシャル検索エンジン向けのエージェントスキルです。
 
 - 言語: Python
-- 今週のスター: 4939
+- 今週のスター: 4684
 - ライセンス: MIT
 - AI分析状態: ok
 
 ### できること
 
-- Reddit、X、YouTube、TikTok、Polymarket、GitHubなどの複数プラットフォームを並行して検索し、AIエージェントが要約を作成する。（根拠: README冒頭）
+- Reddit、X、YouTube、TikTok、Hacker News、Polymarketなど15以上のソースやプラットフォームを横断して並行検索を行う。（根拠: README冒頭）
 
-- Claude Code向けプラグインや、npx skillsコマンドを通じてインストールできる。（根拠: README冒頭）
+- 検索結果を評価やエンゲージメントに基づいてスコア化し、AIエージェントが1つのブリーフに統合する。（根拠: README冒頭）
+
+- 初回実行時にセットアップウィザードが起動し、追加のソースを利用可能にする。（根拠: README冒頭）
 
 
 ### 利用例
 
-- 商談の前に企業の最近の動向や現状を調査する。（README明記／根拠: Why this exists）
+- 商談の前に企業の最近の動向や真実の情報を把握する。（README明記／根拠: Why this exists）
 
-- 会議の前に人物の最近のツイートやポッドキャストのトランスクリプトを確認する。（README明記／根拠: Why this exists）
+- 会議の前に人物の最近のツイートやポッドキャストのトランスクリプトを読む。（README明記／根拠: Why this exists）
+
+- 何かを構築する前に、人々が実際に直面している問題を知る。（README明記／根拠: Why this exists）
 
 
 ### 最初に試すこと
 
-Claude Code環境にlast30daysスキルをインストールする
+Claude Codeを使用してスキルを追加する
 
 1. /plugin marketplace add mvanhorn/last30days-skill
 
 2. /plugin install last30days
 
 
-成功の目安: プラグインが正常にインストールされ、スキルが利用可能になること
+成功の目安: Claude Code上でプラグインが追加され、利用可能になること
 
-未確認: READMEの続きのセクションに記載されている詳細な使い方や、他のインストール方法の完全な手順
+未確認: READMEの途中で文章が途切れており、インストールセクション以降の詳細な全機能やコマンドの網羅的なリストは確認できない。
 
 
 ## 7. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
@@ -255,7 +259,7 @@ Claude Code環境にlast30daysスキルをインストールする
 **概要:** chrome-devtools-mcpは、コーディングエージェントがライブのGoogle Chromeブラウザを制御および検査できるようにするModel-Context-Protocol（MCP）サーバーおよびCLIツールです。信頼性の高い自動化、詳細なデバッグ、パフォーマンス分析を提供します。
 
 - 言語: TypeScript
-- 今週のスター: 969
+- 今週のスター: 922
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -296,9 +300,9 @@ MCPクライアントからブラウザを起動し、指定したURLのパフ�
 **概要:** tradermonty/claude-trading-skillsは、時間のない個人投資家が市場分析、リスク管理、取引計画、振り返りのプロセスを構造化するためのClaude Skillsベースのツールキットです。
 
 - 言語: Python
-- 今週のスター: 1116
+- 今週のスター: 1076
 - ライセンス: MIT
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -335,7 +339,7 @@ MCPクライアントからブラウザを起動し、指定したURLのパフ�
 **概要:** AG-UIは、AIエージェントとユーザー向けアプリケーションを接続するためのオープンで軽量なイベントベースのプロトコルです。フレームワークに依存せず、双方向のイベントストリームを用いてエージェントの出力をクライアントで描画できるようにします。
 
 - 言語: TypeScript
-- 今週のスター: 883
+- 今週のスター: 808
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -376,7 +380,7 @@ CLIを使用して新しいAG-UIアプリケーションの雛形を作成する
 **概要:** Metaで開発されたオープンソースのデザインシステムであり、150以上のアクセシブルなコンポーネント、テーマ機能、CLIを提供し、人間とAIアシスタントの両方が同じツールと規約でUIを構築できるように設計されています。
 
 - 言語: TypeScript
-- 今週のスター: 1529
+- 今週のスター: 1429
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -417,41 +421,41 @@ Astryxのコアパッケージ、テーマ、ピア依存関係、およびCLI�
 
 ## Zenn
 
+- [Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook](https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2) — kazunori279
+
+- [Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか](https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1) — kazunori279
+
+- [LLM RL 学習が崩壊する場合にまず調査すべきこと](https://zenn.dev/noetra_techblog/articles/3a812979343f05) — Hiroki Okuyama
+
+- [Kaggleコンペ紹介：Google - The Gemma 4 Developer Agent Competition](https://zenn.dev/rktm/articles/bc8bcc604d431c) — Rick
+
+- [Claude TagのようなAI社員botを作って社内の一部業務を肩代わりさせる](https://zenn.dev/kauche/articles/f8ca28fa05885f) — tsukaby
+
+- [AI時代の開発が陥る「自己消費ループ」をどう防ぐか？──速く作れる時代だからこそ「終わらせることを始める」](https://zenn.dev/wn_engineering/articles/2165b3f83a9288) — mikiya kitahara
+
+- [Orca使ってないやつおるか？](https://zenn.dev/kra8/articles/777dd3cd435e89) — kra8
+
+- [Next.js App RouterでCookie操作制約について — Server ActionとRoute Handlerの使い分け](https://zenn.dev/wn_engineering/articles/99acbb3b5c6d17) — kinshist
+
 - [マネジメントされる側の仕事は「文句」を言うこと](https://zenn.dev/dinii/articles/890aaffdf0dfeb) — Riya Amemiya
 
 - [状態を上書きするか、操作を記録するかで変わるデータモデリング](https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling) — ほりしょー
 
-- [android CLIを使って、Compose PreviewのUI差分をスクショテストなしでASを開かずにPR上で確認する](https://zenn.dev/syarihu/articles/0fc1c752ced34b) — syarihu
+- [NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す](https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code) — タカシ
 
 - [AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話](https://zenn.dev/koukyosyumei/articles/c12422d128b9c6) — Koukyosyumei
 
 - [LLMアプリケーション評価のアンチパターン7選](https://zenn.dev/aishift/articles/7246500ac3064f) — u-hyszk
 
-- [JavaScript ゼロ！body も空っぽ！CSS だけで作るリバーシゲーム](https://zenn.dev/jigjp_engineer/articles/0e3b2336d9f95a) — すらほとけ
-
 - [無料のCloudflareでMinecraftサーバーを動かす](https://zenn.dev/yadokani389/articles/workers-ws-minecraft-20261202) — yadokani
-
-- [踏み台 EC2 を使い捨てにしてメンテナンスを減らす](https://zenn.dev/babyjob/articles/ephemeral-bastion-ec2) — y___u
 
 - [管理画面の Markdown プレビューを公開サイトと同じ見た目にする（iframe + createPortal）](https://zenn.dev/my_vision/articles/b6a59833ef2356) — オクムラダイキ
 
 - [【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した](https://zenn.dev/happy_elements/articles/ba33693ccc1228) — ko.+
 
-- [Android エミュレータの「3D の部屋」の壁にバーコードを貼って、AI にスキャン画面を動作確認させる](https://zenn.dev/zaico/articles/f5eb7e8eb07909) — ともたか
-
-- [Web 標準動向 2026年11月版](https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202611) — saku
-
 - [Orca Botsが便利すぎたので色々作ってみた](https://zenn.dev/contrea/articles/8f46067b3071da) — てるてる
 
 - [AIエージェント時代のE2E自動テストフレームワーク "e2e" について](https://zenn.dev/tsuemura/articles/81194bee65de6a) — tsuemura
-
-- [M5Stack StopWatchで作る自作スマートウォッチ](https://zenn.dev/jigjp_engineer/articles/m5stack-stopwatch-watch) — take20m
-
-- [Vim と Neovim で遊べるローグライクゲーム goda-rogue.vim を作った](https://zenn.dev/shougo/articles/goda-rogue-vim-beta) — Shougo
-
-- [エージェントと画面の間に AG-UI を推す理由](https://zenn.dev/chot/articles/agui-between-agent-and-ui) — Tsuboi
-
-- [フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話](https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7) — ペレス ケルビン
 
 - [AI Slop登壇を、温かく見守ると状況が良くなるのだろうか](https://zenn.dev/watany/articles/c71f53f8c99002) — watany
 

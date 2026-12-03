@@ -1,0 +1,54 @@
+{
+  "summary_ja": "last30days-skillは、Reddit、X、YouTube、TikTok、Hacker News、Polymarketなど複数のプラットフォームを横断して並行検索し、AIエージェントが情報を統合するソーシャル検索エンジン向けのエージェントスキルです。",
+  "capabilities": [
+    {
+      "text": "Reddit、X、YouTube、TikTok、Hacker News、Polymarketなど15以上のソースやプラットフォームを横断して並行検索を行う。",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "検索結果を評価やエンゲージメントに基づいてスコア化し、AIエージェントが1つのブリーフに統合する。",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "初回実行時にセットアップウィザードが起動し、追加のソースを利用可能にする。",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "商談の前に企業の最近の動向や真実の情報を把握する。",
+      "basis": "README明記",
+      "evidence_section": "Why this exists"
+    },
+    {
+      "text": "会議の前に人物の最近のツイートやポッドキャストのトランスクリプトを読む。",
+      "basis": "README明記",
+      "evidence_section": "Why this exists"
+    },
+    {
+      "text": "何かを構築する前に、人々が実際に直面している問題を知る。",
+      "basis": "README明記",
+      "evidence_section": "Why this exists"
+    }
+  ],
+  "first_trial": {
+    "goal": "Claude Codeを使用してスキルを追加する",
+    "steps": [
+      "/plugin marketplace add mvanhorn/last30days-skill",
+      "/plugin install last30days"
+    ],
+    "success_criteria": "Claude Code上でプラグインが追加され、利用可能になること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Why this exists"
+  ],
+  "unconfirmed": [
+    "READMEの途中で文章が途切れており、インストールセクション以降の詳細な全機能やコマンドの網羅的なリストは確認できない。"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "3e6f52c2eb9152ab549c6faf926ed1fb8dbce9df",
+  "generated_at": "2026-12-04T06:07:19.491680+09:00"
+}
