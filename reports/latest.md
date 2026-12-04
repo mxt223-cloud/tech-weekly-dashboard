@@ -1,6 +1,6 @@
 # Tech Daily — 2026-12-04
 
-生成日時: 2026-12-04T06:07:22.049546+09:00  
+生成日時: 2026-12-04T19:46:02.631158+09:00  
 AI分析: 10/10件成功（gemini-3.5-flash-lite）
 
 
@@ -9,9 +9,9 @@ AI分析: 10/10件成功（gemini-3.5-flash-lite）
 **概要:** AIコーディングエージェントの作業や計画、コードレビュー、HTML成果物の確認をブラウザ上で行い、フィードバックを直接エージェントに送り返すためのローカルツールです。
 
 - 言語: TypeScript
-- 今週のスター: 1177
+- 今週のスター: 1153
 - ライセンス: Apache-2.0
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -48,7 +48,7 @@ Plannotatorをインストールして動作確認を行う
 **概要:** Google Stitch MCPサーバーおよびAgent Skillsオープン標準に対応した、エージェントスキルとプラグインのコレクションです。デザイン作成、コード生成、ユーティリティツールなどのスキルをまとめた16のスキルが含まれています。
 
 - 言語: TypeScript
-- 今週のスター: 2668
+- 今週のスター: 2852
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -89,7 +89,7 @@ Plannotatorをインストールして動作確認を行う
 **概要:** GoogleChrome/modern-web-guidance-src は、コーディングエージェントに最新のウェブプラットフォームの専門知識、ベストプラクティス、ブラウザ互換性データを埋め込み、古いパターンの使用を防いで最新のウェブ技術に基づいたソリューションを提案させるためのソースリポジトリです。
 
 - 言語: TypeScript
-- 今週のスター: 1420
+- 今週のスター: 1319
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -128,7 +128,7 @@ Plannotatorをインストールして動作確認を行う
 **概要:** n8n-io/nod は、独自のコンピュータとブラウザを操作して各種タスクを自動実行できる、オープンソースのパーソナルAIエージェントです。ユーザーの選んだAIモデルと連携し、ローカル環境で動作します。
 
 - 言語: TypeScript
-- 今週のスター: 2709
+- 今週のスター: 2652
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -173,7 +173,7 @@ Plannotatorをインストールして動作確認を行う
 **概要:** Open Code Reviewは、確定的なエンジニアリングとLLMエージェントを組み合わせたハイブリッドアーキテクチャを採用する、AI駆動型のコードレビューCLIツールです。
 
 - 言語: Go
-- 今週のスター: 1678
+- 今週のスター: 1511
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -218,9 +218,9 @@ CLIツールをインストールしてLLMを設定し、レビューを実行�
 **概要:** last30days-skillは、Reddit、X、YouTube、TikTok、Hacker News、Polymarketなど複数のプラットフォームを横断して並行検索し、AIエージェントが情報を統合するソーシャル検索エンジン向けのエージェントスキルです。
 
 - 言語: Python
-- 今週のスター: 4684
+- 今週のスター: 4623
 - ライセンス: MIT
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -259,7 +259,7 @@ Claude Codeを使用してスキルを追加する
 **概要:** chrome-devtools-mcpは、コーディングエージェントがライブのGoogle Chromeブラウザを制御および検査できるようにするModel-Context-Protocol（MCP）サーバーおよびCLIツールです。信頼性の高い自動化、詳細なデバッグ、パフォーマンス分析を提供します。
 
 - 言語: TypeScript
-- 今週のスター: 922
+- 今週のスター: 933
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -300,7 +300,7 @@ MCPクライアントからブラウザを起動し、指定したURLのパフ�
 **概要:** tradermonty/claude-trading-skillsは、時間のない個人投資家が市場分析、リスク管理、取引計画、振り返りのプロセスを構造化するためのClaude Skillsベースのツールキットです。
 
 - 言語: Python
-- 今週のスター: 1076
+- 今週のスター: 1089
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -339,7 +339,7 @@ MCPクライアントからブラウザを起動し、指定したURLのパフ�
 **概要:** AG-UIは、AIエージェントとユーザー向けアプリケーションを接続するためのオープンで軽量なイベントベースのプロトコルです。フレームワークに依存せず、双方向のイベントストリームを用いてエージェントの出力をクライアントで描画できるようにします。
 
 - 言語: TypeScript
-- 今週のスター: 808
+- 今週のスター: 753
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -380,7 +380,7 @@ CLIを使用して新しいAG-UIアプリケーションの雛形を作成する
 **概要:** Metaで開発されたオープンソースのデザインシステムであり、150以上のアクセシブルなコンポーネント、テーマ機能、CLIを提供し、人間とAIアシスタントの両方が同じツールと規約でUIを構築できるように設計されています。
 
 - 言語: TypeScript
-- 今週のスター: 1429
+- 今週のスター: 1409
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -421,27 +421,33 @@ Astryxのコアパッケージ、テーマ、ピア依存関係、およびCLI�
 
 ## Zenn
 
-- [Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook](https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2) — kazunori279
+- [GitHub Actions の cron が7時間遅れたのでCloudflare Workers から起動するようにした](https://zenn.dev/fusic/articles/36d293c5202806) — Nagano
+
+- [フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計](https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design) — isosea
+
+- [薬局でもらう説明書から見る、薬剤のモデリング](https://zenn.dev/lincwell_inc/articles/71821d23ec0ac1) — iwaide
+
+- [全社のゼロトラストプロキシとSSL VPNをCloudflare One（Cloudflare Zero Trust）に移行した話](https://zenn.dev/mixi/articles/6ac0b875241771) — Shun
+
+- [Pod のメモリについては requests = limits にしろって偉い人が言ってました](https://zenn.dev/ntk221/articles/7ee645d6176432) — ntk
+
+- [DGX Spark(x2) 購入記](https://zenn.dev/nsi/articles/bdc1e81d101e3d) — Nsi
+
+- [マンションの屋上にStarlinkを置かせてもらった話](https://zenn.dev/oukoda/articles/d3f7bfa8771698) — おうこだ
+
+- [この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった](https://zenn.dev/mkj/articles/deaf2850ac7e69) — Koki Nagatani
+
+- [「使っているライブラリで脆弱性あるみたいなんだけどどうする」から始める脆弱性対応](https://zenn.dev/babyjob/articles/mackey0225-library-vulnerability-first-steps) — mackey0225
+
+- [47年前のPCでLLM](https://zenn.dev/churadata/articles/f1d7b6de0ee52e) — mu
+
+- [機械学習エンジニアは「エンジニア」ではないかもしれない──配属1年で変わった、技術と成果への向き合い方](https://zenn.dev/dmmdata/articles/ml-engineer-one-year-in) — 珠響そうき_えてみなる
+
+- [RustでLaravel作んな、PHPで所有権作んぞ](https://zenn.dev/uzuraming/articles/31049cd841c436) — uzuraming
 
 - [Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか](https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1) — kazunori279
 
-- [LLM RL 学習が崩壊する場合にまず調査すべきこと](https://zenn.dev/noetra_techblog/articles/3a812979343f05) — Hiroki Okuyama
-
-- [Kaggleコンペ紹介：Google - The Gemma 4 Developer Agent Competition](https://zenn.dev/rktm/articles/bc8bcc604d431c) — Rick
-
-- [Claude TagのようなAI社員botを作って社内の一部業務を肩代わりさせる](https://zenn.dev/kauche/articles/f8ca28fa05885f) — tsukaby
-
-- [AI時代の開発が陥る「自己消費ループ」をどう防ぐか？──速く作れる時代だからこそ「終わらせることを始める」](https://zenn.dev/wn_engineering/articles/2165b3f83a9288) — mikiya kitahara
-
-- [Orca使ってないやつおるか？](https://zenn.dev/kra8/articles/777dd3cd435e89) — kra8
-
-- [Next.js App RouterでCookie操作制約について — Server ActionとRoute Handlerの使い分け](https://zenn.dev/wn_engineering/articles/99acbb3b5c6d17) — kinshist
-
-- [マネジメントされる側の仕事は「文句」を言うこと](https://zenn.dev/dinii/articles/890aaffdf0dfeb) — Riya Amemiya
-
-- [状態を上書きするか、操作を記録するかで変わるデータモデリング](https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling) — ほりしょー
-
-- [NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す](https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code) — タカシ
+- [Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした](https://zenn.dev/marvelousu/articles/skills-over-mcp-practice) — Tom
 
 - [AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話](https://zenn.dev/koukyosyumei/articles/c12422d128b9c6) — Koukyosyumei
 
@@ -449,17 +455,11 @@ Astryxのコアパッケージ、テーマ、ピア依存関係、およびCLI�
 
 - [無料のCloudflareでMinecraftサーバーを動かす](https://zenn.dev/yadokani389/articles/workers-ws-minecraft-20261202) — yadokani
 
-- [管理画面の Markdown プレビューを公開サイトと同じ見た目にする（iframe + createPortal）](https://zenn.dev/my_vision/articles/b6a59833ef2356) — オクムラダイキ
-
-- [【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した](https://zenn.dev/happy_elements/articles/ba33693ccc1228) — ko.+
-
 - [Orca Botsが便利すぎたので色々作ってみた](https://zenn.dev/contrea/articles/8f46067b3071da) — てるてる
 
 - [AIエージェント時代のE2E自動テストフレームワーク "e2e" について](https://zenn.dev/tsuemura/articles/81194bee65de6a) — tsuemura
 
 - [AI Slop登壇を、温かく見守ると状況が良くなるのだろうか](https://zenn.dev/watany/articles/c71f53f8c99002) — watany
-
-- [作って学ぶ Void のしくみ](https://zenn.dev/morinokami/books/how-void-works) — Shinya Fujino
 
 
 > AI分析はREADMEの要約であり、実行可否・安全性・正確性を保証しません。
