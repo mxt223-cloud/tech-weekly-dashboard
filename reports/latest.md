@@ -1,224 +1,174 @@
-# Tech Daily — 2026-12-04
+# Tech Daily — 2026-12-05
 
-生成日時: 2026-12-04T19:46:02.631158+09:00  
-AI分析: 10/10件成功（gemini-3.5-flash-lite）
+生成日時: 2026-12-05T12:00:17.650064+09:00  
+AI分析: 8/10件成功（gemini-3.5-flash-lite）
 
 
-## 1. [backnotprop/plannotator](https://github.com/backnotprop/plannotator)
+## 1. [anthropics/formal-math](https://github.com/anthropics/formal-math)
 
-**概要:** AIコーディングエージェントの作業や計画、コードレビュー、HTML成果物の確認をブラウザ上で行い、フィードバックを直接エージェントに送り返すためのローカルツールです。
+**概要:** anthropic/formal-mathは、Anthropic社によって公開された、Lean 4による機械検証済みの数学的形式化プロジェクトを集めたリポジトリです。各サブディレクトリが独立したLakeプロジェクトとなっており、リーマン予想の部分的な結果や計算量理論、量子アルゴリズム、不変部分空間問題などの重要な定理が形式化されています。
 
-- 言語: TypeScript
-- 今週のスター: 1153
+- 言語: Lean
+- 今週のスター: 761
 - ライセンス: Apache-2.0
-- AI分析状態: ok（キャッシュ）
+- AI分析状態: ok
 
 ### できること
 
-- プランやスペック、マークダウン、HTMLなどのインタラクティブな成果物に注釈をつけ、エージェントへフィードバックを送信できる。（根拠: Plannotator）
+- 各サブディレクトリが独立したLakeプロジェクトとして構成され、独自のツールチェーンピンやビルド手順を持つ（根拠: README冒頭）
 
-- ローカルの変更やリモートのプルリクエストのコードレビューを行い、差分へのコメントやコードの提案ができる。（根拠: Plannotator）
+- Palomarの提出テンプレートに沿った構成を持ち、プロジェクトごとにChallenge.leanやSolution.leanなどを配置できる（根拠: README冒頭）
 
-- プラグイン、フック、コマンドを通じてエージェントと直接連携し、決定事項やメッセージを受け取ってブラウザで確認できる。（根拠: Plannotator）
+- 各プロジェクトのツールチェーンピンでlake buildを実行し、信頼されたステートメントファイル外にsorryがないことを確認できる（根拠: CI）
 
 
 ### 利用例
 
-- AIコーディングエージェントが提案した計画や決定事項を確認し、ブラウザ上で注釈やコメントをつけて差し戻す。（README明記／根拠: Plannotator Inbox）
+- リーマンのゼータ関数の零点や計算量理論、格子暗号、不変部分空間問題に関する機械検証済みの数学的定理の確認（README明記／根拠: README冒頭）
 
-- Gitなどのリポジトリの変更差分やプルリクエストに対してコメントやコード提案を行い、エージェントに対応を促す。（README明記／根拠: Plannotator）
-
-- ローカルや稼働中のHTMLサイトをブラウザ経由でプロキシ表示し、実際のページを見ながらコメントを残す。（README明記／根拠: HTML artifacts, live sites, and guided reviews）
+- Palomarレジストリ向けに独自の研究や数学的証明の形式化プロジェクトを追加する（README明記／根拠: CI）
 
 
 ### 最初に試すこと
 
-Plannotatorをインストールして動作確認を行う
+各サブディレクトリのプロジェクトをビルドして検証する
 
-1. curl -fsSL https://plannotator.ai/install.sh | bash
+1. 対象のサブディレクトリに移動する（例: cd zeta23）
 
-
-成功の目安: plannotatorバイナリがインストールされ、各エージェント向けのフックやコマンドが設定されること
-
+2. サブディレクトリの中からビルドを実行する
 
 
+成功の目安: lake buildが成功し、comparator-check.shを実行した際に問題なく検証が完了すること
 
-## 2. [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
+未確認: リポジトリ内の各プロジェクトをローカル環境でビルドする際の具体的なコマンドラインの記述がREADMEの本文中に直接書かれていない（各サブディレクトリ内でビルドを行う旨のみ記載）
 
-**概要:** Google Stitch MCPサーバーおよびAgent Skillsオープン標準に対応した、エージェントスキルとプラグインのコレクションです。デザイン作成、コード生成、ユーティリティツールなどのスキルをまとめた16のスキルが含まれています。
 
-- 言語: TypeScript
-- 今週のスター: 2852
-- ライセンス: Apache-2.0
-- AI分析状態: ok（キャッシュ）
+## 2. [p-e-w/heretic](https://github.com/p-e-w/heretic)
+
+**概要:** Hereticは、大規模言語モデルのトレーニング（再学習）を行わずに、検閲の解除や特定動作の抑制などのモデル動作の変更を行うためのツールです。
+
+- 言語: Python
+- 今週のスター: 2050
+- ライセンス: AGPL-3.0
+- AI分析状態: ok
 
 ### できること
 
-- Stitch上で画面の生成、編集、バリエーション作成を行うデザインワークフロー機能（根拠: Design (stitch-design)）
+- トレーニング不要で言語モデルの動作を変更する機能（検閲の削除、スロップや追従性の抑制など）（根拠: README冒頭）
 
-- Stitchの画面をReactやReact Nativeなどのコンポーネントに変換するビルド機能（根拠: Build (stitch-build)）
+- ビット演算や量子化（bitsandbytesによる4-bit量子化）を用いてVRAM要件を軽減する機能（根拠: Modify any LLM that you can run on your hardware）
 
-- プロンプトの改善やデザインシステム用のDESIGN.mdファイルを生成するユーティリティ機能（根拠: Utilities (stitch-utilities)）
+- モデルの再現性情報を管理し、マニフェストファイルを使用して自動的にモデルを再構築する機能（根拠: Reproducibility and the Heretic Grimoire）
 
 
 ### 利用例
 
-- フロントエンドのコードをHTML抽出やデザインシステム適用を経てStitchのデザインに変換する（README明記／根拠: Design (stitch-design)）
+- 言語モデルから拒否応答の抑制や検閲の解除を行う（README明記／根拠: Modify any LLM that you can run on your hardware）
 
-- StitchのデザインからRemotionを使用してウォークスルー動画を生成する（README明記／根拠: Build (stitch-build)）
+- スコアラープラグインや設定ファイルを利用してモデルの挙動をカスタマイズする（README明記／根拠: Controlling what Heretic does using scorer plugins）
 
-- あいまいなUIアイデアをUI/UXキーワードを含む洗練されたプロンプトに変換する（README明記／根拠: Utilities (stitch-utilities)）
+- 処理済みモデルの再現情報を作成・共有し、他の環境で同じモデルを迅速に復元する（README明記／根拠: Reproducibility and the Heretic Grimoire）
 
 
 ### 最初に試すこと
 
-コーディングエージェントを使用してStitch Design Skillsをインストールする
+Python環境でHereticをインストールし、サンプルモデルの処理を実行する
 
-1. Stitch MCPサーバー（https://stitch.googleapis.com/mcp）とAPIキーを設定する
+1. pip install -U heretic-llm
 
-2. 対応するコーディングエージェントにクイックスタート用のプロンプトを貼り付けてインストールを実行する
-
-
-成功の目安: エージェントによりStitch Design Skillsがインストールされ、Stitch MCPサーバーの設定が確認できること
-
-未確認: リポジトリ内のTopics情報／各スキルの詳細な内部スクリプトの動作内容
+2. heretic Qwen/Qwen3-4B-Instruct-2507
 
 
-## 3. [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)
+成功の目安: モデルの処理が開始され、エラーなく実行されること
 
-**概要:** GoogleChrome/modern-web-guidance-src は、コーディングエージェントに最新のウェブプラットフォームの専門知識、ベストプラクティス、ブラウザ互換性データを埋め込み、古いパターンの使用を防いで最新のウェブ技術に基づいたソリューションを提案させるためのソースリポジトリです。
+未確認: サポートされるすべてのモデルアーキテクチャの詳細なリスト／独自のカスタムプラグインを作成する際の詳細なAPI仕様
 
-- 言語: TypeScript
-- 今週のスター: 1319
-- ライセンス: Apache-2.0
-- AI分析状態: ok（キャッシュ）
+
+## 3. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
+
+**概要:** A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+
+- 言語: Python
+- 今週のスター: 9864
+- ライセンス: MIT
+- AI分析状態: api_error
 
 ### できること
 
-- インタラクティブなウィザード形式で Modern Web Guidance をインストールするコマンド提供（根拠: Quickstart）
-
-- 関連するガイドの検索やIDによるガイドの取得機能（根拠: Quickstart）
-
-- コードベースをスキャンしてレガシーなパターンを近代化する機能（根拠: Quickstart）
+- READMEから確認できませんでした。
 
 
 ### 利用例
 
-- コーディングエージェントが古いコードパターンを使用するのを防ぎ、最新のウェブプラットフォームの機能を活用したコードを生成させる（README明記／根拠: Why?）
-
-- エージェントのコンテキストウィンドウに直接、専門家がキュレーションしたターゲット指向のガイドラインを返す（README明記／根拠: Why?）
-
-- 重いポリフィルやレガシーライブラリの代わりに、軽量で思慮深いフォールバックの使用をエージェントに案内する（README明記／根拠: Why?）
+- READMEから確認できませんでした。
 
 
 ### 最初に試すこと
 
-インストールせずに Modern Web Guidance のガイドを検索する
-
-1. npx modern-web-guidance@latest search "animate a dialog modal backdrop"
+未確認
 
 
-成功の目安: 関連するガイドが検索結果として表示されること
+成功の目安: 未確認
 
-未確認: 詳細な内部実装アルゴリズムや具体的なカスタマイズ手順
+未確認: Gemini API HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
 
 
-## 4. [n8n-io/nod](https://github.com/n8n-io/nod)
 
-**概要:** n8n-io/nod は、独自のコンピュータとブラウザを操作して各種タスクを自動実行できる、オープンソースのパーソナルAIエージェントです。ユーザーの選んだAIモデルと連携し、ローカル環境で動作します。
+## 4. [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)
 
-- 言語: TypeScript
-- 今週のスター: 2652
-- ライセンス: Apache-2.0
-- AI分析状態: ok（キャッシュ）
+**概要:** AutoClipは、ポッドキャストやインタビュー、ライブ配信などの長尺動画をAIで自動的に切り抜き、字幕やカバー画像をつけてTikTok、YouTube Shorts、Reels、抖音などに投稿可能なショートクリップを作成するオープンソースのデスクトップツールおよびMCPサーバーです。
+
+- 言語: Python
+- 今週のスター: 4676
+- ライセンス: MIT
+- AI分析状態: ok
 
 ### できること
 
-- Gmail、Calendar、Slack、Notion、およびWebを横断して作業を遂行します。（根拠: README冒頭）
+- リンク、ローカル動画、ライブ配信の録画や配信ソースから最高の瞬間を自動で検出し、短尺クリップを作成する（根拠: Overview）
 
-- 独自のコンピュータとブラウザを持ち、タブやログイン、フォーム入力を伴う複雑な作業を完了させます。（根拠: hard-ones）
+- 動画内の話者を追跡し、字幕の焼き込みやカバー画像の生成、各種プラットフォーム向けのエクスポートを行う（根拠: Overview）
 
-- OpenAI、Anthropic、Gemini、OpenRouterなど20種類以上のモデルや、自前のサーバーを利用できます。（根拠: your-rules）
+- バイラルクリップのスタイルを抽出して再利用できるAIスタイルクローナーや、OBS Studioなど6種類のライブ配信ソースに対応（根拠: What's New in v1.6）
 
 
 ### 利用例
 
-- メッセージやカレンダー、最新ニュースから1ページのコールブリーフ（要約）を作成します。（README明記／根拠: README冒頭）
+- ポッドキャストやインタビュー動画から見どころを切り出してTikTokやYouTube Shorts向けのショート動画を作成する（README明記／根拠: Overview）
 
-- 価格表などに基づいてSlackの返信を下書きし、ユーザーの承認を得てから送信します。（README明記／根拠: README冒頭）
+- ゲーム実況や配信のリプレイをOBSやTwitchから取り込み、自動でハイライト部分を切り出す（README明記／根拠: What's New in v1.6）
 
-- スケジュールに沿ってWebページを定期的にチェックし、変更があった場合のみ通知します。（README明記／根拠: README冒頭）
-
-
-### 最初に試すこと
-
-ソースコードからnodを起動する
-
-1. git clone https://github.com/n8n-io/nod.git
-
-2. cd nod
-
-3. corepack enable
-
-4. pnpm start
-
-
-成功の目安: nodがローカル環境で起動し、動作を開始すること
-
-未確認: 完全なビルドおよび実行の前提条件であるDockerやNode.jsの具体的な初期セットアップ手順の詳細／特定のマネージドホスティングや音声通話機能の具体的なリリース時期
-
-
-## 5. [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
-
-**概要:** Open Code Reviewは、確定的なエンジニアリングとLLMエージェントを組み合わせたハイブリッドアーキテクチャを採用する、AI駆動型のコードレビューCLIツールです。
-
-- 言語: Go
-- 今週のスター: 1511
-- ライセンス: Apache-2.0
-- AI分析状態: ok（キャッシュ）
-
-### できること
-
-- Gitの差分を読み込み、設定したLLMを利用して行単位の精度で構造化されたレビューコメントを生成する（根拠: What is Open Code Review?）
-
-- 変更の無いファイルや不慣れなコードベースを監査するためのファイル全体のスキャン機能を提供する（根拠: What is Open Code Review?）
-
-- OpenAIやAnthropic互換のモデルエンドポイントに対応する（根拠: What is Open Code Review?）
-
-
-### 利用例
-
-- ワークスペース内の変更（ステージ済み、未ステージ、未追跡の変更）をレビューする（README明記／根拠: Quick Start）
-
-- フィーチャーブランチとメインブランチの差分範囲を指定してレビューを実行する（README明記／根拠: Quick Start）
-
-- Gitの履歴を必要とせず、リポジトリ全体や特定ディレクトリを対象にファイル全体のスキャンを行う（README明記／根拠: Quick Start）
+- 長時間の講義やセミナー動画を要約し、SNS向けの短い解説クリップとして再利用する（提案／根拠: Overview）
 
 
 ### 最初に試すこと
 
-CLIツールをインストールしてLLMを設定し、レビューを実行する
+デスクトップアプリまたはCLIを使用してクリップの作成を試す
 
-1. npm install -g @alibaba-group/open-code-review
+1. Releasesから最新のインストーラーをダウンロードしてデスクトップアプリをインストールするか、ターミナルで `uvx autoclip-mcp` を実行する
 
-2. ocr config provider
+2. 設定画面でAPIキーを設定するか、組み込みのサンプルを使用して動画リンクの貼り付けやファイル選択を行う
 
-3. ocr config model
-
-4. ocr review
+3. 配信プラットフォームを選択してクリップの生成を実行する
 
 
-成功の目安: ocrコマンドによってコードレビューが正常に実行されること
-
-未確認: 詳細な内部プロンプトの実装内容／対応しているすべてのモデルの完全なリスト
+成功の目安: 動画からショートクリップが生成され、字幕や公開用のデータが確認できること
 
 
-## 6. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
+
+
+## 5. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 
 **概要:** last30days-skillは、Reddit、X、YouTube、TikTok、Hacker News、Polymarketなど複数のプラットフォームを横断して並行検索し、AIエージェントが情報を統合するソーシャル検索エンジン向けのエージェントスキルです。
 
 - 言語: Python
-- 今週のスター: 4623
+- 今週のスター: 4550
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -254,184 +204,208 @@ Claude Codeを使用してスキルを追加する
 未確認: READMEの途中で文章が途切れており、インストールセクション以降の詳細な全機能やコマンドの網羅的なリストは確認できない。
 
 
-## 7. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
+## 6. [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
 
-**概要:** chrome-devtools-mcpは、コーディングエージェントがライブのGoogle Chromeブラウザを制御および検査できるようにするModel-Context-Protocol（MCP）サーバーおよびCLIツールです。信頼性の高い自動化、詳細なデバッグ、パフォーマンス分析を提供します。
+**概要:** VoltAgent/awesome-design-mdは、有名ブランドや開発者向けWebサイトから抽出された、AIエージェント向けのDESIGN.mdファイルのキュレーションコレクションです。プロジェクトのルートに配置することで、一貫性のある高品質なUIをAIエージェントに生成させることができます。
 
-- 言語: TypeScript
-- 今週のスター: 933
+- 言語: 不明
+- 今週のスター: 3289
+- ライセンス: MIT
+- AI分析状態: ok
+
+### できること
+
+- 有名企業の実際のWebサイトから抽出されたデザインシステムファイル（DESIGN.md）を提供する（根拠: Collection）
+
+- AIコーディングエージェントが視覚的に一貫したUIを生成するためのデザインパターン、トークン、ルールを含んでいる（根拠: Awesome DESIGN.md）
+
+- 特定のWebサイトに対するDESIGN.mdの作成リクエストを受け付けている（根拠: Request a DESIGN.md）
+
+
+### 利用例
+
+- プロジェクトにDESIGN.mdを配置し、AIエージェントに指示してデザイン言語に一致したページを生成する（README明記／根拠: Awesome DESIGN.md）
+
+- プレビュー用HTMLファイルを使用してカラーパレットやタイポグラフィ、コンポーネントのカタログを確認する（README明記／根拠: What's Inside Each DESIGN.md）
+
+
+### 最初に試すこと
+
+プロジェクトにDESIGN.mdを追加してAIエージェントに利用させる
+
+1. お好みのサイトのDESIGN.mdをプロジェクトのルートディレクトリにコピーする
+
+2. AIエージェントにDESIGN.mdを使用するよう伝える
+
+
+成功の目安: AIエージェントがDESIGN.mdを読み込み、デザインに一致したUIの構築を開始できること
+
+未確認: 正確な主言語（プログラミング言語）／自動取得スクリプトやCLIツールなどのプログラムの存在有無
+
+
+## 7. [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)
+
+**概要:** Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
+
+- 言語: HTML
+- 今週のスター: 4880
+- ライセンス: MIT
+- AI分析状態: api_error
+
+### できること
+
+- READMEから確認できませんでした。
+
+
+### 利用例
+
+- READMEから確認できませんでした。
+
+
+### 最初に試すこと
+
+未確認
+
+
+成功の目安: 未確認
+
+未確認: Gemini API HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+
+
+## 8. [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+
+**概要:** CLI-Anythingは、あらゆるソフトウェアをAIエージェント対応のCLIに変換するためのフレームワークおよびハブです。
+
+- 言語: Python
+- 今週のスター: 4236
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
 ### できること
 
-- Chrome DevToolsを使用してトレースを記録し、パフォーマンスに関する洞察を抽出する（根拠: Key features）
-
-- ネットワークリクエストの分析、スクリーンショットの撮影、ブラウザコンソールメッセージの確認を行う（根拠: Key features）
-
-- puppeteerを使用してChrome内のアクションを自動化し、アクション結果を自動的に待機する（根拠: Key features）
+- cli-anything-hubパッケージマネージャーを介したコミュニティ製CLIのブラウジング、検索、インストール、管理。（根拠: 🚀 Quick Start）
 
 
 ### 利用例
 
-- Webページのパフォーマンスを確認し、トレーシングデータを記録する（README明記／根拠: Getting started）
-
-- コマンドラインからページを操作し、スクリーンショットを保存する（README明記／根拠: CLI）
-
-- アクセシビリティの問題やクッキー、メモリリークなどのデバッグを行う（README明記／根拠: Skills）
+- 既存のCLIエコシステムを利用して、公開されている便利なCLIをインストールして実行する。（README明記／根拠: 🚀 Quick Start）
 
 
 ### 最初に試すこと
 
-MCPクライアントからブラウザを起動し、指定したURLのパフォーマンスを確認する
+CLI-Hubパッケージマネージャーのインストール
 
-1. MCPクライアントに設定を追加する
-
-2. MCPクライアントにプロンプト「Check the performance of https://developers.chrome.com」を入力する
+1. pip install cli-anything-hub
 
 
-成功の目安: MCPクライアントがブラウザを開き、パフォーマンスのトレースを記録すること
+成功の目安: cli-hubコマンドが利用可能になること
+
+未確認: 7フェーズのハーネス生成の詳細なコマンドや手順
 
 
+## 9. [obra/superpowers](https://github.com/obra/superpowers)
 
+**概要:** Superpowersは、AIコーディングエージェント向けのエージェントスキルフレームワークおよびソフトウェア開発方法論であり、ブレインストーミングやテスト駆動開発などのスキルを自動的に組み合わせて開発プロセスをサポートします。
 
-## 8. [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)
-
-**概要:** tradermonty/claude-trading-skillsは、時間のない個人投資家が市場分析、リスク管理、取引計画、振り返りのプロセスを構造化するためのClaude Skillsベースのツールキットです。
-
-- 言語: Python
-- 今週のスター: 1089
+- 言語: Shell
+- 今週のスター: 6175
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
 ### できること
 
-- 15分間の日次市場チェックなどの運用ワークフローを提供します。（根拠: Recommended Starting Path）
+- コードを書く前に意図や仕様を引き出すブレインストーミング機能（根拠: The Basic Workflow）
 
-- コアポートフォリオの週次レビューをサポートします。（根拠: Recommended Starting Path）
+- 仕様に基づいた詳細な実装計画の作成機能（根拠: The Basic Workflow）
 
-- 取引ごとの記録や月次パフォーマンスのレビュー機能を提供します。（根拠: Recommended Starting Path）
+- テスト駆動開発（TDD）の強制とサブエージェントによる開発進行（根拠: The Basic Workflow）
 
 
 ### 利用例
 
-- 長期投資家や配当・ETF投資家が規律あるスイング取引やポートフォリオの見直しを行うために活用できます。（README明記／根拠: Who This Is For）
+- コーディングエージェントに自動で要件定義や設計を行わせる（README明記／根拠: How it works）
 
-- 取引候補を探す前にリスク管理を行いたいトレーダーが利用できます。（README明記／根拠: Who This Is For）
+- AIエージェントにテスト駆動開発を実施させて品質を保つ（README明記／根拠: The Basic Workflow）
 
-- 売買の判断をAIに丸投げするのではなく、意思決定プロセスを改善するための振り返りを行うために活用できます。（README明記／根拠: README冒頭）
+- 複数タスクをサブエージェントに自律的に処理させる（README明記／根拠: How it works）
 
 
 ### 最初に試すこと
 
-プロバイダキーなしで架空のレポートとナビゲーターを試す
+Antigravity環境にSuperpowersプラグインをインストールする
 
-1. Offline Quick Startを確認する
-
-
-成功の目安: 架空のレポートを確認し、ナビゲーターを利用できるようになること
-
-未確認: 具体的なインストールコマンドやセットアップの全手順／APIキーが必要なスキルにおける詳細な設定手順
+1. agy plugin install https://github.com/obra/superpowers
 
 
-## 9. [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
+成功の目安: プラグインがインストールされ、using-superpowersスキルによって会話の最初でスキルが読み込まれること
 
-**概要:** AG-UIは、AIエージェントとユーザー向けアプリケーションを接続するためのオープンで軽量なイベントベースのプロトコルです。フレームワークに依存せず、双方向のイベントストリームを用いてエージェントの出力をクライアントで描画できるようにします。
+
+
+
+## 10. [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
+
+**概要:** Google Stitch MCPサーバーおよびAgent Skillsオープン標準に対応した、エージェントスキルとプラグインのコレクションです。デザイン作成、コード生成、ユーティリティツールなどのスキルをまとめた16のスキルが含まれています。
 
 - 言語: TypeScript
-- 今週のスター: 753
-- ライセンス: MIT
+- 今週のスター: 2963
+- ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
 ### できること
 
-- フレームワークやアプリケーションに関わらず、AIエージェントを接続する双方向イベントストリームの提供（根拠: README冒頭）
+- Stitch上で画面の生成、編集、バリエーション作成を行うデザインワークフロー機能（根拠: Design (stitch-design)）
 
-- TypeScript、Python、.NETなど公式SDKを用いたエージェントとクライアントの実装（根拠: SDKs）
+- Stitchの画面をReactやReact Nativeなどのコンポーネントに変換するビルド機能（根拠: Build (stitch-build)）
 
-- ストリーミングチャット、生成AIによるUI表示、共有状態管理、ヒューマン・イン・the・ループなどの多様な機能の構築（根拠: Features: what you can build）
-
-
-### 利用例
-
-- 同一のAIエージェントを用いてウェブアプリ、モバイルアプリ、ターミナル、Slackなどの多様なクライアントを駆動させる（README明記／根拠: README冒頭）
-
-- LangChain、CrewAI、Microsoft Agent Frameworkなどの各種エージェントフレームワークとの連携（README明記／根拠: Integrations）
-
-- AIエージェントの思考プロセスやサブエージェントの動作をイベントとしてストリーミング表示する（README明記／根拠: Features: what you can build）
-
-
-### 最初に試すこと
-
-CLIを使用して新しいAG-UIアプリケーションの雛形を作成する
-
-1. npx create-ag-ui-app@latest
-
-2. export OPENAI_API_KEY="sk-..."
-
-
-成功の目安: CLIによるアプリのテンプレート生成と環境変数の設定が完了すること
-
-未確認: CLIで生成されるテンプレートの具体的な動作検証結果／コミュニティSDKの細かな実装差異
-
-
-## 10. [meta/astryx](https://github.com/meta/astryx)
-
-**概要:** Metaで開発されたオープンソースのデザインシステムであり、150以上のアクセシブルなコンポーネント、テーマ機能、CLIを提供し、人間とAIアシスタントの両方が同じツールと規約でUIを構築できるように設計されています。
-
-- 言語: TypeScript
-- 今週のスター: 1409
-- ライセンス: MIT
-- AI分析状態: ok（キャッシュ）
-
-### できること
-
-- 150以上のアクセシブルなコンポーネント、ブランドレベルのテーマ、ダークモード、テンプレート、CLIを単一のシステムとして提供する（根拠: Overview）
-
-- コンポーネントの完全なソースコードをプロジェクト内に抽出して所有できるスウィズル機能を持つ（根拠: Overview）
-
-- React 19以降とStyleXを基盤とし、TailwindやCSSモジュールなどの既存のスタイル手法でオーバーライドできる（根拠: Overview）
+- プロンプトの改善やデザインシステム用のDESIGN.mdファイルを生成するユーティリティ機能（根拠: Utilities (stitch-utilities)）
 
 
 ### 利用例
 
-- 人間とAIアシスタントが同じ参照情報とツールを使用してUIを構築する（README明記／根拠: Overview）
+- フロントエンドのコードをHTML抽出やデザインシステム適用を経てStitchのデザインに変換する（README明記／根拠: Design (stitch-design)）
 
-- CSSカスタムプロパティのオーバーライドによって、コンポーネントのソースコードをフォークせずにカスタムテーマを適用する（README明記／根拠: Overview）
+- StitchのデザインからRemotionを使用してウォークスルー動画を生成する（README明記／根拠: Build (stitch-build)）
 
-- CLIツールを使用してコンポーネントのドキュメント参照や初期化を行う（README明記／根拠: Getting Started）
+- あいまいなUIアイデアをUI/UXキーワードを含む洗練されたプロンプトに変換する（README明記／根拠: Utilities (stitch-utilities)）
 
 
 ### 最初に試すこと
 
-Astryxのコアパッケージ、テーマ、ピア依存関係、およびCLIをインストールする
+コーディングエージェントを使用してStitch Design Skillsをインストールする
 
-1. npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex
+1. Stitch MCPサーバー（https://stitch.googleapis.com/mcp）とAPIキーを設定する
 
-2. npm install -D @astryxdesign/cli
-
-3. npx @astryxdesign/cli init
+2. 対応するコーディングエージェントにクイックスタート用のプロンプトを貼り付けてインストールを実行する
 
 
-成功の目安: 初期化コマンドが実行され、ガイドファイルが保存されること
+成功の目安: エージェントによりStitch Design Skillsがインストールされ、Stitch MCPサーバーの設定が確認できること
 
-未確認: Next.jsやViteなどの個別フレームワークでの詳細な統合手順（外部のコアREADMEへのリンクとなっているため本README内では未記載）
+未確認: リポジトリ内のTopics情報／各スキルの詳細な内部スクリプトの動作内容
 
 
 
 ## Zenn
 
+- [コーディングエージェントのハーネスは自作せよ（このように）](https://zenn.dev/finatext/articles/5f8e8dc8a4bc41) — 隅田 敦
+
+- [Storybook の見た目の差分を GitHub Actions で PR ごとに確認できるようにした](https://zenn.dev/pksha/articles/de30c8af29b068) — Ryosuke Hayashi
+
+- [YAPC::Tokyo 2026 で登壇、そして好奇心とキャリア](https://zenn.dev/koyo/articles/cb09888be48cd3) — miyamu
+
+- [HTML-in-Canvasで作るアクセシブルなUI](https://zenn.dev/gemcook/articles/css-accessibility-tips5) — ジャック
+
 - [GitHub Actions の cron が7時間遅れたのでCloudflare Workers から起動するようにした](https://zenn.dev/fusic/articles/36d293c5202806) — Nagano
-
-- [フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計](https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design) — isosea
-
-- [薬局でもらう説明書から見る、薬剤のモデリング](https://zenn.dev/lincwell_inc/articles/71821d23ec0ac1) — iwaide
 
 - [全社のゼロトラストプロキシとSSL VPNをCloudflare One（Cloudflare Zero Trust）に移行した話](https://zenn.dev/mixi/articles/6ac0b875241771) — Shun
 
 - [Pod のメモリについては requests = limits にしろって偉い人が言ってました](https://zenn.dev/ntk221/articles/7ee645d6176432) — ntk
-
-- [DGX Spark(x2) 購入記](https://zenn.dev/nsi/articles/bdc1e81d101e3d) — Nsi
 
 - [マンションの屋上にStarlinkを置かせてもらった話](https://zenn.dev/oukoda/articles/d3f7bfa8771698) — おうこだ
 
@@ -445,19 +419,17 @@ Astryxのコアパッケージ、テーマ、ピア依存関係、およびCLI�
 
 - [RustでLaravel作んな、PHPで所有権作んぞ](https://zenn.dev/uzuraming/articles/31049cd841c436) — uzuraming
 
+- [Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook](https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2) — kazunori279
+
 - [Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか](https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1) — kazunori279
-
-- [Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした](https://zenn.dev/marvelousu/articles/skills-over-mcp-practice) — Tom
-
-- [AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話](https://zenn.dev/koukyosyumei/articles/c12422d128b9c6) — Koukyosyumei
 
 - [LLMアプリケーション評価のアンチパターン7選](https://zenn.dev/aishift/articles/7246500ac3064f) — u-hyszk
 
 - [無料のCloudflareでMinecraftサーバーを動かす](https://zenn.dev/yadokani389/articles/workers-ws-minecraft-20261202) — yadokani
 
-- [Orca Botsが便利すぎたので色々作ってみた](https://zenn.dev/contrea/articles/8f46067b3071da) — てるてる
+- [【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した](https://zenn.dev/happy_elements/articles/ba33693ccc1228) — ko.+
 
-- [AIエージェント時代のE2E自動テストフレームワーク "e2e" について](https://zenn.dev/tsuemura/articles/81194bee65de6a) — tsuemura
+- [AIエージェント時代のE2E自動テストフレームワーク "e2e" について](https://zenn.dev/ubie_dev/articles/81194bee65de6a) — tsuemura
 
 - [AI Slop登壇を、温かく見守ると状況が良くなるのだろうか](https://zenn.dev/watany/articles/c71f53f8c99002) — watany
 

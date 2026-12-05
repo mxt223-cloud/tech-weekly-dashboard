@@ -1,0 +1,54 @@
+{
+  "summary_ja": "AutoClipは、ポッドキャストやインタビュー、ライブ配信などの長尺動画をAIで自動的に切り抜き、字幕やカバー画像をつけてTikTok、YouTube Shorts、Reels、抖音などに投稿可能なショートクリップを作成するオープンソースのデスクトップツールおよびMCPサーバーです。",
+  "capabilities": [
+    {
+      "text": "リンク、ローカル動画、ライブ配信の録画や配信ソースから最高の瞬間を自動で検出し、短尺クリップを作成する",
+      "evidence_section": "Overview"
+    },
+    {
+      "text": "動画内の話者を追跡し、字幕の焼き込みやカバー画像の生成、各種プラットフォーム向けのエクスポートを行う",
+      "evidence_section": "Overview"
+    },
+    {
+      "text": "バイラルクリップのスタイルを抽出して再利用できるAIスタイルクローナーや、OBS Studioなど6種類のライブ配信ソースに対応",
+      "evidence_section": "What's New in v1.6"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "ポッドキャストやインタビュー動画から見どころを切り出してTikTokやYouTube Shorts向けのショート動画を作成する",
+      "basis": "README明記",
+      "evidence_section": "Overview"
+    },
+    {
+      "text": "ゲーム実況や配信のリプレイをOBSやTwitchから取り込み、自動でハイライト部分を切り出す",
+      "basis": "README明記",
+      "evidence_section": "What's New in v1.6"
+    },
+    {
+      "text": "長時間の講義やセミナー動画を要約し、SNS向けの短い解説クリップとして再利用する",
+      "basis": "提案",
+      "evidence_section": "Overview"
+    }
+  ],
+  "first_trial": {
+    "goal": "デスクトップアプリまたはCLIを使用してクリップの作成を試す",
+    "steps": [
+      "Releasesから最新のインストーラーをダウンロードしてデスクトップアプリをインストールするか、ターミナルで `uvx autoclip-mcp` を実行する",
+      "設定画面でAPIキーを設定するか、組み込みのサンプルを使用して動画リンクの貼り付けやファイル選択を行う",
+      "配信プラットフォームを選択してクリップの生成を実行する"
+    ],
+    "success_criteria": "動画からショートクリップが生成され、字幕や公開用のデータが確認できること"
+  },
+  "evidence_sections": [
+    "Overview",
+    "What's New in v1.6",
+    "Quick Start"
+  ],
+  "unconfirmed": [],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "3517f9a1b4c06fe3aa579f1d68388cdcbccbf6ce",
+  "generated_at": "2026-12-05T12:00:11.861347+09:00"
+}

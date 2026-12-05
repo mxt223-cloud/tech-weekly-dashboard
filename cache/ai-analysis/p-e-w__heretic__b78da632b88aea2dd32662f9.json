@@ -1,0 +1,59 @@
+{
+  "summary_ja": "Hereticは、大規模言語モデルのトレーニング（再学習）を行わずに、検閲の解除や特定動作の抑制などのモデル動作の変更を行うためのツールです。",
+  "capabilities": [
+    {
+      "text": "トレーニング不要で言語モデルの動作を変更する機能（検閲の削除、スロップや追従性の抑制など）",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "ビット演算や量子化（bitsandbytesによる4-bit量子化）を用いてVRAM要件を軽減する機能",
+      "evidence_section": "Modify any LLM that you can run on your hardware"
+    },
+    {
+      "text": "モデルの再現性情報を管理し、マニフェストファイルを使用して自動的にモデルを再構築する機能",
+      "evidence_section": "Reproducibility and the Heretic Grimoire"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "言語モデルから拒否応答の抑制や検閲の解除を行う",
+      "basis": "README明記",
+      "evidence_section": "Modify any LLM that you can run on your hardware"
+    },
+    {
+      "text": "スコアラープラグインや設定ファイルを利用してモデルの挙動をカスタマイズする",
+      "basis": "README明記",
+      "evidence_section": "Controlling what Heretic does using scorer plugins"
+    },
+    {
+      "text": "処理済みモデルの再現情報を作成・共有し、他の環境で同じモデルを迅速に復元する",
+      "basis": "README明記",
+      "evidence_section": "Reproducibility and the Heretic Grimoire"
+    }
+  ],
+  "first_trial": {
+    "goal": "Python環境でHereticをインストールし、サンプルモデルの処理を実行する",
+    "steps": [
+      "pip install -U heretic-llm",
+      "heretic Qwen/Qwen3-4B-Instruct-2507"
+    ],
+    "success_criteria": "モデルの処理が開始され、エラーなく実行されること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Modify any LLM that you can run on your hardware",
+    "Usage",
+    "Controlling what Heretic does using scorer plugins",
+    "How Heretic works",
+    "Reproducibility and the Heretic Grimoire"
+  ],
+  "unconfirmed": [
+    "サポートされるすべてのモデルアーキテクチャの詳細なリスト",
+    "独自のカスタムプラグインを作成する際の詳細なAPI仕様"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "8537a794c6adc532172e7b85b4c7103c33d2534b",
+  "generated_at": "2026-12-05T12:00:00.688208+09:00"
+}

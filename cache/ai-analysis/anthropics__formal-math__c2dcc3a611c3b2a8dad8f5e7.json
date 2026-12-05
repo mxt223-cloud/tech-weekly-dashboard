@@ -1,0 +1,50 @@
+{
+  "summary_ja": "anthropic/formal-mathは、Anthropic社によって公開された、Lean 4による機械検証済みの数学的形式化プロジェクトを集めたリポジトリです。各サブディレクトリが独立したLakeプロジェクトとなっており、リーマン予想の部分的な結果や計算量理論、量子アルゴリズム、不変部分空間問題などの重要な定理が形式化されています。",
+  "capabilities": [
+    {
+      "text": "各サブディレクトリが独立したLakeプロジェクトとして構成され、独自のツールチェーンピンやビルド手順を持つ",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "Palomarの提出テンプレートに沿った構成を持ち、プロジェクトごとにChallenge.leanやSolution.leanなどを配置できる",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "各プロジェクトのツールチェーンピンでlake buildを実行し、信頼されたステートメントファイル外にsorryがないことを確認できる",
+      "evidence_section": "CI"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "リーマンのゼータ関数の零点や計算量理論、格子暗号、不変部分空間問題に関する機械検証済みの数学的定理の確認",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "Palomarレジストリ向けに独自の研究や数学的証明の形式化プロジェクトを追加する",
+      "basis": "README明記",
+      "evidence_section": "CI"
+    }
+  ],
+  "first_trial": {
+    "goal": "各サブディレクトリのプロジェクトをビルドして検証する",
+    "steps": [
+      "対象のサブディレクトリに移動する（例: cd zeta23）",
+      "サブディレクトリの中からビルドを実行する"
+    ],
+    "success_criteria": "lake buildが成功し、comparator-check.shを実行した際に問題なく検証が完了すること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "CI",
+    "License"
+  ],
+  "unconfirmed": [
+    "リポジトリ内の各プロジェクトをローカル環境でビルドする際の具体的なコマンドラインの記述がREADMEの本文中に直接書かれていない（各サブディレクトリ内でビルドを行う旨のみ記載）"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "21c51be7e9ba369f673b7c296974a3b1c3870602",
+  "generated_at": "2026-12-05T11:59:49.218024+09:00"
+}
