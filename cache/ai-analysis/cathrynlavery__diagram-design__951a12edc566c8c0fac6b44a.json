@@ -1,0 +1,52 @@
+{
+  "summary_ja": "diagram-designは、AIエージェント向けのスキルであり、54種類の図表を単一の自己完結型HTML+SVGファイルとしてブランドカラーやフォントに合わせて作成できます。",
+  "capabilities": [
+    {
+      "text": "54種類の図表を自己完結型のHTML+SVGファイルとして出力する",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "指定したウェブサイトのデザインからパレットやフォントを抽出し、ブランドに合わせた図表を作成する",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "アプリのフロントエンド、バックエンド、データベース、Redisキャッシュを含むアーキテクチャ図を作成する",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "影響度と工数を軸にしたQ2プロジェクトの象限図を作成する",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "401エラー時のトークンリフレッシュを含むBearer認証のシーケンス図を作成する",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "first_trial": {
+    "goal": "diagram-designスキルをインストールして使い始める",
+    "steps": [
+      "npx skills add cathrynlavery/diagram-design を実行する"
+    ],
+    "success_criteria": "スキルが正常にインストールされること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Install",
+    "Quickstart",
+    "About"
+  ],
+  "unconfirmed": [
+    "Quickstartセクションのコードブロック以降の詳細な手順や例",
+    "Claude Desktop用のZIPビルドスクリプト以降の具体的な手順"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "1516918d8e5040d73135ee9f1efcc0942a0f66ab",
+  "generated_at": "2026-12-06T11:37:18.889550+09:00"
+}

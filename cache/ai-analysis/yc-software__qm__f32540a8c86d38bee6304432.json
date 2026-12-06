@@ -1,0 +1,64 @@
+{
+  "summary_ja": "QMは、SlackやWebでチーム向けに提供されるマルチプレイヤー型のエージェントハーネスです。組織の独自クラウド上で実行され、モデルやキーを自由に選択できます。",
+  "capabilities": [
+    {
+      "text": "個人および共有のスコープ管理（Slackチャンネルやプロジェクトでの共同作業、個人ごとの分離されたワークスペース）",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "SlackとWebアプリ間での同一アイデンティティと設定の共有",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "バックグラウンド作業（定期実行のCrons、監視、インバウンドWebhookが不在時も稼働）",
+      "evidence_section": "Features"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "社内のノート、メール、ドキュメント、データベース、Webを横断して同時に検索する",
+      "basis": "README明記",
+      "evidence_section": "What you can do with it"
+    },
+    {
+      "text": "既存のリポジトリで作業する（テストの実行、PRの作成、CIの監視、システムログの確認）",
+      "basis": "README明記",
+      "evidence_section": "What you can do with it"
+    },
+    {
+      "text": "共有チャンネルでプロジェクトを追跡し、進捗の更新やフォローアップを投稿する",
+      "basis": "README明記",
+      "evidence_section": "What you can do with it"
+    }
+  ],
+  "first_trial": {
+    "goal": "組織向けにデプロイメントリポジトリを初期化する",
+    "steps": [
+      "npm exec --yes --package=@yc-software/qm@latest -- qm init . --org <slug> --target <aws|render|fly>",
+      "npm install"
+    ],
+    "success_criteria": "デプロイメント用ファイルが初期化され、必要なパッケージがインストールされること"
+  },
+  "evidence_sections": [
+    "Overview",
+    "Setup",
+    "Features",
+    "What you can do with it",
+    "Architecture",
+    "How it works",
+    "Security and secrets",
+    "Deploy it for your org",
+    "Contributing",
+    "Customize your instance",
+    "Going deeper"
+  ],
+  "unconfirmed": [
+    "具体的なAIモデルのデフォルト設定の詳細",
+    "個別のインフラ環境（AWS、Fly等）における詳細な追加設定手順"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "0662630964035f166792176bdfc03be56bb5a708",
+  "generated_at": "2026-12-06T11:37:26.152808+09:00"
+}

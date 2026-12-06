@@ -1,0 +1,58 @@
+{
+  "summary_ja": "Orcaは、独自のサブスクリプションやCLIエージェントを活用して、デスクトップ、モバイル、リモート環境でボットのフリートを動かせるエージェントIDEです。",
+  "capabilities": [
+    {
+      "text": "SlackやLinear、GitHubからボットにバグ修正などを依頼し、テスト済みのプルリクエストを確認可能",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "チャットUIと生CLIの間で、コンテキストを失わずに会話を移行可能",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "複数のエージェントを並行して安全に動作させられるパラレルワークツリー機能",
+      "evidence_section": "Features"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "SlackなどのチャットツールからAIボットにバグ修正を依頼し、テスト済みプルリクエストを作成する",
+      "basis": "README明記",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "外出先からモバイルアプリを使ってエージェントの状況を監視し、チャットで指示を出す",
+      "basis": "README明記",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "大規模なタスクを1つのエージェントに渡し、タスクを分割してワーカーエージェントに並行実行させる",
+      "basis": "README明記",
+      "evidence_section": "Features"
+    }
+  ],
+  "first_trial": {
+    "goal": "macOSでHomebrewを使用してOrcaをインストールする",
+    "steps": [
+      "brew install --cask stablyai/orca/orca"
+    ],
+    "success_criteria": "Orcaがデスクトップ環境にインストールされること"
+  },
+  "evidence_sections": [
+    "Features",
+    "Supported Agents",
+    "Install",
+    "Community & Support",
+    "Developing",
+    "Signed Builds",
+    "License"
+  ],
+  "unconfirmed": [
+    "CONTRIBUTING.mdに記載されているソースコードからのビルド手順や詳細な開発環境構築方法"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "f0a9dc01d825ba009fa0e2d7502c598ceaf05a55",
+  "generated_at": "2026-12-06T11:37:21.603324+09:00"
+}
