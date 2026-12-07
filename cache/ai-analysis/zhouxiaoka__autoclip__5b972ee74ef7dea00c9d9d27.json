@@ -1,0 +1,54 @@
+{
+  "summary_ja": "AutoClipは、長時間の動画やリンク、ライブ配信のアーカイブから自動でハイ場面を切り出し、字幕やカバー画像をつけてTikTok、YouTube Shorts、Reels、抖音などのSNS向けに最適化された短編クリップを生成するオープンソースのローカルファーストAI動画編集ツールです。",
+  "capabilities": [
+    {
+      "text": "ポッドキャストやインタビューなどの長編動画から最適な瞬間を自動検出し、短尺クリップを生成する",
+      "evidence_section": "Overview"
+    },
+    {
+      "text": "OBS StudioやTwitch、YouTubeなどのライブ配信リプレイに対応した取り込み機能を提供する",
+      "evidence_section": "What's New in v1.6"
+    },
+    {
+      "text": "バイラル動画のスタイルを抽出してテンプレート化し、ブランドキットとして共有できるAI Style Cloner機能を備える",
+      "evidence_section": "What's New in v1.6"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "ポッドキャストや対談番組のハイライトを自動抽出し、縦型のショート動画として各種SNSに投稿する",
+      "basis": "README明記",
+      "evidence_section": "Overview"
+    },
+    {
+      "text": "ゲーム実況などのライブ配信リプレイを取り込み、切り抜き動画を素早く作成する",
+      "basis": "README明記",
+      "evidence_section": "What's New in v1.6"
+    },
+    {
+      "text": "Claude CodeなどのAIエージェントやCLIからコマンドを実行し、効率的に動画の切り抜き作業を自動化する",
+      "basis": "README明記",
+      "evidence_section": "Quick Start"
+    }
+  ],
+  "first_trial": {
+    "goal": "デスクトップアプリをダウンロードして起動し、サンプル動画からクリップを生成する",
+    "steps": [
+      "GitHub Releasesからお使いのOSに合わせたインストーラーをダウンロードする",
+      "アプリを起動し、必要に応じて設定画面でモデルやプロバイダーの設定を行うか、ビルトインのサンプルを試す",
+      "動画のリンク貼り付けやファイル読み込みを行い、生成を実行する"
+    ],
+    "success_criteria": "デスクトップアプリが正常に起動し、クリップの生成処理が実行されること"
+  },
+  "evidence_sections": [
+    "Overview",
+    "What's New in v1.6",
+    "Quick Start"
+  ],
+  "unconfirmed": [],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "b1820807993bd01496943ddd9a29083cd5b0742c",
+  "generated_at": "2026-12-07T11:46:54.651471+09:00"
+}

@@ -1,0 +1,57 @@
+{
+  "summary_ja": "OpenUIは、モデルが生成するUIのためのオープンスタンダードなフルスタック・フレームワーク非依存のフレームワークです。ストリーミングに特化したコンパクトな独自言語OpenUI Langを搭載し、従来のJSON形式と比較して最大67%のトークン削減を実現します。",
+  "capabilities": [
+    {
+      "text": "OpenUI Langによるストリーミング出力向けに設計された構造化UI生成言語の提供",
+      "evidence_section": "What is OpenUI"
+    },
+    {
+      "text": "React、Vue、Svelte、Angularに対応した第一パーティランタイムと、チャートやフォーム、テーブルなどの組み込みコンポーネントライブラリの提供",
+      "evidence_section": "What is OpenUI"
+    },
+    {
+      "text": "定義したコンポーネントライブラリからモデル向けのシステムプロンプトやインストラクションを直接生成する機能",
+      "evidence_section": "What is OpenUI"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "アシスタントやコピロットなどの会話型UIにおけるチャットおよびアプリサーフェイスの構築",
+      "basis": "README明記",
+      "evidence_section": "What is OpenUI"
+    },
+    {
+      "text": "LangChainやLangGraphを活用したエージェントおよびサーバー統合によるストリーミングUIの実装",
+      "basis": "README明記",
+      "evidence_section": "Packages"
+    },
+    {
+      "text": "React Emailコンポーネントを用いたモデル生成によるメール生成とHTMLエクスポート",
+      "basis": "README明記",
+      "evidence_section": "Packages"
+    }
+  ],
+  "first_trial": {
+    "goal": "OpenUIを使ったアプリケーションの初期構築とストリーミング対応アプリの起動",
+    "steps": [
+      "npx @openuidev/cli@latest create --name genui-chat-app"
+    ],
+    "success_criteria": "ストリーミング、組み込みUI、OpenUI Langをサポートしたエンドポイントのアプリ基盤が正しく作成されること"
+  },
+  "evidence_sections": [
+    "What is OpenUI",
+    "Quick Start",
+    "How it works",
+    "Packages",
+    "Why OpenUI Lang",
+    "Repository structure",
+    "How OpenUI compares",
+    "Agent Skill"
+  ],
+  "unconfirmed": [],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "b609e3c75939ae9308206a6b7eff59c573165cf7",
+  "generated_at": "2026-12-07T11:46:59.436955+09:00"
+}

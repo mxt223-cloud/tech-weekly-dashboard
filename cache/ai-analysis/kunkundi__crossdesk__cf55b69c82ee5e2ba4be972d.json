@@ -1,0 +1,51 @@
+{
+  "summary_ja": "CrossDeskは、デスクトップ、ブラウザ、モバイル、ターミナルなどの多様な環境からコンピュータを接続・操作できる、軽量でクロスプラットフォームなリモートデスクトップソフトウェアです。",
+  "capabilities": [
+    {
+      "text": "Windows、macOS、Linux、iOS、Androidなどの多様なプラットフォームでのクロスプラットフォームアクセスに対応しています。",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "LAN内においてクラウドのシグナリングサービスを利用せず、IPアドレスやポート、パスワードを用いて直接接続できます。",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "DeskHub機能により、複数のデバイスのライブプレビュー、グループ化、一括操作、ファイル配布が行えます。",
+      "evidence_section": "Features"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "複数のリモートデスクトップを同時に監視および一括制御する。",
+      "basis": "README明記",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "スマートフォンやタブレットなどのモバイル端末からPCへリモートアクセスする。",
+      "basis": "README明記",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "LAN環境内でクラウドサーバーを経由せずにP2Pで直接PCを操作する。",
+      "basis": "README明記",
+      "evidence_section": "Features"
+    }
+  ],
+  "first_trial": {
+    "goal": "クイックスタートやインストールに関する最小手順を確認する",
+    "steps": [],
+    "success_criteria": "README内に有効なQuick Startの具体的なコマンドが記載されていないため、これ以上の手順を実行しない。"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Features"
+  ],
+  "unconfirmed": [
+    "Quick Startセクション以降の詳細なビルド手順や実行コマンド"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "0e846017b796f8b17aceca55f33b1b8dc1fffb19",
+  "generated_at": "2026-12-07T11:47:04.442780+09:00"
+}

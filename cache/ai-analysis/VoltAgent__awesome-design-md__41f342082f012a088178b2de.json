@@ -1,0 +1,56 @@
+{
+  "summary_ja": "VoltAgent/awesome-design-mdは、有名ブランドや開発者向けWebサイトの網羅的なデザインシステムを分析したDESIGN.mdファイルのコレクションです。プロジェクトに組み込むことで、AIエージェントが視覚的に一貫性のある高品質なUIを生成できるよう支援します。",
+  "capabilities": [
+    {
+      "text": "有名ウェブサイトから抽出された134件以上のDESIGN.mdファイルを提供します。",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "AIエージェントがプロジェクトの見た目を理解し一貫性を保つためのプレーンテキストによるデザインシステム定義を提供します。",
+      "evidence_section": "What is DESIGN.md?"
+    },
+    {
+      "text": "各サイトのDESIGN.mdに加え、カラーパレットやタイポグラフィ、ボタンなどを確認できるプレビュー用HTMLファイルを含んでいます。",
+      "evidence_section": "What's Inside Each DESIGN.md"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "プロジェクトのルートディレクトリにDESIGN.mdを配置し、AIエージェントにデザインに沿ったUIの構築を指示する。",
+      "basis": "README明記",
+      "evidence_section": "Awesome DESIGN.md"
+    },
+    {
+      "text": "特定WebサイトのDESIGN.mdをリクエストして独自のプロジェクトデザインに取り入れる。",
+      "basis": "README明記",
+      "evidence_section": "Request a DESIGN.md"
+    }
+  ],
+  "first_trial": {
+    "goal": "プロジェクトにDESIGN.mdをコピーしてAIエージェントにUI生成を指示する",
+    "steps": [
+      "お好みのサイトのDESIGN.mdをプロジェクトのルートにコピーする",
+      "AIエージェントに「build me a page that looks like this」と伝える"
+    ],
+    "success_criteria": "デザイン言語に視覚的一貫性を持つ高品質なUIが生成されること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Awesome DESIGN.md",
+    "What is DESIGN.md?",
+    "Request a DESIGN.md",
+    "Collection",
+    "What's Inside Each DESIGN.md",
+    "How to Use",
+    "Contributing",
+    "License"
+  ],
+  "unconfirmed": [
+    "主言語"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "85fa9a0803c267e658660cf1c0ff2f326e0b177f",
+  "generated_at": "2026-12-07T11:46:51.064051+09:00"
+}

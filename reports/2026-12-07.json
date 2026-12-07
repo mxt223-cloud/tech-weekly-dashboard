@@ -1,0 +1,1129 @@
+{
+  "generated_at": "2026-12-07T11:47:05.018300+09:00",
+  "week": "2026-12-07",
+  "title": "Tech Daily",
+  "github": [
+    {
+      "rank": 1,
+      "full_name": "anthropics/formal-math",
+      "url": "https://github.com/anthropics/formal-math",
+      "description": "",
+      "language": "Lean",
+      "stars_total": 2143,
+      "forks_total": 274,
+      "stars_period": 949,
+      "api": {
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "updated_at": "2026-12-07T02:42:11Z",
+        "pushed_at": "2026-12-02T18:17:04Z",
+        "open_issues": 39,
+        "archived": false,
+        "size_kb": 32176,
+        "topics": []
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "21c51be7e9ba369f673b7c296974a3b1c3870602",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 5308,
+        "used_chars": 5307
+      },
+      "analysis": {
+        "summary_ja": "anthropic/formal-mathは、Anthropic社によって公開された、Lean 4による機械検証済みの数学的形式化プロジェクトを集めたリポジトリです。各サブディレクトリが独立したLakeプロジェクトとなっており、リーマン予想の部分的な結果や計算量理論、量子アルゴリズム、不変部分空間問題などの重要な定理が形式化されています。",
+        "capabilities": [
+          {
+            "text": "各サブディレクトリが独立したLakeプロジェクトとして構成され、独自のツールチェーンピンやビルド手順を持つ",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "Palomarの提出テンプレートに沿った構成を持ち、プロジェクトごとにChallenge.leanやSolution.leanなどを配置できる",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "各プロジェクトのツールチェーンピンでlake buildを実行し、信頼されたステートメントファイル外にsorryがないことを確認できる",
+            "evidence_section": "CI"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "リーマンのゼータ関数の零点や計算量理論、格子暗号、不変部分空間問題に関する機械検証済みの数学的定理の確認",
+            "basis": "README明記",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "Palomarレジストリ向けに独自の研究や数学的証明の形式化プロジェクトを追加する",
+            "basis": "README明記",
+            "evidence_section": "CI"
+          }
+        ],
+        "first_trial": {
+          "goal": "各サブディレクトリのプロジェクトをビルドして検証する",
+          "steps": [
+            "対象のサブディレクトリに移動する（例: cd zeta23）",
+            "サブディレクトリの中からビルドを実行する"
+          ],
+          "success_criteria": "lake buildが成功し、comparator-check.shを実行した際に問題なく検証が完了すること"
+        },
+        "evidence_sections": [
+          "README冒頭",
+          "CI",
+          "License"
+        ],
+        "unconfirmed": [
+          "リポジトリ内の各プロジェクトをローカル環境でビルドする際の具体的なコマンドラインの記述がREADMEの本文中に直接書かれていない（各サブディレクトリ内でビルドを行う旨のみ記載）"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": true,
+        "readme_sha": "21c51be7e9ba369f673b7c296974a3b1c3870602",
+        "generated_at": "2026-12-05T11:59:49.218024+09:00"
+      }
+    },
+    {
+      "rank": 2,
+      "full_name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "不明",
+      "stars_total": 135903,
+      "forks_total": 14908,
+      "stars_period": 5939,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2026-12-07T02:46:06Z",
+        "pushed_at": "2026-12-06T17:23:54Z",
+        "open_issues": 305,
+        "archived": false,
+        "size_kb": 2079,
+        "topics": [
+          "awesome-list",
+          "design-md",
+          "design-system",
+          "design-tokens",
+          "figma",
+          "landing-page",
+          "vibe-coding",
+          "vibe-design",
+          "vibecoding"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "85fa9a0803c267e658660cf1c0ff2f326e0b177f",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 24520,
+        "used_chars": 24154
+      },
+      "analysis": {
+        "summary_ja": "VoltAgent/awesome-design-mdは、有名ブランドや開発者向けWebサイトの網羅的なデザインシステムを分析したDESIGN.mdファイルのコレクションです。プロジェクトに組み込むことで、AIエージェントが視覚的に一貫性のある高品質なUIを生成できるよう支援します。",
+        "capabilities": [
+          {
+            "text": "有名ウェブサイトから抽出された134件以上のDESIGN.mdファイルを提供します。",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "AIエージェントがプロジェクトの見た目を理解し一貫性を保つためのプレーンテキストによるデザインシステム定義を提供します。",
+            "evidence_section": "What is DESIGN.md?"
+          },
+          {
+            "text": "各サイトのDESIGN.mdに加え、カラーパレットやタイポグラフィ、ボタンなどを確認できるプレビュー用HTMLファイルを含んでいます。",
+            "evidence_section": "What's Inside Each DESIGN.md"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "プロジェクトのルートディレクトリにDESIGN.mdを配置し、AIエージェントにデザインに沿ったUIの構築を指示する。",
+            "basis": "README明記",
+            "evidence_section": "Awesome DESIGN.md"
+          },
+          {
+            "text": "特定WebサイトのDESIGN.mdをリクエストして独自のプロジェクトデザインに取り入れる。",
+            "basis": "README明記",
+            "evidence_section": "Request a DESIGN.md"
+          }
+        ],
+        "first_trial": {
+          "goal": "プロジェクトにDESIGN.mdをコピーしてAIエージェントにUI生成を指示する",
+          "steps": [
+            "お好みのサイトのDESIGN.mdをプロジェクトのルートにコピーする",
+            "AIエージェントに「build me a page that looks like this」と伝える"
+          ],
+          "success_criteria": "デザイン言語に視覚的一貫性を持つ高品質なUIが生成されること"
+        },
+        "evidence_sections": [
+          "README冒頭",
+          "Awesome DESIGN.md",
+          "What is DESIGN.md?",
+          "Request a DESIGN.md",
+          "Collection",
+          "What's Inside Each DESIGN.md",
+          "How to Use",
+          "Contributing",
+          "License"
+        ],
+        "unconfirmed": [
+          "主言語"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": false,
+        "readme_sha": "85fa9a0803c267e658660cf1c0ff2f326e0b177f",
+        "generated_at": "2026-12-07T11:46:51.064051+09:00"
+      }
+    },
+    {
+      "rank": 3,
+      "full_name": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "language": "Python",
+      "stars_total": 46069,
+      "forks_total": 8966,
+      "stars_period": 2057,
+      "api": {
+        "default_branch": "master",
+        "license": "AGPL-3.0",
+        "updated_at": "2026-12-07T02:46:44Z",
+        "pushed_at": "2026-11-28T10:32:25Z",
+        "open_issues": 72,
+        "archived": true,
+        "size_kb": 1651,
+        "topics": [
+          "abliteration",
+          "anti-censorship",
+          "anticensorship",
+          "censorship",
+          "censorship-resistance",
+          "llm",
+          "transformer"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "8537a794c6adc532172e7b85b4c7103c33d2534b",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 15430,
+        "used_chars": 15160
+      },
+      "analysis": {
+        "summary_ja": "Hereticは、大規模言語モデルのトレーニング（再学習）を行わずに、検閲の解除や特定動作の抑制などのモデル動作の変更を行うためのツールです。",
+        "capabilities": [
+          {
+            "text": "トレーニング不要で言語モデルの動作を変更する機能（検閲の削除、スロップや追従性の抑制など）",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "ビット演算や量子化（bitsandbytesによる4-bit量子化）を用いてVRAM要件を軽減する機能",
+            "evidence_section": "Modify any LLM that you can run on your hardware"
+          },
+          {
+            "text": "モデルの再現性情報を管理し、マニフェストファイルを使用して自動的にモデルを再構築する機能",
+            "evidence_section": "Reproducibility and the Heretic Grimoire"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "言語モデルから拒否応答の抑制や検閲の解除を行う",
+            "basis": "README明記",
+            "evidence_section": "Modify any LLM that you can run on your hardware"
+          },
+          {
+            "text": "スコアラープラグインや設定ファイルを利用してモデルの挙動をカスタマイズする",
+            "basis": "README明記",
+            "evidence_section": "Controlling what Heretic does using scorer plugins"
+          },
+          {
+            "text": "処理済みモデルの再現情報を作成・共有し、他の環境で同じモデルを迅速に復元する",
+            "basis": "README明記",
+            "evidence_section": "Reproducibility and the Heretic Grimoire"
+          }
+        ],
+        "first_trial": {
+          "goal": "Python環境でHereticをインストールし、サンプルモデルの処理を実行する",
+          "steps": [
+            "pip install -U heretic-llm",
+            "heretic Qwen/Qwen3-4B-Instruct-2507"
+          ],
+          "success_criteria": "モデルの処理が開始され、エラーなく実行されること"
+        },
+        "evidence_sections": [
+          "README冒頭",
+          "Modify any LLM that you can run on your hardware",
+          "Usage",
+          "Controlling what Heretic does using scorer plugins",
+          "How Heretic works",
+          "Reproducibility and the Heretic Grimoire"
+        ],
+        "unconfirmed": [
+          "サポートされるすべてのモデルアーキテクチャの詳細なリスト",
+          "独自のカスタムプラグインを作成する際の詳細なAPI仕様"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": true,
+        "readme_sha": "8537a794c6adc532172e7b85b4c7103c33d2534b",
+        "generated_at": "2026-12-05T12:00:00.688208+09:00"
+      }
+    },
+    {
+      "rank": 4,
+      "full_name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "language": "Python",
+      "stars_total": 81497,
+      "forks_total": 7584,
+      "stars_period": 4233,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2026-12-07T02:45:25Z",
+        "pushed_at": "2026-12-06T18:42:15Z",
+        "open_issues": 53,
+        "archived": false,
+        "size_kb": 58209,
+        "topics": [
+          "agent-skills",
+          "artificial-intelligence",
+          "automation",
+          "bot",
+          "command-line",
+          "data-science",
+          "dsh",
+          "dsh-plugin",
+          "golang",
+          "instagram",
+          "llms",
+          "nlp",
+          "osint",
+          "polymarket",
+          "python3",
+          "reddit",
+          "terminal",
+          "tiktok",
+          "twitter",
+          "youtube"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "3e6f52c2eb9152ab549c6faf926ed1fb8dbce9df",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 36527,
+        "used_chars": 4000
+      },
+      "analysis": {
+        "summary_ja": "last30days-skillは、Reddit、X、YouTube、TikTok、Hacker News、Polymarketなど複数のプラットフォームを横断して並行検索し、AIエージェントが情報を統合するソーシャル検索エンジン向けのエージェントスキルです。",
+        "capabilities": [
+          {
+            "text": "Reddit、X、YouTube、TikTok、Hacker News、Polymarketなど15以上のソースやプラットフォームを横断して並行検索を行う。",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "検索結果を評価やエンゲージメントに基づいてスコア化し、AIエージェントが1つのブリーフに統合する。",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "初回実行時にセットアップウィザードが起動し、追加のソースを利用可能にする。",
+            "evidence_section": "README冒頭"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "商談の前に企業の最近の動向や真実の情報を把握する。",
+            "basis": "README明記",
+            "evidence_section": "Why this exists"
+          },
+          {
+            "text": "会議の前に人物の最近のツイートやポッドキャストのトランスクリプトを読む。",
+            "basis": "README明記",
+            "evidence_section": "Why this exists"
+          },
+          {
+            "text": "何かを構築する前に、人々が実際に直面している問題を知る。",
+            "basis": "README明記",
+            "evidence_section": "Why this exists"
+          }
+        ],
+        "first_trial": {
+          "goal": "Claude Codeを使用してスキルを追加する",
+          "steps": [
+            "/plugin marketplace add mvanhorn/last30days-skill",
+            "/plugin install last30days"
+          ],
+          "success_criteria": "Claude Code上でプラグインが追加され、利用可能になること"
+        },
+        "evidence_sections": [
+          "README冒頭",
+          "Why this exists"
+        ],
+        "unconfirmed": [
+          "READMEの途中で文章が途切れており、インストールセクション以降の詳細な全機能やコマンドの網羅的なリストは確認できない。"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": true,
+        "readme_sha": "3e6f52c2eb9152ab549c6faf926ed1fb8dbce9df",
+        "generated_at": "2026-12-04T06:07:19.491680+09:00"
+      }
+    },
+    {
+      "rank": 5,
+      "full_name": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "stars_total": 22708,
+      "forks_total": 3129,
+      "stars_period": 4162,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2026-12-07T02:45:24Z",
+        "pushed_at": "2026-12-07T02:22:31Z",
+        "open_issues": 60,
+        "archived": false,
+        "size_kb": 118568,
+        "topics": [
+          "ai-agent",
+          "ai-video-editor",
+          "claude-code",
+          "content-repurposing",
+          "desktop-app",
+          "douyin",
+          "instagram-reels",
+          "local-first",
+          "mcp",
+          "mcp-server",
+          "open-source",
+          "opusclip-alternative",
+          "podcast",
+          "subtitles",
+          "tiktok",
+          "video-clipping",
+          "video-editing-software",
+          "whisper",
+          "xiaohongshu",
+          "youtube-shorts"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "b1820807993bd01496943ddd9a29083cd5b0742c",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 29204,
+        "used_chars": 25855
+      },
+      "analysis": {
+        "summary_ja": "AutoClipは、長時間の動画やリンク、ライブ配信のアーカイブから自動でハイ場面を切り出し、字幕やカバー画像をつけてTikTok、YouTube Shorts、Reels、抖音などのSNS向けに最適化された短編クリップを生成するオープンソースのローカルファーストAI動画編集ツールです。",
+        "capabilities": [
+          {
+            "text": "ポッドキャストやインタビューなどの長編動画から最適な瞬間を自動検出し、短尺クリップを生成する",
+            "evidence_section": "Overview"
+          },
+          {
+            "text": "OBS StudioやTwitch、YouTubeなどのライブ配信リプレイに対応した取り込み機能を提供する",
+            "evidence_section": "What's New in v1.6"
+          },
+          {
+            "text": "バイラル動画のスタイルを抽出してテンプレート化し、ブランドキットとして共有できるAI Style Cloner機能を備える",
+            "evidence_section": "What's New in v1.6"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "ポッドキャストや対談番組のハイライトを自動抽出し、縦型のショート動画として各種SNSに投稿する",
+            "basis": "README明記",
+            "evidence_section": "Overview"
+          },
+          {
+            "text": "ゲーム実況などのライブ配信リプレイを取り込み、切り抜き動画を素早く作成する",
+            "basis": "README明記",
+            "evidence_section": "What's New in v1.6"
+          },
+          {
+            "text": "Claude CodeなどのAIエージェントやCLIからコマンドを実行し、効率的に動画の切り抜き作業を自動化する",
+            "basis": "README明記",
+            "evidence_section": "Quick Start"
+          }
+        ],
+        "first_trial": {
+          "goal": "デスクトップアプリをダウンロードして起動し、サンプル動画からクリップを生成する",
+          "steps": [
+            "GitHub Releasesからお使いのOSに合わせたインストーラーをダウンロードする",
+            "アプリを起動し、必要に応じて設定画面でモデルやプロバイダーの設定を行うか、ビルトインのサンプルを試す",
+            "動画のリンク貼り付けやファイル読み込みを行い、生成を実行する"
+          ],
+          "success_criteria": "デスクトップアプリが正常に起動し、クリップの生成処理が実行されること"
+        },
+        "evidence_sections": [
+          "Overview",
+          "What's New in v1.6",
+          "Quick Start"
+        ],
+        "unconfirmed": [],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": false,
+        "readme_sha": "b1820807993bd01496943ddd9a29083cd5b0742c",
+        "generated_at": "2026-12-07T11:46:54.651471+09:00"
+      }
+    },
+    {
+      "rank": 6,
+      "full_name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars_total": 160596,
+      "forks_total": 10341,
+      "stars_period": 15240,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2026-12-07T02:46:39Z",
+        "pushed_at": "2026-12-07T02:46:50Z",
+        "open_issues": 11341,
+        "archived": false,
+        "size_kb": 4495643,
+        "topics": [
+          "agent-ide",
+          "ai-agents",
+          "automation",
+          "bot",
+          "claude-code",
+          "codex",
+          "ghostty",
+          "grok-bot",
+          "hermes-agent",
+          "mobile-app",
+          "muse",
+          "openclaw",
+          "opencode",
+          "orchestration",
+          "pi",
+          "runtime",
+          "swarm",
+          "terminal",
+          "worktrees",
+          "yc-backed"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "5cf54f1f85065ef1d58074211977e75cf77fa987",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 21877,
+        "used_chars": 14475
+      },
+      "analysis": {
+        "summary_ja": "Orcaは、独自のサブスクリプションを利用してClaude CodeやCodexなどのCLIエージェントやボットをデスクトップ、モバイル、リモート環境で実行・管理するためのオープンソースのボットプラットフォームです。",
+        "capabilities": [
+          {
+            "text": "Slack、Linear、GitHubからボットにバグ修正を依頼し、テスト済みプルリクエストを作成できる",
+            "evidence_section": "Features"
+          },
+          {
+            "text": "大きなタスクを1つのエージェントに渡し、作業を分割して独立したワークスペースでワーカーエージェントを実行できる",
+            "evidence_section": "Features"
+          },
+          {
+            "text": "デスクトップアプリとペアリングしてモバイルアプリからエージェントの監視や応答ができる",
+            "evidence_section": "Features"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "SlackやGitHub上の通知や依頼から自動でAIエージェントにコード修正を行わせ、レビュー済みのPRを作成する",
+            "basis": "README明記",
+            "evidence_section": "Features"
+          },
+          {
+            "text": "外出先やデスクから離れた場所からスマートフォンを使ってエージェントの進行状況を確認し、チャットで指示を出す",
+            "basis": "README明記",
+            "evidence_section": "Features"
+          },
+          {
+            "text": "複数のエージェントを並行して別々の環境で稼働させ、競合を防ぎながら効率的に開発を進める",
+            "basis": "提案",
+            "evidence_section": "Features"
+          }
+        ],
+        "first_trial": {
+          "goal": "Orcaをインストールして起動する",
+          "steps": [
+            "brew install --cask stablyai/orca/orca"
+          ],
+          "success_criteria": "Orcaがデスクトップ環境に正常にインストールされること"
+        },
+        "evidence_sections": [
+          "Features",
+          "Supported Agents",
+          "Install",
+          "Community & Support",
+          "Developing"
+        ],
+        "unconfirmed": [
+          "ローカル開発環境における具体的なビルドコマンドおよびテスト実行手順"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": false,
+        "readme_sha": "5cf54f1f85065ef1d58074211977e75cf77fa987",
+        "generated_at": "2026-12-07T11:46:57.017435+09:00"
+      }
+    },
+    {
+      "rank": 7,
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars_total": 19427,
+      "forks_total": 1437,
+      "stars_period": 3232,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2026-12-07T02:46:15Z",
+        "pushed_at": "2026-12-07T02:38:26Z",
+        "open_issues": 232,
+        "archived": false,
+        "size_kb": 493126,
+        "topics": [
+          "ag-ui",
+          "agent",
+          "agents",
+          "ai",
+          "generative-ui",
+          "javascript",
+          "langchain",
+          "llm",
+          "mastra",
+          "react"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "b609e3c75939ae9308206a6b7eff59c573165cf7",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 16631,
+        "used_chars": 15822
+      },
+      "analysis": {
+        "summary_ja": "OpenUIは、モデルが生成するUIのためのオープンスタンダードなフルスタック・フレームワーク非依存のフレームワークです。ストリーミングに特化したコンパクトな独自言語OpenUI Langを搭載し、従来のJSON形式と比較して最大67%のトークン削減を実現します。",
+        "capabilities": [
+          {
+            "text": "OpenUI Langによるストリーミング出力向けに設計された構造化UI生成言語の提供",
+            "evidence_section": "What is OpenUI"
+          },
+          {
+            "text": "React、Vue、Svelte、Angularに対応した第一パーティランタイムと、チャートやフォーム、テーブルなどの組み込みコンポーネントライブラリの提供",
+            "evidence_section": "What is OpenUI"
+          },
+          {
+            "text": "定義したコンポーネントライブラリからモデル向けのシステムプロンプトやインストラクションを直接生成する機能",
+            "evidence_section": "What is OpenUI"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "アシスタントやコピロットなどの会話型UIにおけるチャットおよびアプリサーフェイスの構築",
+            "basis": "README明記",
+            "evidence_section": "What is OpenUI"
+          },
+          {
+            "text": "LangChainやLangGraphを活用したエージェントおよびサーバー統合によるストリーミングUIの実装",
+            "basis": "README明記",
+            "evidence_section": "Packages"
+          },
+          {
+            "text": "React Emailコンポーネントを用いたモデル生成によるメール生成とHTMLエクスポート",
+            "basis": "README明記",
+            "evidence_section": "Packages"
+          }
+        ],
+        "first_trial": {
+          "goal": "OpenUIを使ったアプリケーションの初期構築とストリーミング対応アプリの起動",
+          "steps": [
+            "npx @openuidev/cli@latest create --name genui-chat-app"
+          ],
+          "success_criteria": "ストリーミング、組み込みUI、OpenUI Langをサポートしたエンドポイントのアプリ基盤が正しく作成されること"
+        },
+        "evidence_sections": [
+          "What is OpenUI",
+          "Quick Start",
+          "How it works",
+          "Packages",
+          "Why OpenUI Lang",
+          "Repository structure",
+          "How OpenUI compares",
+          "Agent Skill"
+        ],
+        "unconfirmed": [],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": false,
+        "readme_sha": "b609e3c75939ae9308206a6b7eff59c573165cf7",
+        "generated_at": "2026-12-07T11:46:59.436955+09:00"
+      }
+    },
+    {
+      "rank": 8,
+      "full_name": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "stars_total": 35948,
+      "forks_total": 3551,
+      "stars_period": 7983,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2026-12-07T02:43:02Z",
+        "pushed_at": "2026-12-06T04:27:17Z",
+        "open_issues": 11,
+        "archived": false,
+        "size_kb": 6906,
+        "topics": [
+          "ai-security",
+          "anthropic",
+          "application-security",
+          "bug-bounty",
+          "bugbounty",
+          "bugcrowd",
+          "claude",
+          "claude-code",
+          "claude-skills",
+          "ethical-hacking",
+          "hackerone",
+          "offensive-security",
+          "pentesting",
+          "red-team",
+          "security-tools",
+          "web-security"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "7efb78c6e0b6aa5154e44d9713a13cf355fd5898",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 23438,
+        "used_chars": 23000
+      },
+      "analysis": {
+        "summary_ja": "claude-bughunter はバグハンティングや外部レッドチーム作業のための Claude Code スキルバンドルです。85個のスキル、16個のスラッシュコマンド、24の脆弱性クラスにわたる681件の開示レポートパターンを含んでおり、企業のアイデンティティやインフラストラクチャの攻撃マトリクスに対応します。",
+        "capabilities": [
+          {
+            "text": "自動トピック判定により、テスト内容を自然言語で記述するだけで関連するスキルが読み込まれます。",
+            "evidence_section": "What is this?"
+          },
+          {
+            "text": "公開されたHackerOneレポートから厳選された58個のhunt-*スキルによるWebアプリケーションのハント機能を提供します。",
+            "evidence_section": "What is this?"
+          },
+          {
+            "text": "M365/Entra、Okta、vCenter、SSL-VPNアプライアンスなどのエンタープライズプラットフォームチェーンおよび外部ペネトレーションテストをサポートします。",
+            "evidence_section": "What is this?"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "バグバウンティハンティングにおけるWebアプリ、API、GraphQL、OAuth、IDOR、SSRF、RCEチェーンの検証",
+            "basis": "README明記",
+            "evidence_section": "Scope — what this bundle is for, and what it isn't"
+          },
+          {
+            "text": "外部レッドチームエンゲージメントにおけるインターネット公開された企業資産への初期アクセス",
+            "basis": "README明記",
+            "evidence_section": "Scope — what this bundle is for, and what it isn't"
+          },
+          {
+            "text": "クラウド環境の誤設定と認証情報取得後のエスカレーションの確認",
+            "basis": "README明記",
+            "evidence_section": "Scope — what this bundle is for, and what it isn't"
+          }
+        ],
+        "first_trial": {
+          "goal": "Claude Code プラグインとして claude-bughunter をインストールし、動作を確認する",
+          "steps": [
+            "Claude Code を起動する",
+            "/plugin marketplace add elementalsouls/Claude-BugHunter を実行する",
+            "/plugin install claude-bughunter@elementalsouls を実行する"
+          ],
+          "success_criteria": "85個のスキルと16個のコマンドが claude-bughunter: の名前空間のもとで読み込まれること"
+        },
+        "evidence_sections": [
+          "What is this?",
+          "Quickstart",
+          "Scope — what this bundle is for, and what it isn't"
+        ],
+        "unconfirmed": [],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": false,
+        "readme_sha": "7efb78c6e0b6aa5154e44d9713a13cf355fd5898",
+        "generated_at": "2026-12-07T11:47:02.181408+09:00"
+      }
+    },
+    {
+      "rank": 9,
+      "full_name": "kunkundi/crossdesk",
+      "url": "https://github.com/kunkundi/crossdesk",
+      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "language": "C++",
+      "stars_total": 12100,
+      "forks_total": 1345,
+      "stars_period": 2822,
+      "api": {
+        "default_branch": "dev",
+        "license": "NOASSERTION",
+        "updated_at": "2026-12-07T02:41:52Z",
+        "pushed_at": "2026-12-07T01:45:56Z",
+        "open_issues": 254,
+        "archived": false,
+        "size_kb": 98063,
+        "topics": [
+          "cli",
+          "cplusplus",
+          "dsh-plugin",
+          "libdatachannel",
+          "mcp",
+          "remote-control",
+          "remote-desktop",
+          "rtc",
+          "rtp",
+          "slint",
+          "video-streaming",
+          "web-client",
+          "webrtc",
+          "xmake"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "0e846017b796f8b17aceca55f33b1b8dc1fffb19",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 34341,
+        "used_chars": 6954
+      },
+      "analysis": {
+        "summary_ja": "CrossDeskは、デスクトップ、ブラウザ、モバイル、ターミナルなどの多様な環境からコンピュータを接続・操作できる、軽量でクロスプラットフォームなリモートデスクトップソフトウェアです。",
+        "capabilities": [
+          {
+            "text": "Windows、macOS、Linux、iOS、Androidなどの多様なプラットフォームでのクロスプラットフォームアクセスに対応しています。",
+            "evidence_section": "Features"
+          },
+          {
+            "text": "LAN内においてクラウドのシグナリングサービスを利用せず、IPアドレスやポート、パスワードを用いて直接接続できます。",
+            "evidence_section": "Features"
+          },
+          {
+            "text": "DeskHub機能により、複数のデバイスのライブプレビュー、グループ化、一括操作、ファイル配布が行えます。",
+            "evidence_section": "Features"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "複数のリモートデスクトップを同時に監視および一括制御する。",
+            "basis": "README明記",
+            "evidence_section": "Features"
+          },
+          {
+            "text": "スマートフォンやタブレットなどのモバイル端末からPCへリモートアクセスする。",
+            "basis": "README明記",
+            "evidence_section": "Features"
+          },
+          {
+            "text": "LAN環境内でクラウドサーバーを経由せずにP2Pで直接PCを操作する。",
+            "basis": "README明記",
+            "evidence_section": "Features"
+          }
+        ],
+        "first_trial": {
+          "goal": "クイックスタートやインストールに関する最小手順を確認する",
+          "steps": [],
+          "success_criteria": "README内に有効なQuick Startの具体的なコマンドが記載されていないため、これ以上の手順を実行しない。"
+        },
+        "evidence_sections": [
+          "README冒頭",
+          "Features"
+        ],
+        "unconfirmed": [
+          "Quick Startセクション以降の詳細なビルド手順や実行コマンド"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": false,
+        "readme_sha": "0e846017b796f8b17aceca55f33b1b8dc1fffb19",
+        "generated_at": "2026-12-07T11:47:04.442780+09:00"
+      }
+    },
+    {
+      "rank": 10,
+      "full_name": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML",
+      "stars_total": 79963,
+      "forks_total": 5614,
+      "stars_period": 4658,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2026-12-07T02:45:54Z",
+        "pushed_at": "2026-12-06T17:35:54Z",
+        "open_issues": 47,
+        "archived": false,
+        "size_kb": 41675,
+        "topics": [
+          "agent-skills",
+          "claude-code",
+          "codex",
+          "data-visualization",
+          "diagrams",
+          "drawio",
+          "mermaid",
+          "svg"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "1516918d8e5040d73135ee9f1efcc0942a0f66ab",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 62372,
+        "used_chars": 4839
+      },
+      "analysis": {
+        "summary_ja": "diagram-designは、AIエージェント向けのスキルであり、54種類の図表を単一の自己完結型HTML+SVGファイルとしてブランドカラーやフォントに合わせて作成できます。",
+        "capabilities": [
+          {
+            "text": "54種類の図表を自己完結型のHTML+SVGファイルとして出力する",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "指定したウェブサイトのデザインからパレットやフォントを抽出し、ブランドに合わせた図表を作成する",
+            "evidence_section": "README冒頭"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "アプリのフロントエンド、バックエンド、データベース、Redisキャッシュを含むアーキテクチャ図を作成する",
+            "basis": "README明記",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "影響度と工数を軸にしたQ2プロジェクトの象限図を作成する",
+            "basis": "README明記",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "401エラー時のトークンリフレッシュを含むBearer認証のシーケンス図を作成する",
+            "basis": "README明記",
+            "evidence_section": "README冒頭"
+          }
+        ],
+        "first_trial": {
+          "goal": "diagram-designスキルをインストールして使い始める",
+          "steps": [
+            "npx skills add cathrynlavery/diagram-design を実行する"
+          ],
+          "success_criteria": "スキルが正常にインストールされること"
+        },
+        "evidence_sections": [
+          "README冒頭",
+          "Install",
+          "Quickstart",
+          "About"
+        ],
+        "unconfirmed": [
+          "Quickstartセクションのコードブロック以降の詳細な手順や例",
+          "Claude Desktop用のZIPビルドスクリプト以降の具体的な手順"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": true,
+        "readme_sha": "1516918d8e5040d73135ee9f1efcc0942a0f66ab",
+        "generated_at": "2026-12-06T11:37:18.889550+09:00"
+      }
+    }
+  ],
+  "zenn": [
+    {
+      "title": "GoのドメインモデルをRustに変換してLeanで形式検証してみました",
+      "url": "https://zenn.dev/polysoft/articles/7ae6a5f8386fcc",
+      "author": "poly_soft",
+      "published": "Sun, 06 Dec 2026 23:00:06 GMT",
+      "summary": "こんにちは。雑食系エンジニアの勝又です。 今回は、私が個人で色々と試しているリポジトリで取り組んでみた「スペック駆動開発」と「Leanによる形式検証」の組み合わせについて、全体の流れを簡単にご紹介させていただきます。 スペック駆動開発は、AIにコードを書かせる前にまず仕様を「スペック」として文書に書き、そのスペックを人間とAI双方のSSOT(Single Source of Truth)として実装や検証を進める開発方式です。 例えばAIにいきなり「パスワードのチェック機能を作"
+    },
+    {
+      "title": "「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える",
+      "url": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64",
+      "author": "越川 祐@NTTDATA",
+      "published": "Sun, 06 Dec 2026 15:00:07 GMT",
+      "summary": "生成AIによって、ソフトウェア開発は大きく変わり始めています。 コード生成だけでなく、設計、テスト、レビュー、障害解析など、SDLC（Software Development Life Cycle）の多くの工程でAIが利用されるようになりました。 開発効率や品質が向上するのはもちろん重要です。 しかし、本当に大きな変化はそこではないのかもしれません。 AIを使って速くなるのは、開発者だけではないからです。 攻撃者もAIを使えます。 その前提に立つと、これからのセキュリティ設計"
+    },
+    {
+      "title": "AWS Context をマネジメントコンソールでひと通り触ってみた",
+      "url": "https://zenn.dev/aws_japan/articles/f150a96c913d8a",
+      "author": "Takayuki Ikeda",
+      "published": "Sun, 06 Dec 2026 09:02:48 GMT",
+      "summary": "2026.12 にようやく一般提供となった AWS Context を、コンソールでざっと触ってみたのでブログにまとめます。 AWS Context は、テーブルやドキュメントの中身と、それぞれのつながりをコンテキストグラフにまとめて、エージェントから使えるようにするサービスです。 ネットショップのデータをイメージして、次の 4 つを試してみました。 1/ Glue の用語集（Business glossaries）をテーブルと列に付ける 2/ ドキュメントからオントロジーを"
+    },
+    {
+      "title": "発表当日の朝30分で丸ごと作り直せる ― AIネイティブなスライド・動画資料づくり",
+      "url": "https://zenn.dev/nttdata_tech/articles/0e5de22811c1a3",
+      "author": "Yacht",
+      "published": "Sun, 06 Dec 2026 03:00:06 GMT",
+      "summary": "AIハッカソン・もぐもぐ勉強会 X Tokenomics Advent Calendar 2026 の6日目を担当する Yacht です。 2026年11月24日、バンコクで開かれた NTT DATA のイベント「IGNITE」に出展しました。 ブースでは、私が取り組んでいる AI-Ready Knowledge の紹介動画を英語で流していました。ところが当日、英語の動画で足を止める人はあまりおらず、より目に留まりやすいタイ語の動画が必要だと判断しました。 急遽、そこから30"
+    },
+    {
+      "title": "履歴学習を実現するニューラルかな漢字変換モデル「nagamochi-v1」",
+      "url": "https://zenn.dev/azookey/articles/1f566c7167b6e4",
+      "author": "Miwa",
+      "published": "Sun, 06 Dec 2026 02:01:28 GMT",
+      "summary": "2024年に公開したazooKey（macOS）では「ニューラルかな漢字変換システム Zenzai」という新しい仕組みを提案・搭載し、従来式の変換では実現不可能だった高精度な変換と実用的な速度を両立しました。 今回、これまで利用していた「zenz」というニューラルかな漢字変換モデルのシリーズと異なるアーキテクチャを持つ「nagamochi-v1」というモデルを構築し、履歴学習を大きく改善しました。この記事では履歴学習がこれまで難しかった背景や、nagamochi-v1の仕組み"
+    },
+    {
+      "title": "各社 ontology プロダクトの思想を比較する",
+      "url": "https://zenn.dev/aishift/articles/22a98ea5311bed",
+      "author": "em_portero",
+      "published": "Sun, 06 Dec 2026 00:00:07 GMT",
+      "summary": "この記事は AI Shift Advent Calendar 2026 の 6 日目の記事です🎄 こんにちは。AIチームの村田 ( @em_portero ) です。 LLM の性能が向上し続ける近年 \"何を彼らに入力するか\" という問いが常に議論されているように感じます。 ChatGPT 登場後の prompt engineering に始まり、context engineering として一般化され、ここ数ヶ月では ontology engineering という言葉も目"
+    },
+    {
+      "title": "仕様書を、AI が読める形にした：取得・整形・振り分けの設計",
+      "url": "https://zenn.dev/mediba/articles/8ac621d40b67da",
+      "author": "cb400sp2",
+      "published": "Sat, 05 Dec 2026 22:00:05 GMT",
+      "summary": "仕様書が社内の wiki に大量にあり、人が探すのも大変です。AI に聞くと、もっと困りました。私が使った範囲では、書いていないことをそれらしく補って答えてしまうことがあったためです。 そこで、仕様書をまるごとローカルの Markdown に取り込み、AI が探索しやすい形に整えました。この記事では、その設計を、取得・整形・振り分けの 3 つに分けて書きます。 先に、前提を 3 つ断っておきます。 利用している AI エージェントは Claude Code です。ほかのエージ"
+    },
+    {
+      "title": "AIに任せて作った個人ツールたち",
+      "url": "https://zenn.dev/babyjob/articles/introduction-to-personal-tools",
+      "author": "BABY JOB 開発部",
+      "published": "Sat, 05 Dec 2026 15:00:07 GMT",
+      "summary": "この記事は BABY JOB Advent Calendar 2026 の 6 日目の記事です。 AIが登場してから、その活用方法についてたくさんの話題が上がっています。 プロンプトエンジニアリング、ガードレール、ループエンジニアリング、ソフトウェアファクトリー……。毎週のように新しい言葉が生まれ、追いかけるだけでも一苦労... 正直なところ、AI関連の話題に少し疲れてきた方もいるのではないでしょうか。 そこで！この記事では箸休めとして、深いことは何も考えずにAIに頼んで作っ"
+    },
+    {
+      "title": "脆弱性検知ツール作ってみた",
+      "url": "https://zenn.dev/wwwave/articles/25eedc6bb7a468",
+      "author": "saz",
+      "published": "Sat, 05 Dec 2026 09:14:00 GMT",
+      "summary": "この記事は、社内アドベントカレンダー12/5の記事です。 最近、脆弱性の情報が次から次へと発表されて大変ですよね。 どういう脆弱性なのか、自分たちのプロダクトには関係あるのかなどなど 情報のキャッチアップと対応の判断がとにかく求められて大変です。 今回はその問題を少しでも解決するための脆弱性検知ツールを作成してみました。 今回はGASのWebアプリとして作りました。 画面はこんな感じ。 ※テスト用に登録したSBOMを使ってます 1日に1回、関連する脆弱性があるかをチェックして"
+    },
+    {
+      "title": "Functional Vertical Slice Architecture というフロントエンドアーキテクチャのすすめ",
+      "url": "https://zenn.dev/imaimai17468/articles/c786a7991bc272",
+      "author": "いまいまい",
+      "published": "Sat, 05 Dec 2026 02:59:20 GMT",
+      "summary": "Reactをはじめとする現代のWebフロントエンドでは、宣言的なUI、状態管理の抽象化、サーバーサイドレンダリング、非同期処理の宣言的な制御など、アプリケーション開発者が直接記述する命令的な処理を減らす仕組みが発展してきました。 一方で、アプリケーションそのもののアーキテクチャについては、依然として多くの設計上の課題が存在します。 ある機能を変更するために、複数のディレクトリを横断する必要がある 機能間の依存関係が複雑になり、変更の影響範囲を把握できない ビジネスロジックと副"
+    },
+    {
+      "title": "Skill / MCP と計測でたわむれる",
+      "url": "https://zenn.dev/google_cloud_jp/articles/8a7c677525092b",
+      "author": "RyuSA",
+      "published": "Sat, 05 Dec 2026 01:00:16 GMT",
+      "summary": "本記事は 2026 年 12 月現在 の仕様および google-adk v2.15.1 mcp v2.3.0 Gemini Enterprise Agent Platform（以降 Agent Platform）上の gemini-3.8-flash による実測結果に基づきます。LLM の特性上、実行ごとに数値が揺らぐ点をご了承ください。 Google Cloud Japan の RyuSA です💪 本記事は Google Cloud Japan Advent Calend"
+    },
+    {
+      "title": "自分で作ったものをやめた話",
+      "url": "https://zenn.dev/genda_jp/articles/35b17f3aa32b76",
+      "author": "kenshiro",
+      "published": "Fri, 04 Dec 2026 23:00:06 GMT",
+      "summary": "おはこんばんにちは！ 株式会社GENDAのケンシロウです！ この記事は \"株式会社GENDA アドベントカレンダー2026 5日目\" の記事です。 散々作りました！という話をしましたが、 今回は作ったけどやめました。という話をします。 1.作成して今期やめたもの 2.やめた理由 3.作ることとやめること 4.まとめ Difyセルフホスト版 店舗のAP機の通信ログを受け取る監視基盤(昨年BTCONJPのスライド12ページ) Difyのセルフホスト版は元々検証用途も含めて構築をし"
+    },
+    {
+      "title": "Claude Code のサブスクリプションで e2e を動かす",
+      "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
+      "author": "tsuemura",
+      "published": "Fri, 04 Dec 2026 15:53:37 GMT",
+      "summary": "この記事は e2e Advent Calendar の5日目です。 こんにちは！みんなテストしてますか！ 先日ご紹介した AIエージェント時代のE2E自動テストフレームワーク \"e2e\" ですが、動かすにはもちろんAIが必要になります。コマンド一発でセットアップ出来ます。早速やってみましょう。 ……おや？Claude Code が無いですね？ 実は、Claudeのサブスクリプションは外部のエージェントハーネスで動かす際には使えないのです。「うちはClaudeしか使えないんだよ"
+    },
+    {
+      "title": "脆弱性判断AI Agentのおかげで安眠できる",
+      "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
+      "author": "どらやき",
+      "published": "Fri, 04 Dec 2026 14:58:57 GMT",
+      "summary": "連日、フレームワークやパッケージの様々な脆弱性が報告され、エンジニアは対応に追われていますね。PHPの脆弱性ではニュースになるほどで、自分もなんとなくドキドキしてあまり眠れませんでした。 そこで、脆弱性対応に関しての課題を解決するAI Agent作成し、運用を開始しましたので、紹介します。 毎日多くの脆弱性が公開されていますね。調べてみたら、脆弱性の報告数自体は6年で4.3倍増えているそうです。([RHEL運用の実態] CVEは6年で4.3倍。それでも「緊急対応」は増えていな"
+    },
+    {
+      "title": "コーディングエージェントのハーネスは自作せよ（このように）",
+      "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
+      "author": "隅田 敦",
+      "published": "Fri, 04 Dec 2026 12:03:52 GMT",
+      "summary": "ナウキャストCTOの隅田です。 コーディングエージェント周りで面白いトピックが社内にたくさんあり、何とか時間を確保して発信していかねばと思っています。いいね&ブクマしてもらえると私が発信に時間を使う理由がちゃんと出来るので、面白いと思って頂ければ是非お願いします！ 余談ですが、テックブログの執筆スタイルも変えることにしました。AIで生成された長大かつ均一的な文章が蔓延る世の中、個人としての思想/主張/意思決定を濃い密度で書いているテックブログの価値が高くなっていると思います。"
+    },
+    {
+      "title": "フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計",
+      "url": "https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design",
+      "author": "isosea",
+      "published": "Fri, 04 Dec 2026 00:00:13 GMT",
+      "summary": "ハコベルのシステム開発部でエンジニアをしている磯貝です。 Hacobell Developers Advent Calendar 2026 4日目の記事になります。 ハコベルではフロントエンドを Vue.js から React へ置き換えるリプレイスプロジェクトを進めています。 この記事では、そのリプレイスでテスト設計に AI をどう活用してきたか、それから、その反省について書いていきます。 このプロジェクトは、2024年から続いている息の長いプロジェクトです。 私は去年の1"
+    },
+    {
+      "title": "マンションの屋上にStarlinkを置かせてもらった話",
+      "url": "https://zenn.dev/oukoda/articles/d3f7bfa8771698",
+      "author": "おうこだ",
+      "published": "Thu, 03 Dec 2026 20:00:57 GMT",
+      "summary": "こちらは、GENDA Advent Calendar 2026 シリーズ3 4日目の記事です。 こんにちは！ みなさんは時間帯によって通信速度がガクッと落ちて困った経験はありませんか？ 私はマンションに住んでいるんですが、夜になるとネットが遅くなることにずっと悩まされていました。 夜（20〜23時台）は平均で8Mbpsくらいしか出ていませんでした。 最終的にStarlinkを導入したところ、導入直後の数日間の計測では、夜（20〜23時台）の通信速度が約20倍になりました。 こ"
+    },
+    {
+      "title": "47年前のPCでLLM",
+      "url": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
+      "author": "mu",
+      "published": "Thu, 03 Dec 2026 15:00:37 GMT",
+      "summary": "最近は業務でもローカルLLMの実行環境について調査することが多くなってきました。 LLMを動かすとなるとGPUの性能やメモリ容量などが気になるところですが、今回は少し違った方向性で、1979年に発売されたPC-8001でローカルLLMを利用する環境を作ってみました。 以前、Z80を使った自作PCについての記事を書きました。 その後、Z80のアセンブラやエミュレータなどを実装したりしていたのですが、せっかくなので実際のZ80コンピューターでもプログラムを動かしてみたいと思い、今"
+    },
+    {
+      "title": "RustでLaravel作んな、PHPで所有権作んぞ",
+      "url": "https://zenn.dev/uzuraming/articles/31049cd841c436",
+      "author": "uzuraming",
+      "published": "Thu, 03 Dec 2026 10:23:30 GMT",
+      "summary": "ネタです。Rustもそんなに知りません。 2026年12月、Laravel公式から Laravel Rust が出ました。Laravelの作法をそのままRustで作り直したフルスタックフレームワークで、型を間違えるとビルドが通りません。 公式の計測だと、ピーク時のスループットはPHP版の約18倍だそうです。すげえ。 PHPが好きなのはLaravelが好きだからってのもあるんだけど。他の言語で実装されるならPHPで書く理由も減っていくのかな。 そんな切なさもありながらゴミ記事を"
+    },
+    {
+      "title": "LLMアプリケーション評価のアンチパターン7選",
+      "url": "https://zenn.dev/aishift/articles/7246500ac3064f",
+      "author": "u-hyszk",
+      "published": "Tue, 01 Dec 2026 22:00:06 GMT",
+      "summary": "この記事はCyberAgent 26th Fresh Engineer's Advent Calendar 2026の2日目の記事です。 こんにちは、AI Shift AIチームの林崎 (@u_hyszk) です。 筆者は新卒でAI Shiftに入社し、お客様向けに構築したLLMアプリケーションの評価全般を担当しています。ここでの「評価」とは、LLMの入出力だけでなく、ユーザーの行動ログやフィードバックも利用して、品質を確認する取り組み全般を指します。 評価の進め方はお客様の"
+    }
+  ],
+  "common_terms": [
+    "agent",
+    "claude",
+    "code",
+    "llm",
+    "skill",
+    "web",
+    "mcp",
+    "software",
+    "react",
+    "enterprise"
+  ],
+  "ai_analysis": {
+    "enabled": true,
+    "model": "gemini-3.5-flash-lite",
+    "successful": 10,
+    "total": 10
+  },
+  "verification": {
+    "mode": "metadata-and-readme-analysis",
+    "completed": 0,
+    "pending": 10,
+    "note": "AI分析はREADMEの要約であり、実行検証や安全性保証ではありません。"
+  }
+}

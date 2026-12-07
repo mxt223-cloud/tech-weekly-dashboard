@@ -1,0 +1,54 @@
+{
+  "summary_ja": "claude-bughunter はバグハンティングや外部レッドチーム作業のための Claude Code スキルバンドルです。85個のスキル、16個のスラッシュコマンド、24の脆弱性クラスにわたる681件の開示レポートパターンを含んでおり、企業のアイデンティティやインフラストラクチャの攻撃マトリクスに対応します。",
+  "capabilities": [
+    {
+      "text": "自動トピック判定により、テスト内容を自然言語で記述するだけで関連するスキルが読み込まれます。",
+      "evidence_section": "What is this?"
+    },
+    {
+      "text": "公開されたHackerOneレポートから厳選された58個のhunt-*スキルによるWebアプリケーションのハント機能を提供します。",
+      "evidence_section": "What is this?"
+    },
+    {
+      "text": "M365/Entra、Okta、vCenter、SSL-VPNアプライアンスなどのエンタープライズプラットフォームチェーンおよび外部ペネトレーションテストをサポートします。",
+      "evidence_section": "What is this?"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "バグバウンティハンティングにおけるWebアプリ、API、GraphQL、OAuth、IDOR、SSRF、RCEチェーンの検証",
+      "basis": "README明記",
+      "evidence_section": "Scope — what this bundle is for, and what it isn't"
+    },
+    {
+      "text": "外部レッドチームエンゲージメントにおけるインターネット公開された企業資産への初期アクセス",
+      "basis": "README明記",
+      "evidence_section": "Scope — what this bundle is for, and what it isn't"
+    },
+    {
+      "text": "クラウド環境の誤設定と認証情報取得後のエスカレーションの確認",
+      "basis": "README明記",
+      "evidence_section": "Scope — what this bundle is for, and what it isn't"
+    }
+  ],
+  "first_trial": {
+    "goal": "Claude Code プラグインとして claude-bughunter をインストールし、動作を確認する",
+    "steps": [
+      "Claude Code を起動する",
+      "/plugin marketplace add elementalsouls/Claude-BugHunter を実行する",
+      "/plugin install claude-bughunter@elementalsouls を実行する"
+    ],
+    "success_criteria": "85個のスキルと16個のコマンドが claude-bughunter: の名前空間のもとで読み込まれること"
+  },
+  "evidence_sections": [
+    "What is this?",
+    "Quickstart",
+    "Scope — what this bundle is for, and what it isn't"
+  ],
+  "unconfirmed": [],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "7efb78c6e0b6aa5154e44d9713a13cf355fd5898",
+  "generated_at": "2026-12-07T11:47:02.181408+09:00"
+}
