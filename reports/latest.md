@@ -1,7 +1,7 @@
-# Tech Daily — 2026-12-07
+# Tech Daily — 2026-12-08
 
-生成日時: 2026-12-07T11:47:05.018300+09:00  
-AI分析: 10/10件成功（gemini-3.5-flash-lite）
+生成日時: 2026-12-08T16:14:30.554081+09:00  
+AI分析: 9/10件成功（gemini-3.5-flash-lite）
 
 
 ## 1. [anthropics/formal-math](https://github.com/anthropics/formal-math)
@@ -9,7 +9,7 @@ AI分析: 10/10件成功（gemini-3.5-flash-lite）
 **概要:** anthropic/formal-mathは、Anthropic社によって公開された、Lean 4による機械検証済みの数学的形式化プロジェクトを集めたリポジトリです。各サブディレクトリが独立したLakeプロジェクトとなっており、リーマン予想の部分的な結果や計算量理論、量子アルゴリズム、不変部分空間問題などの重要な定理が形式化されています。
 
 - 言語: Lean
-- 今週のスター: 949
+- 今週のスター: 1039
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -48,9 +48,9 @@ AI分析: 10/10件成功（gemini-3.5-flash-lite）
 **概要:** VoltAgent/awesome-design-mdは、有名ブランドや開発者向けWebサイトの網羅的なデザインシステムを分析したDESIGN.mdファイルのコレクションです。プロジェクトに組み込むことで、AIエージェントが視覚的に一貫性のある高品質なUIを生成できるよう支援します。
 
 - 言語: 不明
-- 今週のスター: 5939
+- 今週のスター: 6680
 - ライセンス: MIT
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -82,12 +82,87 @@ AI分析: 10/10件成功（gemini-3.5-flash-lite）
 未確認: 主言語
 
 
-## 3. [p-e-w/heretic](https://github.com/p-e-w/heretic)
+## 3. [thesysdev/openui](https://github.com/thesysdev/openui)
+
+**概要:** OpenUIは、モデルが生成するUIを効率的に構築するためのフルスタックかつフレームワーク非依存のGenerative UIフレームワークです。独自の軽量なストリーミング言語「OpenUI Lang」を採用しており、JSONと比較して少ないトークン数で構造化されたUIをリアルタイムにレンダリングできます。
+
+- 言語: TypeScript
+- 今週のスター: 4419
+- ライセンス: MIT
+- AI分析状態: ok
+
+### できること
+
+- OpenUI Langによる構造化されたUI生成とストリーミング対応（根拠: What is OpenUI）
+
+- React、Vue、Svelte、Angular、SwiftUI、Jetpack Composeなど多彩なフレームワークやプラットフォームに対応（根拠: What is OpenUI）
+
+- Slack、Microsoft Teams、Discord、Telegram、WhatsAppでのネイティブかつインタラクティブなメッセージ表示（根拠: What is OpenUI）
+
+
+### 利用例
+
+- チャットやアシスタント向けの高レスポンスなUIおよび対話フローの構築（README明記／根拠: What is OpenUI）
+
+- SlackやMicrosoft Teamsなどのチャットプラットフォームにおける対話型ボットのメッセージ表示（README明記／根拠: What is OpenUI）
+
+- iOS（SwiftUI）やAndroid（Jetpack Compose）などのモバイルアプリにおける生成AIベースのUIレンダリング（提案／根拠: Packages）
+
+
+### 最初に試すこと
+
+OpenUIのアプリケーションを素早く構築する
+
+1. npx @openuidev/cli@latest create --name genui-chat-app
+
+
+成功の目安: ストリーミング、組み込みUI、OpenUI Langをサポートしたアプリの雛形が作成されること
+
+未確認: 公式暗号資産やトークンに関するプロジェクト公式の有無（READMEの重要注意事項として、公式のものは一切ない旨が記載されています）
+
+
+## 4. [stablyai/orca](https://github.com/stablyai/orca)
+
+**概要:** Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+
+- 言語: TypeScript
+- 今週のスター: 15894
+- ライセンス: MIT
+- AI分析状態: api_error
+
+### できること
+
+- READMEから確認できませんでした。
+
+
+### 利用例
+
+- READMEから確認できませんでした。
+
+
+### 最初に試すこと
+
+未確認
+
+
+成功の目安: 未確認
+
+未確認: Gemini API HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+
+
+## 5. [p-e-w/heretic](https://github.com/p-e-w/heretic)
 
 **概要:** Hereticは、大規模言語モデルのトレーニング（再学習）を行わずに、検閲の解除や特定動作の抑制などのモデル動作の変更を行うためのツールです。
 
 - 言語: Python
-- 今週のスター: 2057
+- 今週のスター: 2245
 - ライセンス: AGPL-3.0
 - AI分析状態: ok（キャッシュ）
 
@@ -123,12 +198,90 @@ Python環境でHereticをインストールし、サンプルモデルの処理�
 未確認: サポートされるすべてのモデルアーキテクチャの詳細なリスト／独自のカスタムプラグインを作成する際の詳細なAPI仕様
 
 
-## 4. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
+## 6. [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)
+
+**概要:** CrossDeskは、デスクトップ、ブラウザ、モバイル、端末など多様な環境からアクセスできる軽量なクロスプラットフォームの遠隔操作ソフトウェアです。
+
+- 言語: C++
+- 今週のスター: 2738
+- ライセンス: NOASSERTION
+- AI分析状態: ok
+
+### できること
+
+- Windows、macOS、Linuxのデスクトップを、パソコンやブラウザ、iOS、Androidクライアントから操作可能。（根拠: Features）
+
+- DeskHubによる複数デバイスのライブプレビュー、グループ化、一括操作、ファイル配布機能。（根拠: Features）
+
+- ローカルMCPサービスを通じたエージェント連携による遠隔操作や監視機能。（根拠: Features）
+
+
+### 利用例
+
+- 離れた場所にあるデスクトップPCをモバイル端末やブラウザからリモートコントロールする。（README明記／根拠: Features）
+
+- DeskHub機能を使って複数のデバイス画面を一覧表示し、同時に管理・監視する。（README明記／根拠: Features）
+
+- LAN内の直接IP接続機能を利用して、クラウドシグナリングを使わずにデバイス同士を接続する。（README明記／根拠: Features）
+
+
+### 最初に試すこと
+
+クロスプラットフォーム対応の遠隔操作ソフトCrossDeskの利用を始めること。
+
+
+成功の目安: 公式サイトまたはリリースページからクライアントをダウンロードし、接続可能な状態を確認すること。
+
+未確認: Quick startセクションの内容が記載されていないため、具体的なビルド手順や実行コマンドは不明です。
+
+
+## 7. [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)
+
+**概要:** AutoClipは、ポッドキャストやインタビュー、ライブ配信などの長尺動画から、AIを活用して自動でベストモーメントを検出し、短尺動画を作成できるオープンソースのローカルファースト動画編集デスクトップツールです。字幕、カバー画像の生成、MCPサーバーによるAIエージェントとの連携などをサポートしています。
+
+- 言語: Python
+- 今週のスター: 3834
+- ライセンス: MIT
+- AI分析状態: ok
+
+### できること
+
+- 長尺動画やリンク、ライブ配信のリプレイから自動的に見どころを抽出し、短尺クリップを作成する（根拠: Overview）
+
+- AIスタイルクローナーにより、バイラル動画のテンプレートを抽出して再利用できる（根拠: What's New in v1.6）
+
+- OBS StudioやTwitchなどの6種類のライブ配信ソースやローカル録画に対応している（根拠: What's New in v1.6）
+
+
+### 利用例
+
+- ポッドキャストやインタビュー動画を切り抜いて、TikTok、YouTube Shorts、Reels、抖音などに投稿用のクリップを作成する（README明記／根拠: Overview）
+
+- ゲームのライブ配信や録画からハイライト部分を検出し、短尺のゲームクリップを自動生成する（README明記／根拠: Overview）
+
+
+### 最初に試すこと
+
+デスクトップアプリをインストールしてクリップ生成を試す
+
+1. GitHub Releasesから最新のインストーラーをダウンロードしてインストールする
+
+2. 設定画面でクラウドプロバイダーを選択するかOllama / LM Studioを開始して接続テストを行い保存する、または組み込みのサンプルを試す
+
+3. 動画リンクの貼り付け、ファイルのドロップ、またはLive Replayへの切り替えを行い、プラットフォームを選んでGenerateをクリックする
+
+
+成功の目安: 動画の読み込みとプラットフォーム別のクリップ生成が実行できること
+
+
+
+
+## 8. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 
 **概要:** last30days-skillは、Reddit、X、YouTube、TikTok、Hacker News、Polymarketなど複数のプラットフォームを横断して並行検索し、AIエージェントが情報を統合するソーシャル検索エンジン向けのエージェントスキルです。
 
 - 言語: Python
-- 今週のスター: 4233
+- 今週のスター: 3959
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -164,286 +317,136 @@ Claude Codeを使用してスキルを追加する
 未確認: READMEの途中で文章が途切れており、インストールセクション以降の詳細な全機能やコマンドの網羅的なリストは確認できない。
 
 
-## 5. [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)
+## 9. [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)
 
-**概要:** AutoClipは、長時間の動画やリンク、ライブ配信のアーカイブから自動でハイ場面を切り出し、字幕やカバー画像をつけてTikTok、YouTube Shorts、Reels、抖音などのSNS向けに最適化された短編クリップを生成するオープンソースのローカルファーストAI動画編集ツールです。
-
-- 言語: Python
-- 今週のスター: 4162
-- ライセンス: MIT
-- AI分析状態: ok
-
-### できること
-
-- ポッドキャストやインタビューなどの長編動画から最適な瞬間を自動検出し、短尺クリップを生成する（根拠: Overview）
-
-- OBS StudioやTwitch、YouTubeなどのライブ配信リプレイに対応した取り込み機能を提供する（根拠: What's New in v1.6）
-
-- バイラル動画のスタイルを抽出してテンプレート化し、ブランドキットとして共有できるAI Style Cloner機能を備える（根拠: What's New in v1.6）
-
-
-### 利用例
-
-- ポッドキャストや対談番組のハイライトを自動抽出し、縦型のショート動画として各種SNSに投稿する（README明記／根拠: Overview）
-
-- ゲーム実況などのライブ配信リプレイを取り込み、切り抜き動画を素早く作成する（README明記／根拠: What's New in v1.6）
-
-- Claude CodeなどのAIエージェントやCLIからコマンドを実行し、効率的に動画の切り抜き作業を自動化する（README明記／根拠: Quick Start）
-
-
-### 最初に試すこと
-
-デスクトップアプリをダウンロードして起動し、サンプル動画からクリップを生成する
-
-1. GitHub Releasesからお使いのOSに合わせたインストーラーをダウンロードする
-
-2. アプリを起動し、必要に応じて設定画面でモデルやプロバイダーの設定を行うか、ビルトインのサンプルを試す
-
-3. 動画のリンク貼り付けやファイル読み込みを行い、生成を実行する
-
-
-成功の目安: デスクトップアプリが正常に起動し、クリップの生成処理が実行されること
-
-
-
-
-## 6. [stablyai/orca](https://github.com/stablyai/orca)
-
-**概要:** Orcaは、独自のサブスクリプションを利用してClaude CodeやCodexなどのCLIエージェントやボットをデスクトップ、モバイル、リモート環境で実行・管理するためのオープンソースのボットプラットフォームです。
-
-- 言語: TypeScript
-- 今週のスター: 15240
-- ライセンス: MIT
-- AI分析状態: ok
-
-### できること
-
-- Slack、Linear、GitHubからボットにバグ修正を依頼し、テスト済みプルリクエストを作成できる（根拠: Features）
-
-- 大きなタスクを1つのエージェントに渡し、作業を分割して独立したワークスペースでワーカーエージェントを実行できる（根拠: Features）
-
-- デスクトップアプリとペアリングしてモバイルアプリからエージェントの監視や応答ができる（根拠: Features）
-
-
-### 利用例
-
-- SlackやGitHub上の通知や依頼から自動でAIエージェントにコード修正を行わせ、レビュー済みのPRを作成する（README明記／根拠: Features）
-
-- 外出先やデスクから離れた場所からスマートフォンを使ってエージェントの進行状況を確認し、チャットで指示を出す（README明記／根拠: Features）
-
-- 複数のエージェントを並行して別々の環境で稼働させ、競合を防ぎながら効率的に開発を進める（提案／根拠: Features）
-
-
-### 最初に試すこと
-
-Orcaをインストールして起動する
-
-1. brew install --cask stablyai/orca/orca
-
-
-成功の目安: Orcaがデスクトップ環境に正常にインストールされること
-
-未確認: ローカル開発環境における具体的なビルドコマンドおよびテスト実行手順
-
-
-## 7. [thesysdev/openui](https://github.com/thesysdev/openui)
-
-**概要:** OpenUIは、モデルが生成するUIのためのオープンスタンダードなフルスタック・フレームワーク非依存のフレームワークです。ストリーミングに特化したコンパクトな独自言語OpenUI Langを搭載し、従来のJSON形式と比較して最大67%のトークン削減を実現します。
-
-- 言語: TypeScript
-- 今週のスター: 3232
-- ライセンス: MIT
-- AI分析状態: ok
-
-### できること
-
-- OpenUI Langによるストリーミング出力向けに設計された構造化UI生成言語の提供（根拠: What is OpenUI）
-
-- React、Vue、Svelte、Angularに対応した第一パーティランタイムと、チャートやフォーム、テーブルなどの組み込みコンポーネントライブラリの提供（根拠: What is OpenUI）
-
-- 定義したコンポーネントライブラリからモデル向けのシステムプロンプトやインストラクションを直接生成する機能（根拠: What is OpenUI）
-
-
-### 利用例
-
-- アシスタントやコピロットなどの会話型UIにおけるチャットおよびアプリサーフェイスの構築（README明記／根拠: What is OpenUI）
-
-- LangChainやLangGraphを活用したエージェントおよびサーバー統合によるストリーミングUIの実装（README明記／根拠: Packages）
-
-- React Emailコンポーネントを用いたモデル生成によるメール生成とHTMLエクスポート（README明記／根拠: Packages）
-
-
-### 最初に試すこと
-
-OpenUIを使ったアプリケーションの初期構築とストリーミング対応アプリの起動
-
-1. npx @openuidev/cli@latest create --name genui-chat-app
-
-
-成功の目安: ストリーミング、組み込みUI、OpenUI Langをサポートしたエンドポイントのアプリ基盤が正しく作成されること
-
-
-
-
-## 8. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
-
-**概要:** claude-bughunter はバグハンティングや外部レッドチーム作業のための Claude Code スキルバンドルです。85個のスキル、16個のスラッシュコマンド、24の脆弱性クラスにわたる681件の開示レポートパターンを含んでおり、企業のアイデンティティやインフラストラクチャの攻撃マトリクスに対応します。
-
-- 言語: Python
-- 今週のスター: 7983
-- ライセンス: MIT
-- AI分析状態: ok
-
-### できること
-
-- 自動トピック判定により、テスト内容を自然言語で記述するだけで関連するスキルが読み込まれます。（根拠: What is this?）
-
-- 公開されたHackerOneレポートから厳選された58個のhunt-*スキルによるWebアプリケーションのハント機能を提供します。（根拠: What is this?）
-
-- M365/Entra、Okta、vCenter、SSL-VPNアプライアンスなどのエンタープライズプラットフォームチェーンおよび外部ペネトレーションテストをサポートします。（根拠: What is this?）
-
-
-### 利用例
-
-- バグバウンティハンティングにおけるWebアプリ、API、GraphQL、OAuth、IDOR、SSRF、RCEチェーンの検証（README明記／根拠: Scope — what this bundle is for, and what it isn't）
-
-- 外部レッドチームエンゲージメントにおけるインターネット公開された企業資産への初期アクセス（README明記／根拠: Scope — what this bundle is for, and what it isn't）
-
-- クラウド環境の誤設定と認証情報取得後のエスカレーションの確認（README明記／根拠: Scope — what this bundle is for, and what it isn't）
-
-
-### 最初に試すこと
-
-Claude Code プラグインとして claude-bughunter をインストールし、動作を確認する
-
-1. Claude Code を起動する
-
-2. /plugin marketplace add elementalsouls/Claude-BugHunter を実行する
-
-3. /plugin install claude-bughunter@elementalsouls を実行する
-
-
-成功の目安: 85個のスキルと16個のコマンドが claude-bughunter: の名前空間のもとで読み込まれること
-
-
-
-
-## 9. [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)
-
-**概要:** CrossDeskは、デスクトップ、ブラウザ、モバイル、ターミナルなどの多様な環境からコンピュータを接続・操作できる、軽量でクロスプラットフォームなリモートデスクトップソフトウェアです。
-
-- 言語: C++
-- 今週のスター: 2822
-- ライセンス: NOASSERTION
-- AI分析状態: ok
-
-### できること
-
-- Windows、macOS、Linux、iOS、Androidなどの多様なプラットフォームでのクロスプラットフォームアクセスに対応しています。（根拠: Features）
-
-- LAN内においてクラウドのシグナリングサービスを利用せず、IPアドレスやポート、パスワードを用いて直接接続できます。（根拠: Features）
-
-- DeskHub機能により、複数のデバイスのライブプレビュー、グループ化、一括操作、ファイル配布が行えます。（根拠: Features）
-
-
-### 利用例
-
-- 複数のリモートデスクトップを同時に監視および一括制御する。（README明記／根拠: Features）
-
-- スマートフォンやタブレットなどのモバイル端末からPCへリモートアクセスする。（README明記／根拠: Features）
-
-- LAN環境内でクラウドサーバーを経由せずにP2Pで直接PCを操作する。（README明記／根拠: Features）
-
-
-### 最初に試すこと
-
-クイックスタートやインストールに関する最小手順を確認する
-
-
-成功の目安: README内に有効なQuick Startの具体的なコマンドが記載されていないため、これ以上の手順を実行しない。
-
-未確認: Quick Startセクション以降の詳細なビルド手順や実行コマンド
-
-
-## 10. [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)
-
-**概要:** diagram-designは、AIエージェント向けのスキルであり、54種類の図表を単一の自己完結型HTML+SVGファイルとしてブランドカラーやフォントに合わせて作成できます。
+**概要:** diagram-designは、AIエージェント向けのスキルであり、54種類の図表を単一の自己完結型HTML＋SVGファイルとして作成します。
 
 - 言語: HTML
-- 今週のスター: 4658
+- 今週のスター: 4403
 - ライセンス: MIT
-- AI分析状態: ok（キャッシュ）
+- AI分析状態: ok
 
 ### できること
 
-- 54種類の図表を自己完結型のHTML+SVGファイルとして出力する（根拠: README冒頭）
+- 54種類の図表を作成可能（根拠: README冒頭）
 
-- 指定したウェブサイトのデザインからパレットやフォントを抽出し、ブランドに合わせた図表を作成する（根拠: README冒頭）
+- 単一の自己完結型HTML＋SVGファイルとして出力（根拠: README冒頭）
 
 
 ### 利用例
 
-- アプリのフロントエンド、バックエンド、データベース、Redisキャッシュを含むアーキテクチャ図を作成する（README明記／根拠: README冒頭）
+- アプリケーションのアーキテクチャ図（フロントエンド、バックエンド、データベース、Redisキャッシュ）の作成（README明記／根拠: README冒頭）
 
-- 影響度と工数を軸にしたQ2プロジェクトの象限図を作成する（README明記／根拠: README冒頭）
+- インパクトと労力に基づく四象限マップの作成（README明記／根拠: README冒頭）
 
-- 401エラー時のトークンリフレッシュを含むBearer認証のシーケンス図を作成する（README明記／根拠: README冒頭）
+- 401エラー時のトークンリフレッシュを含むベアラー呼び出しのシーケンス図の作成（README明記／根拠: README冒頭）
 
 
 ### 最初に試すこと
 
-diagram-designスキルをインストールして使い始める
+diagram-designのインストールを行う
 
-1. npx skills add cathrynlavery/diagram-design を実行する
+1. npx skills add cathrynlavery/diagram-design
 
 
-成功の目安: スキルが正常にインストールされること
+成功の目安: エージェントスキルとしてdiagram-designが追加されること
 
-未確認: Quickstartセクションのコードブロック以降の詳細な手順や例／Claude Desktop用のZIPビルドスクリプト以降の具体的な手順
+未確認: Quickstartセクションの具体的な手順やコマンドの続きがREADME内で途切れているため詳細な実行例は不明
+
+
+## 10. [jesdga95/basalt](https://github.com/jesdga95/basalt)
+
+**概要:** Basaltは、NVIDIA Blackwell GPUやLinux、Windows環境向けに最適化されたローカル推論エンジンです。複数の大規模言語モデルをサポートし、OpenAIおよびAnthropic API互換のサーバー機能を提供します。
+
+- 言語: C++
+- 今週のスター: 1296
+- ライセンス: MIT
+- AI分析状態: ok
+
+### できること
+
+- NVIDIA Blackwell GPU（LinuxおよびWindows x64、DGX SparkなどのArm64）上で大規模言語モデルのローカル推論を実行する（根拠: README冒頭）
+
+- OpenAIおよびAnthropic API互換のサーバー機能を提供する（根拠: README冒頭）
+
+- PDFやテキストなどのドキュメント読み込み、および一部モデルでの動画読み込みに対応している（根拠: Models）
+
+
+### 利用例
+
+- ローカル環境でOpenAIやAnthropic API互換のサーバーを立ち上げ、大規模言語モデルを利用する（README明記／根拠: README冒頭）
+
+- VRAMに収まりきらない混合専門家モデルの専門家部分をシステムRAMに配置して実行する（README明記／根拠: README冒頭）
+
+- 対応する動画ファイルをチャットメッセージ内で読み込ませて処理する（README明記／根拠: Video）
+
+
+### 最初に試すこと
+
+リポジトリをクローンしてビルドし、設定ファイルを作成してローカルサーバーを起動する
+
+1. git clone https://github.com/jesdga95/basalt && cd basalt
+
+2. cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DBASALT_MODELS=all
+
+3. cmake --build build
+
+4. pip install -r requirements.txt
+
+5. hf download jesdga/Qwen3.8-Flash-Next-Basalt Qwen3.8-FN-NVFP4-DQ6_K.basalt --local-dir models
+
+6. basalt_config.jsonを作成する
+
+7. bin/basalt serve --config basalt_config.json
+
+
+成功の目安: サーバーが127.0.0.1で起動し、リクエストを受け付けられる状態になること
+
+未確認: 具体的なパフォーマンス数値やベンチマーク結果／APIの詳細なエンドポイント仕様
 
 
 
 ## Zenn
 
+- [ABEJA-CC-JAより新しい2026年9月の日本語データセットを公開。品質・カテゴリータグ付き](https://zenn.dev/yukito_lmlab/articles/cc-ja-tagged-2026-39) — 日本語言語モデル開発ノート
+
+- [SOC2レポート取得にまつわるあれこれ](https://zenn.dev/eugenek9969/articles/829a7441120ab6) — eugene.k
+
+- [僕の考える最強の競馬AI](https://zenn.dev/ageonsen/articles/15417dfc88eaa5) — pegion_HOLE
+
+- [Laravel RustでHello Worldを表示するまでに詰まった4つのこと](https://zenn.dev/ait/articles/laravel-rust-hello-world-pitfalls) — aito
+
+- [個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話](https://zenn.dev/harumikun/articles/9b0af8c027cc2d) — ハルミ
+
+- [ハーネスエンジニアリングの定義を知っておこう](https://zenn.dev/finatext/articles/a6d0bed1c06f90) — 隅田 敦
+
+- [Cloudflare Gateway + Workers：欲しい機能を「自分で書ける」セキュア Web ゲートウェイ（SWG）](https://zenn.dev/oymk/articles/689cb2a60f2a92) — KeioCF
+
+- [TanStack Oracles を導入して、仕様を法則で守るテストを始めました](https://zenn.dev/dress_code/articles/113cf87a4b76e6) — ぷーじ
+
+- [FlutterからReact Nativeへ。物流アプリのリプレイスを完走した話](https://zenn.dev/hacobu/articles/a2db5330cde63e) — mau
+
+- [「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること](https://zenn.dev/wn_engineering/articles/6209a82321294f) — えび
+
+- [もっと暇になろう。そして実験をしよう。](https://zenn.dev/gennei/articles/c930a338308701) — げんえい
+
+- [ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか](https://zenn.dev/dalab/articles/574b7fd4c42313) — akagawa
+
 - [GoのドメインモデルをRustに変換してLeanで形式検証してみました](https://zenn.dev/polysoft/articles/7ae6a5f8386fcc) — poly_soft
 
-- [「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える](https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64) — 越川 祐@NTTDATA
+- [Google Cloud で作るソフトウェアファクトリー #1：エージェントの実行基盤構築編](https://zenn.dev/google_cloud_jp/articles/software-factory-gke-01) — テザー
 
-- [AWS Context をマネジメントコンソールでひと通り触ってみた](https://zenn.dev/aws_japan/articles/f150a96c913d8a) — Takayuki Ikeda
-
-- [発表当日の朝30分で丸ごと作り直せる ― AIネイティブなスライド・動画資料づくり](https://zenn.dev/nttdata_tech/articles/0e5de22811c1a3) — Yacht
+- [「パッチが出てから守る」では遅い。AI時代のセキュリティ設計を考える](https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64) — 越川 祐@NTTDATA
 
 - [履歴学習を実現するニューラルかな漢字変換モデル「nagamochi-v1」](https://zenn.dev/azookey/articles/1f566c7167b6e4) — Miwa
 
-- [各社 ontology プロダクトの思想を比較する](https://zenn.dev/aishift/articles/22a98ea5311bed) — em_portero
-
 - [仕様書を、AI が読める形にした：取得・整形・振り分けの設計](https://zenn.dev/mediba/articles/8ac621d40b67da) — cb400sp2
 
-- [AIに任せて作った個人ツールたち](https://zenn.dev/babyjob/articles/introduction-to-personal-tools) — BABY JOB 開発部
-
-- [脆弱性検知ツール作ってみた](https://zenn.dev/wwwave/articles/25eedc6bb7a468) — saz
-
-- [Functional Vertical Slice Architecture というフロントエンドアーキテクチャのすすめ](https://zenn.dev/imaimai17468/articles/c786a7991bc272) — いまいまい
-
-- [Skill / MCP と計測でたわむれる](https://zenn.dev/google_cloud_jp/articles/8a7c677525092b) — RyuSA
-
-- [自分で作ったものをやめた話](https://zenn.dev/genda_jp/articles/35b17f3aa32b76) — kenshiro
-
-- [Claude Code のサブスクリプションで e2e を動かす](https://zenn.dev/ubie_dev/articles/ec5badae9082af) — tsuemura
-
-- [脆弱性判断AI Agentのおかげで安眠できる](https://zenn.dev/wwwave/articles/9ceb0469e24c1e) — どらやき
+- [PRレビューのダブルミートプロキシ問題](https://zenn.dev/karamage/articles/9448158b5e898f) — karamage
 
 - [コーディングエージェントのハーネスは自作せよ（このように）](https://zenn.dev/finatext/articles/5f8e8dc8a4bc41) — 隅田 敦
 
-- [フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計](https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design) — isosea
-
-- [マンションの屋上にStarlinkを置かせてもらった話](https://zenn.dev/oukoda/articles/d3f7bfa8771698) — おうこだ
-
-- [47年前のPCでLLM](https://zenn.dev/churadata/articles/f1d7b6de0ee52e) — mu
-
 - [RustでLaravel作んな、PHPで所有権作んぞ](https://zenn.dev/uzuraming/articles/31049cd841c436) — uzuraming
-
-- [LLMアプリケーション評価のアンチパターン7選](https://zenn.dev/aishift/articles/7246500ac3064f) — u-hyszk
 
 
 > AI分析はREADMEの要約であり、実行可否・安全性・正確性を保証しません。

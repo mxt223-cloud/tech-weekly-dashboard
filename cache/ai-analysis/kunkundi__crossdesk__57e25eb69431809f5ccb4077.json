@@ -1,0 +1,51 @@
+{
+  "summary_ja": "CrossDeskは、デスクトップ、ブラウザ、モバイル、端末など多様な環境からアクセスできる軽量なクロスプラットフォームの遠隔操作ソフトウェアです。",
+  "capabilities": [
+    {
+      "text": "Windows、macOS、Linuxのデスクトップを、パソコンやブラウザ、iOS、Androidクライアントから操作可能。",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "DeskHubによる複数デバイスのライブプレビュー、グループ化、一括操作、ファイル配布機能。",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "ローカルMCPサービスを通じたエージェント連携による遠隔操作や監視機能。",
+      "evidence_section": "Features"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "離れた場所にあるデスクトップPCをモバイル端末やブラウザからリモートコントロールする。",
+      "basis": "README明記",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "DeskHub機能を使って複数のデバイス画面を一覧表示し、同時に管理・監視する。",
+      "basis": "README明記",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "LAN内の直接IP接続機能を利用して、クラウドシグナリングを使わずにデバイス同士を接続する。",
+      "basis": "README明記",
+      "evidence_section": "Features"
+    }
+  ],
+  "first_trial": {
+    "goal": "クロスプラットフォーム対応の遠隔操作ソフトCrossDeskの利用を始めること。",
+    "steps": [],
+    "success_criteria": "公式サイトまたはリリースページからクライアントをダウンロードし、接続可能な状態を確認すること。"
+  },
+  "evidence_sections": [
+    "Overview",
+    "Features"
+  ],
+  "unconfirmed": [
+    "Quick startセクションの内容が記載されていないため、具体的なビルド手順や実行コマンドは不明です。"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "f71ebdba115336a6a646ba60c4a55ffedc002d73",
+  "generated_at": "2026-12-08T16:14:21.761620+09:00"
+}

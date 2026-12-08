@@ -1,0 +1,66 @@
+{
+  "summary_ja": "Basaltは、NVIDIA Blackwell GPUやLinux、Windows環境向けに最適化されたローカル推論エンジンです。複数の大規模言語モデルをサポートし、OpenAIおよびAnthropic API互換のサーバー機能を提供します。",
+  "capabilities": [
+    {
+      "text": "NVIDIA Blackwell GPU（LinuxおよびWindows x64、DGX SparkなどのArm64）上で大規模言語モデルのローカル推論を実行する",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "OpenAIおよびAnthropic API互換のサーバー機能を提供する",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "PDFやテキストなどのドキュメント読み込み、および一部モデルでの動画読み込みに対応している",
+      "evidence_section": "Models"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "ローカル環境でOpenAIやAnthropic API互換のサーバーを立ち上げ、大規模言語モデルを利用する",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "VRAMに収まりきらない混合専門家モデルの専門家部分をシステムRAMに配置して実行する",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "対応する動画ファイルをチャットメッセージ内で読み込ませて処理する",
+      "basis": "README明記",
+      "evidence_section": "Video"
+    }
+  ],
+  "first_trial": {
+    "goal": "リポジトリをクローンしてビルドし、設定ファイルを作成してローカルサーバーを起動する",
+    "steps": [
+      "git clone https://github.com/jesdga95/basalt && cd basalt",
+      "cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DBASALT_MODELS=all",
+      "cmake --build build",
+      "pip install -r requirements.txt",
+      "hf download jesdga/Qwen3.8-Flash-Next-Basalt Qwen3.8-FN-NVFP4-DQ6_K.basalt --local-dir models",
+      "basalt_config.jsonを作成する",
+      "bin/basalt serve --config basalt_config.json"
+    ],
+    "success_criteria": "サーバーが127.0.0.1で起動し、リクエストを受け付けられる状態になること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Requirements",
+    "Quick start",
+    "Models",
+    "Video",
+    "Documentation",
+    "Credits",
+    "License"
+  ],
+  "unconfirmed": [
+    "具体的なパフォーマンス数値やベンチマーク結果",
+    "APIの詳細なエンドポイント仕様"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "c7be706a9c4150801e4b6ec084ce60720203d73d",
+  "generated_at": "2026-12-08T16:14:30.443635+09:00"
+}

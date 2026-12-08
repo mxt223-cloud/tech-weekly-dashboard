@@ -1,0 +1,51 @@
+{
+  "summary_ja": "diagram-designは、AIエージェント向けのスキルであり、54種類の図表を単一の自己完結型HTML＋SVGファイルとして作成します。",
+  "capabilities": [
+    {
+      "text": "54種類の図表を作成可能",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "単一の自己完結型HTML＋SVGファイルとして出力",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "アプリケーションのアーキテクチャ図（フロントエンド、バックエンド、データベース、Redisキャッシュ）の作成",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "インパクトと労力に基づく四象限マップの作成",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "401エラー時のトークンリフレッシュを含むベアラー呼び出しのシーケンス図の作成",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "first_trial": {
+    "goal": "diagram-designのインストールを行う",
+    "steps": [
+      "npx skills add cathrynlavery/diagram-design"
+    ],
+    "success_criteria": "エージェントスキルとしてdiagram-designが追加されること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Install",
+    "Quickstart",
+    "About"
+  ],
+  "unconfirmed": [
+    "Quickstartセクションの具体的な手順やコマンドの続きがREADME内で途切れているため詳細な実行例は不明"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "3a83f6071d4b5af447d6816548e094f4a076297d",
+  "generated_at": "2026-12-08T16:14:27.269301+09:00"
+}
