@@ -1,0 +1,54 @@
+{
+  "summary_ja": "Bitcoin Coreは、BitcoinのP2Pネットワークに接続してブロックやトランザクションのダウンロードと完全な検証を行うソフトウェアです。ウォレットやグラフィカルユーザーインターフェースも含まれています。",
+  "capabilities": [
+    {
+      "text": "BitcoinのP2Pネットワークへの接続とブロック・トランザクションの完全な検証",
+      "evidence_section": "What is Bitcoin Core?"
+    },
+    {
+      "text": "ウォレット機能の提供（オプションでビルド可能）",
+      "evidence_section": "What is Bitcoin Core?"
+    },
+    {
+      "text": "グラフィカルユーザーインターフェースの提供（オプションでビルド可能）",
+      "evidence_section": "What is Bitcoin Core?"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "Bitcoinネットワークに参加してブロックやトランザクションを検証する",
+      "basis": "README明記",
+      "evidence_section": "What is Bitcoin Core?"
+    },
+    {
+      "text": "公式バイナリをダウンロードしてBitcoin Coreを利用する",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "first_trial": {
+    "goal": "ユニットテストを実行する",
+    "steps": [
+      "ctest"
+    ],
+    "success_criteria": "ユニットテストが正常にコンパイルおよび実行されること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "What is Bitcoin Core?",
+    "License",
+    "Development Process",
+    "Testing",
+    "Automated Testing",
+    "Manual Quality Assurance (QA) Testing",
+    "Translations"
+  ],
+  "unconfirmed": [
+    "詳細なビルド手順や具体的なインストール手順（doc/build-*.mdを参照する必要がある）"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "cfabb7f6723b0fb1cc30db62c776875b868f42a1",
+  "generated_at": "2026-12-09T15:01:39.911619+09:00"
+}

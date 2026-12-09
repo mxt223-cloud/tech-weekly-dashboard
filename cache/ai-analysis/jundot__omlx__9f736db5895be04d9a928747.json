@@ -1,0 +1,49 @@
+{
+  "summary_ja": "oMLXは、Apple Siliconを搭載したMac向けに最適化されたLLM推論サーバーであり、連続バッチ処理とSSDキャッシュ機能を備え、macOSのメニューバーから直接管理できます。",
+  "capabilities": [
+    {
+      "text": "テキストLLM、ビジョン言語モデル（VLM）、OCRモデル、埋め込み、リランカーのサポート",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "ホットなメモリ層とコールドなSSD層にまたがる階層型KVキャッシュ管理",
+      "evidence_section": "Tiered KV Cache (Hot + Cold)"
+    },
+    {
+      "text": "OpenAIおよびAnthropic APIとの互換性（ストリーミングやビジョン入力などに対応）",
+      "evidence_section": "API Compatibility"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "Claude Codeなどのツールと連携したローカルLLMの実用的なコーディング作業",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "マルチモデルの同時サービングによるチャット、VLM、音声書き起こしなどの一元管理",
+      "basis": "提案",
+      "evidence_section": "Features"
+    }
+  ],
+  "first_trial": {
+    "goal": "バックグラウンドサーバーを起動してローカルでモデルをサーブする",
+    "steps": [
+      "omlx start"
+    ],
+    "success_criteria": "サーバーがバックグラウンドで起動し管理されること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Install",
+    "Quickstart",
+    "Features",
+    "API Compatibility"
+  ],
+  "unconfirmed": [],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "0566c216f21f8bc71111b669c0c0607e98ccffc5",
+  "generated_at": "2026-12-09T15:01:43.279464+09:00"
+}

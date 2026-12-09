@@ -1,0 +1,65 @@
+{
+  "summary_ja": "Basaltは、NVIDIA Blackwell GPU向けに最適化されたローカル推論エンジンです。複数の大規模言語モデルをサポートし、VRAMに収まりきらない専門家モデルのデータをシステムRAMに配置する機能などを備えています。",
+  "capabilities": [
+    {
+      "text": "NVIDIA Blackwell GPU（LinuxおよびWindows x64、Arm64の統合Blackwellを含む）上で動作する。",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "OpenAIおよびAnthropic APIに対応したサーバー機能を提供する。",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "VRAMに収まらないモデル（混合専門家モデルの専門家部分など）をシステムRAMに配置して実行できる。",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "ローカル環境でNVIDIA Blackwell GPUを活用した大規模言語モデルの推論サーバーを構築する。",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "ドキュメント（PDFやテキスト）の読み込み機能を利用してテキスト情報を処理させる。",
+      "basis": "README明記",
+      "evidence_section": "Models"
+    },
+    {
+      "text": "対応モデルを使用して映像データを読み込み処理させる。",
+      "basis": "README明記",
+      "evidence_section": "Video"
+    }
+  ],
+  "first_trial": {
+    "goal": "ソースコードからビルドし、設定ファイルを作成してサーバーを起動する",
+    "steps": [
+      "git clone https://github.com/jesdga95/basalt && cd basalt",
+      "cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DBASALT_MODELS=all",
+      "cmake --build build",
+      "pip install -r requirements.txt",
+      "hf download jesdga/Qwen3.8-Flash-Next-Basalt Qwen3.8-FN-NVFP4-DQ6_K.basalt --local-dir models",
+      "basalt_config.jsonを作成して設定を記述する",
+      "bin/basalt serve --config basalt_config.json"
+    ],
+    "success_criteria": "ローカルの指定ポートでサーバーが起動し、リクエストを受け付けられるようになること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Requirements",
+    "Quick start",
+    "Models",
+    "Video",
+    "Documentation",
+    "Credits",
+    "License"
+  ],
+  "unconfirmed": [
+    "特定のハードウェア環境における実際の推論パフォーマンスの数値"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "97be72bfdfa06ef02b59bffe3c607fde88c70778",
+  "generated_at": "2026-12-09T15:01:27.966836+09:00"
+}

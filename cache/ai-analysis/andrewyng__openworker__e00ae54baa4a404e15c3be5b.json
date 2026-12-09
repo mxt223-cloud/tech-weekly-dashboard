@@ -1,0 +1,68 @@
+{
+  "summary_ja": "OpenWorkerは、日常業務の調査、文章作成、コードレビューなどをローカル環境で実行できるデスクトップアプリであり、AIエージェントアプリを構築するためのHarness SDKも提供しています。",
+  "capabilities": [
+    {
+      "text": "クラウドプロバイダーまたはOllamaなどのローカルモデルを利用してAIエージェントを実行できる。",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "NVIDIA OpenShellやmacOS・Windowsのサンドボックス機能により、コマンドやファイルツールの実行を隔離・制御できる。",
+      "evidence_section": "Governed by design"
+    },
+    {
+      "text": "Slack等のツール連携やMCPを通じたツールの追加、および定期的なタスクの自動化が可能である。",
+      "evidence_section": "What you can do with the Desktop App"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "会議のメモなどのテキストファイルから、主要な決定事項や次のステップをまとめたブリーフ（要約）を作成する。",
+      "basis": "README明記",
+      "evidence_section": "Try your first task"
+    },
+    {
+      "text": "コードや依存関係のスキャン、クラウド設定のレビューなどを通じてセキュリティリスクを確認する。",
+      "basis": "README明記",
+      "evidence_section": "What you can do with the Desktop App"
+    },
+    {
+      "text": "Slackのメンション（@OpenWorker）経由でタスクをデスクトップ上で実行し、スレッドに返信する。",
+      "basis": "README明記",
+      "evidence_section": "What you can do with the Desktop App"
+    }
+  ],
+  "first_trial": {
+    "goal": "会議のメモから1ページのブリーフを作成する。",
+    "steps": [
+      "Settings → Models & Keysを開いてモデルプロバイダーまたはローカルモデルを接続する。",
+      "テキストファイルやMarkdownのノートが含まれるフォルダをセッションの作業フォルダとして指定する。",
+      "ミーティングノートを読み込んで主要な決定事項や次のステップをまとめたブリーフを作成し、brief.mdとして保存するよう依頼する。"
+    ],
+    "success_criteria": "作業フォルダ内にbrief.mdが生成され、会議の要約が記載されていることを確認する。"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Use the OpenWorker Desktop App",
+    "Build agentic apps using OpenWorker Harness SDK",
+    "What you can do with the Desktop App",
+    "Try your first task",
+    "Governed by design",
+    "Bring your own model",
+    "Desktop App privacy",
+    "Documentation",
+    "Run the Desktop App from source",
+    "Repository layout",
+    "Built on aisuite",
+    "Contributing",
+    "License"
+  ],
+  "unconfirmed": [
+    "Windows版インストーラーのコード署名が未完了であることによるSmartScreenの警告の詳細な回避手順",
+    "内部の実験的機能や未公開のコントリビューション基準の詳細"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "281c73dcc5156c7925334ec7d8635d6132e5ea9e",
+  "generated_at": "2026-12-09T15:01:34.663008+09:00"
+}
