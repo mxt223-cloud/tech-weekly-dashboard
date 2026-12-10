@@ -1,0 +1,58 @@
+{
+  "summary_ja": "Infisicalは、機密情報、証明書、特権アクセス、AIエージェントのアクセスなどを一元管理できるオープンソースのセキュリティインフラストラクチャプラットフォームです。",
+  "capabilities": [
+    {
+      "text": "アプリケーションのシークレットや設定情報を環境ごとに集約し、バージョニングやローテーション、漏洩防止機能を提供します。",
+      "evidence_section": "Secrets Management"
+    },
+    {
+      "text": "コード内のシークレットをスキャンし、コミットに含まれる機密情報を検出してブロックします。",
+      "evidence_section": "Secret Scanning"
+    },
+    {
+      "text": "X.509証明書の発行、追跡、更新、およびソフトウェアアーティファクトの署名管理を行います。",
+      "evidence_section": "Certificate Management"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "複数環境におけるアプリケーションシークレットの管理とGitHubやAWSなどへの同期",
+      "basis": "README明記",
+      "evidence_section": "Secrets Management"
+    },
+    {
+      "text": "ソースコード履歴や新規プッシュに対するシークレットの検出とコミットブロック",
+      "basis": "README明記",
+      "evidence_section": "Secret Scanning"
+    },
+    {
+      "text": "AIエージェントに実クレデンシャルを渡さず、ネットワーク境界のプロキシ経由で安全にAPI呼び出しを行わせる運用",
+      "basis": "README明記",
+      "evidence_section": "Agent Vault"
+    }
+  ],
+  "first_trial": {
+    "goal": "Dockerを使用してInfisicalをローカル環境で起動する",
+    "steps": [
+      "git clone https://github.com/Infisical/infisical && cd \"$(basename $_ .git)\" && cp .env.example .env && docker compose -f docker-compose.prod.yml up"
+    ],
+    "success_criteria": "http://localhost:80 にアクセスしてアカウントを作成できるようになること"
+  },
+  "evidence_sections": [
+    "Introduction",
+    "Features",
+    "Getting started",
+    "Open-source vs. paid",
+    "Security",
+    "Contributing",
+    "We are hiring!"
+  ],
+  "unconfirmed": [
+    "企業向けプラン（eeディレクトリ内）の具体的な機能や価格体系の詳細"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "a35a3d0ab31ae75a85e75e19e8c5e941c196212e",
+  "generated_at": "2026-12-10T18:54:01.735599+09:00"
+}

@@ -1,0 +1,60 @@
+{
+  "summary_ja": "OpenUIは、モデルが生成するUIを効率的にストリーミングおよび構造化するためのオープン標準のフルスタックフレームワークです。独自の言語「OpenUI Lang」を用いてトークン消費量を削減し、ReactやVue、Svelte、Angular、SwiftUI、Jetpack Compose、主要なチャットプラットフォームに対応したレンダリング機能を提供します。",
+  "capabilities": [
+    {
+      "text": "OpenUI Langによる、ストリーミング出力に特化した構造化UI生成言語の提供",
+      "evidence_section": "What is OpenUI"
+    },
+    {
+      "text": "React、Vue、Svelte、Angular、SwiftUI、Jetpack Composeなどの多様なフレームワークおよびプラットフォーム向けランタイムとレンダラー",
+      "evidence_section": "Packages"
+    },
+    {
+      "text": "Slack、Microsoft Teams、Discord、Telegram、WhatsAppのチャットプラットフォーム向けに、インタラクティブなネイティブカードを生成する機能",
+      "evidence_section": "What is OpenUI"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "AIアシスタントやコパイロットなどの対話型プロダクトにおける、リッチでインタラクティブなUIの動的生成",
+      "basis": "README明記",
+      "evidence_section": "What is OpenUI"
+    },
+    {
+      "text": "SlackやMicrosoft Teamsなどのチャットアプリ上で、マークダウンの代わりにネイティブのインタラクティブメッセージを用いたボット応答",
+      "basis": "README明記",
+      "evidence_section": "What is OpenUI"
+    },
+    {
+      "text": "LangChainやLangGraphのエージェントと連携した、ストリーミング対応のサーバーサイドおよびエージェント開発",
+      "basis": "README明記",
+      "evidence_section": "Packages"
+    }
+  ],
+  "first_trial": {
+    "goal": "OpenUIの初期アプリをCLIで迅速に作成して、ストリーミングやOpenUI Lang対応のスターター環境を構築する",
+    "steps": [
+      "npx @openuidev/cli@latest create --name genui-chat-app"
+    ],
+    "success_criteria": "エンドツーエンドのスターター環境が構築され、ストリーミングやOpenUI Langがサポートされたアプリの雛形が作成されること"
+  },
+  "evidence_sections": [
+    "What is OpenUI",
+    "Quick Start",
+    "How it works",
+    "Packages",
+    "Why OpenUI Lang",
+    "Repository structure",
+    "How OpenUI compares",
+    "Agent Skill"
+  ],
+  "unconfirmed": [
+    "詳細な内部レンダリングの最適化アルゴリズムの実装詳細",
+    "将来サポートされる予定の追加プラットフォームや言語の具体的なロードマップ"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "abda4a93c2dee808ff9797e29aff44a50d5fe2ad",
+  "generated_at": "2026-12-10T18:53:38.946078+09:00"
+}

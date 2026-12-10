@@ -1,0 +1,49 @@
+{
+  "summary_ja": "Magnitudeは、GPU、RAM、SSDにモデルを分散させることで、日常的なMacやPC上で大規模なオープンモデルを実行できるようにするオープンソースの推論エンジンです。",
+  "capabilities": [
+    {
+      "text": "モデルをGPU、RAM、SSDに分散して配置し、GPUの容量を超えるモデルを実行する。",
+      "evidence_section": "Why Magnitude?"
+    },
+    {
+      "text": "お使いのハードウェアに合わせてカーネルを自動コンパイル・最適化する。",
+      "evidence_section": "Why Magnitude?"
+    },
+    {
+      "text": "Pi、OpenCode、Hermes、Codexなどのエージェントと連携する。",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "手持ちの一般的なPCやMacで強力なオープンモデルをローカル実行する。",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "APIキーやインターネット接続なしで、プライベートな環境でAIモデルやエージェントを利用する。",
+      "basis": "README明記",
+      "evidence_section": "FAQ"
+    }
+  ],
+  "first_trial": {
+    "goal": "CLI環境でMagnitudeをインストールする",
+    "steps": [
+      "curl -fsSL https://magnitude.dev/install.sh | sh を実行する（macOS / Linuxの場合）",
+      "irm https://magnitude.dev/install.ps1 | iex を実行する（Windows PowerShellの場合）"
+    ],
+    "success_criteria": "CLIのインストールが完了し、コマンドが利用可能になること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Get started",
+    "Why Magnitude?",
+    "FAQ"
+  ],
+  "unconfirmed": [],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "72212723149272a5b9505ad2085bf7abb7eaae53",
+  "generated_at": "2026-12-10T18:53:42.092123+09:00"
+}

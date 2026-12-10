@@ -1,0 +1,55 @@
+{
+  "summary_ja": "Orcaは、Claude CodeやCodexなどの独自のAIサブスクリプションを利用して、エージェントやボットの艦隊を管理・実行できるデスクトップ・モバイル・リモート対応のエージェントIDEです。",
+  "capabilities": [
+    {
+      "text": "Slack、Linear、GitHubなどでボットに指示を出し、テスト済みプルリクエストを作成できるOrca Bots機能。",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "Claude Code、Codex、Grokなど、ターミナルで動作するあらゆるCLIエージェントをサポート。",
+      "evidence_section": "Supported Agents"
+    },
+    {
+      "text": "macOS、Windows、Linux向けのデスクトップアプリおよびiOS、Android向けのモバイルアプリを提供。",
+      "evidence_section": "Install"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "SlackやスマートフォンからAIボットにバグ修正を依頼し、テスト済みのプルリクエストを受け取る。",
+      "basis": "README明記",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "大規模なタスクを1つのエージェントに渡し、ワークスペース内でワーカーエージェントを並行して実行・連携させる。",
+      "basis": "README明記",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "外出先からモバイルアプリを使ってエージェントの作業状況を監視し、必要に応じてチャットで返答する。",
+      "basis": "README明記",
+      "evidence_section": "Features"
+    }
+  ],
+  "first_trial": {
+    "goal": "Orcaをインストールして起動する",
+    "steps": [
+      "公式サイト（orca.dev/download）またはHomebrewなどのパッケージマネージャー（brew install --cask stablyai/orca/orca）を使用してデスクトップアプリをインストールする"
+    ],
+    "success_criteria": "Orcaのデスクトップアプリが正常に起動すること"
+  },
+  "evidence_sections": [
+    "Features",
+    "Supported Agents",
+    "Install",
+    "Community & Support"
+  ],
+  "unconfirmed": [
+    "ローカル開発環境のビルド手順や具体的なコントリビューションのセットアップコマンド（CONTRIBUTING.mdの内容）"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "40f5c077be0109cabb1ea3631d20d42c823a7894",
+  "generated_at": "2026-12-10T18:53:50.503989+09:00"
+}

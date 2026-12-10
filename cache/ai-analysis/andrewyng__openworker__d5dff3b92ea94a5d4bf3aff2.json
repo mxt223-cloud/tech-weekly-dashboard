@@ -1,0 +1,59 @@
+{
+  "summary_ja": "OpenWorkerは、日常的な作業やエージェントアプリ開発を支援するデスクトップアプリおよびSDKです。クラウドまたはローカルのAIモデルを接続し、ツールの連携やサンドボックス環境での安全なタスク実行を行うことができます。",
+  "capabilities": [
+    {
+      "text": "クラウドプロバイダーやOllamaなどのローカルモデルを接続して利用できる",
+      "evidence_section": "Bring your own model"
+    },
+    {
+      "text": "デスクトップアプリから調査、コードレビュー、タスクの実行などを行える",
+      "evidence_section": "Use the OpenWorker Desktop App"
+    },
+    {
+      "text": "NVIDIA OpenShellやプラットフォームのサンドボックスでコマンドやファイルツールの実行を隔離できる",
+      "evidence_section": "Governed by design"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "ノートやファイル、調査結果をブリーフやレポート、スプレッドシートにまとめる",
+      "basis": "README明記",
+      "evidence_section": "What you can do with the Desktop App"
+    },
+    {
+      "text": "コードや依存関係のスキャン、クラウド設定のレビューを行いセキュリティリスクを調べる",
+      "basis": "README明記",
+      "evidence_section": "What you can do with the Desktop App"
+    },
+    {
+      "text": "Slackでメンションを送ることでタスクをデスクトップ上で実行し、スレッドに返信する",
+      "basis": "README明記",
+      "evidence_section": "What you can do with the Desktop App"
+    }
+  ],
+  "first_trial": {
+    "goal": "会議のメモフォルダから決定事項や次のステップをまとめた簡潔なブリーフを作成する",
+    "steps": [
+      "Settings → Models & Keysを開き、プロバイダーまたはローカルモデルを接続する",
+      "いくつかのテキストやMarkdownのノートが入ったフォルダへのアクセスをセッションに許可する",
+      "指示（プロンプト）を入力してツールの動作を確認し、書き込み前の承認リクエストを確認する"
+    ],
+    "success_criteria": "作業フォルダ内にbrief.mdが作成され、会議のメモから重要な決定事項や次のステップがまとめられていること"
+  },
+  "evidence_sections": [
+    "Use the OpenWorker Desktop App",
+    "What you can do with the Desktop App",
+    "Try your first task",
+    "Governed by design",
+    "Bring your own model",
+    "Run the Desktop App from source"
+  ],
+  "unconfirmed": [
+    "Windows版のコード署名（署名作業が進行中と記載）"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "c95429fa4c4c4f322c8d52a3ef2988d687f81405",
+  "generated_at": "2026-12-10T18:53:45.649659+09:00"
+}

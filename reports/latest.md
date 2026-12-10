@@ -1,15 +1,54 @@
-# Tech Daily — 2026-12-09
+# Tech Daily — 2026-12-10
 
-生成日時: 2026-12-09T15:01:44.061477+09:00  
+生成日時: 2026-12-10T18:54:01.859352+09:00  
 AI分析: 10/10件成功（gemini-3.5-flash-lite）
 
 
-## 1. [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
+## 1. [thesysdev/openui](https://github.com/thesysdev/openui)
+
+**概要:** OpenUIは、モデルが生成するUIを効率的にストリーミングおよび構造化するためのオープン標準のフルスタックフレームワークです。独自の言語「OpenUI Lang」を用いてトークン消費量を削減し、ReactやVue、Svelte、Angular、SwiftUI、Jetpack Compose、主要なチャットプラットフォームに対応したレンダリング機能を提供します。
+
+- 言語: TypeScript
+- 今週のスター: 6157
+- ライセンス: MIT
+- AI分析状態: ok
+
+### できること
+
+- OpenUI Langによる、ストリーミング出力に特化した構造化UI生成言語の提供（根拠: What is OpenUI）
+
+- React、Vue、Svelte、Angular、SwiftUI、Jetpack Composeなどの多様なフレームワークおよびプラットフォーム向けランタイムとレンダラー（根拠: Packages）
+
+- Slack、Microsoft Teams、Discord、Telegram、WhatsAppのチャットプラットフォーム向けに、インタラクティブなネイティブカードを生成する機能（根拠: What is OpenUI）
+
+
+### 利用例
+
+- AIアシスタントやコパイロットなどの対話型プロダクトにおける、リッチでインタラクティブなUIの動的生成（README明記／根拠: What is OpenUI）
+
+- SlackやMicrosoft Teamsなどのチャットアプリ上で、マークダウンの代わりにネイティブのインタラクティブメッセージを用いたボット応答（README明記／根拠: What is OpenUI）
+
+- LangChainやLangGraphのエージェントと連携した、ストリーミング対応のサーバーサイドおよびエージェント開発（README明記／根拠: Packages）
+
+
+### 最初に試すこと
+
+OpenUIの初期アプリをCLIで迅速に作成して、ストリーミングやOpenUI Lang対応のスターター環境を構築する
+
+1. npx @openuidev/cli@latest create --name genui-chat-app
+
+
+成功の目安: エンドツーエンドのスターター環境が構築され、ストリーミングやOpenUI Langがサポートされたアプリの雛形が作成されること
+
+未確認: 詳細な内部レンダリングの最適化アルゴリズムの実装詳細／将来サポートされる予定の追加プラットフォームや言語の具体的なロードマップ
+
+
+## 2. [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
 
 **概要:** VoltAgent/awesome-design-mdは、有名ブランドや開発者向けWebサイトの網羅的なデザインシステムを分析したDESIGN.mdファイルのコレクションです。プロジェクトに組み込むことで、AIエージェントが視覚的に一貫性のある高品質なUIを生成できるよう支援します。
 
 - 言語: 不明
-- 今週のスター: 7273
+- 今週のスター: 7360
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -43,84 +82,43 @@ AI分析: 10/10件成功（gemini-3.5-flash-lite）
 未確認: 主言語
 
 
-## 2. [anthropics/formal-math](https://github.com/anthropics/formal-math)
+## 3. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
 
-**概要:** anthropic/formal-mathは、Anthropic社によって公開された、Lean 4による機械検証済みの数学的形式化プロジェクトを集めたリポジトリです。各サブディレクトリが独立したLakeプロジェクトとなっており、リーマン予想の部分的な結果や計算量理論、量子アルゴリズム、不変部分空間問題などの重要な定理が形式化されています。
+**概要:** Magnitudeは、GPU、RAM、SSDにモデルを分散させることで、日常的なMacやPC上で大規模なオープンモデルを実行できるようにするオープンソースの推論エンジンです。
 
-- 言語: Lean
-- 今週のスター: 804
+- 言語: Rust
+- 今週のスター: 4609
 - ライセンス: Apache-2.0
-- AI分析状態: ok（キャッシュ）
+- AI分析状態: ok
 
 ### できること
 
-- 各サブディレクトリが独立したLakeプロジェクトとして構成され、独自のツールチェーンピンやビルド手順を持つ（根拠: README冒頭）
+- モデルをGPU、RAM、SSDに分散して配置し、GPUの容量を超えるモデルを実行する。（根拠: Why Magnitude?）
 
-- Palomarの提出テンプレートに沿った構成を持ち、プロジェクトごとにChallenge.leanやSolution.leanなどを配置できる（根拠: README冒頭）
+- お使いのハードウェアに合わせてカーネルを自動コンパイル・最適化する。（根拠: Why Magnitude?）
 
-- 各プロジェクトのツールチェーンピンでlake buildを実行し、信頼されたステートメントファイル外にsorryがないことを確認できる（根拠: CI）
+- Pi、OpenCode、Hermes、Codexなどのエージェントと連携する。（根拠: README冒頭）
 
 
 ### 利用例
 
-- リーマンのゼータ関数の零点や計算量理論、格子暗号、不変部分空間問題に関する機械検証済みの数学的定理の確認（README明記／根拠: README冒頭）
+- 手持ちの一般的なPCやMacで強力なオープンモデルをローカル実行する。（README明記／根拠: README冒頭）
 
-- Palomarレジストリ向けに独自の研究や数学的証明の形式化プロジェクトを追加する（README明記／根拠: CI）
-
-
-### 最初に試すこと
-
-各サブディレクトリのプロジェクトをビルドして検証する
-
-1. 対象のサブディレクトリに移動する（例: cd zeta23）
-
-2. サブディレクトリの中からビルドを実行する
-
-
-成功の目安: lake buildが成功し、comparator-check.shを実行した際に問題なく検証が完了すること
-
-未確認: リポジトリ内の各プロジェクトをローカル環境でビルドする際の具体的なコマンドラインの記述がREADMEの本文中に直接書かれていない（各サブディレクトリ内でビルドを行う旨のみ記載）
-
-
-## 3. [p-e-w/heretic](https://github.com/p-e-w/heretic)
-
-**概要:** Hereticは、大規模言語モデルのトレーニング（再学習）を行わずに、検閲の解除や特定動作の抑制などのモデル動作の変更を行うためのツールです。
-
-- 言語: Python
-- 今週のスター: 1942
-- ライセンス: AGPL-3.0
-- AI分析状態: ok（キャッシュ）
-
-### できること
-
-- トレーニング不要で言語モデルの動作を変更する機能（検閲の削除、スロップや追従性の抑制など）（根拠: README冒頭）
-
-- ビット演算や量子化（bitsandbytesによる4-bit量子化）を用いてVRAM要件を軽減する機能（根拠: Modify any LLM that you can run on your hardware）
-
-- モデルの再現性情報を管理し、マニフェストファイルを使用して自動的にモデルを再構築する機能（根拠: Reproducibility and the Heretic Grimoire）
-
-
-### 利用例
-
-- 言語モデルから拒否応答の抑制や検閲の解除を行う（README明記／根拠: Modify any LLM that you can run on your hardware）
-
-- スコアラープラグインや設定ファイルを利用してモデルの挙動をカスタマイズする（README明記／根拠: Controlling what Heretic does using scorer plugins）
-
-- 処理済みモデルの再現情報を作成・共有し、他の環境で同じモデルを迅速に復元する（README明記／根拠: Reproducibility and the Heretic Grimoire）
+- APIキーやインターネット接続なしで、プライベートな環境でAIモデルやエージェントを利用する。（README明記／根拠: FAQ）
 
 
 ### 最初に試すこと
 
-Python環境でHereticをインストールし、サンプルモデルの処理を実行する
+CLI環境でMagnitudeをインストールする
 
-1. pip install -U heretic-llm
+1. curl -fsSL https://magnitude.dev/install.sh | sh を実行する（macOS / Linuxの場合）
 
-2. heretic Qwen/Qwen3-4B-Instruct-2507
+2. irm https://magnitude.dev/install.ps1 | iex を実行する（Windows PowerShellの場合）
 
 
-成功の目安: モデルの処理が開始され、エラーなく実行されること
+成功の目安: CLIのインストールが完了し、コマンドが利用可能になること
 
-未確認: サポートされるすべてのモデルアーキテクチャの詳細なリスト／独自のカスタムプラグインを作成する際の詳細なAPI仕様
+
 
 
 ## 4. [jesdga95/basalt](https://github.com/jesdga95/basalt)
@@ -128,9 +126,9 @@ Python環境でHereticをインストールし、サンプルモデルの処理�
 **概要:** Basaltは、NVIDIA Blackwell GPU向けに最適化されたローカル推論エンジンです。複数の大規模言語モデルをサポートし、VRAMに収まりきらない専門家モデルのデータをシステムRAMに配置する機能などを備えています。
 
 - 言語: C++
-- 今週のスター: 1879
+- 今週のスター: 2308
 - ライセンス: MIT
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -174,137 +172,176 @@ Python環境でHereticをインストールし、サンプルモデルの処理�
 未確認: 特定のハードウェア環境における実際の推論パフォーマンスの数値
 
 
-## 5. [stablyai/orca](https://github.com/stablyai/orca)
+## 5. [andrewyng/openworker](https://github.com/andrewyng/openworker)
 
-**概要:** Orcaは、Claude CodeやCodexなどのターミナル向けAIエージェントやボットを統合し、デスクトップ、モバイル、リモート環境から管理・操作できるエージェントIDEです。
-
-- 言語: TypeScript
-- 今週のスター: 17137
-- ライセンス: MIT
-- AI分析状態: ok
-
-### できること
-
-- SlackやLinear、GitHub上のボットに作業を依頼し、テスト済みのプルリクエストを受け取ることができます。（根拠: Features）
-
-- チャットUIと生のCLIの間で、コンテキストを失うことなく会話を移行できます。（根拠: Features）
-
-- 大きなタスクをエージェントに任せ、独立したワークスペースで複数のワーカーエージェントに分割して並行作業を行わせることができます。（根拠: Features）
-
-
-### 利用例
-
-- SlackやGitHubからAIボットにバグ修正を依頼し、テスト済みのプルリクエストとして結果を確認する。（README明記／根拠: Features）
-
-- モバイルアプリを使って外出先からエージェントの状況を監視し、チャットで指示や返信を行う。（README明記／根拠: Features）
-
-- 並行ワークストレージ機能を利用して、複数のタスクを独立した環境で同時に処理させる。（README明記／根拠: Features）
-
-
-### 最初に試すこと
-
-Orcaをデスクトップ環境にインストールして起動する
-
-1. orca.devから対応するインストーラーをダウンロードするか、macOSの場合はHomebrewコマンド「brew install --cask stablyai/orca/orca」を実行する。
-
-
-成功の目安: Orcaアプリケーションがデスクトップ上で正常にインストールされ、起動できるようになること。
-
-未確認: ソースコードからの具体的なビルド手順や開発サーバーの起動コマンドはREADMEの抜粋内では明記されていません。
-
-
-## 6. [andrewyng/openworker](https://github.com/andrewyng/openworker)
-
-**概要:** OpenWorkerは、日常業務の調査、文章作成、コードレビューなどをローカル環境で実行できるデスクトップアプリであり、AIエージェントアプリを構築するためのHarness SDKも提供しています。
+**概要:** OpenWorkerは、日常的な作業やエージェントアプリ開発を支援するデスクトップアプリおよびSDKです。クラウドまたはローカルのAIモデルを接続し、ツールの連携やサンドボックス環境での安全なタスク実行を行うことができます。
 
 - 言語: Python
-- 今週のスター: 2300
+- 今週のスター: 2660
 - ライセンス: MIT
 - AI分析状態: ok
 
 ### できること
 
-- クラウドプロバイダーまたはOllamaなどのローカルモデルを利用してAIエージェントを実行できる。（根拠: README冒頭）
+- クラウドプロバイダーやOllamaなどのローカルモデルを接続して利用できる（根拠: Bring your own model）
 
-- NVIDIA OpenShellやmacOS・Windowsのサンドボックス機能により、コマンドやファイルツールの実行を隔離・制御できる。（根拠: Governed by design）
+- デスクトップアプリから調査、コードレビュー、タスクの実行などを行える（根拠: Use the OpenWorker Desktop App）
 
-- Slack等のツール連携やMCPを通じたツールの追加、および定期的なタスクの自動化が可能である。（根拠: What you can do with the Desktop App）
+- NVIDIA OpenShellやプラットフォームのサンドボックスでコマンドやファイルツールの実行を隔離できる（根拠: Governed by design）
 
 
 ### 利用例
 
-- 会議のメモなどのテキストファイルから、主要な決定事項や次のステップをまとめたブリーフ（要約）を作成する。（README明記／根拠: Try your first task）
+- ノートやファイル、調査結果をブリーフやレポート、スプレッドシートにまとめる（README明記／根拠: What you can do with the Desktop App）
 
-- コードや依存関係のスキャン、クラウド設定のレビューなどを通じてセキュリティリスクを確認する。（README明記／根拠: What you can do with the Desktop App）
+- コードや依存関係のスキャン、クラウド設定のレビューを行いセキュリティリスクを調べる（README明記／根拠: What you can do with the Desktop App）
 
-- Slackのメンション（@OpenWorker）経由でタスクをデスクトップ上で実行し、スレッドに返信する。（README明記／根拠: What you can do with the Desktop App）
+- Slackでメンションを送ることでタスクをデスクトップ上で実行し、スレッドに返信する（README明記／根拠: What you can do with the Desktop App）
 
 
 ### 最初に試すこと
 
-会議のメモから1ページのブリーフを作成する。
+会議のメモフォルダから決定事項や次のステップをまとめた簡潔なブリーフを作成する
 
-1. Settings → Models & Keysを開いてモデルプロバイダーまたはローカルモデルを接続する。
+1. Settings → Models & Keysを開き、プロバイダーまたはローカルモデルを接続する
 
-2. テキストファイルやMarkdownのノートが含まれるフォルダをセッションの作業フォルダとして指定する。
+2. いくつかのテキストやMarkdownのノートが入ったフォルダへのアクセスをセッションに許可する
 
-3. ミーティングノートを読み込んで主要な決定事項や次のステップをまとめたブリーフを作成し、brief.mdとして保存するよう依頼する。
-
-
-成功の目安: 作業フォルダ内にbrief.mdが生成され、会議の要約が記載されていることを確認する。
-
-未確認: Windows版インストーラーのコード署名が未完了であることによるSmartScreenの警告の詳細な回避手順／内部の実験的機能や未公開のコントリビューション基準の詳細
+3. 指示（プロンプト）を入力してツールの動作を確認し、書き込み前の承認リクエストを確認する
 
 
-## 7. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
+成功の目安: 作業フォルダ内にbrief.mdが作成され、会議のメモから重要な決定事項や次のステップがまとめられていること
 
-**概要:** Magnitudeは、GPU、RAM、SSDにモデルを分散させることで、一般的なMacやPCでも強力なオープンモデルを実行できるようにするオープンソースの推論エンジンです。
+未確認: Windows版のコード署名（署名作業が進行中と記載）
 
-- 言語: Rust
-- 今週のスター: 3172
+
+## 6. [Niko1221/Strata](https://github.com/Niko1221/Strata)
+
+**概要:** Strataは、Windows、Linux、Macなどのさまざまな民生用ハードウェアで強力なAIモデルをローカル実行するための推論エンジンです。
+
+- 言語: C++
+- 今週のスター: 8593
+- ライセンス: MIT
+- AI分析状態: ok
+
+### できること
+
+- Intel、AMD、Nvidia、Appleなどの多様なハードウェアに対応しています。（根拠: Hardware）
+
+- デスクトップ向けアプリおよびターミナルアプリを提供しています。（根拠: Install）
+
+- OpenAIおよびAnthropic互換のAPIを通じて、各種コーディングツールやエージェントから利用できます。（根拠: Tools）
+
+
+### 利用例
+
+- 自身のコンピュータ上でローカルにチャットやコード作成、画像に関する作業を行う。（README明記／根拠: README冒頭）
+
+- Claude CodeやOpenCodeなどの外部ツールからStrataに接続して利用する。（README明記／根拠: Tools）
+
+
+### 最初に試すこと
+
+ターミナル版アプリをインストールしてモデルの起動を試す
+
+1. LinuxまたはMacの場合は対応するインストールスクリプトを実行する、またはWindows PowerShellでインストールコマンドを実行する
+
+2. Windowsの場合は新しいターミナルを開く
+
+3. strata launch コマンドを実行し、画面の指示に従ってモデルをダウンロードして起動する
+
+
+成功の目安: ターミナル上でstrata launchコマンドが実行され、モデルのダウンロードと起動のプロンプトが表示されること
+
+
+
+
+## 7. [stablyai/orca](https://github.com/stablyai/orca)
+
+**概要:** Orcaは、Claude CodeやCodexなどの独自のAIサブスクリプションを利用して、エージェントやボットの艦隊を管理・実行できるデスクトップ・モバイル・リモート対応のエージェントIDEです。
+
+- 言語: TypeScript
+- 今週のスター: 17969
+- ライセンス: MIT
+- AI分析状態: ok
+
+### できること
+
+- Slack、Linear、GitHubなどでボットに指示を出し、テスト済みプルリクエストを作成できるOrca Bots機能。（根拠: Features）
+
+- Claude Code、Codex、Grokなど、ターミナルで動作するあらゆるCLIエージェントをサポート。（根拠: Supported Agents）
+
+- macOS、Windows、Linux向けのデスクトップアプリおよびiOS、Android向けのモバイルアプリを提供。（根拠: Install）
+
+
+### 利用例
+
+- SlackやスマートフォンからAIボットにバグ修正を依頼し、テスト済みのプルリクエストを受け取る。（README明記／根拠: Features）
+
+- 大規模なタスクを1つのエージェントに渡し、ワークスペース内でワーカーエージェントを並行して実行・連携させる。（README明記／根拠: Features）
+
+- 外出先からモバイルアプリを使ってエージェントの作業状況を監視し、必要に応じてチャットで返答する。（README明記／根拠: Features）
+
+
+### 最初に試すこと
+
+Orcaをインストールして起動する
+
+1. 公式サイト（orca.dev/download）またはHomebrewなどのパッケージマネージャー（brew install --cask stablyai/orca/orca）を使用してデスクトップアプリをインストールする
+
+
+成功の目安: Orcaのデスクトップアプリが正常に起動すること
+
+未確認: ローカル開発環境のビルド手順や具体的なコントリビューションのセットアップコマンド（CONTRIBUTING.mdの内容）
+
+
+## 8. [jundot/omlx](https://github.com/jundot/omlx)
+
+**概要:** oMLXは、Apple Silicon向けに最適化されたLLM推論サーバーであり、連続バッチ処理やSSD対応の階層型KVキャッシュを備え、macOSのメニューバーから直接管理できます。
+
+- 言語: Python
+- 今週のスター: 1097
 - ライセンス: Apache-2.0
 - AI分析状態: ok
 
 ### できること
 
-- GPU、RAM、SSDにモデルを分散して実行し、VRAMに収まらないサイズのモデルにも対応する。（根拠: README冒頭）
+- テキストLLM、視覚言語モデル（VLM）、OCRモデル、埋め込みモデル、リランカーのマルチモデル同時サービング（根拠: Features）
 
-- Apple Silicon、NVIDIA、AMD、IntelのGPU、またはCPUのみの環境で動作する。（根拠: README冒頭）
+- RAMのホット層とSSDのコールド層を利用するブロックベースの階層型KVキャッシュ管理（根拠: Tiered KV Cache (Hot + Cold)）
 
-- Pi、OpenCode、Hermes、Codexなどの既存のエージェントとワンクリックで接続できる。（根拠: README冒頭）
+- リアルタイムモニタリング、モデル管理、チャット、ベンチマークが可能な管理者用ダッシュボード（Web UI）の提供（根拠: Admin Dashboard）
 
 
 ### 利用例
 
-- 手持ちの一般的なMacやPC上で、強力なオープンソースのAIモデルを実行する。（README明記／根拠: README冒頭）
+- Claude Codeなどのツールと連携し、ローカルLLMを現実的なコーディング作業に活用する（README明記／根拠: README冒頭）
 
-- サーバー構築時にCLIのみをインストールしてセットアップを行う。（README明記／根拠: Get started）
+- macOSのメニューバーやWeb管理画面からモデルの読み込み・アンロード、ピン留め、アイドルタイムアウトの管理を行う（README明記／根拠: Multi-Model Serving）
 
-- ローカル環境でプライバシーを保ちながらAIエージェントと連携させる。（README明記／根拠: Why Magnitude?）
+- OpenAIおよびAnthropic互換のAPIエンドポイントを使用して、ストリーミングやツール呼び出し機能を利用する（README明記／根拠: API Compatibility）
 
 
 ### 最初に試すこと
 
-CLIのみのインストーラーを使用してMagnitudeをセットアップする
+CLIを使用してバックグラウンドサーバーを起動し、サーバーの稼働を確認する
 
-1. curl -fsSL https://magnitude.dev/install.sh | sh
-
-2. irm https://magnitude.dev/install.ps1 | iex
+1. omlx start
 
 
-成功の目安: 対応するOSおよび環境においてインストーラーが正常に実行されること
-
-未確認: 具体的な対応モデルの全リストやベンチマークの数値詳細
+成功の目安: サーバーがバックグラウンドで起動し、ポート8000等でOpenAI互換のAPIに接続できるようになること
 
 
-## 8. [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)
+
+
+## 9. [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)
 
 **概要:** Bitcoin Coreは、BitcoinのP2Pネットワークに接続してブロックやトランザクションのダウンロードと完全な検証を行うソフトウェアです。ウォレットやグラフィカルユーザーインターフェースも含まれています。
 
 - 言語: C++
-- 今週のスター: 1486
+- 今週のスター: 1541
 - ライセンス: MIT
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -334,106 +371,75 @@ CLIのみのインストーラーを使用してMagnitudeをセットアップ�
 未確認: 詳細なビルド手順や具体的なインストール手順（doc/build-*.mdを参照する必要がある）
 
 
-## 9. [jundot/omlx](https://github.com/jundot/omlx)
+## 10. [Infisical/infisical](https://github.com/Infisical/infisical)
 
-**概要:** oMLXは、Apple Siliconを搭載したMac向けに最適化されたLLM推論サーバーであり、連続バッチ処理とSSDキャッシュ機能を備え、macOSのメニューバーから直接管理できます。
+**概要:** Infisicalは、機密情報、証明書、特権アクセス、AIエージェントのアクセスなどを一元管理できるオープンソースのセキュリティインフラストラクチャプラットフォームです。
 
-- 言語: Python
-- 今週のスター: 1007
-- ライセンス: Apache-2.0
+- 言語: TypeScript
+- 今週のスター: 2562
+- ライセンス: NOASSERTION
 - AI分析状態: ok
 
 ### できること
 
-- テキストLLM、ビジョン言語モデル（VLM）、OCRモデル、埋め込み、リランカーのサポート（根拠: Features）
+- アプリケーションのシークレットや設定情報を環境ごとに集約し、バージョニングやローテーション、漏洩防止機能を提供します。（根拠: Secrets Management）
 
-- ホットなメモリ層とコールドなSSD層にまたがる階層型KVキャッシュ管理（根拠: Tiered KV Cache (Hot + Cold)）
+- コード内のシークレットをスキャンし、コミットに含まれる機密情報を検出してブロックします。（根拠: Secret Scanning）
 
-- OpenAIおよびAnthropic APIとの互換性（ストリーミングやビジョン入力などに対応）（根拠: API Compatibility）
-
-
-### 利用例
-
-- Claude Codeなどのツールと連携したローカルLLMの実用的なコーディング作業（README明記／根拠: README冒頭）
-
-- マルチモデルの同時サービングによるチャット、VLM、音声書き起こしなどの一元管理（提案／根拠: Features）
-
-
-### 最初に試すこと
-
-バックグラウンドサーバーを起動してローカルでモデルをサーブする
-
-1. omlx start
-
-
-成功の目安: サーバーがバックグラウンドで起動し管理されること
-
-
-
-
-## 10. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
-
-**概要:** last30days-skillは、Reddit、X、YouTube、TikTok、Hacker News、Polymarketなど複数のプラットフォームを横断して並行検索し、AIエージェントが情報を統合するソーシャル検索エンジン向けのエージェントスキルです。
-
-- 言語: Python
-- 今週のスター: 3692
-- ライセンス: MIT
-- AI分析状態: ok（キャッシュ）
-
-### できること
-
-- Reddit、X、YouTube、TikTok、Hacker News、Polymarketなど15以上のソースやプラットフォームを横断して並行検索を行う。（根拠: README冒頭）
-
-- 検索結果を評価やエンゲージメントに基づいてスコア化し、AIエージェントが1つのブリーフに統合する。（根拠: README冒頭）
-
-- 初回実行時にセットアップウィザードが起動し、追加のソースを利用可能にする。（根拠: README冒頭）
+- X.509証明書の発行、追跡、更新、およびソフトウェアアーティファクトの署名管理を行います。（根拠: Certificate Management）
 
 
 ### 利用例
 
-- 商談の前に企業の最近の動向や真実の情報を把握する。（README明記／根拠: Why this exists）
+- 複数環境におけるアプリケーションシークレットの管理とGitHubやAWSなどへの同期（README明記／根拠: Secrets Management）
 
-- 会議の前に人物の最近のツイートやポッドキャストのトランスクリプトを読む。（README明記／根拠: Why this exists）
+- ソースコード履歴や新規プッシュに対するシークレットの検出とコミットブロック（README明記／根拠: Secret Scanning）
 
-- 何かを構築する前に、人々が実際に直面している問題を知る。（README明記／根拠: Why this exists）
+- AIエージェントに実クレデンシャルを渡さず、ネットワーク境界のプロキシ経由で安全にAPI呼び出しを行わせる運用（README明記／根拠: Agent Vault）
 
 
 ### 最初に試すこと
 
-Claude Codeを使用してスキルを追加する
+Dockerを使用してInfisicalをローカル環境で起動する
 
-1. /plugin marketplace add mvanhorn/last30days-skill
-
-2. /plugin install last30days
+1. git clone https://github.com/Infisical/infisical && cd "$(basename $_ .git)" && cp .env.example .env && docker compose -f docker-compose.prod.yml up
 
 
-成功の目安: Claude Code上でプラグインが追加され、利用可能になること
+成功の目安: http://localhost:80 にアクセスしてアカウントを作成できるようになること
 
-未確認: READMEの途中で文章が途切れており、インストールセクション以降の詳細な全機能やコマンドの網羅的なリストは確認できない。
+未確認: 企業向けプラン（eeディレクトリ内）の具体的な機能や価格体系の詳細
 
 
 
 ## Zenn
 
+- [生成AIを使ってちゃんとテックブログを書く](https://zenn.dev/levtech/articles/how-to-write-zenn-at-2026-11) — もりた
+
+- [完全にAIに実装を任せるようになるまで](https://zenn.dev/morikauche/articles/200afa8ab676ee) — morikawa
+
+- [e2e ServicesでメールもOAuthもSlackもテストしちゃおう](https://zenn.dev/ubie_dev/articles/d247e898e01050) — tsuemura
+
+- [Terraform で URL Map から外したバックエンドサービスを削除出来ない理由](https://zenn.dev/mochilike/articles/be1e28b553c22f) — mochilike
+
+- [TypeScript 7（tsgo）を約半年、実運用してみて](https://zenn.dev/luup_developers/articles/server-kuri-tsgo-20261209) — t_kurimura
+
+- [Progate の演習環境はブラウザーの中の自作 OS で動いている](https://zenn.dev/progate/articles/progate-browser-os-overview) — Godai Hori
+
+- [ローカルLLMに「システム障害の一次対応」を任せられるか？](https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540) — Teruya Inoue
+
 - [QuintとLeanで生成コードを決定論的に収束させる方法](https://zenn.dev/j5ik2o/articles/42b724a8f7b533) — j5ik2o
 
-- [本番でDatabricksのLakebaseを動かす前に、知っておきたかった5つのこと](https://zenn.dev/herobushi/articles/bf39dff1d07e9c) — 山本雄士-ジョージ
+- [【書評】『Ontology Pipeline』を読み始める前に知っておくと面白くなる、図書館情報学とオントロジーの話](https://zenn.dev/shisyu_gaku/articles/1a0b070ac5cd00) — Kohei Ogawa
 
-- [TLA+とTLC入門：順番によって起きるバグを形式検証で発見する](https://zenn.dev/polysoft/articles/613da360ca673c) — poly_soft
+- [BQMLではじめる機械学習・MLOps入門](https://zenn.dev/kmiki/books/bqml-mlops-book) — Miki Katsuragi
+
+- [Go言語+Dockerで家電を自動化してみた](https://zenn.dev/agent_grow/articles/c911ed17c98bae) — 飯盛綾
 
 - [最近の自分の開発スタイルについて](https://zenn.dev/nkpoid/articles/72a65bd95b6356) — nkpoid
 
-- [招待メールに、なぜ大阪の話が？ローカルAIとクラウドAIの「AI-Team」は気づくか](https://zenn.dev/onepiece/articles/e4d9405556825a) — 高穎
-
-- [Ruby 4 でメモリが増え続けて一度戻したけど、4.0.10 で上げ直せた話](https://zenn.dev/rentio/articles/ruby4-memory-take-two) — Rentio Tech Blog
-
-- [【Vue Fes Japan 2026】AI時代のソフトウェア開発について考えさせられたカンファレンス参加レポート](https://zenn.dev/kakkokari_gtyih/articles/838cf8290e762d) — （仮）
+- [ソフトウェアファクトリーを実践してみた感想](https://zenn.dev/wwwave/articles/b77bc357329a5d) — ほさざえもん
 
 - [AI開発時代に「モバイルエンジニア」という職種は本当に不要なのか？](https://zenn.dev/trustdock/articles/625fb31b1cf4df) — furusin
-
-- [ドデカかったClaudeのキャッシュ書き込みを半分に削減した取り組み](https://zenn.dev/flinters_blog/articles/cfd7b08c2a43c1) — のざき
-
-- [SOC2レポート取得にまつわるあれこれ](https://zenn.dev/eugenek9969/articles/829a7441120ab6) — eugene.k
 
 - [僕の考える最強の競馬AI](https://zenn.dev/ageonsen/articles/15417dfc88eaa5) — pegion_HOLE
 
@@ -443,17 +449,9 @@ Claude Codeを使用してスキルを追加する
 
 - [ハーネスエンジニアリングの定義を知っておこう](https://zenn.dev/finatext/articles/a6d0bed1c06f90) — 隅田 敦
 
-- [誰でも作れる時代に、何をもってエンジニアと名乗るのか](https://zenn.dev/nakakiiro/articles/engineering-starts-with-taking-things-apart) — nakakiiro
-
-- [Cloudflare Gateway + Workers：欲しい機能を「自分で書ける」セキュア Web ゲートウェイ（SWG）](https://zenn.dev/oymk/articles/689cb2a60f2a92) — KeioCF
-
 - [TanStack Oracles を導入して、仕様を法則で守るテストを始めました](https://zenn.dev/dress_code/articles/113cf87a4b76e6) — ぷーじ
 
 - [ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか](https://zenn.dev/dalab/articles/574b7fd4c42313) — akagawa
-
-- [コーディングエージェントのハーネスは自作せよ（このように）](https://zenn.dev/finatext/articles/5f8e8dc8a4bc41) — 隅田 敦
-
-- [RustでLaravel作んな、PHPで所有権作んぞ](https://zenn.dev/uzuraming/articles/31049cd841c436) — uzuraming
 
 
 > AI分析はREADMEの要約であり、実行可否・安全性・正確性を保証しません。
