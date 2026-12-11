@@ -1,0 +1,61 @@
+{
+  "summary_ja": "Basaltは、NVIDIA Blackwell GPU向けに最適化されたローカル推論エンジンです。複数の大規模言語モデルをサポートし、VRAMに収まりきらない専門家モデルのデータをシステムRAMに配置する機能などを備えています。",
+  "capabilities": [
+    {
+      "text": "NVIDIA Blackwell GPU上で動作し、VRAMに収まらない混合専門家モデルの専門家データをシステムRAMに配置して実行できる。",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "OpenAIおよびAnthropic互換のAPIサーバー機能を提供する。",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash、Qwen3.8-27B、Qwen4-35B-A3Bなどの複数の大規模言語モデルをサポートする。",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "NVIDIA Blackwell GPU環境で大規模言語モデルをローカルで実行し、API経由でチャット補完などのリクエストを送信する。",
+      "basis": "README明記",
+      "evidence_section": "Quick start"
+    },
+    {
+      "text": "PDFやテキストなどのドキュメントを読み込ませて処理する。",
+      "basis": "README明記",
+      "evidence_section": "Models"
+    },
+    {
+      "text": "対応モデルにおいて動画ファイルを入力して処理する。",
+      "basis": "README明記",
+      "evidence_section": "Video"
+    }
+  ],
+  "first_trial": {
+    "goal": "Qwen4-35B-A3Bモデルの重みをダウンロードし、サーバーを起動してOpenAI互換APIでメッセージを送信する。",
+    "steps": [
+      "hf download jesdga/Qwen4-35B-A3B-Basalt Qwen4-35B-A3B-NVFP4.basalt --local-dir models",
+      "bin/basalt serve --config basalt_config.json",
+      "curl -sS http://127.0.0.1:8080/v1/chat/completions -H 'Content-Type: application/json' -d '{\"model\":\"qwen4\",\"messages\":[{\"role\":\"user\",\"content\":\"Reply with the word ready.\"}],\"max_tokens\":32,\"reasoning_effort\":\"none\"}'"
+    ],
+    "success_criteria": "コンソールログに weights が準備完了したことを示すログが出力され、APIリクエストに対して適切なレスポンスが返ること。"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Requirements",
+    "Quick start",
+    "Models",
+    "Video",
+    "Documentation",
+    "Credits",
+    "License"
+  ],
+  "unconfirmed": [
+    "モデルの具体的な推論速度やパフォーマンスの数値"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "e6525699e159e9b2e84b25760abd164f5b24e708",
+  "generated_at": "2026-12-11T20:03:57.146028+09:00"
+}

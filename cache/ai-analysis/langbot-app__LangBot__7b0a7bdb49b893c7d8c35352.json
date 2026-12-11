@@ -1,0 +1,60 @@
+{
+  "summary_ja": "LangBotは、DiscordやSlack、Telegram、WeChat、QQなどの多様なチャットアプリにAIアシスタントやエージェント、ワークフローを統合できるオープンソースのプラットフォームです。",
+  "capabilities": [
+    {
+      "text": "Discord、Telegram、Slack、LINE、QQ、WeChat、WeCom、Lark、DingTalkなどの多様なチャットアプリにAIアシスタントを統合できます。",
+      "evidence_section": "Supported Chat Apps"
+    },
+    {
+      "text": "OpenAI、Claude、Gemini、DeepSeekなどのクラウドモデルや、Ollamaなどのローカルモデル、Dify、Coze、n8n、Langflowのアプリを接続して利用できます。",
+      "evidence_section": "Supported AI Models and Tools"
+    },
+    {
+      "text": "例外処理、レートリミット、アクセス制御、機密ワードフィルタリング、メッセージ履歴やモデル呼び出しログの監視を備えています。",
+      "evidence_section": "Built for Business and Team Operations"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "コミュニティ管理において、DiscordやTelegramなどのグループで質問への回答やディスカッションへの参加、コミュニティのドキュメントを活用した案内を行います。",
+      "basis": "README明記",
+      "evidence_section": "What LangBot Can Do"
+    },
+    {
+      "text": "チームの業務支援において、SlackやLark、DingTalk、WeComと接続し、内部ドキュメントの検索やディスカッションの要約、定型リクエストの処理を行います。",
+      "basis": "README明記",
+      "evidence_section": "What LangBot Can Do"
+    },
+    {
+      "text": "カスタマーサポートとして、製品ガイドやよくある質問、価格情報をナレッジベースに登録し、WeComやWeChat公式アカウントで一般的な質問に自動応答します。",
+      "basis": "README明記",
+      "evidence_section": "What LangBot Can Do"
+    }
+  ],
+  "first_trial": {
+    "goal": "CLIを利用してLangBotのセルフホスト環境を起動する",
+    "steps": [
+      "macOSまたはLinux環境でターミナルを開く",
+      "curl -fsSL https://langbot.app/install.sh | bash コマンドを実行する",
+      "ブラウザで http://localhost:5300 にアクセスする"
+    ],
+    "success_criteria": "ブラウザで http://localhost:5300 が正常に開き、LangBotの画面が確認できること"
+  },
+  "evidence_sections": [
+    "What LangBot Can Do",
+    "Quick Start",
+    "Supported Chat Apps",
+    "Supported AI Models and Tools",
+    "Capabilities",
+    "Built for Business and Team Operations"
+  ],
+  "unconfirmed": [
+    "各プラットフォームごとの詳細なストリーミングやメディアサポートの仕様",
+    "具体的なプラグインやMCPサーバーの個別設定手順"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "5f80b51b7a061bcd86ea26c56fc9d8b43929d6c8",
+  "generated_at": "2026-12-11T20:04:09.007209+09:00"
+}

@@ -1,0 +1,57 @@
+{
+  "summary_ja": "Decepticonは、レッドチーム活動を自律的に実行するためのAIエージェントプラットフォームです。再帰的な攻撃チェーン、インタラクティブシェル、サンドボックス分離などを特徴としています。",
+  "capabilities": [
+    {
+      "text": "現実的な攻撃チェーン（偵察、エクスプロイト、権限昇格、ラテラルムーブメント、C2）の実行",
+      "evidence_section": "What is Decepticon?"
+    },
+    {
+      "text": "tmuxセッションと自動プロンプト検出による対話型シェルの操作",
+      "evidence_section": "Why Decepticon?"
+    },
+    {
+      "text": "Dockerソケット経由で管理プレーンから分離されたKali Linuxサンドボックスの制御",
+      "evidence_section": "Why Decepticon?"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "自律的なペネトレーションテストおよび攻撃チェーンの検証",
+      "basis": "README明記",
+      "evidence_section": "What is Decepticon?"
+    },
+    {
+      "text": "LLMやプロバイダを切り替えた多段階のセキュリティ評価",
+      "basis": "README明記",
+      "evidence_section": "Models & Providers"
+    },
+    {
+      "text": "外部コーディングエージェントからのMCPサーバー経由の操作",
+      "basis": "README明記",
+      "evidence_section": "Use from Claude Code or Codex"
+    }
+  ],
+  "first_trial": {
+    "goal": "OSSのDecepticonリリースをインストールし、対話型CLIを起動する",
+    "steps": [
+      "curl -fsSL https://decepticon.red/install | bash",
+      "decepticon onboard",
+      "decepticon"
+    ],
+    "success_criteria": "ローカルコアサービスが起動し、ターミナルCLIが表示されること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Install",
+    "Use from Claude Code or Codex",
+    "What is Decepticon?",
+    "Why Decepticon?",
+    "Models & Providers"
+  ],
+  "unconfirmed": [],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "fa62db1fd2b3a7f7f29e9110c7ac50f7d4e18b76",
+  "generated_at": "2026-12-11T20:04:03.364029+09:00"
+}
