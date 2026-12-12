@@ -1,0 +1,59 @@
+{
+  "summary_ja": "VoltAgent/awesome-design-mdは、有名ブランドのデザインシステムを分析したDESIGN.mdファイルのキュレーションコレクションです。プロジェクトのルートに配置することで、AIエージェントやコーディングエージェントが一貫性のある高品質なUIを生成できるようにします。",
+  "capabilities": [
+    {
+      "text": "有名ウェブサイトの分析に基づく、AIエージェント向けのDESIGN.mdファイルを提供する",
+      "evidence_section": "Awesome DESIGN.md"
+    },
+    {
+      "text": "プロジェクトのルートに配置することで、AIコーディングエージェントが視覚的に一貫したUIを生成できる",
+      "evidence_section": "Awesome DESIGN.md"
+    },
+    {
+      "text": "各サイトのデザインシステム（DESIGN.md）に加え、カラー見本やタイポグラフィスケールなどを表示するプレビューファイルが含まれている",
+      "evidence_section": "What's Inside Each DESIGN.md"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "プロジェクトにDESIGN.mdを配置し、AIエージェントに指示してデザイン言語に一貫性のある高品質なUIを生成させる",
+      "basis": "README明記",
+      "evidence_section": "Awesome DESIGN.md"
+    },
+    {
+      "text": "特定ウェブサイトのDESIGN.mdの新規追加や既存ファイルの改善を行う",
+      "basis": "README明記",
+      "evidence_section": "Contributing"
+    },
+    {
+      "text": "プレビューファイルを使用して、抽出されたカラーやコンポーネントのスタイルを確認する",
+      "basis": "提案",
+      "evidence_section": "What's Inside Each DESIGN.md"
+    }
+  ],
+  "first_trial": {
+    "goal": "プロジェクトにDESIGN.mdを導入してAIエージェントにUI生成を指示する",
+    "steps": [
+      "お好みのサイトのDESIGN.mdをプロジェクトのルートにコピーする",
+      "AIエージェントに「build me a page that looks like this」と伝える"
+    ],
+    "success_criteria": "AIエージェントがDESIGN.mdを読み込み、デザインシステムに沿ったUIが生成されること"
+  },
+  "evidence_sections": [
+    "Awesome DESIGN.md",
+    "What is DESIGN.md?",
+    "Collection",
+    "What's Inside Each DESIGN.md",
+    "How to Use",
+    "Contributing",
+    "License"
+  ],
+  "unconfirmed": [
+    "主言語は不明"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "cb87e4641eb933668270ca1536caa1c25b121146",
+  "generated_at": "2026-12-12T20:23:14.494736+09:00"
+}

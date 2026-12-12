@@ -1,7 +1,7 @@
-# Tech Daily — 2026-12-11
+# Tech Daily — 2026-12-12
 
-生成日時: 2026-12-11T20:04:09.119234+09:00  
-AI分析: 9/10件成功（gemini-3.5-flash-lite）
+生成日時: 2026-12-12T20:23:18.557811+09:00  
+AI分析: 10/10件成功（gemini-3.5-flash-lite）
 
 
 ## 1. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
@@ -9,7 +9,7 @@ AI分析: 9/10件成功（gemini-3.5-flash-lite）
 **概要:** Magnitudeは、GPU、RAM、SSDにモデルを分散させることで、日常的なMacやPC上で大規模なオープンモデルを実行できるようにするオープンソースの推論エンジンです。
 
 - 言語: Rust
-- 今週のスター: 6347
+- 今週のスター: 7587
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -45,45 +45,45 @@ CLI環境でMagnitudeをインストールする
 
 ## 2. [jesdga95/basalt](https://github.com/jesdga95/basalt)
 
-**概要:** Basaltは、NVIDIA Blackwell GPU向けに最適化されたローカル推論エンジンです。複数の大規模言語モデルをサポートし、VRAMに収まりきらない専門家モデルのデータをシステムRAMに配置する機能などを備えています。
+**概要:** Basaltは、NVIDIA Blackwell GPUに最適化された大規模言語モデル用のローカル推論エンジンです。LinuxおよびWindowsに対応し、OpenAIおよびAnthropicのAPI互換サーバー機能を備えています。
 
 - 言語: C++
-- 今週のスター: 2859
+- 今週のスター: 3232
 - ライセンス: MIT
 - AI分析状態: ok
 
 ### できること
 
-- NVIDIA Blackwell GPU上で動作し、VRAMに収まらない混合専門家モデルの専門家データをシステムRAMに配置して実行できる。（根拠: README冒頭）
+- NVIDIA Blackwell GPU（LinuxおよびWindows x64、Arm64の統合GPU）上で動作し、VRAMに収まりきらない混合専門家モデルの専門家レイヤーをシステムRAMや追加GPUにオフロードできる。（根拠: README冒頭）
 
-- OpenAIおよびAnthropic互換のAPIサーバー機能を提供する。（根拠: README冒頭）
+- OpenAIおよびAnthropicのAPIと互換性のあるサーバーとして動作する。（根拠: README冒頭）
 
-- Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash、Qwen3.8-27B、Qwen4-35B-A3Bなどの複数の大規模言語モデルをサポートする。（根拠: README冒頭）
+- Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash、Qwen3.8-27Bなどの複数の大規模言語モデルをサポートする。（根拠: README冒頭）
 
 
 ### 利用例
 
-- NVIDIA Blackwell GPU環境で大規模言語モデルをローカルで実行し、API経由でチャット補完などのリクエストを送信する。（README明記／根拠: Quick start）
+- ローカル環境でNVIDIA Blackwell GPUを活用して大規模言語モデルの推論サーバーを構築する。（README明記／根拠: README冒頭）
 
-- PDFやテキストなどのドキュメントを読み込ませて処理する。（README明記／根拠: Models）
-
-- 対応モデルにおいて動画ファイルを入力して処理する。（README明記／根拠: Video）
+- API経由でOpenAI互換のリクエストを送信し、ローカルモデルからチャット補完や応答を取得する。（README明記／根拠: Quick start）
 
 
 ### 最初に試すこと
 
-Qwen4-35B-A3Bモデルの重みをダウンロードし、サーバーを起動してOpenAI互換APIでメッセージを送信する。
+モデルをダウンロードし、設定ファイルを作成してサーバーを起動し、API経由で応答を確認する。
 
 1. hf download jesdga/Qwen4-35B-A3B-Basalt Qwen4-35B-A3B-NVFP4.basalt --local-dir models
 
-2. bin/basalt serve --config basalt_config.json
+2. basalt_config.jsonファイルを作成し、モデルパスとサーバーポートを設定する
 
-3. curl -sS http://127.0.0.1:8080/v1/chat/completions -H 'Content-Type: application/json' -d '{"model":"qwen4","messages":[{"role":"user","content":"Reply with the word ready."}],"max_tokens":32,"reasoning_effort":"none"}'
+3. bin/basalt serve --config basalt_config.json を実行してサーバーを起動する
+
+4. curlコマンドまたはPowerShellを使用して、http://127.0.0.1:8080/v1/chat/completions にAPIリクエストを送信する
 
 
-成功の目安: コンソールログに weights が準備完了したことを示すログが出力され、APIリクエストに対して適切なレスポンスが返ること。
+成功の目安: コンソールログに「loaded」と表示され、APIリクエストに対してモデルからの応答が返ってくること。
 
-未確認: モデルの具体的な推論速度やパフォーマンスの数値
+未確認: 詳細なパフォーマンス数値やベンチマーク結果／ソースコードからのビルド時における具体的なエラーハンドリング手順
 
 
 ## 3. [thesysdev/openui](https://github.com/thesysdev/openui)
@@ -91,7 +91,7 @@ Qwen4-35B-A3Bモデルの重みをダウンロードし、サーバーを起動�
 **概要:** OpenUIは、モデルが生成するUIを効率的にストリーミングおよび構造化するためのオープン標準のフルスタックフレームワークです。独自の言語「OpenUI Lang」を用いてトークン消費量を削減し、ReactやVue、Svelte、Angular、SwiftUI、Jetpack Compose、主要なチャットプラットフォームに対応したレンダリング機能を提供します。
 
 - 言語: TypeScript
-- 今週のスター: 5893
+- 今週のスター: 5928
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -130,7 +130,7 @@ OpenUIの初期アプリをCLIで迅速に作成して、ストリーミング�
 **概要:** Strataは、Windows、Linux、Macなどのさまざまな民生用ハードウェアで強力なAIモデルをローカル実行するための推論エンジンです。
 
 - 言語: C++
-- 今週のスター: 9398
+- 今週のスター: 9831
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -171,7 +171,7 @@ OpenUIの初期アプリをCLIで迅速に作成して、ストリーミング�
 **概要:** OpenWorkerは、日常的な作業やエージェントアプリ開発を支援するデスクトップアプリおよびSDKです。クラウドまたはローカルのAIモデルを接続し、ツールの連携やサンドボックス環境での安全なタスク実行を行うことができます。
 
 - 言語: Python
-- 今週のスター: 2909
+- 今週のスター: 2919
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -211,38 +211,43 @@ OpenUIの初期アプリをCLIで迅速に作成して、ストリーミング�
 
 ## 6. [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
 
-**概要:** A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+**概要:** VoltAgent/awesome-design-mdは、有名ブランドのデザインシステムを分析したDESIGN.mdファイルのキュレーションコレクションです。プロジェクトのルートに配置することで、AIエージェントやコーディングエージェントが一貫性のある高品質なUIを生成できるようにします。
 
 - 言語: 不明
-- 今週のスター: 6790
+- 今週のスター: 6685
 - ライセンス: MIT
-- AI分析状態: api_error
+- AI分析状態: ok
 
 ### できること
 
-- READMEから確認できませんでした。
+- 有名ウェブサイトの分析に基づく、AIエージェント向けのDESIGN.mdファイルを提供する（根拠: Awesome DESIGN.md）
+
+- プロジェクトのルートに配置することで、AIコーディングエージェントが視覚的に一貫したUIを生成できる（根拠: Awesome DESIGN.md）
+
+- 各サイトのデザインシステム（DESIGN.md）に加え、カラー見本やタイポグラフィスケールなどを表示するプレビューファイルが含まれている（根拠: What's Inside Each DESIGN.md）
 
 
 ### 利用例
 
-- READMEから確認できませんでした。
+- プロジェクトにDESIGN.mdを配置し、AIエージェントに指示してデザイン言語に一貫性のある高品質なUIを生成させる（README明記／根拠: Awesome DESIGN.md）
+
+- 特定ウェブサイトのDESIGN.mdの新規追加や既存ファイルの改善を行う（README明記／根拠: Contributing）
+
+- プレビューファイルを使用して、抽出されたカラーやコンポーネントのスタイルを確認する（提案／根拠: What's Inside Each DESIGN.md）
 
 
 ### 最初に試すこと
 
-未確認
+プロジェクトにDESIGN.mdを導入してAIエージェントにUI生成を指示する
+
+1. お好みのサイトのDESIGN.mdをプロジェクトのルートにコピーする
+
+2. AIエージェントに「build me a page that looks like this」と伝える
 
 
-成功の目安: 未確認
+成功の目安: AIエージェントがDESIGN.mdを読み込み、デザインシステムに沿ったUIが生成されること
 
-未確認: Gemini API HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
+未確認: 主言語は不明
 
 
 ## 7. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
@@ -250,9 +255,9 @@ OpenUIの初期アプリをCLIで迅速に作成して、ストリーミング�
 **概要:** Decepticonは、レッドチーム活動を自律的に実行するためのAIエージェントプラットフォームです。再帰的な攻撃チェーン、インタラクティブシェル、サンドボックス分離などを特徴としています。
 
 - 言語: Python
-- 今週のスター: 3337
+- 今週のスター: 3748
 - ライセンス: Apache-2.0
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -293,7 +298,7 @@ OSSのDecepticonリリースをインストールし、対話型CLIを起動す�
 **概要:** oMLXは、Apple Silicon向けに最適化されたLLM推論サーバーであり、連続バッチ処理やSSD対応の階層型KVキャッシュを備え、macOSのメニューバーから直接管理できます。
 
 - 言語: Python
-- 今週のスター: 1179
+- 今週のスター: 1236
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -332,7 +337,7 @@ CLIを使用してバックグラウンドサーバーを起動し、サーバ�
 **概要:** Infisicalは、機密情報、証明書、特権アクセス、AIエージェントのアクセスなどを一元管理できるオープンソースのセキュリティインフラストラクチャプラットフォームです。
 
 - 言語: TypeScript
-- 今週のスター: 2610
+- 今週のスター: 2684
 - ライセンス: NOASSERTION
 - AI分析状態: ok（キャッシュ）
 
@@ -368,65 +373,69 @@ Dockerを使用してInfisicalをローカル環境で起動する
 
 ## 10. [langbot-app/LangBot](https://github.com/langbot-app/LangBot)
 
-**概要:** LangBotは、DiscordやSlack、Telegram、WeChat、QQなどの多様なチャットアプリにAIアシスタントやエージェント、ワークフローを統合できるオープンソースのプラットフォームです。
+**概要:** LangBotは、DiscordやSlack、Telegram、WeChatなどの様々なチャットアプリ上でAIエージェントやワークフローを簡単に連携・運用できるオープンソースのプラットフォームです。
 
 - 言語: Python
-- 今週のスター: 1916
+- 今週のスター: 3346
 - ライセンス: Apache-2.0
 - AI分析状態: ok
 
 ### できること
 
-- Discord、Telegram、Slack、LINE、QQ、WeChat、WeCom、Lark、DingTalkなどの多様なチャットアプリにAIアシスタントを統合できます。（根拠: Supported Chat Apps）
+- Discord、Telegram、Slack、LINE、WeChatなどの多様なチャットアプリとAIアシスタントを連携できる（根拠: Supported Chat Apps）
 
-- OpenAI、Claude、Gemini、DeepSeekなどのクラウドモデルや、Ollamaなどのローカルモデル、Dify、Coze、n8n、Langflowのアプリを接続して利用できます。（根拠: Supported AI Models and Tools）
+- OpenAI、Anthropic Claude、DeepSeek、Ollamaなどの主要なAIモデルやDify、Coze、n8nなどの外部ツールと接続できる（根拠: Supported AI Models and Tools）
 
-- 例外処理、レートリミット、アクセス制御、機密ワードフィルタリング、メッセージ履歴やモデル呼び出しログの監視を備えています。（根拠: Built for Business and Team Operations）
+- ウェブダッシュボードを使用して、ボットやプロセス、知識ベースを一元管理できる（根拠: Capabilities）
 
 
 ### 利用例
 
-- コミュニティ管理において、DiscordやTelegramなどのグループで質問への回答やディスカッションへの参加、コミュニティのドキュメントを活用した案内を行います。（README明記／根拠: What LangBot Can Do）
+- DiscordやTelegram、QQグループなどでコミュニティの質問に自動で回答し、秩序を維持する（README明記／根拠: What LangBot Can Do）
 
-- チームの業務支援において、SlackやLark、DingTalk、WeComと接続し、内部ドキュメントの検索やディスカッションの要約、定型リクエストの処理を行います。（README明記／根拠: What LangBot Can Do）
+- SlackやLark、DingTalkなどと連携して、チームメンバーがチャット内から内部ドキュメントの検索や定型作業の処理を行う（README明記／根拠: What LangBot Can Do）
 
-- カスタマーサポートとして、製品ガイドやよくある質問、価格情報をナレッジベースに登録し、WeComやWeChat公式アカウントで一般的な質問に自動応答します。（README明記／根拠: What LangBot Can Do）
+- 製品ガイドやFAQを知識ベースに登録し、WeComやWeChat公式アカウントで顧客からのよくある質問に自動応答する（README明記／根拠: What LangBot Can Do）
 
 
 ### 最初に試すこと
 
-CLIを利用してLangBotのセルフホスト環境を起動する
+LangBotをローカル環境にセルフホスティングし、ブラウザで動作確認を行う
 
-1. macOSまたはLinux環境でターミナルを開く
+1. git clone https://github.com/langbot-app/LangBot
 
-2. curl -fsSL https://langbot.app/install.sh | bash コマンドを実行する
+2. cd LangBot/docker
 
-3. ブラウザで http://localhost:5300 にアクセスする
+3. docker compose --profile all up -d
 
 
-成功の目安: ブラウザで http://localhost:5300 が正常に開き、LangBotの画面が確認できること
+成功の目安: ブラウザで http://localhost:5300 にアクセスできること
 
-未確認: 各プラットフォームごとの詳細なストリーミングやメディアサポートの仕様／具体的なプラグインやMCPサーバーの個別設定手順
+
 
 
 
 ## Zenn
 
-- [2026年に技術横断チームで起きた変化](https://zenn.dev/lincwell_inc/articles/frontend-platform-2026) — Toshihisa Tomatsu
+- [コンテキストスイッチとの戦い](https://zenn.dev/s_yoshida/articles/context-switch-battle) — y0sshii
+
+- [あのチャットアプリ、電気通信事業法の届出って必要なんだっけ？](https://zenn.dev/417/articles/masakazu-random-chat-law-20261211) — MAAAAAAAAAAA
+
+- [富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術](https://zenn.dev/turing_motors/articles/60be102bac7cb4) — ymg_aq
+
+- [「とりあえずアップデート」で終わらせないために、脆弱性の影響判定エージェントの運用を始めてみる](https://zenn.dev/mediba/articles/75b93e3cbd04a2) — mdb_m_ymg
+
+- [AI が書いたコードを人間はどこまで把握すべきか？ Lean 4 と PBT から考える「仕様と実装の分離」](https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation) — 入田 関太郎(らむだ ふぁんたろう)
+
+- [社内で毎週30分のAIキャッチアップ会を16回やって、やめた話](https://zenn.dev/port_inc/articles/8dd023387b5d0a) — tesla
+
+- [地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている](https://zenn.dev/karamage/articles/b43b54961559ea) — karamage
+
+- [Claude Code でプロジェクトの業務知識をためて、探す時間を考える時間に変えている](https://zenn.dev/wisevine/articles/637e3bc236fcb5) — ikemoto
 
 - [AIスロップは「書く前」に生まれている。資料レビューで気づいた原因と対策案](https://zenn.dev/kudosho/articles/ai-slop-starts-before-writing) — kudo sho
 
-- [CREからテックリードになったら](https://zenn.dev/koyo/articles/9621332f792bb2) — miyamu
-
-- [『ビジネス課題を解決する技術』5 章の厳密解を RPID で求める](https://zenn.dev/espeon011/articles/b251dc09d8536c) — espeon011
-
-- [今、セキュリティチームに必要なこと](https://zenn.dev/safie_inc/articles/6fcaf62d4ebb0b) — masakane
-
 - [64bit の Excel が Application.Run で落ちるバグ](https://zenn.dev/prizmprograms/articles/excel-run-crash-64bit) — ぷりずむぷろぐらむ
-
-- [アプリのリリースフローを改善した話](https://zenn.dev/mitene/articles/mitene-release-flow-2026) — ひっか
-
-- [CPUで軽快に動く日本語音声認識モデル「Kanaria v1.0」を公開しました](https://zenn.dev/parakeet_tech/articles/7f823ba46b11a0) — nadare
 
 - [DGX Spark2台でDeepSeek-V4.1-Flashを高速化した記録](https://zenn.dev/bita/articles/504ba1c06f18f3) — rt33
 
@@ -435,10 +444,6 @@ CLIを利用してLangBotのセルフホスト環境を起動する
 - [生成AIを使ってちゃんとテックブログを書く](https://zenn.dev/levtech/articles/how-to-write-zenn-at-2026-11) — もりた
 
 - [駆け出しエンジニアがAI承認マシーンにならないために](https://zenn.dev/counterworks/articles/5859b9b190a47f) — たかき
-
-- [電話番号って、調べると面倒くさい](https://zenn.dev/dress_code/articles/phone-number-validation) — lion
-
-- [AIに本当に奪ってほしい仕事をやらせる - Jev触ってみた](https://zenn.dev/digitalio/articles/9786ab7bf02e9d) — ぐり
 
 - [いま、あえて手でコードを書いてみる](https://zenn.dev/xtm_blog/articles/e06cda9644182f) — chocoby
 

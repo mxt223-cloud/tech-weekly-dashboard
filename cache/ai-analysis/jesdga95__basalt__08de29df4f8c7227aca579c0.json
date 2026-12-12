@@ -1,0 +1,58 @@
+{
+  "summary_ja": "Basaltは、NVIDIA Blackwell GPUに最適化された大規模言語モデル用のローカル推論エンジンです。LinuxおよびWindowsに対応し、OpenAIおよびAnthropicのAPI互換サーバー機能を備えています。",
+  "capabilities": [
+    {
+      "text": "NVIDIA Blackwell GPU（LinuxおよびWindows x64、Arm64の統合GPU）上で動作し、VRAMに収まりきらない混合専門家モデルの専門家レイヤーをシステムRAMや追加GPUにオフロードできる。",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "OpenAIおよびAnthropicのAPIと互換性のあるサーバーとして動作する。",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash、Qwen3.8-27Bなどの複数の大規模言語モデルをサポートする。",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "ローカル環境でNVIDIA Blackwell GPUを活用して大規模言語モデルの推論サーバーを構築する。",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "API経由でOpenAI互換のリクエストを送信し、ローカルモデルからチャット補完や応答を取得する。",
+      "basis": "README明記",
+      "evidence_section": "Quick start"
+    }
+  ],
+  "first_trial": {
+    "goal": "モデルをダウンロードし、設定ファイルを作成してサーバーを起動し、API経由で応答を確認する。",
+    "steps": [
+      "hf download jesdga/Qwen4-35B-A3B-Basalt Qwen4-35B-A3B-NVFP4.basalt --local-dir models",
+      "basalt_config.jsonファイルを作成し、モデルパスとサーバーポートを設定する",
+      "bin/basalt serve --config basalt_config.json を実行してサーバーを起動する",
+      "curlコマンドまたはPowerShellを使用して、http://127.0.0.1:8080/v1/chat/completions にAPIリクエストを送信する"
+    ],
+    "success_criteria": "コンソールログに「loaded」と表示され、APIリクエストに対してモデルからの応答が返ってくること。"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Requirements",
+    "Quick start",
+    "Models",
+    "Video",
+    "Documentation",
+    "Credits",
+    "License"
+  ],
+  "unconfirmed": [
+    "詳細なパフォーマンス数値やベンチマーク結果",
+    "ソースコードからのビルド時における具体的なエラーハンドリング手順"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "9a427cb075b46a88ef5f2d19e45610b4ed5cab6f",
+  "generated_at": "2026-12-12T20:23:10.003327+09:00"
+}

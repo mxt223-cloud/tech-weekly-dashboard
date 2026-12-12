@@ -1,0 +1,56 @@
+{
+  "summary_ja": "LangBotは、DiscordやSlack、Telegram、WeChatなどの様々なチャットアプリ上でAIエージェントやワークフローを簡単に連携・運用できるオープンソースのプラットフォームです。",
+  "capabilities": [
+    {
+      "text": "Discord、Telegram、Slack、LINE、WeChatなどの多様なチャットアプリとAIアシスタントを連携できる",
+      "evidence_section": "Supported Chat Apps"
+    },
+    {
+      "text": "OpenAI、Anthropic Claude、DeepSeek、Ollamaなどの主要なAIモデルやDify、Coze、n8nなどの外部ツールと接続できる",
+      "evidence_section": "Supported AI Models and Tools"
+    },
+    {
+      "text": "ウェブダッシュボードを使用して、ボットやプロセス、知識ベースを一元管理できる",
+      "evidence_section": "Capabilities"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "DiscordやTelegram、QQグループなどでコミュニティの質問に自動で回答し、秩序を維持する",
+      "basis": "README明記",
+      "evidence_section": "What LangBot Can Do"
+    },
+    {
+      "text": "SlackやLark、DingTalkなどと連携して、チームメンバーがチャット内から内部ドキュメントの検索や定型作業の処理を行う",
+      "basis": "README明記",
+      "evidence_section": "What LangBot Can Do"
+    },
+    {
+      "text": "製品ガイドやFAQを知識ベースに登録し、WeComやWeChat公式アカウントで顧客からのよくある質問に自動応答する",
+      "basis": "README明記",
+      "evidence_section": "What LangBot Can Do"
+    }
+  ],
+  "first_trial": {
+    "goal": "LangBotをローカル環境にセルフホスティングし、ブラウザで動作確認を行う",
+    "steps": [
+      "git clone https://github.com/langbot-app/LangBot",
+      "cd LangBot/docker",
+      "docker compose --profile all up -d"
+    ],
+    "success_criteria": "ブラウザで http://localhost:5300 にアクセスできること"
+  },
+  "evidence_sections": [
+    "What LangBot Can Do",
+    "Quick Start",
+    "Supported Chat Apps",
+    "Supported AI Models and Tools",
+    "Capabilities"
+  ],
+  "unconfirmed": [],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "e45687fe6c3b0ff39ee555e88b3b8613ea7898e5",
+  "generated_at": "2026-12-12T20:23:18.424802+09:00"
+}

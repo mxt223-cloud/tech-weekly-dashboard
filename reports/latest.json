@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T20:04:09.119234+09:00",
-  "week": "2026-12-11",
+  "generated_at": "2026-12-12T20:23:18.557811+09:00",
+  "week": "2026-12-12",
   "title": "Tech Daily",
   "github": [
     {
@@ -9,17 +9,17 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars_total": 17097,
-      "forks_total": 1454,
-      "stars_period": 6347,
+      "stars_total": 17933,
+      "forks_total": 1543,
+      "stars_period": 7587,
       "api": {
         "default_branch": "main",
         "license": "Apache-2.0",
-        "updated_at": "2026-12-11T10:59:12Z",
-        "pushed_at": "2026-12-11T07:40:03Z",
-        "open_issues": 144,
+        "updated_at": "2026-12-12T11:22:01Z",
+        "pushed_at": "2026-12-12T03:44:01Z",
+        "open_issues": 106,
         "archived": false,
-        "size_kb": 206111,
+        "size_kb": 206358,
         "topics": []
       },
       "readme": {
@@ -86,68 +86,64 @@
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars_total": 5888,
-      "forks_total": 1073,
-      "stars_period": 2859,
+      "stars_total": 6264,
+      "forks_total": 1145,
+      "stars_period": 3232,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-12-11T11:02:03Z",
-        "pushed_at": "2026-12-11T10:59:46Z",
-        "open_issues": 428,
+        "updated_at": "2026-12-12T11:22:16Z",
+        "pushed_at": "2026-12-12T11:00:23Z",
+        "open_issues": 462,
         "archived": false,
-        "size_kb": 56492,
+        "size_kb": 49556,
         "topics": []
       },
       "readme": {
         "status": "ok",
-        "sha": "e6525699e159e9b2e84b25760abd164f5b24e708",
+        "sha": "9a427cb075b46a88ef5f2d19e45610b4ed5cab6f",
         "path": "README.md",
         "truncated": true,
         "original_chars": 10811,
         "used_chars": 10440
       },
       "analysis": {
-        "summary_ja": "Basaltは、NVIDIA Blackwell GPU向けに最適化されたローカル推論エンジンです。複数の大規模言語モデルをサポートし、VRAMに収まりきらない専門家モデルのデータをシステムRAMに配置する機能などを備えています。",
+        "summary_ja": "Basaltは、NVIDIA Blackwell GPUに最適化された大規模言語モデル用のローカル推論エンジンです。LinuxおよびWindowsに対応し、OpenAIおよびAnthropicのAPI互換サーバー機能を備えています。",
         "capabilities": [
           {
-            "text": "NVIDIA Blackwell GPU上で動作し、VRAMに収まらない混合専門家モデルの専門家データをシステムRAMに配置して実行できる。",
+            "text": "NVIDIA Blackwell GPU（LinuxおよびWindows x64、Arm64の統合GPU）上で動作し、VRAMに収まりきらない混合専門家モデルの専門家レイヤーをシステムRAMや追加GPUにオフロードできる。",
             "evidence_section": "README冒頭"
           },
           {
-            "text": "OpenAIおよびAnthropic互換のAPIサーバー機能を提供する。",
+            "text": "OpenAIおよびAnthropicのAPIと互換性のあるサーバーとして動作する。",
             "evidence_section": "README冒頭"
           },
           {
-            "text": "Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash、Qwen3.8-27B、Qwen4-35B-A3Bなどの複数の大規模言語モデルをサポートする。",
+            "text": "Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash、Qwen3.8-27Bなどの複数の大規模言語モデルをサポートする。",
             "evidence_section": "README冒頭"
           }
         ],
         "use_cases": [
           {
-            "text": "NVIDIA Blackwell GPU環境で大規模言語モデルをローカルで実行し、API経由でチャット補完などのリクエストを送信する。",
+            "text": "ローカル環境でNVIDIA Blackwell GPUを活用して大規模言語モデルの推論サーバーを構築する。",
+            "basis": "README明記",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "API経由でOpenAI互換のリクエストを送信し、ローカルモデルからチャット補完や応答を取得する。",
             "basis": "README明記",
             "evidence_section": "Quick start"
-          },
-          {
-            "text": "PDFやテキストなどのドキュメントを読み込ませて処理する。",
-            "basis": "README明記",
-            "evidence_section": "Models"
-          },
-          {
-            "text": "対応モデルにおいて動画ファイルを入力して処理する。",
-            "basis": "README明記",
-            "evidence_section": "Video"
           }
         ],
         "first_trial": {
-          "goal": "Qwen4-35B-A3Bモデルの重みをダウンロードし、サーバーを起動してOpenAI互換APIでメッセージを送信する。",
+          "goal": "モデルをダウンロードし、設定ファイルを作成してサーバーを起動し、API経由で応答を確認する。",
           "steps": [
             "hf download jesdga/Qwen4-35B-A3B-Basalt Qwen4-35B-A3B-NVFP4.basalt --local-dir models",
-            "bin/basalt serve --config basalt_config.json",
-            "curl -sS http://127.0.0.1:8080/v1/chat/completions -H 'Content-Type: application/json' -d '{\"model\":\"qwen4\",\"messages\":[{\"role\":\"user\",\"content\":\"Reply with the word ready.\"}],\"max_tokens\":32,\"reasoning_effort\":\"none\"}'"
+            "basalt_config.jsonファイルを作成し、モデルパスとサーバーポートを設定する",
+            "bin/basalt serve --config basalt_config.json を実行してサーバーを起動する",
+            "curlコマンドまたはPowerShellを使用して、http://127.0.0.1:8080/v1/chat/completions にAPIリクエストを送信する"
           ],
-          "success_criteria": "コンソールログに weights が準備完了したことを示すログが出力され、APIリクエストに対して適切なレスポンスが返ること。"
+          "success_criteria": "コンソールログに「loaded」と表示され、APIリクエストに対してモデルからの応答が返ってくること。"
         },
         "evidence_sections": [
           "README冒頭",
@@ -160,13 +156,14 @@
           "License"
         ],
         "unconfirmed": [
-          "モデルの具体的な推論速度やパフォーマンスの数値"
+          "詳細なパフォーマンス数値やベンチマーク結果",
+          "ソースコードからのビルド時における具体的なエラーハンドリング手順"
         ],
         "status": "ok",
         "model": "gemini-3.5-flash-lite",
         "cached": false,
-        "readme_sha": "e6525699e159e9b2e84b25760abd164f5b24e708",
-        "generated_at": "2026-12-11T20:03:57.146028+09:00"
+        "readme_sha": "9a427cb075b46a88ef5f2d19e45610b4ed5cab6f",
+        "generated_at": "2026-12-12T20:23:10.003327+09:00"
       }
     },
     {
@@ -175,17 +172,17 @@
       "url": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars_total": 22612,
-      "forks_total": 1758,
-      "stars_period": 5893,
+      "stars_total": 22926,
+      "forks_total": 1775,
+      "stars_period": 5928,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-12-11T11:00:20Z",
-        "pushed_at": "2026-12-11T10:04:24Z",
-        "open_issues": 244,
+        "updated_at": "2026-12-12T11:17:32Z",
+        "pushed_at": "2026-12-11T11:42:51Z",
+        "open_issues": 249,
         "archived": false,
-        "size_kb": 494950,
+        "size_kb": 494981,
         "topics": [
           "ag-ui",
           "agent",
@@ -274,15 +271,15 @@
       "url": "https://github.com/Niko1221/Strata",
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
-      "stars_total": 60231,
-      "forks_total": 6951,
-      "stars_period": 9398,
+      "stars_total": 61047,
+      "forks_total": 7041,
+      "stars_period": 9831,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-12-11T11:02:39Z",
+        "updated_at": "2026-12-12T11:21:59Z",
         "pushed_at": "2026-12-10T04:19:13Z",
-        "open_issues": 2353,
+        "open_issues": 2472,
         "archived": false,
         "size_kb": 170048,
         "topics": []
@@ -354,17 +351,17 @@
       "url": "https://github.com/andrewyng/openworker",
       "description": "",
       "language": "Python",
-      "stars_total": 23042,
-      "forks_total": 3400,
-      "stars_period": 2909,
+      "stars_total": 23260,
+      "forks_total": 3441,
+      "stars_period": 2919,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-12-11T11:00:40Z",
-        "pushed_at": "2026-12-11T08:13:41Z",
-        "open_issues": 494,
+        "updated_at": "2026-12-12T11:15:47Z",
+        "pushed_at": "2026-12-12T05:41:50Z",
+        "open_issues": 498,
         "archived": false,
-        "size_kb": 50254,
+        "size_kb": 51055,
         "topics": []
       },
       "readme": {
@@ -441,17 +438,17 @@
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "不明",
-      "stars_total": 138947,
-      "forks_total": 15137,
-      "stars_period": 6790,
+      "stars_total": 139392,
+      "forks_total": 15176,
+      "stars_period": 6685,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-12-11T10:59:45Z",
-        "pushed_at": "2026-12-11T10:02:50Z",
+        "updated_at": "2026-12-12T11:17:04Z",
+        "pushed_at": "2026-12-11T11:18:58Z",
         "open_issues": 309,
         "archived": false,
-        "size_kb": 2077,
+        "size_kb": 2088,
         "topics": [
           "awesome-list",
           "design-md",
@@ -466,28 +463,70 @@
       },
       "readme": {
         "status": "ok",
-        "sha": "56d39eb04adca3386b1e9392d38b3acb972ff425",
+        "sha": "cb87e4641eb933668270ca1536caa1c25b121146",
         "path": "README.md",
         "truncated": true,
-        "original_chars": 24327,
-        "used_chars": 24076
+        "original_chars": 24859,
+        "used_chars": 24493
       },
       "analysis": {
-        "status": "api_error",
-        "summary_ja": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-        "capabilities": [],
-        "use_cases": [],
-        "first_trial": {
-          "goal": "未確認",
-          "steps": [],
-          "success_criteria": "未確認"
-        },
-        "evidence_sections": [],
-        "unconfirmed": [
-          "Gemini API HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+        "summary_ja": "VoltAgent/awesome-design-mdは、有名ブランドのデザインシステムを分析したDESIGN.mdファイルのキュレーションコレクションです。プロジェクトのルートに配置することで、AIエージェントやコーディングエージェントが一貫性のある高品質なUIを生成できるようにします。",
+        "capabilities": [
+          {
+            "text": "有名ウェブサイトの分析に基づく、AIエージェント向けのDESIGN.mdファイルを提供する",
+            "evidence_section": "Awesome DESIGN.md"
+          },
+          {
+            "text": "プロジェクトのルートに配置することで、AIコーディングエージェントが視覚的に一貫したUIを生成できる",
+            "evidence_section": "Awesome DESIGN.md"
+          },
+          {
+            "text": "各サイトのデザインシステム（DESIGN.md）に加え、カラー見本やタイポグラフィスケールなどを表示するプレビューファイルが含まれている",
+            "evidence_section": "What's Inside Each DESIGN.md"
+          }
         ],
-        "model": null,
-        "cached": false
+        "use_cases": [
+          {
+            "text": "プロジェクトにDESIGN.mdを配置し、AIエージェントに指示してデザイン言語に一貫性のある高品質なUIを生成させる",
+            "basis": "README明記",
+            "evidence_section": "Awesome DESIGN.md"
+          },
+          {
+            "text": "特定ウェブサイトのDESIGN.mdの新規追加や既存ファイルの改善を行う",
+            "basis": "README明記",
+            "evidence_section": "Contributing"
+          },
+          {
+            "text": "プレビューファイルを使用して、抽出されたカラーやコンポーネントのスタイルを確認する",
+            "basis": "提案",
+            "evidence_section": "What's Inside Each DESIGN.md"
+          }
+        ],
+        "first_trial": {
+          "goal": "プロジェクトにDESIGN.mdを導入してAIエージェントにUI生成を指示する",
+          "steps": [
+            "お好みのサイトのDESIGN.mdをプロジェクトのルートにコピーする",
+            "AIエージェントに「build me a page that looks like this」と伝える"
+          ],
+          "success_criteria": "AIエージェントがDESIGN.mdを読み込み、デザインシステムに沿ったUIが生成されること"
+        },
+        "evidence_sections": [
+          "Awesome DESIGN.md",
+          "What is DESIGN.md?",
+          "Collection",
+          "What's Inside Each DESIGN.md",
+          "How to Use",
+          "Contributing",
+          "License"
+        ],
+        "unconfirmed": [
+          "主言語は不明"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": false,
+        "readme_sha": "cb87e4641eb933668270ca1536caa1c25b121146",
+        "generated_at": "2026-12-12T20:23:14.494736+09:00"
       }
     },
     {
@@ -496,17 +535,17 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars_total": 10839,
-      "forks_total": 1986,
-      "stars_period": 3337,
+      "stars_total": 11150,
+      "forks_total": 2038,
+      "stars_period": 3748,
       "api": {
         "default_branch": "main",
         "license": "Apache-2.0",
-        "updated_at": "2026-12-11T10:59:15Z",
-        "pushed_at": "2026-12-09T07:36:23Z",
-        "open_issues": 28,
+        "updated_at": "2026-12-12T11:22:57Z",
+        "pushed_at": "2026-12-12T11:21:32Z",
+        "open_issues": 29,
         "archived": false,
-        "size_kb": 333516,
+        "size_kb": 333400,
         "topics": [
           "agent",
           "ai",
@@ -583,7 +622,7 @@
         "unconfirmed": [],
         "status": "ok",
         "model": "gemini-3.5-flash-lite",
-        "cached": false,
+        "cached": true,
         "readme_sha": "fa62db1fd2b3a7f7f29e9110c7ac50f7d4e18b76",
         "generated_at": "2026-12-11T20:04:03.364029+09:00"
       }
@@ -594,15 +633,15 @@
       "url": "https://github.com/jundot/omlx",
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
-      "stars_total": 25432,
-      "forks_total": 2633,
-      "stars_period": 1179,
+      "stars_total": 25534,
+      "forks_total": 2641,
+      "stars_period": 1236,
       "api": {
         "default_branch": "main",
         "license": "Apache-2.0",
-        "updated_at": "2026-12-11T11:00:27Z",
+        "updated_at": "2026-12-12T10:59:24Z",
         "pushed_at": "2026-12-11T09:51:55Z",
-        "open_issues": 554,
+        "open_issues": 578,
         "archived": false,
         "size_kb": 106353,
         "topics": [
@@ -686,17 +725,17 @@
       "url": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
-      "stars_total": 33709,
-      "forks_total": 2931,
-      "stars_period": 2610,
+      "stars_total": 33818,
+      "forks_total": 2936,
+      "stars_period": 2684,
       "api": {
         "default_branch": "main",
         "license": "NOASSERTION",
-        "updated_at": "2026-12-11T10:26:58Z",
-        "pushed_at": "2026-12-11T10:51:38Z",
-        "open_issues": 925,
+        "updated_at": "2026-12-12T11:18:44Z",
+        "pushed_at": "2026-12-12T09:37:08Z",
+        "open_issues": 920,
         "archived": false,
-        "size_kb": 2168854,
+        "size_kb": 2174402,
         "topics": [
           "acme",
           "agents",
@@ -791,19 +830,19 @@
       "rank": 10,
       "full_name": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars_total": 22577,
-      "forks_total": 2140,
-      "stars_period": 1916,
+      "stars_total": 23487,
+      "forks_total": 2283,
+      "stars_period": 3346,
       "api": {
         "default_branch": "master",
         "license": "Apache-2.0",
-        "updated_at": "2026-12-11T11:01:37Z",
-        "pushed_at": "2026-12-11T11:02:29Z",
-        "open_issues": 72,
+        "updated_at": "2026-12-12T11:22:52Z",
+        "pushed_at": "2026-12-12T10:48:22Z",
+        "open_issues": 82,
         "archived": false,
-        "size_kb": 174378,
+        "size_kb": 175006,
         "topics": [
           "agent",
           "coze",
@@ -829,81 +868,126 @@
       },
       "readme": {
         "status": "ok",
-        "sha": "5f80b51b7a061bcd86ea26c56fc9d8b43929d6c8",
+        "sha": "e45687fe6c3b0ff39ee555e88b3b8613ea7898e5",
         "path": "README.md",
         "truncated": true,
-        "original_chars": 10642,
-        "used_chars": 9924
+        "original_chars": 10678,
+        "used_chars": 9960
       },
       "analysis": {
-        "summary_ja": "LangBotは、DiscordやSlack、Telegram、WeChat、QQなどの多様なチャットアプリにAIアシスタントやエージェント、ワークフローを統合できるオープンソースのプラットフォームです。",
+        "summary_ja": "LangBotは、DiscordやSlack、Telegram、WeChatなどの様々なチャットアプリ上でAIエージェントやワークフローを簡単に連携・運用できるオープンソースのプラットフォームです。",
         "capabilities": [
           {
-            "text": "Discord、Telegram、Slack、LINE、QQ、WeChat、WeCom、Lark、DingTalkなどの多様なチャットアプリにAIアシスタントを統合できます。",
+            "text": "Discord、Telegram、Slack、LINE、WeChatなどの多様なチャットアプリとAIアシスタントを連携できる",
             "evidence_section": "Supported Chat Apps"
           },
           {
-            "text": "OpenAI、Claude、Gemini、DeepSeekなどのクラウドモデルや、Ollamaなどのローカルモデル、Dify、Coze、n8n、Langflowのアプリを接続して利用できます。",
+            "text": "OpenAI、Anthropic Claude、DeepSeek、Ollamaなどの主要なAIモデルやDify、Coze、n8nなどの外部ツールと接続できる",
             "evidence_section": "Supported AI Models and Tools"
           },
           {
-            "text": "例外処理、レートリミット、アクセス制御、機密ワードフィルタリング、メッセージ履歴やモデル呼び出しログの監視を備えています。",
-            "evidence_section": "Built for Business and Team Operations"
+            "text": "ウェブダッシュボードを使用して、ボットやプロセス、知識ベースを一元管理できる",
+            "evidence_section": "Capabilities"
           }
         ],
         "use_cases": [
           {
-            "text": "コミュニティ管理において、DiscordやTelegramなどのグループで質問への回答やディスカッションへの参加、コミュニティのドキュメントを活用した案内を行います。",
+            "text": "DiscordやTelegram、QQグループなどでコミュニティの質問に自動で回答し、秩序を維持する",
             "basis": "README明記",
             "evidence_section": "What LangBot Can Do"
           },
           {
-            "text": "チームの業務支援において、SlackやLark、DingTalk、WeComと接続し、内部ドキュメントの検索やディスカッションの要約、定型リクエストの処理を行います。",
+            "text": "SlackやLark、DingTalkなどと連携して、チームメンバーがチャット内から内部ドキュメントの検索や定型作業の処理を行う",
             "basis": "README明記",
             "evidence_section": "What LangBot Can Do"
           },
           {
-            "text": "カスタマーサポートとして、製品ガイドやよくある質問、価格情報をナレッジベースに登録し、WeComやWeChat公式アカウントで一般的な質問に自動応答します。",
+            "text": "製品ガイドやFAQを知識ベースに登録し、WeComやWeChat公式アカウントで顧客からのよくある質問に自動応答する",
             "basis": "README明記",
             "evidence_section": "What LangBot Can Do"
           }
         ],
         "first_trial": {
-          "goal": "CLIを利用してLangBotのセルフホスト環境を起動する",
+          "goal": "LangBotをローカル環境にセルフホスティングし、ブラウザで動作確認を行う",
           "steps": [
-            "macOSまたはLinux環境でターミナルを開く",
-            "curl -fsSL https://langbot.app/install.sh | bash コマンドを実行する",
-            "ブラウザで http://localhost:5300 にアクセスする"
+            "git clone https://github.com/langbot-app/LangBot",
+            "cd LangBot/docker",
+            "docker compose --profile all up -d"
           ],
-          "success_criteria": "ブラウザで http://localhost:5300 が正常に開き、LangBotの画面が確認できること"
+          "success_criteria": "ブラウザで http://localhost:5300 にアクセスできること"
         },
         "evidence_sections": [
           "What LangBot Can Do",
           "Quick Start",
           "Supported Chat Apps",
           "Supported AI Models and Tools",
-          "Capabilities",
-          "Built for Business and Team Operations"
+          "Capabilities"
         ],
-        "unconfirmed": [
-          "各プラットフォームごとの詳細なストリーミングやメディアサポートの仕様",
-          "具体的なプラグインやMCPサーバーの個別設定手順"
-        ],
+        "unconfirmed": [],
         "status": "ok",
         "model": "gemini-3.5-flash-lite",
         "cached": false,
-        "readme_sha": "5f80b51b7a061bcd86ea26c56fc9d8b43929d6c8",
-        "generated_at": "2026-12-11T20:04:09.007209+09:00"
+        "readme_sha": "e45687fe6c3b0ff39ee555e88b3b8613ea7898e5",
+        "generated_at": "2026-12-12T20:23:18.424802+09:00"
       }
     }
   ],
   "zenn": [
     {
-      "title": "2026年に技術横断チームで起きた変化",
-      "url": "https://zenn.dev/lincwell_inc/articles/frontend-platform-2026",
-      "author": "Toshihisa Tomatsu",
-      "published": "Thu, 10 Dec 2026 22:48:19 GMT",
-      "summary": "この記事は、Linc'well Advent Calendar 2026 11日目の記事です。 Linc'well フロントエンド基盤チームの外松です。 フロントエンド基盤チームは、複数のプロダクトチームをまたいでフロントエンドの横断的な課題解決や生産性向上に取り組み、開発基盤を整備する、いわゆる横断組織です。 2026年は、AIエージェントを使った開発が当たり前になりました。それにともない、横断チームとして取り組むことの優先順位や取れるアプローチも大きく変わった1年でした。"
+      "title": "コンテキストスイッチとの戦い",
+      "url": "https://zenn.dev/s_yoshida/articles/context-switch-battle",
+      "author": "y0sshii",
+      "published": "Fri, 11 Dec 2026 21:10:15 GMT",
+      "summary": "この記事はGENDA Advent Calendar 2026の12日目の記事です。5分ほどで読めます。 今年新卒でGENDAに入社したエンジニアの吉田です。アドカレ前夜に夏休みの宿題を思い出しながらセコセコ書いてます。 普段の開発では、Claude Codeのセッションを複数並列で動かしています。しかし、私は三角食べができないほどの直列人間なので、並列数が増えるにつれ、画面や作業を切り替えることに大きな負担を感じていました。 この記事では、その負担を減らすために開発環境をど"
+    },
+    {
+      "title": "あのチャットアプリ、電気通信事業法の届出って必要なんだっけ？",
+      "url": "https://zenn.dev/417/articles/masakazu-random-chat-law-20261211",
+      "author": "MAAAAAAAAAAA",
+      "published": "Fri, 11 Dec 2026 11:48:55 GMT",
+      "summary": "見知らぬ 1 人とランダムに繋がって 1 対 1 で話す匿名チャットを公開すると、「電気通信事業法の届出が要る」「出会い系サイト規制法に当たる」「無料なら対象外」といった指摘が飛び交う。 この記事は、その指摘を法令と官公庁の文書の原文に当てて切り分ける。 確認日は 2026 年 12 月 11 日です。この記事は法的助言ではありません。個別のサービスは、最後に挙げる窓口で確かめてください。窓口の回答も、後の捜査や裁判の判断を保証する物ではありません。 先に、この記事が前提にす"
+    },
+    {
+      "title": "富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
+      "url": "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
+      "author": "ymg_aq",
+      "published": "Fri, 11 Dec 2026 08:00:06 GMT",
+      "summary": "近年のAIの進歩を振り返ると、アルゴリズムやモデル構造の工夫と並んで、学習に投入できる計算量とデータ量が性能を大きく左右してきました。画像認識から自然言語処理、そして動画やロボティクスを扱う分野へと主戦場が広がるにつれて、必要とされる計算資源の桁は数年ごとに塗り替わっています。 我々チューリング株式会社は、カメラ映像のみからステアリングやアクセル、ブレーキといった運転操作を直接予測するE2E（End-to-End）自動運転AIを開発しています。2025年11月には都心の公道で"
+    },
+    {
+      "title": "「とりあえずアップデート」で終わらせないために、脆弱性の影響判定エージェントの運用を始めてみる",
+      "url": "https://zenn.dev/mediba/articles/75b93e3cbd04a2",
+      "author": "mdb_m_ymg",
+      "published": "Fri, 11 Dec 2026 07:39:11 GMT",
+      "summary": "新しい脆弱性が公開されたとき、「自分たちのサービスは影響を受けるのか」にすぐ答えられるでしょうか。 担当している領域なら答えられても、関わるシステムやチームが増えるほど、この問いには答えづらくなっていきます。 2026 年 10 月の PHP の脆弱性（CVE-2026-109618 / CVE-2026-109619）や、それに関連した情報漏洩のニュース以降、対応に忙しくされているエンジニアの方も多いのではないでしょうか。 私たちも複数のチームにまたがる 11 のリポジトリ"
+    },
+    {
+      "title": "AI が書いたコードを人間はどこまで把握すべきか？ Lean 4 と PBT から考える「仕様と実装の分離」",
+      "url": "https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation",
+      "author": "入田 関太郎(らむだ ふぁんたろう)",
+      "published": "Fri, 11 Dec 2026 07:26:26 GMT",
+      "summary": "AI が一瞬で何万行ものコードを生成する今、「そのコードのどこまでを人間が把握し、どこから先は読まなくていいのか」 を、経験的な祈りではなく論理的に切り分けられていますか？ 2026 年末、数学者のレヴェント・アルポゲ氏が Claude との協働で公開した リーマン予想の約 1,700 万行におよぶ Lean 4 証明（や直後の ABC 予想の命題定義 statements_only の公開）において、誰一人 1,700 万行を目視せずにわずか翌日に正しさを確信できたのは、「"
+    },
+    {
+      "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
+      "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
+      "author": "tesla",
+      "published": "Fri, 11 Dec 2026 06:09:51 GMT",
+      "summary": "本記事は個人の見解であり、所属するポート株式会社の公式見解ではありません。 2026年4月から8月まで、社内で「AIキャッチアップ会」という勉強会を毎週開いていました。火曜の夕方に30分、最新のAI情報を自分がひたすら話す会です。全16回やって、8月末で終わりにしました。 この記事では、会の形、16回で話したこと、そしてやめた理由を書きます。 もともと一部のチームで、自分が最新のAI情報をひたすら話す会をやっていました。VS CodeやGitHub Copilotの更新が週単"
+    },
+    {
+      "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
+      "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
+      "author": "karamage",
+      "published": "Fri, 11 Dec 2026 02:41:16 GMT",
+      "summary": "SDD（仕様駆動開発） 自然言語のマークダウン仕様書 自然言語メインのカスタムハーネス 実測に基づかない敵対的レビュー 人間による全行コードレビュー これらには、共通の1つの構造的欠陥を抱えています その欠陥とは 非決定論的なLLMの上に、非決定論的な仕様書と非決定論的なレビューを直列に積み上げる 「非決定論の掛け算」をしていることです。 みんな良かれと思って安全のために工程やルールを足したつもりが、実はAIの解釈の揺らぎやモデル差を掛け算で膨らませて過剰にトークンを消費し、"
+    },
+    {
+      "title": "Claude Code でプロジェクトの業務知識をためて、探す時間を考える時間に変えている",
+      "url": "https://zenn.dev/wisevine/articles/637e3bc236fcb5",
+      "author": "ikemoto",
+      "published": "Fri, 11 Dec 2026 00:00:11 GMT",
+      "summary": "あれ、それって前の会議で決まってましたっけ？ プロジェクトの打ち合わせで、何度この一言を口にしたか分かりません。自分で聞いておいて、自分でも見つけられない。 WiseVine で自治体向けシステムの導入プロジェクトでリーダー（PL）をしている池本です。ここ数か月で、探す時間が減り、考える時間が増えました。仕事がどう変わったか、そのために記録の残し方をどう変えたかを書きます。例はすべて作り話の会議です。 打ち合わせの前 前：過去の議事録を遡って「前回どこまで決まったか」を探して"
     },
     {
       "title": "AIスロップは「書く前」に生まれている。資料レビューで気づいた原因と対策案",
@@ -913,46 +997,11 @@
       "summary": "メンバーに資料作成をお願いしたら、AIが書いたそれっぽい文章が出てきて、レビューがかえって重くなった。そんな経験はないでしょうか。 いわゆるAIスロップです。自分もこの問題に直面し、いろいろ教えたり見せたりしましたが、大きな改善は見られませんでした。原因を掘り下げてたどり着いた結論は、次のとおりです。 AIスロップは「書く前」に生まれている。依頼者との認識合わせのような上手な仕事の進め方が、AIによって「やったほうがいいこと」から「やるべきこと」に変わった。それができないまま"
     },
     {
-      "title": "CREからテックリードになったら",
-      "url": "https://zenn.dev/koyo/articles/9621332f792bb2",
-      "author": "miyamu",
-      "published": "Thu, 10 Dec 2026 17:16:29 GMT",
-      "summary": "この記事は CRE Camp Advent Calendar 2026 11日目の記事です。 私は現在テックリードをしています。ここ最近では YAPC::Tokyo 2026 へ登壇しました。 実は2021年後半ごろから CRE を3年ほど行っていました。その間 CRE チームのリーダーを行ったり、その引継ぎをしたりもしていました。まだこの時はCREという言葉も普及しておらず、CREを行う中での日々の取り組みを発信していました。 最近は CRE という言葉も徐々に普及し始め、"
-    },
-    {
-      "title": "『ビジネス課題を解決する技術』5 章の厳密解を RPID で求める",
-      "url": "https://zenn.dev/espeon011/articles/b251dc09d8536c",
-      "author": "espeon011",
-      "published": "Thu, 10 Dec 2026 15:13:24 GMT",
-      "summary": "本記事は「数理最適化 Advent Calendar 2026」11 日目の記事です. 最近, 社内の勉強会で森下光之助著『ビジネス課題を解決する技術 数理モデルの力を引き出す 3 ステップフレームワーク』の読み合せをしています. 広告出稿を効果的に行うことを題材に統計モデルを作成し数理最適化問題を解くことでビジネス判断にデータを活用するプロセスを実務者の視点から解説しているとても面白い本です. その中の 5 章「離散最適化で広告出稿番組を選択する」の中では次のような問題を解"
-    },
-    {
-      "title": "今、セキュリティチームに必要なこと",
-      "url": "https://zenn.dev/safie_inc/articles/6fcaf62d4ebb0b",
-      "author": "masakane",
-      "published": "Thu, 10 Dec 2026 15:00:07 GMT",
-      "summary": "この記事はセーフィー Advent Calendar 11日目の記事です。 こんにちは！サイバーセキュリティチームのマネジメントをしている金原です。 みなさん、お元気ですか？ 脆弱性対応やインシデント対応に疲れていませんか？ サイバー攻撃にAIが使われるようになりました。脆弱性対応やインシデント対応の頻度も増えてきました。各社同じ状況かと思います。特に、セキュリティチームやセキュリティ担当者には負荷の高い状況が続いていますよね。（がんばれ！） さて、このように状況が目まぐるし"
-    },
-    {
       "title": "64bit の Excel が Application.Run で落ちるバグ",
       "url": "https://zenn.dev/prizmprograms/articles/excel-run-crash-64bit",
       "author": "ぷりずむぷろぐらむ",
       "published": "Thu, 10 Dec 2026 15:00:07 GMT",
       "summary": "この記事は Excel-Fun.xls* Advent Calendar 2026 の 11 日目の記事です。 次の条件がそろっているとき、Run で呼んだ関数を途中で終了すると、呼ばれた Excel が落ちます。 64bit 版の Excel 別のプログラム (VBA や PowerShell など) から、As Excel.Application のように型を決めて動かしている 呼んだ関数が文字列・オブジェクト・配列を返す Microsoft 365 の Excel (ビ"
-    },
-    {
-      "title": "アプリのリリースフローを改善した話",
-      "url": "https://zenn.dev/mitene/articles/mitene-release-flow-2026",
-      "author": "ひっか",
-      "published": "Thu, 10 Dec 2026 08:32:38 GMT",
-      "summary": "MIXI DEVELOPERS Advent Calendar 2026の10日目の記事です。 「家族アルバム みてね」（以下 みてね）でモバイルアプリエンジニアをしている hicka04 です。 みてねでは、基本的に(※)2週間に1回のペースでアプリのリリースを行っております。(※連休や祝日等による例外あり) AIによってたくさんの機能を追加/改善できるようになった今、「最大で2週間待たないとユーザーに機能を届けることができない」というボトルネックになっていました。 しかし"
-    },
-    {
-      "title": "CPUで軽快に動く日本語音声認識モデル「Kanaria v1.0」を公開しました",
-      "url": "https://zenn.dev/parakeet_tech/articles/7f823ba46b11a0",
-      "author": "nadare",
-      "published": "Thu, 10 Dec 2026 07:59:32 GMT",
-      "summary": "Parakeet株式会社でResearcherをしている金子（nadare）です。 CPUのみで動くリアルタイムAIボイスチェンジャーのParavoの研究開発をしております。 このたび、CPUで軽快に動く日本語音声認識（ASR）モデル「Kanaria v1.0」を、オープンウェイトで公開しました。オープンウェイトのフロンティアモデルと比較して優れた推論効率を実現し、特に話し言葉の書き起こしにおいて強い性能を発揮します。 図1：日本語ASRの精度と速度。 横軸のRTF（Real"
     },
     {
       "title": "DGX Spark2台でDeepSeek-V4.1-Flashを高速化した記録",
@@ -981,20 +1030,6 @@
       "author": "たかき",
       "published": "Thu, 10 Dec 2026 02:00:07 GMT",
       "summary": "※この記事は「COUNTER WORKS Advent Calendar 2026」の10日目の記事です。 こんにちは。株式会社カウンターワークスでインターンをしています、たかきです。 この記事では、ソフトウェアエンジニアとしての土台がないうちは、成長の機会を自分から作る必要がある、という考えについて書きます。 これは、経験の浅いわたしが、AIに頼るのを我慢して自力をつけたら、よりAIを使いこなせるようになった経験をもとに、楽な方へ流されないための戒めも込めて書いたものです。"
-    },
-    {
-      "title": "電話番号って、調べると面倒くさい",
-      "url": "https://zenn.dev/dress_code/articles/phone-number-validation",
-      "author": "lion",
-      "published": "Thu, 10 Dec 2026 01:00:09 GMT",
-      "summary": "Dress CodeのProduct & Technologyのらいおん (@liondresscode) です 寒さって何かこう身が引き締まると同時に寂しさも運んできますよね、嫌いです 今日は電話番号の話をします ギリシャの国番号 +30 は2カラムを先に連結すると、誤って入力された国番号 3 が電話番号側の 0 を巻き込み、全体がギリシャの番号として検証を通ることがあります libphonenumber-js ではM2M専用番号を原則扱えず、日本の 0200 で始まる14"
-    },
-    {
-      "title": "AIに本当に奪ってほしい仕事をやらせる - Jev触ってみた",
-      "url": "https://zenn.dev/digitalio/articles/9786ab7bf02e9d",
-      "author": "ぐり",
-      "published": "Thu, 10 Dec 2026 01:00:06 GMT",
-      "summary": "こんにちは！株式会社DIGITALIOでエンジニアをしているぐり（@_guri3）です。 この記事は DIGITALIO アドベントカレンダー2026 12/10 の記事です。 自分は毎年アドベントカレンダーを、普段気になっていたけど触れていなかった技術を触ってみる機会として活用しています。今年は、若干流行に乗り遅れている感じがしますが、2026年9月に TypeSafe AI から発表された判断特化モデル「Jev」を触ってみました。 Jev は、TypeSafe AI が「"
     },
     {
       "title": "いま、あえて手でコードを書いてみる",
@@ -1042,17 +1077,18 @@
   "common_terms": [
     "design",
     "openai",
+    "llm",
+    "claude",
     "nvidia",
     "react",
-    "run",
-    "works",
     "gpu",
-    "claude"
+    "run",
+    "works"
   ],
   "ai_analysis": {
     "enabled": true,
     "model": "gemini-3.5-flash-lite",
-    "successful": 9,
+    "successful": 10,
     "total": 10
   },
   "verification": {
