@@ -1,0 +1,68 @@
+{
+  "summary_ja": "OpenWorkerは、日常的な作業の調査、執筆、コードレビュー、タスクの実行を行うためのデスクトップアプリおよびエージェント開発用ハーネスSDKです。",
+  "capabilities": [
+    {
+      "text": "調査やファイル、ノートをもとに、ブリーフ、文書、スプレッドシート、レポートを作成する。",
+      "evidence_section": "What you can do with the Desktop App"
+    },
+    {
+      "text": "コードや依存関係のスキャン、クラウド設定のレビュー、インシデントの調査を行い、セキュリティリスクを確認する。",
+      "evidence_section": "What you can do with the Desktop App"
+    },
+    {
+      "text": "クラウドプロバイダーのモデルまたはOllamaなどのローカルモデルを接続して利用する。",
+      "evidence_section": "What you can do with the Desktop App"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "会議のノートを読み込ませ、重要な決定事項や次のステップをまとめた1ページのブリーフを作成させる。",
+      "basis": "README明記",
+      "evidence_section": "Try your first task"
+    },
+    {
+      "text": "Slack上でメンションを送り、デスクトップ上でタスクを実行してスレッドに返信する。",
+      "basis": "README明記",
+      "evidence_section": "What you can do with the Desktop App"
+    },
+    {
+      "text": "朝のブリーフや週報などの繰り返し行う作業をスケジュールして自動化する。",
+      "basis": "README明記",
+      "evidence_section": "What you can do with the Desktop App"
+    }
+  ],
+  "first_trial": {
+    "goal": "会議のノートから重要な決定事項などをまとめたブリーフを作成する",
+    "steps": [
+      "Settings → Models & Keysを開き、モデルプロバイダーまたはローカルモデルを接続する。",
+      "テキストやMarkdownのノートが含まれるフォルダへのアクセスをセッションに与える。",
+      "「Read the meeting notes in this folder. Create a one-page brief...」というリクエストを貼り付けて実行し、承認やツールのアクティビティを確認する。"
+    ],
+    "success_criteria": "ワーキングフォルダ内に brief.md が作成され、内容に主要な決定事項や次のステップがまとまっていること。"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "WorkerBots terminal",
+    "Use the OpenWorker Desktop App",
+    "Build agentic apps using OpenWorker harness SDK",
+    "What you can do with the Desktop App",
+    "Try your first task",
+    "Governed by design",
+    "Bring your own model",
+    "Desktop App privacy",
+    "Documentation",
+    "Run the Desktop App from source",
+    "Repository layout",
+    "Built on aisuite",
+    "Contributing",
+    "License"
+  ],
+  "unconfirmed": [
+    "Windows 10/11 (x64) buildのコード署名完了時期の詳細"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "a6b8e83b99e835ed4b4b64d95a30cc86580459c2",
+  "generated_at": "2026-12-13T18:14:27.350207+09:00"
+}

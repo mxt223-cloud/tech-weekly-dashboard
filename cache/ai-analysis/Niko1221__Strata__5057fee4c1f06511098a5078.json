@@ -1,0 +1,55 @@
+{
+  "summary_ja": "Strataは、Windows、Linux、Macなどの幅広いコンシューマー向けハードウェアで強力なAIモデルをローカル実行できる無料のオープンソース推論エンジンおよびデスクトップ・ターミナルアプリです。",
+  "capabilities": [
+    {
+      "text": "Windows、Linux、Mac向けのデスクトップアプリおよびターミナルアプリによるワンクリックインストールと実行機能。",
+      "evidence_section": "Install"
+    },
+    {
+      "text": "NVIDIA、AMD、Intel、Apple Siliconといった多様なハードウェアのサポート。",
+      "evidence_section": "Hardware"
+    },
+    {
+      "text": "OpenAIおよびAnthropic互換のAPIを通じた外部ツール連携機能。",
+      "evidence_section": "Tools"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "自分のコンピュータ上でローカルにAIとチャットしたり、コードを書いたり、画像を扱ったりする。",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "Claude CodeやOpenCodeなどのコーディングツールからローカルAIを利用する。",
+      "basis": "README明記",
+      "evidence_section": "Tools"
+    }
+  ],
+  "first_trial": {
+    "goal": "ターミナルアプリを使用してStrataをインストールし、モデルを起動する",
+    "steps": [
+      "Linux / Macの場合は提供されるcurlコマンドを実行してインストールする",
+      "Windows PowerShellの場合は提供されるirmコマンドを実行してインストールする",
+      "strata launchコマンドを実行してプロンプトに従いモデルをダウンロード・起動する"
+    ],
+    "success_criteria": "ターミナルでstrata launchを実行し、プロンプトに従ってモデルが起動すること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Models",
+    "Install",
+    "Hardware",
+    "Tools",
+    "Help"
+  ],
+  "unconfirmed": [
+    "サポートされている全モデルの詳細なパフォーマンス数値",
+    "APIの完全な仕様とエンドポイント一覧"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "d9886aa5b5e4d0913f30d38ea84f535fc17054dc",
+  "generated_at": "2026-12-13T18:14:24.295318+09:00"
+}

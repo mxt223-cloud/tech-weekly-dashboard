@@ -1,0 +1,60 @@
+{
+  "summary_ja": "LangBotは、Discord、Slack、Telegram、WeChat、LINEなどのチャットアプリにAIエージェントやワークフローを統合するためのオープンソースプラットフォームです。Dify、Coze、n8n、各種LLMと連携し、コミュニティ管理やルーティン作業の自動化を実現します。",
+  "capabilities": [
+    {
+      "text": "Discord、Telegram、Slack、LINE、WeChatなどの様々なチャットアプリへの統合",
+      "evidence_section": "Supported Chat Apps"
+    },
+    {
+      "text": "OpenAI、Anthropic Claude、Google Gemini、DeepSeekなどのクラウドモデルやOllamaによるローカルモデル、およびDify、Coze、n8n等の外部アプリとの連携",
+      "evidence_section": "Supported AI Models and Tools"
+    },
+    {
+      "text": "メッセージ履歴やモデル呼び出しログ、利用状況の監視といったオブザーバビリティ機能",
+      "evidence_section": "Capabilities"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "コミュニティの管理（Discord、Telegram、QQグループでの質問への回答や議論への参加）",
+      "basis": "README明記",
+      "evidence_section": "What LangBot Can Do"
+    },
+    {
+      "text": "チームの業務支援（Slack、Lark、DingTalk、WeComを通じた社内ドキュメントの検索や議論の要約）",
+      "basis": "README明記",
+      "evidence_section": "What LangBot Can Do"
+    },
+    {
+      "text": "顧客からの問い合わせ対応（製品ガイドやFAQを元にしたWeComやWeChat公式アカウントでの自動応答）",
+      "basis": "README明記",
+      "evidence_section": "What LangBot Can Do"
+    }
+  ],
+  "first_trial": {
+    "goal": "LangBotをローカル環境にインストールし、起動してWebダッシュボードにアクセスする",
+    "steps": [
+      "macOSまたはLinuxの場合、以下のコマンドを実行する: curl -fsSL https://langbot.app/install.sh | bash",
+      "Windows(PowerShell)の場合、以下のコマンドを実行する: irm https://langbot.app/install.ps1 | iex",
+      "インストール完了後、ブラウザで http://localhost:5300 にアクセスする"
+    ],
+    "success_criteria": "ブラウザで http://localhost:5300 にアクセスし、LangBotの画面が表示されること"
+  },
+  "evidence_sections": [
+    "What LangBot Can Do",
+    "Quick Start",
+    "Supported Chat Apps",
+    "Supported AI Models and Tools",
+    "Capabilities",
+    "Let AI Agents Deploy and Manage LangBot"
+  ],
+  "unconfirmed": [
+    "具体的なプラグインの独自開発手順の詳細",
+    "有料プランや商用サポートの具体的な価格体系"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "b390a2e752e86848fc5849f91635608090acebd7",
+  "generated_at": "2026-12-13T18:14:20.810585+09:00"
+}
