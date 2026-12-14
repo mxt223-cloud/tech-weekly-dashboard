@@ -1,0 +1,54 @@
+{
+  "summary_ja": "Context Modeは、コーディングエージェントのコンテキストウィンドウを肥大化させないための無料のローカルプラグインです。ツール出力をローカルのSQLiteインデックスとサンドボックスで管理し、必要な部分だけをエージェントに提供することでデータ量を大幅に削減します。",
+  "capabilities": [
+    {
+      "text": "ローカルのサンドボックスおよびSQLiteインデックスを使用して、ツール出力をエージェントのコンテキストウィンドウ外に保持する",
+      "evidence_section": "Why"
+    },
+    {
+      "text": "プラグインのデータや使用状況をすべて自身のマシン上に保存し、テレメトリデータを一切送信しない",
+      "evidence_section": "Why"
+    },
+    {
+      "text": "Code Modeにより、エージェントが短いスクリプトを書くことで必要な出力のみをコンテキストに送る",
+      "evidence_section": "Why"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "GitHub CLIを使って多数のIssueやプルリクエストの一覧を取得し、コンテキストサイズを大幅に削減する",
+      "basis": "README明記",
+      "evidence_section": "Use cases"
+    },
+    {
+      "text": "Vitestなどのテスト実行結果やBiomeなどのリント結果の膨大な出力をローカルで処理・インデックス化する",
+      "basis": "README明記",
+      "evidence_section": "Use cases"
+    },
+    {
+      "text": "DockerのコンテナログやTerraformのプラン結果など、大量のログ出力を効率的に管理・参照する",
+      "basis": "README明記",
+      "evidence_section": "Use cases"
+    }
+  ],
+  "first_trial": {
+    "goal": "プラグインのインストールおよび導入の確認を行う",
+    "steps": [
+      "プラグインのインストールまたは利用に関するREADMEの「Install」および「Try it」セクションを参照する"
+    ],
+    "success_criteria": "プラグインが正しくセットアップされ、動作確認ができること"
+  },
+  "evidence_sections": [
+    "Why",
+    "Use cases",
+    "Security and privacy"
+  ],
+  "unconfirmed": [
+    "具体的なインストールコマンドや具体的な実行コマンド（READMEの抜粋内に対象セクションの記載がないため）"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "69f14950ddc581bd295a187664a99be819538d44",
+  "generated_at": "2026-12-14T18:38:38.793625+09:00"
+}

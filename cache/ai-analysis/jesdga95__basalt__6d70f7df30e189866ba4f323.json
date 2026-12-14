@@ -1,0 +1,63 @@
+{
+  "summary_ja": "Basaltは、NVIDIA Blackwell GPUに最適化された大規模言語モデル向けのローカル推論エンジンです。OpenAIおよびAnthropicのAPI互換サーバーを提供し、複数の主要な言語モデルをサポートします。",
+  "capabilities": [
+    {
+      "text": "NVIDIA Blackwell GPUおよびLinux/Windows環境でのローカル推論の実行",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "OpenAIおよびAnthropic API互換のサーバー機能の提供",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "QwenやDeepSeekなどの複数の大規模言語モデルのサポート",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "ローカル環境での大規模言語モデルの推論とAPIサーバーの運用",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "PDFやテキストなどのドキュメントの読み込み処理",
+      "basis": "README明記",
+      "evidence_section": "Models"
+    },
+    {
+      "text": "一部モデルにおける動画データの読み込み処理",
+      "basis": "README明記",
+      "evidence_section": "Video"
+    }
+  ],
+  "first_trial": {
+    "goal": "プレビルドアーカイブを展開してサーバーを起動し、モデルの動作を確認する",
+    "steps": [
+      "cd basalt-vX.Y.Z-linux-x64",
+      "uv sync",
+      "bin/basalt doctor",
+      "uv tool run --from huggingface-hub hf download jesdga/Qwen4-35B-A3B-Basalt Qwen4-35B-A3B-NVFP4.basalt --local-dir models",
+      "bin/basalt serve --config basalt_config.json"
+    ],
+    "success_criteria": "コンソールログに「loaded」と表示され、エンドポイントから応答が得られること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Requirements",
+    "Quick start",
+    "Models",
+    "Video",
+    "Documentation",
+    "Credits",
+    "License"
+  ],
+  "unconfirmed": [
+    "特定のハードウェア環境以外の詳細なパフォーマンス数値"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "d6c3d2dc24addaede049bdcaaebabb253d7c5f3e",
+  "generated_at": "2026-12-14T18:38:41.704806+09:00"
+}

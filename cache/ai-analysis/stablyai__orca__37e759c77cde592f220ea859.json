@@ -1,0 +1,58 @@
+{
+  "summary_ja": "Orcaは、ターミナルで動作する様々なCLIエージェント（Claude Code、Codex、Grokなど）を管理・実行・オーケストレーションするためのデスクトップ・モバイル向けエージェントIDEです。",
+  "capabilities": [
+    {
+      "text": "Slack、Linear、GitHubからボットに依頼してバグ修正などのタスクを実行させ、テスト済みのプルリクエストを受け取ることができる。",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "大規模なタスクを1つのエージェントに渡し、作業を分割して独自のワークスペースでワーーカーエージェントを起動・統合できる。",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "リモートサーバーのペアリング、SSHホストでの作業、クラウドVMの利用など、場所を選ばずエージェントを稼働させ続けられる。",
+      "evidence_section": "Features"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "Slackやスマホからエージェントにバグ修正を指示し、作成されたプルリクエストをレビューする。",
+      "basis": "README明記",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "モバイルアプリと連携し、外出先でもエージェントからの通知確認やチャットでの返信を行う。",
+      "basis": "README明記",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "複数のエージェントを並行して独立したワークツリー環境で稼働させ、互いに干渉することなく作業を進める。",
+      "basis": "README明記",
+      "evidence_section": "Features"
+    }
+  ],
+  "first_trial": {
+    "goal": "デスクトップアプリまたはパッケージマネージャーを使用してOrcaをインストールする。",
+    "steps": [
+      "https://orca.dev/download からダウンロードするか、macOSの場合は `brew install --cask stablyai/orca/orca` を実行する。"
+    ],
+    "success_criteria": "Orcaがデスクトップ環境にインストールされ、起動できること。"
+  },
+  "evidence_sections": [
+    "Features",
+    "Supported Agents",
+    "Install",
+    "Community & Support",
+    "Developing",
+    "Signed Builds",
+    "License"
+  ],
+  "unconfirmed": [
+    "具体的なソースコードレベルの内部実装詳細や詳細なコントリビューション手順"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "9b0b48f939c5a86ce493a88e2bf3f7c3172f99ba",
+  "generated_at": "2026-12-14T18:38:49.273578+09:00"
+}

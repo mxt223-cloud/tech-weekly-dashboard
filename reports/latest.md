@@ -1,7 +1,7 @@
-# Tech Daily — 2026-12-13
+# Tech Daily — 2026-12-14
 
-生成日時: 2026-12-13T18:14:31.374355+09:00  
-AI分析: 6/10件成功（gemini-3.5-flash-lite）
+生成日時: 2026-12-14T18:38:49.429617+09:00  
+AI分析: 7/10件成功（gemini-3.5-flash-lite）
 
 
 ## 1. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
@@ -9,7 +9,7 @@ AI分析: 6/10件成功（gemini-3.5-flash-lite）
 **概要:** Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
 
 - 言語: Rust
-- 今週のスター: 8325
+- 今週のスター: 8800
 - ライセンス: Apache-2.0
 - AI分析状態: api_error
 
@@ -40,13 +40,50 @@ AI分析: 6/10件成功（gemini-3.5-flash-lite）
 
 
 
-## 2. [jesdga95/basalt](https://github.com/jesdga95/basalt)
+## 2. [RinDig/icm-architect](https://github.com/RinDig/icm-architect)
 
-**概要:** Local inference engine optimized for NVIDIA Blackwell
+**概要:** icm-architectは、任意のプロセスやアイデア、問題をICM workspace（エージェントアーキテクチャとしてのフォルダ構造）に設計したり、既存のフォルダを再構造化したりするためのエージェントスキルです。
 
-- 言語: C++
-- 今週のスター: 3362
+- 言語: Python
+- 今週のスター: 5251
 - ライセンス: MIT
+- AI分析状態: ok
+
+### できること
+
+- アイデアやプロセスから最小限のICM workspaceを構築する（Buildモード）（根拠: What it does）
+
+- 既存のフォルダを監査して分類し、移行マップの提案および移行と検証を行う（Restructureモード）（根拠: What it does）
+
+
+### 利用例
+
+- プロセスのアイデアをエージェント向けのフォルダ構造に設計する（README明記／根拠: What it does）
+
+- 既存のリポジトリやフォルダをICM workspaceに再構造化する（README明記／根拠: What it does）
+
+
+### 最初に試すこと
+
+icm-architectスキルを配置してエージェントに構造化を依頼する
+
+1. icm-architectフォルダを対応するエージェントのスキルフォルダに配置する
+
+2. エージェントに「ICM this」または「structure this for agents」と依頼する
+
+
+成功の目安: エージェントがスキルを読み込み、ワークスペースの構築や構造化を開始すること
+
+未確認: Gemini CLIでのスキルインストールに用いる具体的なGit URL
+
+
+## 3. [langbot-app/LangBot](https://github.com/langbot-app/LangBot)
+
+**概要:** AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
+
+- 言語: Python
+- 今週のスター: 4981
+- ライセンス: Apache-2.0
 - AI分析状態: api_error
 
 ### できること
@@ -76,12 +113,98 @@ AI分析: 6/10件成功（gemini-3.5-flash-lite）
 
 
 
-## 3. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+## 4. [mksglu/context-mode](https://github.com/mksglu/context-mode)
+
+**概要:** Context Modeは、コーディングエージェントのコンテキストウィンドウを肥大化させないための無料のローカルプラグインです。ツール出力をローカルのSQLiteインデックスとサンドボックスで管理し、必要な部分だけをエージェントに提供することでデータ量を大幅に削減します。
+
+- 言語: JavaScript
+- 今週のスター: 3596
+- ライセンス: NOASSERTION
+- AI分析状態: ok
+
+### できること
+
+- ローカルのサンドボックスおよびSQLiteインデックスを使用して、ツール出力をエージェントのコンテキストウィンドウ外に保持する（根拠: Why）
+
+- プラグインのデータや使用状況をすべて自身のマシン上に保存し、テレメトリデータを一切送信しない（根拠: Why）
+
+- Code Modeにより、エージェントが短いスクリプトを書くことで必要な出力のみをコンテキストに送る（根拠: Why）
+
+
+### 利用例
+
+- GitHub CLIを使って多数のIssueやプルリクエストの一覧を取得し、コンテキストサイズを大幅に削減する（README明記／根拠: Use cases）
+
+- Vitestなどのテスト実行結果やBiomeなどのリント結果の膨大な出力をローカルで処理・インデックス化する（README明記／根拠: Use cases）
+
+- DockerのコンテナログやTerraformのプラン結果など、大量のログ出力を効率的に管理・参照する（README明記／根拠: Use cases）
+
+
+### 最初に試すこと
+
+プラグインのインストールおよび導入の確認を行う
+
+1. プラグインのインストールまたは利用に関するREADMEの「Install」および「Try it」セクションを参照する
+
+
+成功の目安: プラグインが正しくセットアップされ、動作確認ができること
+
+未確認: 具体的なインストールコマンドや具体的な実行コマンド（READMEの抜粋内に対象セクションの記載がないため）
+
+
+## 5. [jesdga95/basalt](https://github.com/jesdga95/basalt)
+
+**概要:** Basaltは、NVIDIA Blackwell GPUに最適化された大規模言語モデル向けのローカル推論エンジンです。OpenAIおよびAnthropicのAPI互換サーバーを提供し、複数の主要な言語モデルをサポートします。
+
+- 言語: C++
+- 今週のスター: 3397
+- ライセンス: MIT
+- AI分析状態: ok
+
+### できること
+
+- NVIDIA Blackwell GPUおよびLinux/Windows環境でのローカル推論の実行（根拠: README冒頭）
+
+- OpenAIおよびAnthropic API互換のサーバー機能の提供（根拠: README冒頭）
+
+- QwenやDeepSeekなどの複数の大規模言語モデルのサポート（根拠: README冒頭）
+
+
+### 利用例
+
+- ローカル環境での大規模言語モデルの推論とAPIサーバーの運用（README明記／根拠: README冒頭）
+
+- PDFやテキストなどのドキュメントの読み込み処理（README明記／根拠: Models）
+
+- 一部モデルにおける動画データの読み込み処理（README明記／根拠: Video）
+
+
+### 最初に試すこと
+
+プレビルドアーカイブを展開してサーバーを起動し、モデルの動作を確認する
+
+1. cd basalt-vX.Y.Z-linux-x64
+
+2. uv sync
+
+3. bin/basalt doctor
+
+4. uv tool run --from huggingface-hub hf download jesdga/Qwen4-35B-A3B-Basalt Qwen4-35B-A3B-NVFP4.basalt --local-dir models
+
+5. bin/basalt serve --config basalt_config.json
+
+
+成功の目安: コンソールログに「loaded」と表示され、エンドポイントから応答が得られること
+
+未確認: 特定のハードウェア環境以外の詳細なパフォーマンス数値
+
+
+## 6. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 
 **概要:** Decepticonは、レッドチーム活動を自律的に実行するためのAIエージェントプラットフォームです。再帰的な攻撃チェーン、インタラクティブシェル、サンドボックス分離などを特徴としています。
 
 - 言語: Python
-- 今週のスター: 3784
+- 今週のスター: 3924
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -119,55 +242,12 @@ OSSのDecepticonリリースをインストールし、対話型CLIを起動す�
 
 
 
-## 4. [langbot-app/LangBot](https://github.com/langbot-app/LangBot)
-
-**概要:** LangBotは、Discord、Slack、Telegram、WeChat、LINEなどのチャットアプリにAIエージェントやワークフローを統合するためのオープンソースプラットフォームです。Dify、Coze、n8n、各種LLMと連携し、コミュニティ管理やルーティン作業の自動化を実現します。
-
-- 言語: Python
-- 今週のスター: 4248
-- ライセンス: Apache-2.0
-- AI分析状態: ok
-
-### できること
-
-- Discord、Telegram、Slack、LINE、WeChatなどの様々なチャットアプリへの統合（根拠: Supported Chat Apps）
-
-- OpenAI、Anthropic Claude、Google Gemini、DeepSeekなどのクラウドモデルやOllamaによるローカルモデル、およびDify、Coze、n8n等の外部アプリとの連携（根拠: Supported AI Models and Tools）
-
-- メッセージ履歴やモデル呼び出しログ、利用状況の監視といったオブザーバビリティ機能（根拠: Capabilities）
-
-
-### 利用例
-
-- コミュニティの管理（Discord、Telegram、QQグループでの質問への回答や議論への参加）（README明記／根拠: What LangBot Can Do）
-
-- チームの業務支援（Slack、Lark、DingTalk、WeComを通じた社内ドキュメントの検索や議論の要約）（README明記／根拠: What LangBot Can Do）
-
-- 顧客からの問い合わせ対応（製品ガイドやFAQを元にしたWeComやWeChat公式アカウントでの自動応答）（README明記／根拠: What LangBot Can Do）
-
-
-### 最初に試すこと
-
-LangBotをローカル環境にインストールし、起動してWebダッシュボードにアクセスする
-
-1. macOSまたはLinuxの場合、以下のコマンドを実行する: curl -fsSL https://langbot.app/install.sh | bash
-
-2. Windows(PowerShell)の場合、以下のコマンドを実行する: irm https://langbot.app/install.ps1 | iex
-
-3. インストール完了後、ブラウザで http://localhost:5300 にアクセスする
-
-
-成功の目安: ブラウザで http://localhost:5300 にアクセスし、LangBotの画面が表示されること
-
-未確認: 具体的なプラグインの独自開発手順の詳細／有料プランや商用サポートの具体的な価格体系
-
-
-## 5. [thesysdev/openui](https://github.com/thesysdev/openui)
+## 7. [thesysdev/openui](https://github.com/thesysdev/openui)
 
 **概要:** OpenUIは、モデルが生成するUIを効率的にストリーミングおよび構造化するためのオープン標準のフルスタックフレームワークです。独自の言語「OpenUI Lang」を用いてトークン消費量を削減し、ReactやVue、Svelte、Angular、SwiftUI、Jetpack Compose、主要なチャットプラットフォームに対応したレンダリング機能を提供します。
 
 - 言語: TypeScript
-- 今週のスター: 5302
+- 今週のスター: 4643
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -201,14 +281,14 @@ OpenUIの初期アプリをCLIで迅速に作成して、ストリーミング�
 未確認: 詳細な内部レンダリングの最適化アルゴリズムの実装詳細／将来サポートされる予定の追加プラットフォームや言語の具体的なロードマップ
 
 
-## 6. [Niko1221/Strata](https://github.com/Niko1221/Strata)
+## 8. [Niko1221/Strata](https://github.com/Niko1221/Strata)
 
 **概要:** Strataは、Windows、Linux、Macなどの幅広いコンシューマー向けハードウェアで強力なAIモデルをローカル実行できる無料のオープンソース推論エンジンおよびデスクトップ・ターミナルアプリです。
 
 - 言語: C++
-- 今週のスター: 9798
+- 今週のスター: 9653
 - ライセンス: MIT
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -242,180 +322,109 @@ OpenUIの初期アプリをCLIで迅速に作成して、ストリーミング�
 未確認: サポートされている全モデルの詳細なパフォーマンス数値／APIの完全な仕様とエンドポイント一覧
 
 
-## 7. [andrewyng/openworker](https://github.com/andrewyng/openworker)
+## 9. [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
 
-**概要:** OpenWorkerは、日常的な作業の調査、執筆、コードレビュー、タスクの実行を行うためのデスクトップアプリおよびエージェント開発用ハーネスSDKです。
+**概要:** Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
 
-- 言語: Python
-- 今週のスター: 2656
+- 言語: TypeScript
+- 今週のスター: 2340
+- ライセンス: AGPL-3.0
+- AI分析状態: api_error
+
+### できること
+
+- READMEから確認できませんでした。
+
+
+### 利用例
+
+- READMEから確認できませんでした。
+
+
+### 最初に試すこと
+
+未確認
+
+
+成功の目安: 未確認
+
+未確認: Gemini API HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+
+
+## 10. [stablyai/orca](https://github.com/stablyai/orca)
+
+**概要:** Orcaは、ターミナルで動作する様々なCLIエージェント（Claude Code、Codex、Grokなど）を管理・実行・オーケストレーションするためのデスクトップ・モバイル向けエージェントIDEです。
+
+- 言語: TypeScript
+- 今週のスター: 19830
 - ライセンス: MIT
 - AI分析状態: ok
 
 ### できること
 
-- 調査やファイル、ノートをもとに、ブリーフ、文書、スプレッドシート、レポートを作成する。（根拠: What you can do with the Desktop App）
+- Slack、Linear、GitHubからボットに依頼してバグ修正などのタスクを実行させ、テスト済みのプルリクエストを受け取ることができる。（根拠: Features）
 
-- コードや依存関係のスキャン、クラウド設定のレビュー、インシデントの調査を行い、セキュリティリスクを確認する。（根拠: What you can do with the Desktop App）
+- 大規模なタスクを1つのエージェントに渡し、作業を分割して独自のワークスペースでワーーカーエージェントを起動・統合できる。（根拠: Features）
 
-- クラウドプロバイダーのモデルまたはOllamaなどのローカルモデルを接続して利用する。（根拠: What you can do with the Desktop App）
-
-
-### 利用例
-
-- 会議のノートを読み込ませ、重要な決定事項や次のステップをまとめた1ページのブリーフを作成させる。（README明記／根拠: Try your first task）
-
-- Slack上でメンションを送り、デスクトップ上でタスクを実行してスレッドに返信する。（README明記／根拠: What you can do with the Desktop App）
-
-- 朝のブリーフや週報などの繰り返し行う作業をスケジュールして自動化する。（README明記／根拠: What you can do with the Desktop App）
-
-
-### 最初に試すこと
-
-会議のノートから重要な決定事項などをまとめたブリーフを作成する
-
-1. Settings → Models & Keysを開き、モデルプロバイダーまたはローカルモデルを接続する。
-
-2. テキストやMarkdownのノートが含まれるフォルダへのアクセスをセッションに与える。
-
-3. 「Read the meeting notes in this folder. Create a one-page brief...」というリクエストを貼り付けて実行し、承認やツールのアクティビティを確認する。
-
-
-成功の目安: ワーキングフォルダ内に brief.md が作成され、内容に主要な決定事項や次のステップがまとまっていること。
-
-未確認: Windows 10/11 (x64) buildのコード署名完了時期の詳細
-
-
-## 8. [Infisical/infisical](https://github.com/Infisical/infisical)
-
-**概要:** Infisicalは、機密情報、証明書、特権アクセス、AIエージェントのアクセスなどを一元管理できるオープンソースのセキュリティインフラストラクチャプラットフォームです。
-
-- 言語: TypeScript
-- 今週のスター: 2254
-- ライセンス: NOASSERTION
-- AI分析状態: ok（キャッシュ）
-
-### できること
-
-- アプリケーションのシークレットや設定情報を環境ごとに集約し、バージョニングやローテーション、漏洩防止機能を提供します。（根拠: Secrets Management）
-
-- コード内のシークレットをスキャンし、コミットに含まれる機密情報を検出してブロックします。（根拠: Secret Scanning）
-
-- X.509証明書の発行、追跡、更新、およびソフトウェアアーティファクトの署名管理を行います。（根拠: Certificate Management）
+- リモートサーバーのペアリング、SSHホストでの作業、クラウドVMの利用など、場所を選ばずエージェントを稼働させ続けられる。（根拠: Features）
 
 
 ### 利用例
 
-- 複数環境におけるアプリケーションシークレットの管理とGitHubやAWSなどへの同期（README明記／根拠: Secrets Management）
+- Slackやスマホからエージェントにバグ修正を指示し、作成されたプルリクエストをレビューする。（README明記／根拠: Features）
 
-- ソースコード履歴や新規プッシュに対するシークレットの検出とコミットブロック（README明記／根拠: Secret Scanning）
+- モバイルアプリと連携し、外出先でもエージェントからの通知確認やチャットでの返信を行う。（README明記／根拠: Features）
 
-- AIエージェントに実クレデンシャルを渡さず、ネットワーク境界のプロキシ経由で安全にAPI呼び出しを行わせる運用（README明記／根拠: Agent Vault）
-
-
-### 最初に試すこと
-
-Dockerを使用してInfisicalをローカル環境で起動する
-
-1. git clone https://github.com/Infisical/infisical && cd "$(basename $_ .git)" && cp .env.example .env && docker compose -f docker-compose.prod.yml up
-
-
-成功の目安: http://localhost:80 にアクセスしてアカウントを作成できるようになること
-
-未確認: 企業向けプラン（eeディレクトリ内）の具体的な機能や価格体系の詳細
-
-
-## 9. [stablyai/orca](https://github.com/stablyai/orca)
-
-**概要:** Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-
-- 言語: TypeScript
-- 今週のスター: 19818
-- ライセンス: MIT
-- AI分析状態: api_error
-
-### できること
-
-- READMEから確認できませんでした。
-
-
-### 利用例
-
-- READMEから確認できませんでした。
+- 複数のエージェントを並行して独立したワークツリー環境で稼働させ、互いに干渉することなく作業を進める。（README明記／根拠: Features）
 
 
 ### 最初に試すこと
 
-未確認
+デスクトップアプリまたはパッケージマネージャーを使用してOrcaをインストールする。
+
+1. https://orca.dev/download からダウンロードするか、macOSの場合は `brew install --cask stablyai/orca/orca` を実行する。
 
 
-成功の目安: 未確認
+成功の目安: Orcaがデスクトップ環境にインストールされ、起動できること。
 
-未確認: Gemini API HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-
-
-## 10. [mksglu/context-mode](https://github.com/mksglu/context-mode)
-
-**概要:** Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
-
-- 言語: JavaScript
-- 今週のスター: 2655
-- ライセンス: NOASSERTION
-- AI分析状態: api_error
-
-### できること
-
-- READMEから確認できませんでした。
-
-
-### 利用例
-
-- READMEから確認できませんでした。
-
-
-### 最初に試すこと
-
-未確認
-
-
-成功の目安: 未確認
-
-未確認: Gemini API HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
+未確認: 具体的なソースコードレベルの内部実装詳細や詳細なコントリビューション手順
 
 
 
 ## Zenn
 
-- [[CTI] 脅威インテリジェンスの教科書を読んだ](https://zenn.dev/anri99103/articles/736d6a116beb52) — Anri
+- [あなたのおっしゃるレビューってどの手法のことかしら(令和版)](https://zenn.dev/mima_ita/articles/b2f3f1ee76fe57) — mima_ita
+
+- [画像版Jev試してみた【imajev】](https://zenn.dev/safie_inc/articles/e5c62da0b92006) — n_kashiwagi
+
+- [週明けに出勤したら、CI の LLM 料金が 15 万円になっていた](https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop) — yana-gi
+
+- [リグレッションテストほぼ自動化したやで (^_^)v](https://zenn.dev/kauche/articles/8bf74bb1e73085) — 亀井亮介@カウシェ
+
+- [Antigravityのスウォーム開発環境にLeanの形式検証を導入する](https://zenn.dev/google_cloud_jp/articles/antigravity-lean-spec-check) — kazunori279
+
+- [情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた](https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws) — zundamon_IT
+
+- [Android CLIの隠し機能apksimで、エミュレータなしにAPKを動かしてCIでUIテストを回す](https://zenn.dev/syarihu/articles/bbfb782fef0ebc) — syarihu
 
 - [#Zennfes Autumn 2026 で登壇しました (Lean 入門 + local LLM)](https://zenn.dev/microsoft/articles/261212-lean-at-zennfess) — ちょまど (千代田まどか)
+
+- [還暦が見えてきたエンジニアの現実](https://zenn.dev/moshjp/articles/42dab8d7d0a429) — masuyama kazuyuki
 
 - [なぜ私はRustを止めてScala(Native)を選んだのか](https://zenn.dev/sunfaded/articles/why-i-stopped-rust-for-scala-native) — Kennedy
 
 - [富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術](https://zenn.dev/turing_motors/articles/60be102bac7cb4) — ymg_aq
 
-- [AI が書いたコードを人間はどこまで把握すべきか？ Lean 4 と PBT から考える仕様と実装を揃える工夫](https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation) — 入田 関太郎(らむだ ふぁんたろう)
-
 - [社内で毎週30分のAIキャッチアップ会を16回やって、やめた話](https://zenn.dev/port_inc/articles/8dd023387b5d0a) — tesla
 
 - [地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている](https://zenn.dev/karamage/articles/b43b54961559ea) — karamage
-
-- [Claude Code でプロジェクトの業務知識をためて、探す時間を考える時間に変えている](https://zenn.dev/wisevine/articles/637e3bc236fcb5) — ikemoto
-
-- [DGX Spark2台でDeepSeek-V4.1-Flashを高速化した記録](https://zenn.dev/bita/articles/504ba1c06f18f3) — rt33
 
 - [人類とAIにuseEffectは早すぎたのでLintで禁止した](https://zenn.dev/microcms/articles/b46c5028f73452) — でぃーすけ
 
@@ -429,15 +438,7 @@ Dockerを使用してInfisicalをローカル環境で起動する
 
 - [QuintとLeanで生成コードを決定論的に収束させる方法](https://zenn.dev/j5ik2o/articles/42b724a8f7b533) — j5ik2o
 
-- [BQMLではじめる機械学習・MLOps入門](https://zenn.dev/kmiki/books/bqml-mlops-book) — Miki Katsuragi
-
 - [最近の自分の開発スタイルについて](https://zenn.dev/nkpoid/articles/72a65bd95b6356) — nkpoid
-
-- [個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話](https://zenn.dev/harumikun/articles/9b0af8c027cc2d) — ハルミ
-
-- [ハーネスエンジニアリングの定義を知っておこう](https://zenn.dev/finatext/articles/a6d0bed1c06f90) — 隅田 敦
-
-- [TanStack Oracles を導入して、仕様を法則で守るテストを始めました](https://zenn.dev/dress_code/articles/113cf87a4b76e6) — ぷーじ
 
 
 > AI分析はREADMEの要約であり、実行可否・安全性・正確性を保証しません。

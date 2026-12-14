@@ -1,0 +1,46 @@
+{
+  "summary_ja": "icm-architectは、任意のプロセスやアイデア、問題をICM workspace（エージェントアーキテクチャとしてのフォルダ構造）に設計したり、既存のフォルダを再構造化したりするためのエージェントスキルです。",
+  "capabilities": [
+    {
+      "text": "アイデアやプロセスから最小限のICM workspaceを構築する（Buildモード）",
+      "evidence_section": "What it does"
+    },
+    {
+      "text": "既存のフォルダを監査して分類し、移行マップの提案および移行と検証を行う（Restructureモード）",
+      "evidence_section": "What it does"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "プロセスのアイデアをエージェント向けのフォルダ構造に設計する",
+      "basis": "README明記",
+      "evidence_section": "What it does"
+    },
+    {
+      "text": "既存のリポジトリやフォルダをICM workspaceに再構造化する",
+      "basis": "README明記",
+      "evidence_section": "What it does"
+    }
+  ],
+  "first_trial": {
+    "goal": "icm-architectスキルを配置してエージェントに構造化を依頼する",
+    "steps": [
+      "icm-architectフォルダを対応するエージェントのスキルフォルダに配置する",
+      "エージェントに「ICM this」または「structure this for agents」と依頼する"
+    ],
+    "success_criteria": "エージェントがスキルを読み込み、ワークスペースの構築や構造化を開始すること"
+  },
+  "evidence_sections": [
+    "What it does",
+    "Install",
+    "What's inside"
+  ],
+  "unconfirmed": [
+    "Gemini CLIでのスキルインストールに用いる具体的なGit URL"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "4363d15909d7bfb8769f596f96621808fb176021",
+  "generated_at": "2026-12-14T18:38:34.484648+09:00"
+}
