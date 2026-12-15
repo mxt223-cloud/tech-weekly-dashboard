@@ -1,0 +1,70 @@
+{
+  "summary_ja": "Locally Uncensoredは、チャット、画像および動画生成、コーディングエージェントなどの機能を1つに統合したオープンソースのデスクトップ向けローカルAIスタジオです。Windows、Linux、macOS、Androidに対応しており、Dockerや複雑な設定ファイルなしでローカル環境でのAI実行やクラウド連携が可能です。",
+  "capabilities": [
+    {
+      "text": "ローカル環境およびクラウド連携によるAIチャット、画像生成、動画生成",
+      "evidence_section": "What is in the box"
+    },
+    {
+      "text": "リポジトリのマップ作成や変更の差分表示を行うコーディングエージェント",
+      "evidence_section": "What is in the box"
+    },
+    {
+      "text": "ローカルまたはネットワーク経由での音声対話やモデルの比較・ベンチマーク機能",
+      "evidence_section": "What is in the box"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "プライバシーを重視した環境で、ローカルのAIモデルを使ったチャットや文章作成を行う",
+      "basis": "README明記",
+      "evidence_section": "In short"
+    },
+    {
+      "text": "ComfyUIなどのバックエンドを利用して、ローカルPC上で画像や動画を生成する",
+      "basis": "README明記",
+      "evidence_section": "What is in the box"
+    },
+    {
+      "text": "プロジェクトのコード修正やリポジトリの解析をコーディングエージェントに依頼する",
+      "basis": "README明記",
+      "evidence_section": "What is in the box"
+    }
+  ],
+  "first_trial": {
+    "goal": "ソースコードから開発モードでアプリを起動し動作を確認する",
+    "steps": [
+      "git clone https://github.com/PurpleDoubleD/locally-uncensored.git",
+      "cd locally-uncensored",
+      "npm install",
+      "npm run dev"
+    ],
+    "success_criteria": "ブラウザ向け開発モードが正常に起動すること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "In short",
+    "Download",
+    "Mobile app (Android, iPhone)",
+    "Three steps",
+    "What is in the box",
+    "Optional: LU Labs Cloud",
+    "How it compares",
+    "Models that run well",
+    "Bring your own engine",
+    "FAQ",
+    "Roadmap",
+    "Tech stack",
+    "Community",
+    "License"
+  ],
+  "unconfirmed": [
+    "macOS版における一部機能（リモートアクセスや自動更新など）の完全な動作確認状況",
+    "iPhoneアプリのApp Storeでの審査通過時期およびGoogle Play版のリリース時期"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "3945ed30dbe06b581aa41706495342f59c876e17",
+  "generated_at": "2026-12-16T00:36:14.102096+09:00"
+}

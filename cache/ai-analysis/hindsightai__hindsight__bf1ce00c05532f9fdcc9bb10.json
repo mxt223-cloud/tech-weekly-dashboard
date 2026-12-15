@@ -1,0 +1,57 @@
+{
+  "summary_ja": "Hindsightは、会話履歴の記憶にとどまらず、時間の経過とともに学習するAIエージェント向けの高度なメモリシステムです。",
+  "capabilities": [
+    {
+      "text": "世界の事実、経験、観測結果、メンタルモデルなどを管理する生体模倣型データ構造のメモリ機能を提供します。",
+      "evidence_section": "Core Concepts"
+    },
+    {
+      "text": "保持（retain）、検索（recall）、内省（reflect）の3つの操作により、情報の保存、高度な検索、深い分析を行います。",
+      "evidence_section": "Core Concepts"
+    },
+    {
+      "text": "マルチリンガルに対応し、入力された言語や固有のスクリプトをそのまま保持します。",
+      "evidence_section": "Memory Banks"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "AIチャットボットや対話型エージェントにおいて、個々のユーザーに関連する記憶を保存・検索してパーソナライズを実現します。",
+      "basis": "README明記",
+      "evidence_section": "Use Cases"
+    },
+    {
+      "text": "AIプロジェクトマネージャーがプロジェクトのリスクを軽減するために内省機能を使用します。",
+      "basis": "README明記",
+      "evidence_section": "Reflect"
+    },
+    {
+      "text": "セールスエージェントが、どのアウトリーチメッセージが応答を得られたかを分析するために内省機能を活用します。",
+      "basis": "README明記",
+      "evidence_section": "Reflect"
+    }
+  ],
+  "first_trial": {
+    "goal": "Dockerを使用してHindsightサーバーを起動し、Python等からクライアント接続を確認する",
+    "steps": [
+      "export OPENAI_API_KEY=sk-xxx",
+      "docker run -it --pull always --name hindsight --restart unless-stopped -p 8888:8888 -p 9999:9999 -e HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY -v hindsight-data:/home/hindsight/.pg0 images.hindsight.ai/hindsight:latest"
+    ],
+    "success_criteria": "APIが http://localhost:8888 、UIが http://localhost:9999 でアクセス可能になること"
+  },
+  "evidence_sections": [
+    "What is Hindsight?",
+    "Core Concepts",
+    "Use Cases",
+    "Quick Start"
+  ],
+  "unconfirmed": [
+    "ローカル実行時における一部の特定のハードウェア環境におけるパフォーマンス詳細",
+    "商用クラウド環境における具体的な料金体系の細部"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "2f7a33856ca20af2883c34090ba591b0c9169352",
+  "generated_at": "2026-12-16T00:36:31.831104+09:00"
+}

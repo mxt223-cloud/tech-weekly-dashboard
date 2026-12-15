@@ -1,0 +1,59 @@
+{
+  "summary_ja": "Orcaは、Claude CodeやCodexなどの自分のサブスクリプションを利用してAIエージェントのボット群を実行・管理できるオープンソースのIDE・CLIツールです。デスクトップやモバイル、リモート環境で動作します。",
+  "capabilities": [
+    {
+      "text": "SlackやLinear、GitHub経由でAIボットにタスクを依頼し、テスト済みのプルリクエストを受け取ることができる。",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "チャットUIと生CLIの間で、コンテキストを失うことなく会話を移行できる。",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "大きなタスクを1つのエージェントに渡し、作業を分割して複数のワーカーエージェントを独立したワークスペースで開始・管理できる。",
+      "evidence_section": "Features"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "SlackやLinearからAIボットにバグ修正を依頼し、自動で作成されたプルリクエストを確認する。",
+      "basis": "README明記",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "モバイルアプリを使って外出先からエージェントの状況を監視し、必要に応じてチャットで返信する。",
+      "basis": "README明記",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "複数の並行ワークスペースを分割し、複数のエージェントに干渉しあうことなく並行して作業させる。",
+      "basis": "README明記",
+      "evidence_section": "Features"
+    }
+  ],
+  "first_trial": {
+    "goal": "Orcaをインストールして起動する",
+    "steps": [
+      "orca.devからデスクトップ版をダウンロードするか、macOSの場合は「brew install --cask stablyai/orca/orca」を実行する。"
+    ],
+    "success_criteria": "Orcaのデスクトップアプリが正常に起動すること。"
+  },
+  "evidence_sections": [
+    "Features",
+    "Supported Agents",
+    "Install",
+    "Community & Support",
+    "Developing",
+    "Signed Builds",
+    "License"
+  ],
+  "unconfirmed": [
+    "ソースコードからの具体的なビルド手順や開発者向けのセットアップコマンドの詳細",
+    "モバイルアプリとデスクトップアプリのペアリングに関する具体的な手順"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "cf7bf0afe8b1ee8a91f744fe2d630cece14a3c7a",
+  "generated_at": "2026-12-16T00:36:18.805109+09:00"
+}
