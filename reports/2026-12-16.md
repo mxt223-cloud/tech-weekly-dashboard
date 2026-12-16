@@ -1,6 +1,6 @@
 # Tech Daily — 2026-12-16
 
-生成日時: 2026-12-16T00:36:31.981686+09:00  
+生成日時: 2026-12-16T18:34:56.867301+09:00  
 AI分析: 7/10件成功（gemini-3.5-flash-lite）
 
 
@@ -9,7 +9,7 @@ AI分析: 7/10件成功（gemini-3.5-flash-lite）
 **概要:** Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
 
 - 言語: JavaScript
-- 今週のスター: 4998
+- 今週のスター: 5826
 - ライセンス: NOASSERTION
 - AI分析状態: api_error
 
@@ -45,7 +45,7 @@ AI分析: 7/10件成功（gemini-3.5-flash-lite）
 **概要:** Decepticonは、レッドチーム活動を自律的に実行するためのAIエージェントプラットフォームです。再帰的な攻撃チェーン、インタラクティブシェル、サンドボックス分離などを特徴としています。
 
 - 言語: Python
-- 今週のスター: 4770
+- 今週のスター: 5745
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -88,7 +88,7 @@ OSSのDecepticonリリースをインストールし、対話型CLIを起動す�
 **概要:** Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
 
 - 言語: Rust
-- 今週のスター: 8440
+- 今週のスター: 7804
 - ライセンス: Apache-2.0
 - AI分析状態: api_error
 
@@ -121,54 +121,11 @@ OSSのDecepticonリリースをインストールし、対話型CLIを起動す�
 
 ## 4. [langbot-app/LangBot](https://github.com/langbot-app/LangBot)
 
-**概要:** LangBotは、DiscordやSlack、Telegram、WeChatなどの様々なチャットアプリにAIアシスタントやエージェントを組み込み、コミュニティの管理、チームの日常業務のサポート、ルーティンタスクの自動化、顧客への対応を行うことができるオープンソースのプラットフォームです。
+**概要:** AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
 
 - 言語: Python
-- 今週のスター: 5089
+- 今週のスター: 5036
 - ライセンス: Apache-2.0
-- AI分析状態: ok
-
-### できること
-
-- Discord、Telegram、Slack、LINE、QQ、WeChatなどの多様なチャットアプリと連携し、単一のダッシュボードから管理できます。（根拠: Supported Chat Apps）
-
-- OpenAI、Anthropic Claude、Google Gemini、DeepSeekなどの主要なクラウドモデルやOllamaなどのローカルモデル、Dify、Coze、n8n、Langflowといった外部アプリと接続できます。（根拠: Supported AI Models and Tools）
-
-- マルチユーザーのワークスペースによるロールベースの共同作業機能や、メッセージ履歴、モデル呼び出しログのモニタリング機能を提供します。（根拠: Capabilities）
-
-
-### 利用例
-
-- DiscordやTelegram、QQグループなどで、コミュニティの質問への自動回答や議論への参加を通じてコミュニティを管理します。（README明記／根拠: What LangBot Can Do）
-
-- SlackやLark、DingTalkなどと接続し、チームメンバーが内部ドキュメントの検索や日常的なリクエストの処理をチャット内で行えるようにします。（README明記／根拠: What LangBot Can Do）
-
-- 製品ガイドやFAQ、価格情報を組み込んだ知識ベースを作成し、WeComのカスタマーサービスやWeChat公式アカウントで顧客の質問に自動応答します。（README明記／根拠: What LangBot Can Do）
-
-
-### 最初に試すこと
-
-Docker Composeを使用してLangBotをローカル環境にデプロイし、動作確認を行う
-
-1. git clone https://github.com/langbot-app/LangBot
-
-2. cd LangBot/docker
-
-3. docker compose --profile default up -d
-
-
-成功の目安: Dockerコンテナが正常に起動し、サービスにアクセスできるようになること
-
-
-
-
-## 5. [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
-
-**概要:** Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
-
-- 言語: TypeScript
-- 今週のスター: 3140
-- ライセンス: AGPL-3.0
 - AI分析状態: api_error
 
 ### できること
@@ -198,14 +155,59 @@ Docker Composeを使用してLangBotをローカル環境にデプロイし、�
 
 
 
+## 5. [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
+
+**概要:** worldmonitorは、AIを活用したリアルタイムのグローバル情報ダッシュボード、REST API、MCPサーバーを提供するオープンソースプロジェクトです。地政学、紛争、海運、市場動向などを統合されたインターフェースで監視できます。
+
+- 言語: TypeScript
+- 今週のスター: 3337
+- ライセンス: AGPL-3.0
+- AI分析状態: ok
+
+### できること
+
+- AIによる要約や地理空間レイヤーを含むリアルタイムのニュースおよびOSINTフィードの集約機能（根拠: What It Does）
+
+- 3DグローブとWebGL平面マップの両方に対応したデュアルマップエンジン（根拠: What It Does）
+
+- MCPサーバーおよびREST APIを通じたプログラムからのアクセスとエージェント連携機能（根拠: Programmatic Access）
+
+
+### 利用例
+
+- ブラウザを用いたサインアップ不要のリアルタイムなグローバル情報の閲覧（README明記／根拠: Ways to Use It）
+
+- Dockerやローカル開発環境を利用したセルフホスト環境の構築（README明記／根拠: Quick Start）
+
+- ターミナル上でのコマンド実行によるダッシュボードやリスク情報の確認（README明記／根拠: Programmatic Access）
+
+
+### 最初に試すこと
+
+ローカル開発環境でアプリケーションを起動する
+
+1. git clone https://github.com/koala73/worldmonitor.git
+
+2. cd worldmonitor
+
+3. npm install
+
+4. npm run dev
+
+
+成功の目安: localhost:3000 にアクセスしてアプリケーションが動作することを確認する
+
+
+
+
 ## 6. [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)
 
 **概要:** Locally Uncensoredは、チャット、画像および動画生成、コーディングエージェントなどの機能を1つに統合したオープンソースのデスクトップ向けローカルAIスタジオです。Windows、Linux、macOS、Androidに対応しており、Dockerや複雑な設定ファイルなしでローカル環境でのAI実行やクラウド連携が可能です。
 
 - 言語: TypeScript
-- 今週のスター: 3737
+- 今週のスター: 3996
 - ライセンス: AGPL-3.0
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -248,7 +250,7 @@ Docker Composeを使用してLangBotをローカル環境にデプロイし、�
 **概要:** icm-architectは、任意のプロセスやアイデア、問題をICM workspace（エージェントアーキテクチャとしてのフォルダ構造）に設計したり、既存のフォルダを再構造化したりするためのエージェントスキルです。
 
 - 言語: Python
-- 今週のスター: 4326
+- 今週のスター: 3050
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -285,9 +287,9 @@ icm-architectスキルを配置してエージェントに構造化を依頼す�
 **概要:** Orcaは、Claude CodeやCodexなどの自分のサブスクリプションを利用してAIエージェントのボット群を実行・管理できるオープンソースのIDE・CLIツールです。デスクトップやモバイル、リモート環境で動作します。
 
 - 言語: TypeScript
-- 今週のスター: 20076
+- 今週のスター: 19879
 - ライセンス: MIT
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -324,9 +326,9 @@ Orcaをインストールして起動する
 **概要:** Basaltは、NVIDIA Blackwell GPUに最適化されたローカル推論エンジンです。複数の大規模言語モデルをサポートし、OpenAIおよびAnthropic互換のAPIを提供します。
 
 - 言語: C++
-- 今週のスター: 3262
+- 今週のスター: 2937
 - ライセンス: MIT
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -367,9 +369,9 @@ Orcaをインストールして起動する
 **概要:** Hindsightは、会話履歴の記憶にとどまらず、時間の経過とともに学習するAIエージェント向けの高度なメモリシステムです。
 
 - 言語: Python
-- 今週のスター: 8313
+- 今週のスター: 8856
 - ライセンス: MIT
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -406,33 +408,37 @@ Dockerを使用してHindsightサーバーを起動し、Python等からクラ�
 
 ## Zenn
 
+- [Go1.28以降は構造体を渡すのが短く書けそう](https://zenn.dev/aqyuki/articles/go-type-inferred-composite-literal) — しろね
+
+- [決済画面のリニューアルで、コミットの95.3%がAIとの共著になった話](https://zenn.dev/ryh_nkmr/articles/3b86c0bc90c06a) — ryhnkmr
+
+- [AIで仕事は速くなったのに、なぜ私たちは疲れるのか](https://zenn.dev/mkj/articles/f7dd45ec09a336) — Tadashi Onishi
+
+- [Android端末上のLinux(AVF)とClaude Codeで、PWAを作ってAPKまでビルドした話](https://zenn.dev/reality_tech/articles/615bf45b19724e) — Yuu-shi
+
+- [Unity 7 の ECS for All とその裏側](https://zenn.dev/ruccho/articles/unity-7-ecs-status) — ruccho
+
+- [盛り上がったはずのClaude Code交流会に誰も来なくなった話](https://zenn.dev/safie_inc/articles/1a26dcf7454f2d) — yochimonji
+
+- [ローカルLLMでメールから予定を取り出すアプリを作りながら学んだこと](https://zenn.dev/972697325291316/articles/ce108d386849af) — 972697325291316
+
 - [useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう](https://zenn.dev/calloc134/articles/react-side-effect-patterns) — calloc134
 
-- [新卒でQAチームに配属されQAリードを任されたことで得られた学びと成長](https://zenn.dev/wn_engineering/articles/860ac6c7c92239) — 高良(Takara)
+- [衝動で受けたアジャイルテスター試験から学んだ、AI時代にも大切にしたい考え方](https://zenn.dev/bun913/articles/9c90507338f432) — bun913
+
+- [AI駆動開発をチームで適用しきると、仕事の進め方ごと変わった。開発プロセスを再設計するチームハーネス](https://zenn.dev/nttdata_tech/articles/6b2aa425b54d10) — Kazuma Yoshimoto | 吉本 和真
+
+- [Snowflake Semantic Viewで識別子をどう守る？Projection Policyとハッシュ化を比較してみた](https://zenn.dev/nttdata_tech/articles/39d038be4de685) — Kana Yamatoda
+
+- [AIエージェントの品質評価 ～ここがむずかしいよAIエージェント～](https://zenn.dev/simplex/articles/f420835fd98a65) — Simplex テックブログ運営
 
 - [プレゼンテーションの自己紹介に意図を持たせる](https://zenn.dev/knowledgework/articles/cdca056bf193c0) — munetoshi
 
-- [Playwright で操作マニュアルを自動生成する (2/3) — 実装編：1 つの内容定義からヘルプ・Markdown・画像を作る](https://zenn.dev/motowo/articles/playwright-manual-auto-generation-2) — タカシ
-
-- [Go1.28で実験的に導入予定のCツールチェーン不要なcgoとは?](https://zenn.dev/foxtail88/articles/what-is-new-cgo) — tenkoh
-
-- [Unity 6.6 Content Directories でアセット基盤を組んで分かった、うまくハマった点と課題に感じた点](https://zenn.dev/watabe_h/articles/unity-content-directories-asset) — わたべ
-
-- [音声合成のモデルを直接制御する手法を作ってみた](https://zenn.dev/mkj/articles/b706cbd972e44c) — Kiyoshi Kurihara
-
-- [画像モデルのバックボーンを選ぶときに考えていること](https://zenn.dev/ca_kagglers/articles/image-backbone-selection) — ちくわぶ
-
-- [Claude Codeに作らせた300のbot、運用したら一週間で一千万負けた話](https://zenn.dev/kobao/articles/f94bc10f92f0ef) — shiokara_botter
-
 - [【Claude Code Remote Control】通勤中に働く分身](https://zenn.dev/upgradetech/articles/3fc9b899552c25) — UG-bat
 
-- [ID管理基盤とパスキー認証の2つの実装パターン ― Restore Credentials対応を考える](https://zenn.dev/mixi/articles/fca5c82114039e) — ritou
-
-- [GitHubの設定画面をポチポチする生活から卒業する](https://zenn.dev/tmknom/articles/repository-configurator) — tmknom
+- [エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた](https://zenn.dev/softbank/articles/1ad6f9bea41ecc) — 中村友哉
 
 - [AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった](https://zenn.dev/genda_jp/articles/62d965b8a9fc1c) — なみき
-
-- [Playwright で操作マニュアルを自動生成する (1/3) — 設計編：マニュアル修正の手間を 3 つに分けて仕組みで軽減する](https://zenn.dev/motowo/articles/playwright-manual-auto-generation-1) — タカシ
 
 - [週明けに出勤したら、CI の LLM 料金が 15 万円になっていた](https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop) — yana-gi
 
@@ -441,10 +447,6 @@ Dockerを使用してHindsightサーバーを起動し、Python等からクラ�
 - [地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている](https://zenn.dev/karamage/articles/b43b54961559ea) — karamage
 
 - [人類とAIにuseEffectは早すぎたのでLintで禁止した](https://zenn.dev/microcms/articles/b46c5028f73452) — でぃーすけ
-
-- [駆け出しエンジニアがAI承認マシーンにならないために](https://zenn.dev/counterworks/articles/5859b9b190a47f) — たかき
-
-- [いま、あえて手でコードを書いてみる](https://zenn.dev/xtm_blog/articles/e06cda9644182f) — chocoby
 
 
 > AI分析はREADMEの要約であり、実行可否・安全性・正確性を保証しません。

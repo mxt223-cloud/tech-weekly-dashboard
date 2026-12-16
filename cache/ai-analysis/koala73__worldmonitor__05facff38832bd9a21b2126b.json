@@ -1,0 +1,56 @@
+{
+  "summary_ja": "worldmonitorは、AIを活用したリアルタイムのグローバル情報ダッシュボード、REST API、MCPサーバーを提供するオープンソースプロジェクトです。地政学、紛争、海運、市場動向などを統合されたインターフェースで監視できます。",
+  "capabilities": [
+    {
+      "text": "AIによる要約や地理空間レイヤーを含むリアルタイムのニュースおよびOSINTフィードの集約機能",
+      "evidence_section": "What It Does"
+    },
+    {
+      "text": "3DグローブとWebGL平面マップの両方に対応したデュアルマップエンジン",
+      "evidence_section": "What It Does"
+    },
+    {
+      "text": "MCPサーバーおよびREST APIを通じたプログラムからのアクセスとエージェント連携機能",
+      "evidence_section": "Programmatic Access"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "ブラウザを用いたサインアップ不要のリアルタイムなグローバル情報の閲覧",
+      "basis": "README明記",
+      "evidence_section": "Ways to Use It"
+    },
+    {
+      "text": "Dockerやローカル開発環境を利用したセルフホスト環境の構築",
+      "basis": "README明記",
+      "evidence_section": "Quick Start"
+    },
+    {
+      "text": "ターミナル上でのコマンド実行によるダッシュボードやリスク情報の確認",
+      "basis": "README明記",
+      "evidence_section": "Programmatic Access"
+    }
+  ],
+  "first_trial": {
+    "goal": "ローカル開発環境でアプリケーションを起動する",
+    "steps": [
+      "git clone https://github.com/koala73/worldmonitor.git",
+      "cd worldmonitor",
+      "npm install",
+      "npm run dev"
+    ],
+    "success_criteria": "localhost:3000 にアクセスしてアプリケーションが動作することを確認する"
+  },
+  "evidence_sections": [
+    "What It Does",
+    "Ways to Use It",
+    "Quick Start",
+    "Programmatic Access"
+  ],
+  "unconfirmed": [],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "49fa8d6c8ef579b1f6232b0490930d7fd5208de2",
+  "generated_at": "2026-12-16T18:34:53.042633+09:00"
+}
