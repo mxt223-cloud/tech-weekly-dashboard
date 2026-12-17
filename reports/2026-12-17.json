@@ -1,0 +1,1133 @@
+{
+  "generated_at": "2026-12-17T10:53:55.289754+09:00",
+  "week": "2026-12-17",
+  "title": "Tech Daily",
+  "github": [
+    {
+      "rank": 1,
+      "full_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars_total": 41782,
+      "forks_total": 2757,
+      "stars_period": 6499,
+      "api": {
+        "default_branch": "main",
+        "license": "NOASSERTION",
+        "updated_at": "2026-12-17T01:50:39Z",
+        "pushed_at": "2026-12-16T13:05:44Z",
+        "open_issues": 25,
+        "archived": false,
+        "size_kb": 69845,
+        "topics": [
+          "antigravity",
+          "claude",
+          "claude-code",
+          "claude-code-hooks",
+          "claude-code-plugins",
+          "claude-code-skill",
+          "codex",
+          "codex-cli",
+          "context-mode",
+          "copilot",
+          "cursor-plugin",
+          "kiro",
+          "mcp",
+          "mcp-server",
+          "mcp-tools",
+          "openclaw",
+          "opencode",
+          "pi-agent",
+          "skills",
+          "zed-extension"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "ca93334d3048f6bc2f566fd309b2adc7b6a2a1bc",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 50306,
+        "used_chars": 11310
+      },
+      "analysis": {
+        "summary_ja": "Context Modeは、AIコーディングエージェントのコンテキストウィンドウを圧迫しないように、ツールの実行結果をローカルのサンドボックスとSQLiteインデックスで管理する無料のローカルプラグインです。",
+        "capabilities": [
+          {
+            "text": "ローカルのサンドボックスで処理を実行し、完全な出力をローカルのSQLiteインデックスに保存してエージェントには必要な部分のみを渡す",
+            "evidence_section": "Why"
+          },
+          {
+            "text": "プロジェクトごとに~/.context-modeにデータベースを保存し、データが手元から外に出ないようにする",
+            "evidence_section": "Security and privacy"
+          },
+          {
+            "text": "コードモードにより、エージェントが短いスクリプトを記述して必要な出力だけをコンテキストに到達させる",
+            "evidence_section": "Why"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "ブラウザのページ読み込みなどの巨大なツール出力を削減し、コンテキストの消費を抑える",
+            "basis": "README明記",
+            "evidence_section": "Use cases"
+          },
+          {
+            "text": "テスト実行やコードのリント結果といった大量のログ出力をインデックス化して検索する",
+            "basis": "README明記",
+            "evidence_section": "Use cases"
+          },
+          {
+            "text": "パッケージマネージャのインストールログやコンテナログを効率的に管理・参照する",
+            "basis": "README明記",
+            "evidence_section": "Use cases"
+          }
+        ],
+        "first_trial": {
+          "goal": "プラグインの導入状態や最新バージョンを確認する",
+          "steps": [
+            "context-mode doctorを実行する"
+          ],
+          "success_criteria": "doctorコマンドが実行され、環境やバージョンの確認結果が出力されること"
+        },
+        "evidence_sections": [
+          "Why",
+          "Use cases",
+          "Security and privacy"
+        ],
+        "unconfirmed": [
+          "具体的なインストールコマンドやQuick Startの手順がREADMEの抜粋内では完全に記載されていない"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": false,
+        "readme_sha": "ca93334d3048f6bc2f566fd309b2adc7b6a2a1bc",
+        "generated_at": "2026-12-17T10:53:22.130010+09:00"
+      }
+    },
+    {
+      "rank": 2,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars_total": 18013,
+      "forks_total": 3097,
+      "stars_period": 7756,
+      "api": {
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "updated_at": "2026-12-17T01:50:38Z",
+        "pushed_at": "2026-12-17T01:47:28Z",
+        "open_issues": 93,
+        "archived": false,
+        "size_kb": 337424,
+        "topics": [
+          "agent",
+          "ai",
+          "ai-penetration-testing",
+          "autonomous-exploit-testing",
+          "cybersecurity",
+          "generative-ai",
+          "hacking",
+          "langchain",
+          "langgraph",
+          "llm",
+          "pentest",
+          "pentesting"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "c6275d1e43e48b3c070f088d97068359d48c4407",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 19794,
+        "used_chars": 17938
+      },
+      "analysis": {
+        "summary_ja": "Decepticonは、レッドチームのペネトレーションテスト向けに設計された自律型ハッキングエージェントです。Dockerを用いた環境構築や対話型CLIを提供し、偵察や悪用などのキルチェーンのプロセスを実行します。",
+        "capabilities": [
+          {
+            "text": "Docker Composeを介してローカルのコアサービスおよびターミナルCLIを起動する",
+            "evidence_section": "Install"
+          },
+          {
+            "text": "対話型CLI上でコマンド実行やセッション管理を行う",
+            "evidence_section": "Inside the interactive CLI"
+          },
+          {
+            "text": "Claude CodeやCodexなどの外部コーディングエージェントからMCPサーバーとして利用できる",
+            "evidence_section": "Use from Claude Code or Codex"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "レッドチーム向けペネトレーションテストの自動化による攻撃チェーンの検証",
+            "basis": "README明記",
+            "evidence_section": "What is Decepticon?"
+          },
+          {
+            "text": "Pythonのライブラリ（SDK）として組み込み、独自のオーケストレーターやエージェントを構築する",
+            "basis": "README明記",
+            "evidence_section": "Use as a library (pip)"
+          }
+        ],
+        "first_trial": {
+          "goal": "Decepticonをインストールし、対話型CLIを起動する",
+          "steps": [
+            "curl -fsSL https://decepticon.red/install | bash",
+            "decepticon onboard",
+            "decepticon"
+          ],
+          "success_criteria": "コアスタックが起動し、ターミナルCLIのプロンプトが表示されること"
+        },
+        "evidence_sections": [
+          "Install",
+          "Inside the interactive CLI",
+          "Use from Claude Code or Codex",
+          "Use as a library (pip)",
+          "What is Decepticon?"
+        ],
+        "unconfirmed": [
+          "Rustへの移植版やデスクトップアプリの具体的なリリース時期"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": false,
+        "readme_sha": "c6275d1e43e48b3c070f088d97068359d48c4407",
+        "generated_at": "2026-12-17T10:53:26.816077+09:00"
+      }
+    },
+    {
+      "rank": 3,
+      "full_name": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars_total": 18620,
+      "forks_total": 1894,
+      "stars_period": 12710,
+      "api": {
+        "default_branch": "main",
+        "license": "AGPL-3.0",
+        "updated_at": "2026-12-17T01:53:12Z",
+        "pushed_at": "2026-12-16T18:12:36Z",
+        "open_issues": 33,
+        "archived": false,
+        "size_kb": 31630,
+        "topics": []
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "4f0412ec06a584dd8d7794693f8ea66484e8985c",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 4703,
+        "used_chars": 4245
+      },
+      "analysis": {
+        "summary_ja": "Hentai-Parkは、図集、動画、音声、小説、ゲームなどの成人向けコンテンツを横断的に検索、閲覧、再生、管理できるクロスプラットフォーム対応のクライアントアプリケーションです。",
+        "capabilities": [
+          {
+            "text": "二次元、三次元、メディアタイプによる絞り込みや複数サイトでの一括検索、リンクや番号の直達といった跨站检索機能。",
+            "evidence_section": "功能概览"
+          },
+          {
+            "text": "漫画の閲覧、動画の再生、小説の朗読、オンラインゲームのプレイ、およびオフラインダウンロードに対応。",
+            "evidence_section": "功能概览"
+          },
+          {
+            "text": "アプリロック、シークレットモード、カバーのぼかし機能などのプライバシー保護およびバックアップ機能。",
+            "evidence_section": "功能概览"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "さまざまな成人向けコンテンツサイトの作品をまとめて検索し、お気に入りの作品を管理・追跡する。",
+            "basis": "README明記",
+            "evidence_section": "功能概览"
+          },
+          {
+            "text": "漫画や動画、音声などのコンテンツをダウンロードしてオフライン環境で楽しむ。",
+            "basis": "README明記",
+            "evidence_section": "功能概览"
+          },
+          {
+            "text": "アプリロックやシークレットモードを利用して閲覧時のプライバシーを保護する。",
+            "basis": "README明記",
+            "evidence_section": "功能概览"
+          }
+        ],
+        "first_trial": {
+          "goal": "Android端末にアプリをインストールしてコンテンツを検索・閲覧する",
+          "steps": [
+            "リリースページからAndroid向けのAPKをダウンロードしてインストールする。",
+            "アプリを起動し、「発見」からコンテンツカテゴリを選択して閲覧または検索する。"
+          ],
+          "success_criteria": "作品の検索や一覧表示、および作品の閲覧ができること。"
+        },
+        "evidence_sections": [
+          "README冒頭",
+          "下载与平台",
+          "快速上手",
+          "功能概览",
+          "必要限制与常见问题"
+        ],
+        "unconfirmed": [
+          "macOSおよびLinux向け公式インストーラーの配布状況",
+          "各プラットフォームにおける詳細なビルド手順や依存関係"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": false,
+        "readme_sha": "4f0412ec06a584dd8d7794693f8ea66484e8985c",
+        "generated_at": "2026-12-17T10:53:33.406449+09:00"
+      }
+    },
+    {
+      "rank": 4,
+      "full_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars_total": 25316,
+      "forks_total": 2345,
+      "stars_period": 5035,
+      "api": {
+        "default_branch": "master",
+        "license": "Apache-2.0",
+        "updated_at": "2026-12-17T01:52:52Z",
+        "pushed_at": "2026-12-17T00:15:17Z",
+        "open_issues": 86,
+        "archived": false,
+        "size_kb": 187629,
+        "topics": [
+          "agent",
+          "coze",
+          "deepseek",
+          "dify",
+          "dingtalk",
+          "discord",
+          "feishu",
+          "kook",
+          "langbot",
+          "lark",
+          "line",
+          "llm",
+          "n8n",
+          "ollama",
+          "openai",
+          "plugins",
+          "qq",
+          "rag",
+          "telegram",
+          "wechat"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "24c5f0f9585fbceb2ac12fe8320889d16707c582",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 11370,
+        "used_chars": 10647
+      },
+      "analysis": {
+        "summary_ja": "LangBotは、様々なチャットアプリにAIエージェントやワークフローを統合するためのオープンソースプラットフォームです。Discord、Slack、Telegram、WeChatなどのアプリに対応し、独自のモデルやDify、Coze、n8nなどの外部ツールと連携して、コミュニティの管理や定型業務の自動化を行うことができます。",
+        "capabilities": [
+          {
+            "text": "Discord、Telegram、Slack、LINE、WeChatなどの多様なチャットアプリに対応しています。",
+            "evidence_section": "Supported Chat Apps"
+          },
+          {
+            "text": "OpenAI、Anthropic Claude、Google Gemini、DeepSeekなどのクラウドモデルや、Ollamaなどのローカルモデルを接続できます。",
+            "evidence_section": "Supported AI Models and Tools"
+          },
+          {
+            "text": "Dify、Coze、n8n、Langflowの既存アプリや、MCP経由の外付けツールをプラグインできます。",
+            "evidence_section": "Supported AI Models and Tools"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "Discord、Telegram、QQグループなどでコミュニティの質問に答えたり議論に参加したりする。",
+            "basis": "README明記",
+            "evidence_section": "What LangBot Can Do"
+          },
+          {
+            "text": "Slack、Lark、DingTalk、WeComなどのチャット内で社内ドキュメントの検索や定型リクエストの処理を行う。",
+            "basis": "README明記",
+            "evidence_section": "What LangBot Can Do"
+          },
+          {
+            "text": "製品ガイドやFAQをナレッジベースに登録し、顧客からの質問に自動で回答させる。",
+            "basis": "README明記",
+            "evidence_section": "What LangBot Can Do"
+          }
+        ],
+        "first_trial": {
+          "goal": "Docker Composeを使用してLangBotをローカル環境で起動する",
+          "steps": [
+            "git clone https://github.com/langbot-app/LangBot",
+            "cd LangBot/docker",
+            "docker compose --profile default up -d"
+          ],
+          "success_criteria": "Dockerコンテナが正常に起動し、サービスにアクセスできる状態になること"
+        },
+        "evidence_sections": [
+          "What LangBot Can Do",
+          "Quick Start",
+          "Supported Chat Apps",
+          "Supported AI Models and Tools",
+          "Capabilities"
+        ],
+        "unconfirmed": [
+          "詳細な内部実装やコードの動作仕様",
+          "拡張機能マーケットプレイスで提供されるすべての個別プラグインの詳細"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": false,
+        "readme_sha": "24c5f0f9585fbceb2ac12fe8320889d16707c582",
+        "generated_at": "2026-12-17T10:53:38.893852+09:00"
+      }
+    },
+    {
+      "rank": 5,
+      "full_name": "MiniMax-AI/minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "language": "TypeScript",
+      "stars_total": 3692,
+      "forks_total": 439,
+      "stars_period": 1071,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2026-12-17T01:36:07Z",
+        "pushed_at": "2026-12-12T13:53:22Z",
+        "open_issues": 247,
+        "archived": false,
+        "size_kb": 40477,
+        "topics": [
+          "coding-agents",
+          "harness",
+          "minimax"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "3f6210bf09dda4d493c8fc1d249987ffbfc5ef6b",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 31760,
+        "used_chars": 4019
+      },
+      "analysis": {
+        "summary_ja": "MiniMax-AI/minimax-codeは、ターミナルTUI、ヘッドレスCLI、TypeScriptおよびPythonのSDK、ACPサーバー、Bunnyマルチワークラインコーディネーターを提供するオープンソースのエージェント型コーディングハーネスおよびローカルランタイムです。",
+        "capabilities": [
+          {
+            "text": "インタラクティブなターミナルTUIやヘッドレスCLIなどのマルチサーフェイスランタイムを提供します。",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "TypeScriptおよびPythonのSDKやACP（Agent Client Protocol）エディターサーバーをサポートしています。",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "SQLiteの作業状態台帳を背後にもつBunny Coordinatorプレビュー機能を含みます。",
+            "evidence_section": "README冒頭"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "インタラクティブなターミナルからコーディングエージェントとして利用する。",
+            "basis": "README明記",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "CIパイプラインでヘッドレスCLIランタイムを実行する。",
+            "basis": "README明記",
+            "evidence_section": "README冒頭"
+          }
+        ],
+        "first_trial": {
+          "goal": "CLIのインストールとクイックスタートの確認",
+          "steps": [
+            "READMEのQuick startセクションを参照する"
+          ],
+          "success_criteria": "クイックスタートの手順が確認できること"
+        },
+        "evidence_sections": [
+          "README冒頭",
+          "Technical Report",
+          "Quick start"
+        ],
+        "unconfirmed": [
+          "Quick startセクションの具体的なインストールコマンドがREADMEに含まれていないため不明"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": false,
+        "readme_sha": "3f6210bf09dda4d493c8fc1d249987ffbfc5ef6b",
+        "generated_at": "2026-12-17T10:53:43.588787+09:00"
+      }
+    },
+    {
+      "rank": 6,
+      "full_name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars_total": 21250,
+      "forks_total": 1738,
+      "stars_period": 6972,
+      "api": {
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "updated_at": "2026-12-17T01:53:20Z",
+        "pushed_at": "2026-12-17T01:53:17Z",
+        "open_issues": 109,
+        "archived": false,
+        "size_kb": 224720,
+        "topics": []
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "e05161570a67e78741fd4d9ac9f3a9650a681fa8",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 7058,
+        "used_chars": 5783
+      },
+      "analysis": {
+        "summary_ja": "Magnitudeは、GPU、RAM、SSDにモデルを分散させることで、日常的なMacやPC上で強力なオープンモデルを実行できるようにするオープンソースの推論エンジンです。",
+        "capabilities": [
+          {
+            "text": "GPU、RAM、SSDの階層にモデルを分散して実行",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "Apple Silicon、NVIDIA、AMD、Intel、またはCPU単体で動作",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "Pi、OpenCode、Hermes、Codexなどの既存のエージェントと接続",
+            "evidence_section": "README冒頭"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "手持ちのハードウェア環境（MacやPC）で強力なオープンモデルを実行する",
+            "basis": "README明記",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "お使いのAIエージェントとワンクリックで接続して利用する",
+            "basis": "README明記",
+            "evidence_section": "README冒頭"
+          }
+        ],
+        "first_trial": {
+          "goal": "CLIをインストールしてMagnitudeを使い始める",
+          "steps": [
+            "curl -fsSL https://magnitude.dev/install.sh | sh",
+            "irm https://magnitude.dev/install.ps1 | iex"
+          ],
+          "success_criteria": "CLIのインストールスクリプトが正常に実行されること"
+        },
+        "evidence_sections": [
+          "README冒頭",
+          "Get started",
+          "Why Magnitude?",
+          "How it runs on everyday hardware",
+          "FAQ"
+        ],
+        "unconfirmed": [
+          "詳細なパフォーマンスのベンチマーク数値",
+          "対応しているすべてのモデルファミリの完全なリスト"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": false,
+        "readme_sha": "e05161570a67e78741fd4d9ac9f3a9650a681fa8",
+        "generated_at": "2026-12-17T10:53:48.809078+09:00"
+      }
+    },
+    {
+      "rank": 7,
+      "full_name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars_total": 95231,
+      "forks_total": 14599,
+      "stars_period": 3507,
+      "api": {
+        "default_branch": "main",
+        "license": "AGPL-3.0",
+        "updated_at": "2026-12-17T01:50:29Z",
+        "pushed_at": "2026-12-16T22:23:58Z",
+        "open_issues": 372,
+        "archived": false,
+        "size_kb": 453140,
+        "topics": [
+          "agent",
+          "ai",
+          "dashboard",
+          "gemini-cli-extension",
+          "geopolitics",
+          "mcp",
+          "mcp-server",
+          "monitoring",
+          "news",
+          "opensource",
+          "osint",
+          "palantir",
+          "situation"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "49fa8d6c8ef579b1f6232b0490930d7fd5208de2",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 22894,
+        "used_chars": 20313
+      },
+      "analysis": {
+        "summary_ja": "worldmonitorは、AIを活用したリアルタイムのグローバル情報ダッシュボード、REST API、MCPサーバーを提供するオープンソースプロジェクトです。地政学、紛争、海運、市場動向などを統合されたインターフェースで監視できます。",
+        "capabilities": [
+          {
+            "text": "AIによる要約や地理空間レイヤーを含むリアルタイムのニュースおよびOSINTフィードの集約機能",
+            "evidence_section": "What It Does"
+          },
+          {
+            "text": "3DグローブとWebGL平面マップの両方に対応したデュアルマップエンジン",
+            "evidence_section": "What It Does"
+          },
+          {
+            "text": "MCPサーバーおよびREST APIを通じたプログラムからのアクセスとエージェント連携機能",
+            "evidence_section": "Programmatic Access"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "ブラウザを用いたサインアップ不要のリアルタイムなグローバル情報の閲覧",
+            "basis": "README明記",
+            "evidence_section": "Ways to Use It"
+          },
+          {
+            "text": "Dockerやローカル開発環境を利用したセルフホスト環境の構築",
+            "basis": "README明記",
+            "evidence_section": "Quick Start"
+          },
+          {
+            "text": "ターミナル上でのコマンド実行によるダッシュボードやリスク情報の確認",
+            "basis": "README明記",
+            "evidence_section": "Programmatic Access"
+          }
+        ],
+        "first_trial": {
+          "goal": "ローカル開発環境でアプリケーションを起動する",
+          "steps": [
+            "git clone https://github.com/koala73/worldmonitor.git",
+            "cd worldmonitor",
+            "npm install",
+            "npm run dev"
+          ],
+          "success_criteria": "localhost:3000 にアクセスしてアプリケーションが動作することを確認する"
+        },
+        "evidence_sections": [
+          "What It Does",
+          "Ways to Use It",
+          "Quick Start",
+          "Programmatic Access"
+        ],
+        "unconfirmed": [],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": true,
+        "readme_sha": "49fa8d6c8ef579b1f6232b0490930d7fd5208de2",
+        "generated_at": "2026-12-16T18:34:53.042633+09:00"
+      }
+    },
+    {
+      "rank": 8,
+      "full_name": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "language": "TypeScript",
+      "stars_total": 9635,
+      "forks_total": 1234,
+      "stars_period": 3813,
+      "api": {
+        "default_branch": "master",
+        "license": "AGPL-3.0",
+        "updated_at": "2026-12-17T01:45:14Z",
+        "pushed_at": "2026-12-15T23:17:18Z",
+        "open_issues": 56,
+        "archived": false,
+        "size_kb": 79550,
+        "topics": [
+          "agent",
+          "ai-chat",
+          "ai-studio",
+          "all-in-one",
+          "coding-agent",
+          "desktop-app",
+          "flux",
+          "image-generation",
+          "linux",
+          "llm",
+          "local-ai",
+          "local-llm",
+          "open-source",
+          "privacy",
+          "self-hosted",
+          "stable-diffusion",
+          "uncensored",
+          "uncensored-ai",
+          "video-generation",
+          "windows"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "3945ed30dbe06b581aa41706495342f59c876e17",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 29895,
+        "used_chars": 29060
+      },
+      "analysis": {
+        "summary_ja": "Locally Uncensoredは、チャット、画像および動画生成、コーディングエージェントなどの機能を1つに統合したオープンソースのデスクトップ向けローカルAIスタジオです。Windows、Linux、macOS、Androidに対応しており、Dockerや複雑な設定ファイルなしでローカル環境でのAI実行やクラウド連携が可能です。",
+        "capabilities": [
+          {
+            "text": "ローカル環境およびクラウド連携によるAIチャット、画像生成、動画生成",
+            "evidence_section": "What is in the box"
+          },
+          {
+            "text": "リポジトリのマップ作成や変更の差分表示を行うコーディングエージェント",
+            "evidence_section": "What is in the box"
+          },
+          {
+            "text": "ローカルまたはネットワーク経由での音声対話やモデルの比較・ベンチマーク機能",
+            "evidence_section": "What is in the box"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "プライバシーを重視した環境で、ローカルのAIモデルを使ったチャットや文章作成を行う",
+            "basis": "README明記",
+            "evidence_section": "In short"
+          },
+          {
+            "text": "ComfyUIなどのバックエンドを利用して、ローカルPC上で画像や動画を生成する",
+            "basis": "README明記",
+            "evidence_section": "What is in the box"
+          },
+          {
+            "text": "プロジェクトのコード修正やリポジトリの解析をコーディングエージェントに依頼する",
+            "basis": "README明記",
+            "evidence_section": "What is in the box"
+          }
+        ],
+        "first_trial": {
+          "goal": "ソースコードから開発モードでアプリを起動し動作を確認する",
+          "steps": [
+            "git clone https://github.com/PurpleDoubleD/locally-uncensored.git",
+            "cd locally-uncensored",
+            "npm install",
+            "npm run dev"
+          ],
+          "success_criteria": "ブラウザ向け開発モードが正常に起動すること"
+        },
+        "evidence_sections": [
+          "README冒頭",
+          "In short",
+          "Download",
+          "Mobile app (Android, iPhone)",
+          "Three steps",
+          "What is in the box",
+          "Optional: LU Labs Cloud",
+          "How it compares",
+          "Models that run well",
+          "Bring your own engine",
+          "FAQ",
+          "Roadmap",
+          "Tech stack",
+          "Community",
+          "License"
+        ],
+        "unconfirmed": [
+          "macOS版における一部機能（リモートアクセスや自動更新など）の完全な動作確認状況",
+          "iPhoneアプリのApp Storeでの審査通過時期およびGoogle Play版のリリース時期"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": true,
+        "readme_sha": "3945ed30dbe06b581aa41706495342f59c876e17",
+        "generated_at": "2026-12-16T00:36:14.102096+09:00"
+      }
+    },
+    {
+      "rank": 9,
+      "full_name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars_total": 7732,
+      "forks_total": 1241,
+      "stars_period": 2714,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2026-12-17T01:46:35Z",
+        "pushed_at": "2026-12-17T01:38:23Z",
+        "open_issues": 533,
+        "archived": false,
+        "size_kb": 54817,
+        "topics": []
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "2512fb2a807c8a7f362a6f6b52a9b13a5e51dd1c",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 11993,
+        "used_chars": 11621
+      },
+      "analysis": {
+        "summary_ja": "Basaltは、NVIDIA Blackwell GPUに最適化されたローカル推論エンジンです。複数の大規模言語モデルをサポートし、OpenAIおよびAnthropic互換のAPIを提供します。",
+        "capabilities": [
+          {
+            "text": "NVIDIA Blackwell GPUや統合Blackwellを搭載したLinuxおよびWindows環境で動作する",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "OpenAIおよびAnthropic互換のAPIサーバー機能を提供する",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "文書や画像の読み込み、対応モデルでの動画の読み込みをサポートする",
+            "evidence_section": "Video"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "ローカル環境で大規模言語モデルの推論サーバーを立ち上げ、API経由でチャット補完などのリクエストを送信する",
+            "basis": "README明記",
+            "evidence_section": "Quick start"
+          },
+          {
+            "text": "VRAMに収まりきらない混合専門家モデルの専門家部分をシステムRAMに配置して実行する",
+            "basis": "README明記",
+            "evidence_section": "README冒頭"
+          }
+        ],
+        "first_trial": {
+          "goal": "モデルのダウンロードと設定ファイルを用いたサーバーの起動、およびAPI経由でのメッセージ送信の確認",
+          "steps": [
+            "uv tool run --from huggingface-hub hf download jesdga/Qwen4-35B-A3B-Basalt Qwen4-35B-A3B-NVFP4.basalt --local-dir models",
+            "basalt_config.jsonを作成しモデル設定を記述する",
+            "bin/basalt serve --config basalt_config.jsonを実行してサーバーを起動する",
+            "curlコマンドを使用してAPIにリクエストを送信する"
+          ],
+          "success_criteria": "サーバーが起動し、APIからの応答で意図した返信が得られること"
+        },
+        "evidence_sections": [
+          "README冒頭",
+          "Requirements",
+          "Quick start",
+          "Models",
+          "Video",
+          "Documentation",
+          "Credits",
+          "License"
+        ],
+        "unconfirmed": [
+          "対応モデルの具体的な精度や内部アーキテクチャの詳細な挙動",
+          "マルチGPU環境での詳細なセットアップ手順の全容"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": true,
+        "readme_sha": "2512fb2a807c8a7f362a6f6b52a9b13a5e51dd1c",
+        "generated_at": "2026-12-16T00:36:25.468264+09:00"
+      }
+    },
+    {
+      "rank": 10,
+      "full_name": "KKKKhazix/khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "language": "Python",
+      "stars_total": 23976,
+      "forks_total": 2494,
+      "stars_period": 1082,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2026-12-17T01:52:35Z",
+        "pushed_at": "2026-12-09T21:52:01Z",
+        "open_issues": 18,
+        "archived": false,
+        "size_kb": 521,
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "claude",
+          "claude-code",
+          "codex",
+          "developer-tools",
+          "llm",
+          "skills",
+          "vibe-coding"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "afe3f5639c7eea67b717288f53d4bc5d6ecec7d2",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 11889,
+        "used_chars": 11888
+      },
+      "analysis": {
+        "summary_ja": "数字生命卡兹克によるオープンソースのAI Skills（エージェント向け構造化指令集）の合集です。Claude Code、Codex、Cursorなどの40以上のAgentに対応しており、多模型协作（agent-cast）、リーダーによる目標定義、ストレージ分析・クリーンアップ、AI情報取得、ドキュメント・記憶の同期（neat-freak）、横縦分析による調査レポート作成、独自スタイルの文章執筆など、実用的な7つのスキルを提供します。",
+        "capabilities": [
+          {
+            "text": "Claude CodeやCodexなどの対応Agentから、ローカルの他のAIツールを呼び出して並行作業やクロスチェックを行わせる（agent-cast）",
+            "evidence_section": "agent-cast（多模型协作）"
+          },
+          {
+            "text": "Mac、Windows、Linuxの整机磁盘をスキャンし、3段階（緑・黄・赤）で整理・クリーンアップの判定をブラウザのインタラクティブなHTMLレポートで表示する（storage-analyzer）",
+            "evidence_section": "storage-analyzer（清理垃圾）"
+          },
+          {
+            "text": "APIキー不要でaihot.newsのAI HOTデイリーレポートや最新トレンド情報をAgentに取得・解説させる（aihot）",
+            "evidence_section": "aihot（AI HOT 资讯查询）"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "あいまいな要望を明確な目標（ゴールのタスク書）に変換し、AIに数時間にわたって自律的に作業させる",
+            "basis": "README明記",
+            "evidence_section": "leader（领导）"
+          },
+          {
+            "text": "コーディング作業完了後にプロジェクトのドキュメントやCLAUDE.md、AIの記憶を自動で同期・整理する",
+            "basis": "README明記",
+            "evidence_section": "neat-freak（洁癖）"
+          },
+          {
+            "text": "特定的产品、公司或概念进行纵向（歴史的経緯）と横向（同期的競品比較）の分析を行い、PDF形式などの研究レポートを作成する",
+            "basis": "README明記",
+            "evidence_section": "hv-analysis（横纵分析法）"
+          }
+        ],
+        "first_trial": {
+          "goal": "Claude Codeなどの対応ツールでスキルをインストールする",
+          "steps": [
+            "Claude CodeやCodexなどの対応ツールを開く",
+            "「帮我安装这个 skill：https://github.com/KKKKhazix/khazix-skills/tree/main/<skill-name>」と入力する（<skill-name>には対象のスキル名を指定する）"
+          ],
+          "success_criteria": "Agentが指定したスキルを自動的に対応ディレクトリにクローンし、利用可能になること"
+        },
+        "evidence_sections": [
+          "README冒頭",
+          "📋 目录",
+          "📦 安装方式",
+          "✨ Skills",
+          "agent-cast（多模型协作）",
+          "leader（领导）",
+          "storage-analyzer（清理垃圾）",
+          "aihot（AI HOT 资讯查询）",
+          "neat-freak（洁癖）",
+          "hv-analysis（横纵分析法）",
+          "khazix-writer（卡兹克写作）",
+          "🌟 关于",
+          "维护与源头"
+        ],
+        "unconfirmed": [
+          "各スキルの内部スクリプトの具体的な動作実装の詳細",
+          "プラグインマーケットプレイスを通じた自動更新時の個別環境における挙動"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": false,
+        "readme_sha": "afe3f5639c7eea67b717288f53d4bc5d6ecec7d2",
+        "generated_at": "2026-12-17T10:53:55.149802+09:00"
+      }
+    }
+  ],
+  "zenn": [
+    {
+      "title": "同じ IAM ロールを使うエージェントを、IAM のエージェント ID で見分ける",
+      "url": "https://zenn.dev/exwzd/articles/20261217-iam-agent-identity-runtime",
+      "author": "伊賀 裕展",
+      "published": "Wed, 16 Dec 2026 19:38:54 GMT",
+      "summary": "CTO 室の伊賀です。 この記事は生成 AI と一緒に作成しています。記事全体の構成と書き方の方針は筆者が決め、検証環境の構築、検証の実行、文章の下書きと推敲に生成 AI を使いました。検証結果と本文の内容は筆者が確認し、加筆や修正も筆者の判断で行っています。 この記事は Japan AWS Top Engineers Advent Calendar 2026 の 17 日目の記事です。 Amazon Bedrock AgentCore Runtime はエージェントのコード"
+    },
+    {
+      "title": "Laravel Rustが出たので、個人開発のサービスをリプレイスしてみた",
+      "url": "https://zenn.dev/kra8/articles/bc8685bed4e014",
+      "author": "kra8",
+      "published": "Wed, 16 Dec 2026 13:58:16 GMT",
+      "summary": "クロスマート・テックアドベントカレンダーの 12/16 の記事です！ 2026年12月、Laravel RustとLaravel Goが発表されましたね！ 長年Laravelを使ってきた私としては、ワクワクするニュースでした！ 個人で開発・運営しているサービスのバックエンドにPHPのLaravelを利用していたので、せっかくの機会ということでLaravel Rustへのリプレイスを行なってみました。 個人で運営しているサービスなので、なるべくサーバー代を抑えたいという思いがあ"
+    },
+    {
+      "title": "Two-TowerモデルとElasticsearchで実現する検索結果のパーソナライズ",
+      "url": "https://zenn.dev/dmmdata/articles/d5992a0ac55087",
+      "author": "ueda",
+      "published": "Wed, 16 Dec 2026 07:56:24 GMT",
+      "summary": "この記事はDMM Data Blog Advent Calendar 2026 の16日目の記事です。 データサイエンス&AIグループで検索改善を担当している植田です。 私たちは検索結果のおすすめ順を改善するため、検索キーワードと作品のマッチング精度の向上や、ユーザーの好みに応じた表示順のパーソナライズに取り組んでいます。 今回は、Two-Towerモデルで作成したベクトルをElasticsearchに組み込み、検索結果をパーソナライズした事例を紹介します。 これまで私たちが"
+    },
+    {
+      "title": "人間のレビューに頼らずに、Python 4,000行を2週間で TypeScript に移植した",
+      "url": "https://zenn.dev/bita/articles/5b4537891fd9cb",
+      "author": "にゃんこフロー",
+      "published": "Wed, 16 Dec 2026 03:35:27 GMT",
+      "summary": "この記事は bitA Advent Calendar 2026 14日目の記事です。 私は有料ライブ・VOD配信やグッズ販売をしているウェブアプリのシステムを開発する業務に関わっています。新規機能はTypeScriptで実装されており、システム全体の大部分はTypeScriptで書かれているのですが、実装された配信チケットやグッズ販売の機能の中には、Pythonを用いてAPIサーバーが実装されているものがありました。人間のレビューに頼らずにPythonで書かれたAPIサーバー"
+    },
+    {
+      "title": "E2EをAIに丸投げする前の整備",
+      "url": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
+      "author": "にんふ",
+      "published": "Wed, 16 Dec 2026 03:00:06 GMT",
+      "summary": "この記事は レバテック開発部 Advent Calendar 2026 16日目の記事です。 E2Eテストを書く量は増やしたい。AIに丸投げすれば増える。ただし、書かせたものを人が確かめ、テストが失敗したら人が直すのでは、丸投げしたことにならない。作り方の取り決めを、文書に書いて読んでもらうものから、守られていなければエラーとして出るものに移すしかない。 E2Eテストには規約がある。「テストケースにSQLを直接書かない」「ページオブジェクトの中で無条件に画面遷移しない」「待機"
+    },
+    {
+      "title": "『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊",
+      "url": "https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday",
+      "author": "もりた",
+      "published": "Wed, 16 Dec 2026 01:19:45 GMT",
+      "summary": "こんにちは。レバテック開発部のもりたです。 『エンジニアのための自己管理入門』を読んでめっちゃよかったので、感想を書きます。Amazonの購入リンクはこちら。 書籍には出会うべきタイミングというのがあるんだけど、この書籍にふたたび出会えたのは私にとって僥倖だった。 本書は今年の6月に発売され、発売日に私は買っていたものの、なんだか参考文献が多すぎるなとか思って読むのをやめていた。本当は読みたかったのだが、今年は春先から始まったプロジェクトを回すには心が慌ただしすぎて、セルフマ"
+    },
+    {
+      "title": "Go1.28以降は構造体を渡すのが短く書けそう",
+      "url": "https://zenn.dev/aqyuki/articles/go-type-inferred-composite-literal",
+      "author": "しろね",
+      "published": "Tue, 15 Dec 2026 23:06:30 GMT",
+      "summary": "12月ということで、そろそろGo1.28のRC版がリリースされる時期です。Go1.28では言語仕様への変更が2箇所加えられており、今回はその中でも特に恩恵が大きそうなtype inferred composite literalsについて書いていこうと思います。 type inferred composite literalsとは#12854で提案された機能です。このProposalは、文脈から型を推論できる場合に、型を省略して値を定義できるようにしようというものです。 具体"
+    },
+    {
+      "title": "AIで仕事は速くなったのに、なぜ私たちは疲れるのか",
+      "url": "https://zenn.dev/mkj/articles/f7dd45ec09a336",
+      "author": "Tadashi Onishi",
+      "published": "Tue, 15 Dec 2026 15:00:08 GMT",
+      "summary": "こんにちは、株式会社松尾研究所の大西です。 本記事は、松尾研究所 Advent Calendar 2026の記事です。 先日、社内のSlackでこんなことを投稿しました。 図1：この記事のきっかけになった、Slackへの投稿。 仕事は速く進むようになったのに、楽になった感じがしない。常にアクセルを踏んでいるような感覚。 受け取る情報や判断する回数が増えたことが、疲れにつながっているのではないかと考えていました。 関連する調査を見ると、こうした違和感は、私だけのものでもなさそう"
+    },
+    {
+      "title": "盛り上がったはずのClaude Code交流会に誰も来なくなった話",
+      "url": "https://zenn.dev/safie_inc/articles/1a26dcf7454f2d",
+      "author": "yochimonji",
+      "published": "Tue, 15 Dec 2026 15:00:06 GMT",
+      "summary": "この記事はセーフィー Advent Calendar 16日目の記事です。 こんにちは、セーフィーの一氏（いちうじ）です。 「他のチームはClaude Codeをどう使っているんだろう？」 そんな疑問から、私たちはClaude Codeの使い方や悩みを持ち寄る社内の交流会「Claude Code ジャンボリー」を開催しました。 この記事では、ジャンボリーの進め方や参加者の声に加え、参加者が集まらなくなり開催を見直すまでの経緯も振り返ります。 セーフィーでは、生成AIの活用を広"
+    },
+    {
+      "title": "Unity 7 の ECS for All とその裏側",
+      "url": "https://zenn.dev/ruccho/articles/unity-7-ecs-status",
+      "author": "ruccho",
+      "published": "Tue, 15 Dec 2026 15:00:06 GMT",
+      "summary": "この記事の内容は Unity 7000.0.0b1 で確認しています。正式リリースまでに変更が加わる可能性があります。 この記事では Unity 7.0 (beta) 時点の ECS for All 機能の概観と、その裏側でどのような変更が加えられたのかを説明します。 ECS の基本的な部分は以前書いた記事で説明してますので、あわせてどうぞ👉 ECS for All 自体の概要は Unite Tokyo 2026 の講演が詳しいです。 GDC 2026 の講演でも ECS f"
+    },
+    {
+      "title": "ローカルLLMでメールから予定を取り出すアプリを作りながら学んだこと",
+      "url": "https://zenn.dev/972697325291316/articles/ce108d386849af",
+      "author": "972697325291316",
+      "published": "Tue, 15 Dec 2026 14:22:59 GMT",
+      "summary": "メールの文面から予定を取り出し、自作のカレンダーで管理するアプリを、ローカルの LLM（Ollama）だけで作りました。この記事では、アプリの紹介と、作りながら学んだことをまとめます。 コードは GitLab で公開しています（MIT ライセンス）：llm_app_schedule_assistant 対象は、LLM を API で呼ぶ基本（チャット、構造化出力、ツール呼び出し）は知っていて、Web アプリを作った経験がある人です。LLM の呼び出し方そのものより、「LLM "
+    },
+    {
+      "title": "useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう",
+      "url": "https://zenn.dev/calloc134/articles/react-side-effect-patterns",
+      "author": "calloc134",
+      "published": "Tue, 15 Dec 2026 10:41:22 GMT",
+      "summary": "皆さんこんにちは、かろっくです。 React を使っていて、useEffect の使いどころがいまいちわからないと思ったことはありませんか？ もしくは、「雰囲気で使ってるけど、どういうときに使うべきかを上手く解説できない」という人はいませんか？ それもそのはず、useEffect はそれ単体で覚えるよりも、react では 外部システムとのやり取りをどう書くかという観点で理解する方が、使いどころを判断しやすくなります。 というわけで、useEffect の使いどころを、外部シ"
+    },
+    {
+      "title": "Rustで電卓を作った",
+      "url": "https://zenn.dev/matcha_445/articles/b3fef2bbde1086",
+      "author": "まっちゃ",
+      "published": "Tue, 15 Dec 2026 03:14:26 GMT",
+      "summary": "この記事は技研アドベントカレンダー Advent Calendar 2026の15日目の記事です。 こんにちは！まっちゃと申します。 競プロでRustを書いてはいたのですが、それだけだと基礎がちゃんと身につかないなと思っていました。 何か作りたいな......というわけで電卓を作りました！ 作ってみると、授業で習った二分探索木の帰りがけ順とかが出てきて、伏線回収みたいで面白かったです。 コードはこちらです。 完成したものはこんな感じで動きます！ 掛け算を先に計算する、括弧を扱"
+    },
+    {
+      "title": "プレゼンテーションの自己紹介に意図を持たせる",
+      "url": "https://zenn.dev/knowledgework/articles/cdca056bf193c0",
+      "author": "munetoshi",
+      "published": "Tue, 15 Dec 2026 03:00:09 GMT",
+      "summary": "こんにちは。ナレッジワークの munetoshi です。 この記事は KNOWLEDGE WORK Advent Calendar 2026 の 12/15 の記事です。 この記事では、技術カンファレンスのプレゼンテーションにおける「自己紹介スライド」の作り方について、私なりの考えを述べていきます。 自己紹介のスライドは、タイトルページの次、つまり 2 ページ目に置くのが典型的です。しかし、典型に沿う場合でも「なぜそうするのか」の目的を意識することは重要です。場合によっては、"
+    },
+    {
+      "title": "GitHubの設定画面をポチポチする生活から卒業する",
+      "url": "https://zenn.dev/tmknom/articles/repository-configurator",
+      "author": "tmknom",
+      "published": "Mon, 14 Dec 2026 02:52:59 GMT",
+      "summary": "リポジトリ設定を宣言的に管理する「reco」というCLIツールを作ったので紹介します。 GitHubでリポジトリを作ると、最初にいろいろ設定します。たとえばマージ後のブランチ自動削除や、実行可能なアクションの制限などです。設定画面を開いてポチポチするだけですが、リポジトリを作るたびに同じことをしています。メンドクサイです。 さらにゲンナリするのが、GitHubの機能拡張への追従です。昨今はサプライチェーン攻撃などが相次いでおり、GitHubもその対策にさまざまなセキュリティ機"
+    },
+    {
+      "title": "エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた",
+      "url": "https://zenn.dev/softbank/articles/1ad6f9bea41ecc",
+      "author": "中村友哉",
+      "published": "Mon, 14 Dec 2026 02:16:39 GMT",
+      "summary": "こんにちは。ソフトバンク株式会社でプロダクトマネージャー（PdM）をしている中村友哉です。 現在、主に以下の2つのプロダクトの開発に携わっています。 TASUKI Annotation RAGデータ作成ツール：企業が保有するデータを生成AIで活用しやすい形式に変換し、回答精度の評価・改善を支援するプロダクト 全社RAG基盤：ソフトバンクの社内ナレッジを生成AIから活用できるようにし、社員が業務に必要な情報を取得できるようにするデータ基盤 全社RAG基盤については、以前、＠IT"
+    },
+    {
+      "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
+      "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
+      "author": "なみき",
+      "published": "Mon, 14 Dec 2026 00:30:05 GMT",
+      "summary": "この記事はGENDA Advent Calendar 2026 14日目の記事です。 表題の件についてご説明します。 な…何を言ってるのかわからねーと思うが（ry 例えば、IAM Identity Centerを利用しているOrganizationで hoge-prod (123456789012) というAWSアカウントに対し AWSReadOnlyAccess と AWSAdministratorAccess の許可セットを割り当てられているとします。 ~/.aws/co"
+    },
+    {
+      "title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
+      "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
+      "author": "yana-gi",
+      "published": "Sun, 13 Dec 2026 15:00:06 GMT",
+      "summary": "この記事は TimeTree Advent Calendar 2026 の 14 日目の記事です 🎅 🌲 TimeTree に入社してもうすぐ 1 年になるバックエンドエンジニアの Merino（yana-gi）です。TimeTree はニックネーム文化があり、社内では Merino という名前で呼ばれています。 今回は誰もいない週末に CI が LLM を呼び続け、月曜の朝には 15 万円が溶けていた話をします。 まだ頭が仕事モードになりきっていない、月曜の朝に同僚から S"
+    },
+    {
+      "title": "リグレッションテストほぼ自動化したやで (^_^)v",
+      "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
+      "author": "亀井亮介@カウシェ",
+      "published": "Sun, 13 Dec 2026 10:28:48 GMT",
+      "summary": "この記事はカウシェ Advent Calendar 2026の13日目の記事です。 カウシェでQAリードをしている亀井です。前回の記事ではAI時代のQAキャリアについて書きました。今回は「リグレッションテストほぼ自動化したやで (^_^)v」という話です。 カウシェのアプリではリグレッションテストが、今ではほぼ自動で回っています。 私がやるのは、Claude Codeへの依頼文を書いて実行することだけです。途中でやり取りをすることもほとんどなく、終わると結果を教えてくれます。"
+    },
+    {
+      "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
+      "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
+      "author": "karamage",
+      "published": "Fri, 11 Dec 2026 02:41:16 GMT",
+      "summary": "SDD（仕様駆動開発） 自然言語のマークダウン仕様書 自然言語メインのカスタムハーネス 実測に基づかない敵対的レビュー 人間による全行コードレビュー これらには、共通の1つの構造的欠陥を抱えています その欠陥とは 非決定論的なLLMの上に、非決定論的な仕様書と非決定論的なレビューを直列に積み上げる 「非決定論の掛け算」をしていることです。 みんな良かれと思って安全のために工程やルールを足したつもりが、実はAIの解釈の揺らぎやモデル差を掛け算で膨らませて過剰にトークンを消費し、"
+    }
+  ],
+  "common_terms": [
+    "code",
+    "claude",
+    "llm",
+    "cli",
+    "work",
+    "rag",
+    "api",
+    "slack",
+    "ollama",
+    "knowledge"
+  ],
+  "ai_analysis": {
+    "enabled": true,
+    "model": "gemini-3.5-flash-lite",
+    "successful": 10,
+    "total": 10
+  },
+  "verification": {
+    "mode": "metadata-and-readme-analysis",
+    "completed": 0,
+    "pending": 10,
+    "note": "AI分析はREADMEの要約であり、実行検証や安全性保証ではありません。"
+  }
+}

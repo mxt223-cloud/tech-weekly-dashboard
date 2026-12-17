@@ -1,0 +1,49 @@
+{
+  "summary_ja": "MiniMax-AI/minimax-codeは、ターミナルTUI、ヘッドレスCLI、TypeScriptおよびPythonのSDK、ACPサーバー、Bunnyマルチワークラインコーディネーターを提供するオープンソースのエージェント型コーディングハーネスおよびローカルランタイムです。",
+  "capabilities": [
+    {
+      "text": "インタラクティブなターミナルTUIやヘッドレスCLIなどのマルチサーフェイスランタイムを提供します。",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "TypeScriptおよびPythonのSDKやACP（Agent Client Protocol）エディターサーバーをサポートしています。",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "SQLiteの作業状態台帳を背後にもつBunny Coordinatorプレビュー機能を含みます。",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "インタラクティブなターミナルからコーディングエージェントとして利用する。",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "CIパイプラインでヘッドレスCLIランタイムを実行する。",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "first_trial": {
+    "goal": "CLIのインストールとクイックスタートの確認",
+    "steps": [
+      "READMEのQuick startセクションを参照する"
+    ],
+    "success_criteria": "クイックスタートの手順が確認できること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Technical Report",
+    "Quick start"
+  ],
+  "unconfirmed": [
+    "Quick startセクションの具体的なインストールコマンドがREADMEに含まれていないため不明"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "3f6210bf09dda4d493c8fc1d249987ffbfc5ef6b",
+  "generated_at": "2026-12-17T10:53:43.588787+09:00"
+}

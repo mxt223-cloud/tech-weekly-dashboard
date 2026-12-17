@@ -1,0 +1,66 @@
+{
+  "summary_ja": "数字生命卡兹克によるオープンソースのAI Skills（エージェント向け構造化指令集）の合集です。Claude Code、Codex、Cursorなどの40以上のAgentに対応しており、多模型协作（agent-cast）、リーダーによる目標定義、ストレージ分析・クリーンアップ、AI情報取得、ドキュメント・記憶の同期（neat-freak）、横縦分析による調査レポート作成、独自スタイルの文章執筆など、実用的な7つのスキルを提供します。",
+  "capabilities": [
+    {
+      "text": "Claude CodeやCodexなどの対応Agentから、ローカルの他のAIツールを呼び出して並行作業やクロスチェックを行わせる（agent-cast）",
+      "evidence_section": "agent-cast（多模型协作）"
+    },
+    {
+      "text": "Mac、Windows、Linuxの整机磁盘をスキャンし、3段階（緑・黄・赤）で整理・クリーンアップの判定をブラウザのインタラクティブなHTMLレポートで表示する（storage-analyzer）",
+      "evidence_section": "storage-analyzer（清理垃圾）"
+    },
+    {
+      "text": "APIキー不要でaihot.newsのAI HOTデイリーレポートや最新トレンド情報をAgentに取得・解説させる（aihot）",
+      "evidence_section": "aihot（AI HOT 资讯查询）"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "あいまいな要望を明確な目標（ゴールのタスク書）に変換し、AIに数時間にわたって自律的に作業させる",
+      "basis": "README明記",
+      "evidence_section": "leader（领导）"
+    },
+    {
+      "text": "コーディング作業完了後にプロジェクトのドキュメントやCLAUDE.md、AIの記憶を自動で同期・整理する",
+      "basis": "README明記",
+      "evidence_section": "neat-freak（洁癖）"
+    },
+    {
+      "text": "特定的产品、公司或概念进行纵向（歴史的経緯）と横向（同期的競品比較）の分析を行い、PDF形式などの研究レポートを作成する",
+      "basis": "README明記",
+      "evidence_section": "hv-analysis（横纵分析法）"
+    }
+  ],
+  "first_trial": {
+    "goal": "Claude Codeなどの対応ツールでスキルをインストールする",
+    "steps": [
+      "Claude CodeやCodexなどの対応ツールを開く",
+      "「帮我安装这个 skill：https://github.com/KKKKhazix/khazix-skills/tree/main/<skill-name>」と入力する（<skill-name>には対象のスキル名を指定する）"
+    ],
+    "success_criteria": "Agentが指定したスキルを自動的に対応ディレクトリにクローンし、利用可能になること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "📋 目录",
+    "📦 安装方式",
+    "✨ Skills",
+    "agent-cast（多模型协作）",
+    "leader（领导）",
+    "storage-analyzer（清理垃圾）",
+    "aihot（AI HOT 资讯查询）",
+    "neat-freak（洁癖）",
+    "hv-analysis（横纵分析法）",
+    "khazix-writer（卡兹克写作）",
+    "🌟 关于",
+    "维护与源头"
+  ],
+  "unconfirmed": [
+    "各スキルの内部スクリプトの具体的な動作実装の詳細",
+    "プラグインマーケットプレイスを通じた自動更新時の個別環境における挙動"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "afe3f5639c7eea67b717288f53d4bc5d6ecec7d2",
+  "generated_at": "2026-12-17T10:53:55.149802+09:00"
+}

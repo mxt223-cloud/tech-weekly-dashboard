@@ -1,0 +1,59 @@
+{
+  "summary_ja": "LangBotは、様々なチャットアプリにAIエージェントやワークフローを統合するためのオープンソースプラットフォームです。Discord、Slack、Telegram、WeChatなどのアプリに対応し、独自のモデルやDify、Coze、n8nなどの外部ツールと連携して、コミュニティの管理や定型業務の自動化を行うことができます。",
+  "capabilities": [
+    {
+      "text": "Discord、Telegram、Slack、LINE、WeChatなどの多様なチャットアプリに対応しています。",
+      "evidence_section": "Supported Chat Apps"
+    },
+    {
+      "text": "OpenAI、Anthropic Claude、Google Gemini、DeepSeekなどのクラウドモデルや、Ollamaなどのローカルモデルを接続できます。",
+      "evidence_section": "Supported AI Models and Tools"
+    },
+    {
+      "text": "Dify、Coze、n8n、Langflowの既存アプリや、MCP経由の外付けツールをプラグインできます。",
+      "evidence_section": "Supported AI Models and Tools"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "Discord、Telegram、QQグループなどでコミュニティの質問に答えたり議論に参加したりする。",
+      "basis": "README明記",
+      "evidence_section": "What LangBot Can Do"
+    },
+    {
+      "text": "Slack、Lark、DingTalk、WeComなどのチャット内で社内ドキュメントの検索や定型リクエストの処理を行う。",
+      "basis": "README明記",
+      "evidence_section": "What LangBot Can Do"
+    },
+    {
+      "text": "製品ガイドやFAQをナレッジベースに登録し、顧客からの質問に自動で回答させる。",
+      "basis": "README明記",
+      "evidence_section": "What LangBot Can Do"
+    }
+  ],
+  "first_trial": {
+    "goal": "Docker Composeを使用してLangBotをローカル環境で起動する",
+    "steps": [
+      "git clone https://github.com/langbot-app/LangBot",
+      "cd LangBot/docker",
+      "docker compose --profile default up -d"
+    ],
+    "success_criteria": "Dockerコンテナが正常に起動し、サービスにアクセスできる状態になること"
+  },
+  "evidence_sections": [
+    "What LangBot Can Do",
+    "Quick Start",
+    "Supported Chat Apps",
+    "Supported AI Models and Tools",
+    "Capabilities"
+  ],
+  "unconfirmed": [
+    "詳細な内部実装やコードの動作仕様",
+    "拡張機能マーケットプレイスで提供されるすべての個別プラグインの詳細"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "24c5f0f9585fbceb2ac12fe8320889d16707c582",
+  "generated_at": "2026-12-17T10:53:38.893852+09:00"
+}

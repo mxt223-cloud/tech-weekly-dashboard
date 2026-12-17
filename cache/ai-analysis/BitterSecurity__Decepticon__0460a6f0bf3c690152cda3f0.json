@@ -1,0 +1,53 @@
+{
+  "summary_ja": "Decepticonは、レッドチームのペネトレーションテスト向けに設計された自律型ハッキングエージェントです。Dockerを用いた環境構築や対話型CLIを提供し、偵察や悪用などのキルチェーンのプロセスを実行します。",
+  "capabilities": [
+    {
+      "text": "Docker Composeを介してローカルのコアサービスおよびターミナルCLIを起動する",
+      "evidence_section": "Install"
+    },
+    {
+      "text": "対話型CLI上でコマンド実行やセッション管理を行う",
+      "evidence_section": "Inside the interactive CLI"
+    },
+    {
+      "text": "Claude CodeやCodexなどの外部コーディングエージェントからMCPサーバーとして利用できる",
+      "evidence_section": "Use from Claude Code or Codex"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "レッドチーム向けペネトレーションテストの自動化による攻撃チェーンの検証",
+      "basis": "README明記",
+      "evidence_section": "What is Decepticon?"
+    },
+    {
+      "text": "Pythonのライブラリ（SDK）として組み込み、独自のオーケストレーターやエージェントを構築する",
+      "basis": "README明記",
+      "evidence_section": "Use as a library (pip)"
+    }
+  ],
+  "first_trial": {
+    "goal": "Decepticonをインストールし、対話型CLIを起動する",
+    "steps": [
+      "curl -fsSL https://decepticon.red/install | bash",
+      "decepticon onboard",
+      "decepticon"
+    ],
+    "success_criteria": "コアスタックが起動し、ターミナルCLIのプロンプトが表示されること"
+  },
+  "evidence_sections": [
+    "Install",
+    "Inside the interactive CLI",
+    "Use from Claude Code or Codex",
+    "Use as a library (pip)",
+    "What is Decepticon?"
+  ],
+  "unconfirmed": [
+    "Rustへの移植版やデスクトップアプリの具体的なリリース時期"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "c6275d1e43e48b3c070f088d97068359d48c4407",
+  "generated_at": "2026-12-17T10:53:26.816077+09:00"
+}

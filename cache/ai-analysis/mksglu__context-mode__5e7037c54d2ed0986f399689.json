@@ -1,0 +1,54 @@
+{
+  "summary_ja": "Context Modeは、AIコーディングエージェントのコンテキストウィンドウを圧迫しないように、ツールの実行結果をローカルのサンドボックスとSQLiteインデックスで管理する無料のローカルプラグインです。",
+  "capabilities": [
+    {
+      "text": "ローカルのサンドボックスで処理を実行し、完全な出力をローカルのSQLiteインデックスに保存してエージェントには必要な部分のみを渡す",
+      "evidence_section": "Why"
+    },
+    {
+      "text": "プロジェクトごとに~/.context-modeにデータベースを保存し、データが手元から外に出ないようにする",
+      "evidence_section": "Security and privacy"
+    },
+    {
+      "text": "コードモードにより、エージェントが短いスクリプトを記述して必要な出力だけをコンテキストに到達させる",
+      "evidence_section": "Why"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "ブラウザのページ読み込みなどの巨大なツール出力を削減し、コンテキストの消費を抑える",
+      "basis": "README明記",
+      "evidence_section": "Use cases"
+    },
+    {
+      "text": "テスト実行やコードのリント結果といった大量のログ出力をインデックス化して検索する",
+      "basis": "README明記",
+      "evidence_section": "Use cases"
+    },
+    {
+      "text": "パッケージマネージャのインストールログやコンテナログを効率的に管理・参照する",
+      "basis": "README明記",
+      "evidence_section": "Use cases"
+    }
+  ],
+  "first_trial": {
+    "goal": "プラグインの導入状態や最新バージョンを確認する",
+    "steps": [
+      "context-mode doctorを実行する"
+    ],
+    "success_criteria": "doctorコマンドが実行され、環境やバージョンの確認結果が出力されること"
+  },
+  "evidence_sections": [
+    "Why",
+    "Use cases",
+    "Security and privacy"
+  ],
+  "unconfirmed": [
+    "具体的なインストールコマンドやQuick Startの手順がREADMEの抜粋内では完全に記載されていない"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "ca93334d3048f6bc2f566fd309b2adc7b6a2a1bc",
+  "generated_at": "2026-12-17T10:53:22.130010+09:00"
+}
