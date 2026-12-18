@@ -1,76 +1,37 @@
-# Tech Daily — 2026-12-17
+# Tech Daily — 2026-12-18
 
-生成日時: 2026-12-17T10:53:55.289754+09:00  
+生成日時: 2026-12-18T09:55:01.398170+09:00  
 AI分析: 10/10件成功（gemini-3.5-flash-lite）
 
 
-## 1. [mksglu/context-mode](https://github.com/mksglu/context-mode)
+## 1. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 
-**概要:** Context Modeは、AIコーディングエージェントのコンテキストウィンドウを圧迫しないように、ツールの実行結果をローカルのサンドボックスとSQLiteインデックスで管理する無料のローカルプラグインです。
-
-- 言語: JavaScript
-- 今週のスター: 6499
-- ライセンス: NOASSERTION
-- AI分析状態: ok
-
-### できること
-
-- ローカルのサンドボックスで処理を実行し、完全な出力をローカルのSQLiteインデックスに保存してエージェントには必要な部分のみを渡す（根拠: Why）
-
-- プロジェクトごとに~/.context-modeにデータベースを保存し、データが手元から外に出ないようにする（根拠: Security and privacy）
-
-- コードモードにより、エージェントが短いスクリプトを記述して必要な出力だけをコンテキストに到達させる（根拠: Why）
-
-
-### 利用例
-
-- ブラウザのページ読み込みなどの巨大なツール出力を削減し、コンテキストの消費を抑える（README明記／根拠: Use cases）
-
-- テスト実行やコードのリント結果といった大量のログ出力をインデックス化して検索する（README明記／根拠: Use cases）
-
-- パッケージマネージャのインストールログやコンテナログを効率的に管理・参照する（README明記／根拠: Use cases）
-
-
-### 最初に試すこと
-
-プラグインの導入状態や最新バージョンを確認する
-
-1. context-mode doctorを実行する
-
-
-成功の目安: doctorコマンドが実行され、環境やバージョンの確認結果が出力されること
-
-未確認: 具体的なインストールコマンドやQuick Startの手順がREADMEの抜粋内では完全に記載されていない
-
-
-## 2. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
-
-**概要:** Decepticonは、レッドチームのペネトレーションテスト向けに設計された自律型ハッキングエージェントです。Dockerを用いた環境構築や対話型CLIを提供し、偵察や悪用などのキルチェーンのプロセスを実行します。
+**概要:** Decepticonは、レッドチームのペネトレーションテストや攻撃チェーンの実行を自動化するためのPython製自律型ハッキングエージェントプラットフォームです。
 
 - 言語: Python
-- 今週のスター: 7756
+- 今週のスター: 8324
 - ライセンス: Apache-2.0
 - AI分析状態: ok
 
 ### できること
 
-- Docker Composeを介してローカルのコアサービスおよびターミナルCLIを起動する（根拠: Install）
+- 16の専門エージェントをキルチェーンのフェーズごとに配置し、コンテキストウィンドウを維持しながら実行（根拠: Agents）
 
-- 対話型CLI上でコマンド実行やセッション管理を行う（根拠: Inside the interactive CLI）
+- 永続的なtmuxセッションと自動プロンプト検出により、対話型シェルツールを自動操作（根拠: Why Decepticon?）
 
-- Claude CodeやCodexなどの外部コーディングエージェントからMCPサーバーとして利用できる（根拠: Use from Claude Code or Codex）
+- Kali Linuxを使用したサンドボックス環境による分離されたコマンド実行（根拠: Why Decepticon?）
 
 
 ### 利用例
 
-- レッドチーム向けペネトレーションテストの自動化による攻撃チェーンの検証（README明記／根拠: What is Decepticon?）
+- 自動化された攻撃チェーンの実行による脆弱性やキルチェーンの検証（README明記／根拠: What is Decepticon?）
 
-- Pythonのライブラリ（SDK）として組み込み、独自のオーケストレーターやエージェントを構築する（README明記／根拠: Use as a library (pip)）
+- ターミナルCLIやDocker Composeを用いたローカル環境でのレッドチーム作業の実施（README明記／根拠: Install）
 
 
 ### 最初に試すこと
 
-Decepticonをインストールし、対話型CLIを起動する
+Decepticonのインストールと初期セットアップを行い、CLIを起動する
 
 1. curl -fsSL https://decepticon.red/install | bash
 
@@ -79,50 +40,91 @@ Decepticonをインストールし、対話型CLIを起動する
 3. decepticon
 
 
-成功の目安: コアスタックが起動し、ターミナルCLIのプロンプトが表示されること
+成功の目安: ターミナルCLIが起動し、対話型環境にアクセスできること
 
-未確認: Rustへの移植版やデスクトップアプリの具体的なリリース時期
+未確認: デスクトップアプリや自ホスト型WebワークスペースのOSSリリース予定時期の具体的な詳細
 
 
-## 3. [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
+## 2. [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
 
-**概要:** Hentai-Parkは、図集、動画、音声、小説、ゲームなどの成人向けコンテンツを横断的に検索、閲覧、再生、管理できるクロスプラットフォーム対応のクライアントアプリケーションです。
+**概要:** Hentai-Parkは、図集、動画、音声、小説、ゲームなどの成人向けコンテンツを横断的に検索、閲覧、管理できるクロスプラットフォーム対応のクライアントアプリです。
 
 - 言語: TypeScript
-- 今週のスター: 12710
+- 今週のスター: 13305
 - ライセンス: AGPL-3.0
 - AI分析状態: ok
 
 ### できること
 
-- 二次元、三次元、メディアタイプによる絞り込みや複数サイトでの一括検索、リンクや番号の直達といった跨站检索機能。（根拠: 功能概览）
+- 二次元、三次元、メディア別の絞り込みや複数サイトからの横断検索、リンク・番号の直接入力による作品検索に対応しています。（根拠: 功能概览）
 
-- 漫画の閲覧、動画の再生、小説の朗読、オンラインゲームのプレイ、およびオフラインダウンロードに対応。（根拠: 功能概览）
+- 漫画の閲覧、動画の再生・倍速・続編再生、小説のブックマークや朗読など、多彩な形式のコンテンツに対応しています。（根拠: 功能概览）
 
-- アプリロック、シークレットモード、カバーのぼかし機能などのプライバシー保護およびバックアップ機能。（根拠: 功能概览）
+- お気に入りのグループ分け、進捗の保存、新着チャプターの確認、作者やキーワードのサブスクライブが行えます。（根拠: 功能概览）
 
 
 ### 利用例
 
-- さまざまな成人向けコンテンツサイトの作品をまとめて検索し、お気に入りの作品を管理・追跡する。（README明記／根拠: 功能概览）
+- 複数の成人向けコンテンツサイトから、目的の作品やタグ、番号をひとつのアプリでまとめて検索したいとき。（README明記／根拠: 功能概览）
 
-- 漫画や動画、音声などのコンテンツをダウンロードしてオフライン環境で楽しむ。（README明記／根拠: 功能概览）
+- お気に入りの作品や動画をダウンロードして、インターネット接続がない環境でもオフラインで楽しみたいとき。（README明記／根拠: 功能概览）
 
-- アプリロックやシークレットモードを利用して閲覧時のプライバシーを保護する。（README明記／根拠: 功能概览）
+- アプリロックや無痕（シークレット）ブラウジング、カバーのぼかし機能などを用いてプライバシーを保護したいとき。（README明記／根拠: 功能概览）
 
 
 ### 最初に試すこと
 
-Android端末にアプリをインストールしてコンテンツを検索・閲覧する
+「発見」からコンテンツを閲覧・検索し、お気に入りやダウンロードを試す
 
-1. リリースページからAndroid向けのAPKをダウンロードしてインストールする。
+1. アプリの「発見」で内容カテゴリを選択し、サイトを閲覧するか作品・タグ・リンク・番号を検索する
 
-2. アプリを起動し、「発見」からコンテンツカテゴリを選択して閲覧または検索する。
+2. 作品を開いて読書や再生を行い、「收藏」に追加する
+
+3. 必要に応じてダウンロードを選択し、メイン画面の「继续看 → 全部」や「收藏 → 更新」を確認する
 
 
-成功の目安: 作品の検索や一覧表示、および作品の閲覧ができること。
+成功の目安: 目的の作品が検索・表示され、閲覧やダウンロード、お気に入り登録の操作が行えること
 
-未確認: macOSおよびLinux向け公式インストーラーの配布状況／各プラットフォームにおける詳細なビルド手順や依存関係
+未確認: macOS向け原生クライアントの詳細なリリース時期／各プラットフォームのビルドや開発の完全な手順
+
+
+## 3. [mksglu/context-mode](https://github.com/mksglu/context-mode)
+
+**概要:** Context Modeは、コーディングエージェントのコンテキストウィンドウを肥大化させないための無料のローカルプラグインです。ツール出力をローカルのサンドボックスやSQLiteインデックスに保存し、エージェントが必要な部分だけを取得できるようにすることで、コンテキスト内のバイト数を大幅に削減します。
+
+- 言語: JavaScript
+- 今週のスター: 6461
+- ライセンス: NOASSERTION
+- AI分析状態: ok
+
+### できること
+
+- ローカルのサンドボックスとSQLiteインデックスを使用して、ツール出力をエージェントのコンテキスト外に保持する（根拠: Why）
+
+- プロジェクトごとにローカル（~/.context-mode）にデータベースを保存し、データが手元から外に出ないようにする（根拠: Security and privacy）
+
+- コードモードにより、エージェントが短いスクリプトを書いて必要な部分だけを出力させることで、小さな返信を実現する（根拠: Why）
+
+
+### 利用例
+
+- GitHub CLIを使って大量のIssueやプルリクエストを一覧表示する際の出力を効率化する（README明記／根拠: Use cases）
+
+- Vitestなどのテストツールを実行した際の膨大なテスト結果の出力を削減する（README明記／根拠: Use cases）
+
+- Biomeなどのリンターによるソースコードの静的解析結果の出力を最適化する（README明記／根拠: Use cases）
+
+
+### 最初に試すこと
+
+プラグインのインストール方法を確認する
+
+1. install.mdを参照してエージェントにプラグインをインストールする
+
+
+成功の目安: プラグインがインストールされ、コーディングエージェントで利用可能になること
+
+未確認: 具体的なインストールコマンドやセットアップの全手順はREADME内に記述がなく、install.mdに委ねられている
 
 
 ## 4. [langbot-app/LangBot](https://github.com/langbot-app/LangBot)
@@ -130,9 +132,9 @@ Android端末にアプリをインストールしてコンテンツを検索・�
 **概要:** LangBotは、様々なチャットアプリにAIエージェントやワークフローを統合するためのオープンソースプラットフォームです。Discord、Slack、Telegram、WeChatなどのアプリに対応し、独自のモデルやDify、Coze、n8nなどの外部ツールと連携して、コミュニティの管理や定型業務の自動化を行うことができます。
 
 - 言語: Python
-- 今週のスター: 5035
+- 今週のスター: 4378
 - ライセンス: Apache-2.0
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -168,51 +170,14 @@ Docker Composeを使用してLangBotをローカル環境で起動する
 未確認: 詳細な内部実装やコードの動作仕様／拡張機能マーケットプレイスで提供されるすべての個別プラグインの詳細
 
 
-## 5. [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)
-
-**概要:** MiniMax-AI/minimax-codeは、ターミナルTUI、ヘッドレスCLI、TypeScriptおよびPythonのSDK、ACPサーバー、Bunnyマルチワークラインコーディネーターを提供するオープンソースのエージェント型コーディングハーネスおよびローカルランタイムです。
-
-- 言語: TypeScript
-- 今週のスター: 1071
-- ライセンス: MIT
-- AI分析状態: ok
-
-### できること
-
-- インタラクティブなターミナルTUIやヘッドレスCLIなどのマルチサーフェイスランタイムを提供します。（根拠: README冒頭）
-
-- TypeScriptおよびPythonのSDKやACP（Agent Client Protocol）エディターサーバーをサポートしています。（根拠: README冒頭）
-
-- SQLiteの作業状態台帳を背後にもつBunny Coordinatorプレビュー機能を含みます。（根拠: README冒頭）
-
-
-### 利用例
-
-- インタラクティブなターミナルからコーディングエージェントとして利用する。（README明記／根拠: README冒頭）
-
-- CIパイプラインでヘッドレスCLIランタイムを実行する。（README明記／根拠: README冒頭）
-
-
-### 最初に試すこと
-
-CLIのインストールとクイックスタートの確認
-
-1. READMEのQuick startセクションを参照する
-
-
-成功の目安: クイックスタートの手順が確認できること
-
-未確認: Quick startセクションの具体的なインストールコマンドがREADMEに含まれていないため不明
-
-
-## 6. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
+## 5. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
 
 **概要:** Magnitudeは、GPU、RAM、SSDにモデルを分散させることで、日常的なMacやPC上で強力なオープンモデルを実行できるようにするオープンソースの推論エンジンです。
 
 - 言語: Rust
-- 今週のスター: 6972
+- 今週のスター: 5835
 - ライセンス: Apache-2.0
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -244,12 +209,12 @@ CLIをインストールしてMagnitudeを使い始める
 未確認: 詳細なパフォーマンスのベンチマーク数値／対応しているすべてのモデルファミリの完全なリスト
 
 
-## 7. [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
+## 6. [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
 
 **概要:** worldmonitorは、AIを活用したリアルタイムのグローバル情報ダッシュボード、REST API、MCPサーバーを提供するオープンソースプロジェクトです。地政学、紛争、海運、市場動向などを統合されたインターフェースで監視できます。
 
 - 言語: TypeScript
-- 今週のスター: 3507
+- 今週のスター: 3418
 - ライセンス: AGPL-3.0
 - AI分析状態: ok（キャッシュ）
 
@@ -289,102 +254,90 @@ CLIをインストールしてMagnitudeを使い始める
 
 
 
-## 8. [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)
+## 7. [openai/plugins](https://github.com/openai/plugins)
 
-**概要:** Locally Uncensoredは、チャット、画像および動画生成、コーディングエージェントなどの機能を1つに統合したオープンソースのデスクトップ向けローカルAIスタジオです。Windows、Linux、macOS、Androidに対応しており、Dockerや複雑な設定ファイルなしでローカル環境でのAI実行やクラウド連携が可能です。
+**概要:** openai/pluginsリポジトリは、Codexプラグインの厳選されたサンプル集を提供するプロジェクトです。各プラグインはmanifestや関連ファイルを同梱しています。
 
-- 言語: TypeScript
-- 今週のスター: 3813
-- ライセンス: AGPL-3.0
+- 言語: JavaScript
+- 今週のスター: 2209
+- ライセンス: 不明
 - AI分析状態: ok（キャッシュ）
 
 ### できること
 
-- ローカル環境およびクラウド連携によるAIチャット、画像生成、動画生成（根拠: What is in the box）
+- プラグインの構成として必須のmanifestや、スキル、コマンド、フックなどの補助ファイルを配置できる。（根拠: README冒頭）
 
-- リポジトリのマップ作成や変更の差分表示を行うコーディングエージェント（根拠: What is in the box）
+- マーケットプレイス定義ファイルを通じて標準のプラグインディレクトリやAPIキーログインユーザー向けの設定を行える。（根拠: README冒頭）
 
-- ローカルまたはネットワーク経由での音声対話やモデルの比較・ベンチマーク機能（根拠: What is in the box）
+- Figma、Notion、iOS/macOS/Webアプリ開発、Expo、Netlifyなどの多様なプラグインサンプルが含まれている。（根拠: README冒頭）
 
 
 ### 利用例
 
-- プライバシーを重視した環境で、ローカルのAIモデルを使ったチャットや文章作成を行う（README明記／根拠: In short）
+- Figmaプラグインを利用してデザインシステムやコード生成の連携を行う。（README明記／根拠: README冒頭）
 
-- ComfyUIなどのバックエンドを利用して、ローカルPC上で画像や動画を生成する（README明記／根拠: What is in the box）
+- Notionプラグインを活用して計画立案やナレッジキャプチャを行う。（README明記／根拠: README冒頭）
 
-- プロジェクトのコード修正やリポジトリの解析をコーディングエージェントに依頼する（README明記／根拠: What is in the box）
+- iOSやmacOS向けのアプリ開発においてSwiftUIの実装やデバッグ支援を受ける。（README明記／根拠: README冒頭）
 
 
 ### 最初に試すこと
 
-ソースコードから開発モードでアプリを起動し動作を確認する
+リポジトリの構造を確認する
 
-1. git clone https://github.com/PurpleDoubleD/locally-uncensored.git
-
-2. cd locally-uncensored
-
-3. npm install
-
-4. npm run dev
+1. リポジトリの内容をローカルにクローンまたは確認し、plugins/ディレクトリ以下の構成を眺める。
 
 
-成功の目安: ブラウザ向け開発モードが正常に起動すること
+成功の目安: plugins/ディレクトリの中に各種プラグインのフォルダが存在することを確認できる。
 
-未確認: macOS版における一部機能（リモートアクセスや自動更新など）の完全な動作確認状況／iPhoneアプリのApp Storeでの審査通過時期およびGoogle Play版のリリース時期
+未確認: 詳細なインストールコマンドや実行コマンドはREADMEに記載されていない。
 
 
-## 9. [jesdga95/basalt](https://github.com/jesdga95/basalt)
+## 8. [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)
 
-**概要:** Basaltは、NVIDIA Blackwell GPUに最適化されたローカル推論エンジンです。複数の大規模言語モデルをサポートし、OpenAIおよびAnthropic互換のAPIを提供します。
+**概要:** MiniMax-AI/minimax-codeは、ターミナルTUI、ヘッドレスCLI、TypeScriptおよびPythonのSDK、ACPサーバー、Bunnyマルチワークラインコーディネーターを提供するオープンソースのエージェント型コーディングハーネスおよびローカルランタイムです。
 
-- 言語: C++
-- 今週のスター: 2714
+- 言語: TypeScript
+- 今週のスター: 940
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
 ### できること
 
-- NVIDIA Blackwell GPUや統合Blackwellを搭載したLinuxおよびWindows環境で動作する（根拠: README冒頭）
+- インタラクティブなターミナルTUIやヘッドレスCLIなどのマルチサーフェイスランタイムを提供します。（根拠: README冒頭）
 
-- OpenAIおよびAnthropic互換のAPIサーバー機能を提供する（根拠: README冒頭）
+- TypeScriptおよびPythonのSDKやACP（Agent Client Protocol）エディターサーバーをサポートしています。（根拠: README冒頭）
 
-- 文書や画像の読み込み、対応モデルでの動画の読み込みをサポートする（根拠: Video）
+- SQLiteの作業状態台帳を背後にもつBunny Coordinatorプレビュー機能を含みます。（根拠: README冒頭）
 
 
 ### 利用例
 
-- ローカル環境で大規模言語モデルの推論サーバーを立ち上げ、API経由でチャット補完などのリクエストを送信する（README明記／根拠: Quick start）
+- インタラクティブなターミナルからコーディングエージェントとして利用する。（README明記／根拠: README冒頭）
 
-- VRAMに収まりきらない混合専門家モデルの専門家部分をシステムRAMに配置して実行する（README明記／根拠: README冒頭）
+- CIパイプラインでヘッドレスCLIランタイムを実行する。（README明記／根拠: README冒頭）
 
 
 ### 最初に試すこと
 
-モデルのダウンロードと設定ファイルを用いたサーバーの起動、およびAPI経由でのメッセージ送信の確認
+CLIのインストールとクイックスタートの確認
 
-1. uv tool run --from huggingface-hub hf download jesdga/Qwen4-35B-A3B-Basalt Qwen4-35B-A3B-NVFP4.basalt --local-dir models
-
-2. basalt_config.jsonを作成しモデル設定を記述する
-
-3. bin/basalt serve --config basalt_config.jsonを実行してサーバーを起動する
-
-4. curlコマンドを使用してAPIにリクエストを送信する
+1. READMEのQuick startセクションを参照する
 
 
-成功の目安: サーバーが起動し、APIからの応答で意図した返信が得られること
+成功の目安: クイックスタートの手順が確認できること
 
-未確認: 対応モデルの具体的な精度や内部アーキテクチャの詳細な挙動／マルチGPU環境での詳細なセットアップ手順の全容
+未確認: Quick startセクションの具体的なインストールコマンドがREADMEに含まれていないため不明
 
 
-## 10. [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)
+## 9. [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)
 
 **概要:** 数字生命卡兹克によるオープンソースのAI Skills（エージェント向け構造化指令集）の合集です。Claude Code、Codex、Cursorなどの40以上のAgentに対応しており、多模型协作（agent-cast）、リーダーによる目標定義、ストレージ分析・クリーンアップ、AI情報取得、ドキュメント・記憶の同期（neat-freak）、横縦分析による調査レポート作成、独自スタイルの文章執筆など、実用的な7つのスキルを提供します。
 
 - 言語: Python
-- 今週のスター: 1082
+- 今週のスター: 952
 - ライセンス: MIT
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -418,48 +371,79 @@ Claude Codeなどの対応ツールでスキルをインストールする
 未確認: 各スキルの内部スクリプトの具体的な動作実装の詳細／プラグインマーケットプレイスを通じた自動更新時の個別環境における挙動
 
 
+## 10. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
+
+**概要:** claude-code-best-practiceは、Claude Codeを活用するためのベストプラクティスやエージェント、コマンド、スキル、ワークフローなどの構成要素をまとめたリポジトリです。
+
+- 言語: HTML
+- 今週のスター: 2256
+- ライセンス: MIT
+- AI分析状態: ok
+
+### できること
+
+- Subagents、Commands、Skills、Workflows、Hooks、MCP Serversなどの概念や実装を提供します。（根拠: 🧠 CONCEPTS）
+
+
+### 利用例
+
+- Claude Codeを用いたエージェントエンジニアリングやワークフローの設計に活用する。（提案／根拠: README冒頭）
+
+
+### 最初に試すこと
+
+リポジトリのCONCEPTSセクションを確認する
+
+1. READMEのCONCEPTSセクションを参照し、提供されている機能や設定のリンクを確認する。
+
+
+成功の目安: 各構成要素の配置場所や関連ドキュメントを確認できること。
+
+未確認: 具体的なインストール方法やクイックスタート手順は、提供されたREADMEの抜粋内には記載されていません。
+
+
 
 ## Zenn
 
-- [同じ IAM ロールを使うエージェントを、IAM のエージェント ID で見分ける](https://zenn.dev/exwzd/articles/20261217-iam-agent-identity-runtime) — 伊賀 裕展
+- [Revitを使わずに、IFCをPythonで読んで設備の部材を数えてみる](https://zenn.dev/hitomi_mep/articles/ifc-python-mep-quantity) — 瞳
 
-- [Laravel Rustが出たので、個人開発のサービスをリプレイスしてみた](https://zenn.dev/kra8/articles/bc8685bed4e014) — kra8
+- [Cloudflare Workers の OIDC Bindings を試してみる](https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings) — NEKOYASAN
 
-- [Two-TowerモデルとElasticsearchで実現する検索結果のパーソナライズ](https://zenn.dev/dmmdata/articles/d5992a0ac55087) — ueda
+- [ローカルLLMのコーディングエージェントを試してみた](https://zenn.dev/mediba/articles/bda41840a0f52f) — mdbr92
 
-- [人間のレビューに頼らずに、Python 4,000行を2週間で TypeScript に移植した](https://zenn.dev/bita/articles/5b4537891fd9cb) — にゃんこフロー
+- [Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる](https://zenn.dev/nanasess/articles/cloudflare-mcp-claude) — Kentaro Ohkouchi
+
+- [その個人情報、手放せます。住所を持たずに配送できる設計](https://zenn.dev/pandanoir/articles/payment-token-official-name) — クロパンダ
+
+- [Fly.io の Free plan で Nostr リレーを 24 時間 365 日動かし続ける](https://zenn.dev/mattn/articles/64c542ce84e5db) — mattn
+
+- [自作RDBで学ぶストレージ管理](https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management) — スマサテ株式会社
+
+- [HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと](https://zenn.dev/aishift/articles/4cca1dab7c3ee6) — KEY60228
+
+- [GitHub の新機能 PR artifacts を色々試してみた](https://zenn.dev/peoplex_blog/articles/github-pr-artifacts) — Aki 🚀 Product Engineer @ PeopleX
+
+- [今年使ったGo周りの技術スタック](https://zenn.dev/aqyuki/articles/2026-go-tech-stack) — しろね
+
+- [平成13年生まれの僕が、赤ちゃんの時にChatGPTを作るなら](https://zenn.dev/bocek/articles/037e2b8c79b53c) — OhVIton
+
+- [今年計算機に使った費用が100万円くらいになってしまった話](https://zenn.dev/fufufukakaka/articles/1a58f70c776555) — fufufukakaka
+
+- [疲れを知らないAIエージェントに置いていかれないために、任せる前に考えていること](https://zenn.dev/mkj/articles/dc7444d3bfb33e) — umeno
+
+- [会議の終了5分前に光るランプをRaspberry Piで作った](https://zenn.dev/safie_inc/articles/ddf42729b63629) — kyoshida
 
 - [E2EをAIに丸投げする前の整備](https://zenn.dev/levtech/articles/c022b2c9d5c019) — にんふ
 
-- [『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊](https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday) — もりた
-
-- [Go1.28以降は構造体を渡すのが短く書けそう](https://zenn.dev/aqyuki/articles/go-type-inferred-composite-literal) — しろね
-
-- [AIで仕事は速くなったのに、なぜ私たちは疲れるのか](https://zenn.dev/mkj/articles/f7dd45ec09a336) — Tadashi Onishi
+- [私がほんとに少しだけうっすらと大切にしている「バウンド」という考え方](https://zenn.dev/counterworks/articles/boundboundbound) — いちのみや
 
 - [盛り上がったはずのClaude Code交流会に誰も来なくなった話](https://zenn.dev/safie_inc/articles/1a26dcf7454f2d) — yochimonji
 
-- [Unity 7 の ECS for All とその裏側](https://zenn.dev/ruccho/articles/unity-7-ecs-status) — ruccho
-
-- [ローカルLLMでメールから予定を取り出すアプリを作りながら学んだこと](https://zenn.dev/972697325291316/articles/ce108d386849af) — 972697325291316
-
 - [useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう](https://zenn.dev/calloc134/articles/react-side-effect-patterns) — calloc134
-
-- [Rustで電卓を作った](https://zenn.dev/matcha_445/articles/b3fef2bbde1086) — まっちゃ
-
-- [プレゼンテーションの自己紹介に意図を持たせる](https://zenn.dev/knowledgework/articles/cdca056bf193c0) — munetoshi
-
-- [GitHubの設定画面をポチポチする生活から卒業する](https://zenn.dev/tmknom/articles/repository-configurator) — tmknom
-
-- [エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた](https://zenn.dev/softbank/articles/1ad6f9bea41ecc) — 中村友哉
 
 - [AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった](https://zenn.dev/genda_jp/articles/62d965b8a9fc1c) — なみき
 
 - [週明けに出勤したら、CI の LLM 料金が 15 万円になっていた](https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop) — yana-gi
-
-- [リグレッションテストほぼ自動化したやで (^_^)v](https://zenn.dev/kauche/articles/8bf74bb1e73085) — 亀井亮介@カウシェ
-
-- [地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている](https://zenn.dev/karamage/articles/b43b54961559ea) — karamage
 
 
 > AI分析はREADMEの要約であり、実行可否・安全性・正確性を保証しません。

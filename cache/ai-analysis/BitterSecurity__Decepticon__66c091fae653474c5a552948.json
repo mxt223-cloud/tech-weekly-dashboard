@@ -1,0 +1,52 @@
+{
+  "summary_ja": "Decepticonは、レッドチームのペネトレーションテストや攻撃チェーンの実行を自動化するためのPython製自律型ハッキングエージェントプラットフォームです。",
+  "capabilities": [
+    {
+      "text": "16の専門エージェントをキルチェーンのフェーズごとに配置し、コンテキストウィンドウを維持しながら実行",
+      "evidence_section": "Agents"
+    },
+    {
+      "text": "永続的なtmuxセッションと自動プロンプト検出により、対話型シェルツールを自動操作",
+      "evidence_section": "Why Decepticon?"
+    },
+    {
+      "text": "Kali Linuxを使用したサンドボックス環境による分離されたコマンド実行",
+      "evidence_section": "Why Decepticon?"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "自動化された攻撃チェーンの実行による脆弱性やキルチェーンの検証",
+      "basis": "README明記",
+      "evidence_section": "What is Decepticon?"
+    },
+    {
+      "text": "ターミナルCLIやDocker Composeを用いたローカル環境でのレッドチーム作業の実施",
+      "basis": "README明記",
+      "evidence_section": "Install"
+    }
+  ],
+  "first_trial": {
+    "goal": "Decepticonのインストールと初期セットアップを行い、CLIを起動する",
+    "steps": [
+      "curl -fsSL https://decepticon.red/install | bash",
+      "decepticon onboard",
+      "decepticon"
+    ],
+    "success_criteria": "ターミナルCLIが起動し、対話型環境にアクセスできること"
+  },
+  "evidence_sections": [
+    "Install",
+    "What is Decepticon?",
+    "Why Decepticon?",
+    "Agents"
+  ],
+  "unconfirmed": [
+    "デスクトップアプリや自ホスト型WebワークスペースのOSSリリース予定時期の具体的な詳細"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "fa761304a487925194569da13a42347f9c4a4e15",
+  "generated_at": "2026-12-18T09:54:49.979253+09:00"
+}

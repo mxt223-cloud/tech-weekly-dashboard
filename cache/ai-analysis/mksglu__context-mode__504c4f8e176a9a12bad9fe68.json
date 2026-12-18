@@ -1,0 +1,54 @@
+{
+  "summary_ja": "Context Modeは、コーディングエージェントのコンテキストウィンドウを肥大化させないための無料のローカルプラグインです。ツール出力をローカルのサンドボックスやSQLiteインデックスに保存し、エージェントが必要な部分だけを取得できるようにすることで、コンテキスト内のバイト数を大幅に削減します。",
+  "capabilities": [
+    {
+      "text": "ローカルのサンドボックスとSQLiteインデックスを使用して、ツール出力をエージェントのコンテキスト外に保持する",
+      "evidence_section": "Why"
+    },
+    {
+      "text": "プロジェクトごとにローカル（~/.context-mode）にデータベースを保存し、データが手元から外に出ないようにする",
+      "evidence_section": "Security and privacy"
+    },
+    {
+      "text": "コードモードにより、エージェントが短いスクリプトを書いて必要な部分だけを出力させることで、小さな返信を実現する",
+      "evidence_section": "Why"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "GitHub CLIを使って大量のIssueやプルリクエストを一覧表示する際の出力を効率化する",
+      "basis": "README明記",
+      "evidence_section": "Use cases"
+    },
+    {
+      "text": "Vitestなどのテストツールを実行した際の膨大なテスト結果の出力を削減する",
+      "basis": "README明記",
+      "evidence_section": "Use cases"
+    },
+    {
+      "text": "Biomeなどのリンターによるソースコードの静的解析結果の出力を最適化する",
+      "basis": "README明記",
+      "evidence_section": "Use cases"
+    }
+  ],
+  "first_trial": {
+    "goal": "プラグインのインストール方法を確認する",
+    "steps": [
+      "install.mdを参照してエージェントにプラグインをインストールする"
+    ],
+    "success_criteria": "プラグインがインストールされ、コーディングエージェントで利用可能になること"
+  },
+  "evidence_sections": [
+    "Why",
+    "Use cases",
+    "Security and privacy"
+  ],
+  "unconfirmed": [
+    "具体的なインストールコマンドやセットアップの全手順はREADME内に記述がなく、install.mdに委ねられている"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "0b6aca5cb8ebd7d0497a3ff1e8977141daf3ec37",
+  "generated_at": "2026-12-18T09:54:55.771526+09:00"
+}
