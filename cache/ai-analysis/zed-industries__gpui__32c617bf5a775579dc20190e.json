@@ -1,0 +1,57 @@
+{
+  "summary_ja": "GPUIは、Rust向けのGPU加速UIフレームワークであり、ネイティブアプリからブラウザ（WebAssembly）までマルチプラットフォームで動作します。ZedやDeltaの開発元によって作成され、生産環境での実績があります。",
+  "capabilities": [
+    {
+      "text": "macOS、Windows、Linux、FreeBSD、およびWebAssemblyによるブラウザ対応、さらに実験的なiOSサポートを提供します。",
+      "evidence_section": "What is GPUI?"
+    },
+    {
+      "text": "各プラットフォームのグラフィックスAPI（Metal、DirectX 11、wgpu、WebAssembly）を使用して120fpsで直接描画します。",
+      "evidence_section": "Design Goals"
+    },
+    {
+      "text": "Virtual DOMやフックを使わず、Reactのように状態から要素ツリーを構築する宣言的なビューと明示的な状態管理を採用しています。",
+      "evidence_section": "Design Goals"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "ZedやDeltaといったデスクトップおよびWeb上のアプリケーションの構築",
+      "basis": "README明記",
+      "evidence_section": "What is GPUI?"
+    },
+    {
+      "text": "高速なグラフィックス描画を活かしたクロスプラットフォームのデスクトップ・Web向けUI開発",
+      "basis": "提案",
+      "evidence_section": "Design Goals"
+    }
+  ],
+  "first_trial": {
+    "goal": "新規Rustプロジェクトを作成し、gpuiとgpui_platformを追加してデスクトップアプリの準備をする",
+    "steps": [
+      "cargo new my-app",
+      "cd my-app",
+      "cargo add gpui gpui_platform --features gpui_platform/font-kit,gpui_platform/wayland,gpui_platform/x11"
+    ],
+    "success_criteria": "依存関係が追加され、main.rsを書き換えてcargo runを実行することでウィンドウを開く準備ができること"
+  },
+  "evidence_sections": [
+    "What is GPUI?",
+    "Pre-1.0 Status",
+    "Design Goals",
+    "Start a desktop app",
+    "Docs",
+    "Optional Dependency Patches",
+    "Community",
+    "Thanks",
+    "License"
+  ],
+  "unconfirmed": [
+    "具体的な最小サポートRustバージョン（MSRV）の保証はありません"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "d72fc45d8f4708e25af3b2dbec0a3a621b300cfe",
+  "generated_at": "2026-12-19T09:49:57.705252+09:00"
+}

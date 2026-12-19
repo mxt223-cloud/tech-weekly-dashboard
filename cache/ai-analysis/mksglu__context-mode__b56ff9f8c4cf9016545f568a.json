@@ -1,0 +1,55 @@
+{
+  "summary_ja": "Context Modeは、11のコーディングエージェント向けの無料のローカルプラグインです。エージェントのコンテキストウィンドウにツール出力を直接含めないようにし、ローカルのSQLiteインデックスとサンドボックスで管理することで、コンテキストのデータ量を大幅に削減します。",
+  "capabilities": [
+    {
+      "text": "ローカルのサンドボックスとSQLiteインデックスを使用して、ツールの完全な出力をマシン上に保持し、エージェントが必要とする部分のみを渡します。",
+      "evidence_section": "Why"
+    },
+    {
+      "text": "すべてのデータはプロジェクトごとに `~/.context-mode` のSQLiteデータベースに保存され、テレメトリは一切送信されません。",
+      "evidence_section": "Security and privacy"
+    },
+    {
+      "text": "インストール後はオフラインで動作し、サンドボックスの実行やファイルインデックス作成、検索はローカルのランタイムで処理されます。",
+      "evidence_section": "Why"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "ブラウザページの取得やGitHub CLIでのissue・プルリクエストの一覧取得など、大量のツール出力をコンテキストから除外してデータ量を削減する。",
+      "basis": "README明記",
+      "evidence_section": "Use cases"
+    },
+    {
+      "text": "Vitestなどのテスト実行結果やBiomeによるリント結果の出力をローカルインデックスに保持し、必要な部分だけをエージェントに参照させる。",
+      "basis": "README明記",
+      "evidence_section": "Use cases"
+    },
+    {
+      "text": "DockerのコンテナログやTerraformのプラン結果の読み込み時に、膨大な出力をコンテキストウィンドウから圧迫しないようにする。",
+      "basis": "README明記",
+      "evidence_section": "Use cases"
+    }
+  ],
+  "first_trial": {
+    "goal": "プラグインのインストールと導入の確認を行う",
+    "steps": [
+      "agents installing this repo: read install.md"
+    ],
+    "success_criteria": "インストール手順に従いプラグインが利用可能になること"
+  },
+  "evidence_sections": [
+    "Why",
+    "Adoption: stars and npm downloads",
+    "Use cases",
+    "Security and privacy"
+  ],
+  "unconfirmed": [
+    "具体的なCLIコマンドやQuick StartのコードスニペットがREADME本文中に直接記載されていないため、インストールの詳細コマンド。"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "cfb1a48799aaa46073057c0d521ad4ec7af62e05",
+  "generated_at": "2026-12-19T09:49:51.895811+09:00"
+}
