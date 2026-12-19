@@ -1,0 +1,59 @@
+{
+  "summary_ja": "Hermes Agentは、Nous Researchが開発した自己改善型AIエージェントです。学習ループやスキル作成機能を備えており、TelegramやDiscordなどの多様なメッセージングプラットフォームやCLIから操作できます。",
+  "capabilities": [
+    {
+      "text": "経験からスキルを自動作成し、使用中に自己改善する学習ループ機能を持っています。",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "Telegram、Discord、Slack、WhatsApp、Signal、CLIなどの複数プラットフォームに単一のゲートウェイプロセスから対応しています。",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "Cronスケジューラが組み込まれており、自然言語で定期的な自動化タスクを実行できます。",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "日報の作成や夜間のバックアップ、週次監査などの定型作業を自動化する。",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "ローカル環境だけでなく、低価格のVPSやクラウドVM上でエージェントを稼働させる。",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "first_trial": {
+    "goal": "Hermes Agentのインストールを行い、インタラクティブなチャットを開始する。",
+    "steps": [
+      "Linux、macOS、WSL2の場合は curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash を実行する（Windowsの場合はPowerShellで iex (irm https://hermes-agent.nousresearch.com/install.ps1) を実行する）。",
+      "source ~/.bashrc または source ~/.zshrc でシェルを再読み込みする。",
+      "hermes コマンドを実行してチャットを開始する。"
+    ],
+    "success_criteria": "ターミナル上でHermes Agentが起動し、会話を始められること。"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Quick Install",
+    "Getting Started",
+    "Skip the API-key collection — Nous Portal",
+    "CLI vs Messaging Quick Reference",
+    "Documentation",
+    "Migrating from OpenClaw or another agent",
+    "Contributing",
+    "Community",
+    "License"
+  ],
+  "unconfirmed": [
+    "特定の独自プラグインの具体的な内部実装詳細",
+    "詳細なベンチマーク結果"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "0bb5282dcf5b0daa162a5d843782eb39e5da0499",
+  "generated_at": "2026-12-20T08:57:53.790836+09:00"
+}

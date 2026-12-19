@@ -1,0 +1,35 @@
+{
+  "summary_ja": "claude-code-best-practiceは、Claude Codeを活用したエージェント型エンジニアリングのためのベストプラクティスや設定例（サブエージェント、コマンド、スキル、ワークフロー、MCPサーバーなど）をまとめたリポジトリです。",
+  "capabilities": [
+    {
+      "text": "サブエージェント、コマンド、スキル、ワークフロー、MCPサーバーなどの概念や設定例を提供する",
+      "evidence_section": "🧠 CONCEPTS"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "Claude Codeの高度な機能やエージェント設定のベストプラクティスを学習・実装する",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "first_trial": {
+    "goal": "リポジトリの構成を確認する",
+    "steps": [
+      "リポジトリ内のCONCEPTSセクションを確認する"
+    ],
+    "success_criteria": "CONCEPTSセクションに記載されている各機能の配置や関連リンクを把握できること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "🧠 CONCEPTS"
+  ],
+  "unconfirmed": [
+    "具体的なインストール手順やQuick StartコマンドはREADMEの提供範囲外のため記載されていない"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "68df1edd6d0b7a2b6160656ade50ba4e5fabffc1",
+  "generated_at": "2026-12-20T08:57:49.160597+09:00"
+}

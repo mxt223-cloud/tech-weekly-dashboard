@@ -1,0 +1,56 @@
+{
+  "summary_ja": "Context Modeは、11種類のコーディングエージェントに対応する、無料かつローカル動作のプラグインです。ツール実行結果の全出力をエージェントのコンテキストウィンドウに入れず、ローカルのSQLiteデータベースにインデックス化することでコンテキストサイズを大幅に削減します。",
+  "capabilities": [
+    {
+      "text": "ローカルのサンドボックス環境で処理を実行し、完全な出力をSQLiteインデックスに保持する",
+      "evidence_section": "Why"
+    },
+    {
+      "text": "エージェントが短いスクリプトを記述することで、必要なデータのみをコンテキストに送信する",
+      "evidence_section": "Why"
+    },
+    {
+      "text": "すべてのデータをローカルの `~/.context-mode` に保存し、テレメトリ情報を含まない",
+      "evidence_section": "Security and privacy"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "GitHub CLIを使って大量のIssuesやPull Requestsの一覧を取得し、コンテキスト容量を削減する",
+      "basis": "README明記",
+      "evidence_section": "Use cases"
+    },
+    {
+      "text": "Vitestなどのテスト実行結果の膨大なログをローカルに保持し、必要な部分だけをエージェントに渡す",
+      "basis": "README明記",
+      "evidence_section": "Use cases"
+    },
+    {
+      "text": "ドキュメントページやブラウザのスクリーンショットの出力を外部に出さず、ローカルで検索可能にする",
+      "basis": "README明記",
+      "evidence_section": "Use cases"
+    }
+  ],
+  "first_trial": {
+    "goal": "インストール手順を確認し、プラグインの利用を開始する",
+    "steps": [
+      "READMEに記載されている install.md を参照してプラグインをインストールする",
+      "必要に応じて `context-mode doctor` コマンドを実行して環境を確認する"
+    ],
+    "success_criteria": "プラグインがインストールされ、エラーなく動作確認ができること"
+  },
+  "evidence_sections": [
+    "Why",
+    "Use cases",
+    "Security and privacy",
+    "README冒頭"
+  ],
+  "unconfirmed": [
+    "インストールに関する具体的なコマンドライン手順の詳細（install.mdの内容）"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "a4efe943d66eedd4805751ac8a6d4a427225887a",
+  "generated_at": "2026-12-20T08:57:47.213245+09:00"
+}

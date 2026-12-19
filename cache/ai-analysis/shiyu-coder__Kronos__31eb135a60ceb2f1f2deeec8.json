@@ -1,0 +1,60 @@
+{
+  "summary_ja": "Kronosは金融市場のローソク足（Kライン）データに特化したオープンソースの基盤モデル（Foundation Model）であり、時系列データの予測や独自データに対するファインチューニングを行う機能を提供します。",
+  "capabilities": [
+    {
+      "text": "OHLCV等の連続的かつ多次元なKラインデータを階層的な離散トークンに量子化する専門のトークナイザーを備えています。",
+      "evidence_section": "Introduction"
+    },
+    {
+      "text": "KronosPredictorクラスを使用して、単一データまたは複数データ（バッチ処理）に対する将来の予測を生成できます。",
+      "evidence_section": "Making Forecasts"
+    },
+    {
+      "text": "Qlib等を用いた独自データに対するトークナイザーと予測モデルのファインチューニングやバックテストのパイプラインを提供しています。",
+      "evidence_section": "Finetuning on Your Own Data (A-Share Market Example)"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "金融市場のローソク足データに基づいた将来の価格や取引量の変動予測",
+      "basis": "README明記",
+      "evidence_section": "Making Forecasts"
+    },
+    {
+      "text": "中国A株市場等の独自データを用いたモデルのファインチューニングとバックテストによる戦略評価",
+      "basis": "README明記",
+      "evidence_section": "Finetuning on Your Own Data (A-Share Market Example)"
+    },
+    {
+      "text": "ライブデモを通じたBTC/USDT取引ペアの24時間先予測結果の可視化の確認",
+      "basis": "README明記",
+      "evidence_section": "Live Demo"
+    }
+  ],
+  "first_trial": {
+    "goal": "依存関係のインストールと予測の実行",
+    "steps": [
+      "pip install -r requirements.txt",
+      "Pythonスクリプト上でKronosTokenizerおよびKronosモデルをロードして予測を実行する"
+    ],
+    "success_criteria": "予測結果のDataFrameが出力され、エラーなく予測値が生成されること"
+  },
+  "evidence_sections": [
+    "News",
+    "Introduction",
+    "Live Demo",
+    "Model Zoo",
+    "Getting Started",
+    "Finetuning on Your Own Data (A-Share Market Example)",
+    "Citation",
+    "License"
+  ],
+  "unconfirmed": [
+    "実際の運用環境における詳細な利益率やリスク管理性能"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "faffa1578cf0172f6b88f5db8a9b1205668ffef1",
+  "generated_at": "2026-12-20T08:57:56.298611+09:00"
+}

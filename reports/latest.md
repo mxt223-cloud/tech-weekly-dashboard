@@ -1,43 +1,48 @@
-# Tech Daily — 2026-12-19
+# Tech Daily — 2026-12-20
 
-生成日時: 2026-12-19T09:50:01.877498+09:00  
-AI分析: 8/10件成功（gemini-3.5-flash-lite）
+生成日時: 2026-12-20T08:57:56.420001+09:00  
+AI分析: 10/10件成功（gemini-3.5-flash-lite）
 
 
 ## 1. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 
-**概要:** Autonomous Hacking Agent for Red Team
+**概要:** Decepticonは、自動化されたペネトレーションテストやレッドチーム演習を実行するためのオープンソースの自律型ハッキングエージェントです。Docker Composeなどを用いたターミナルCLI環境を通じて、現実的な攻撃チェーンの構築や専門的なエージェントによる検証をサポートします。
 
 - 言語: Python
 - 今週のスター: 8898
 - ライセンス: Apache-2.0
-- AI分析状態: api_error
+- AI分析状態: ok
 
 ### できること
 
-- READMEから確認できませんでした。
+- 16種類の専門的なエージェントによる偵察、悪用、権限昇格などのキルチェーンの実行（根拠: Agents）
+
+- Kali Linuxサンドボックスによる安全なコマンド実行と隔離環境の提供（根拠: Why Decepticon?）
+
+- 対話型シェルにおける永続的なtmuxセッションと自動プロンプト検知（根拠: Why Decepticon?）
 
 
 ### 利用例
 
-- READMEから確認できませんでした。
+- 自律的なレッドチーム演習によるサイバーセキュリティの脆弱性検証（README明記／根拠: What is Decepticon?）
+
+- SDKやライブラリとしての組み込みによるカスタムオーケストレーターの開発（README明記／根拠: Use as a library (pip)）
 
 
 ### 最初に試すこと
 
-未確認
+DecepticonのOSSリリースをインストールし、インタラクティブなCLIを通じてセットアップと起動を行う
+
+1. curl -fsSL https://decepticon.red/install | bash
+
+2. decepticon onboard
+
+3. decepticon
 
 
-成功の目安: 未確認
+成功の目安: コアサービスが起動し、ターミナルCLIが正常に立ち上がること
 
-未確認: Gemini API HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
+未確認: Rustランタイムの詳細な実装状況や完全な動作仕様／未公開のデスクトップアプリおよびモバイルアプリの具体的なリリース時期
 
 
 ## 2. [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
@@ -47,7 +52,7 @@ AI分析: 8/10件成功（gemini-3.5-flash-lite）
 - 言語: TypeScript
 - 今週のスター: 12361
 - ライセンス: AGPL-3.0
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -83,46 +88,7 @@ AI分析: 8/10件成功（gemini-3.5-flash-lite）
 未確認: macOS向けネイティブクライアントの正確なリリース時期／各サードパーティ製プラグインの詳細な仕様と安全性
 
 
-## 3. [mksglu/context-mode](https://github.com/mksglu/context-mode)
-
-**概要:** Context Modeは、11のコーディングエージェント向けの無料のローカルプラグインです。エージェントのコンテキストウィンドウにツール出力を直接含めないようにし、ローカルのSQLiteインデックスとサンドボックスで管理することで、コンテキストのデータ量を大幅に削減します。
-
-- 言語: JavaScript
-- 今週のスター: 6346
-- ライセンス: NOASSERTION
-- AI分析状態: ok
-
-### できること
-
-- ローカルのサンドボックスとSQLiteインデックスを使用して、ツールの完全な出力をマシン上に保持し、エージェントが必要とする部分のみを渡します。（根拠: Why）
-
-- すべてのデータはプロジェクトごとに `~/.context-mode` のSQLiteデータベースに保存され、テレメトリは一切送信されません。（根拠: Security and privacy）
-
-- インストール後はオフラインで動作し、サンドボックスの実行やファイルインデックス作成、検索はローカルのランタイムで処理されます。（根拠: Why）
-
-
-### 利用例
-
-- ブラウザページの取得やGitHub CLIでのissue・プルリクエストの一覧取得など、大量のツール出力をコンテキストから除外してデータ量を削減する。（README明記／根拠: Use cases）
-
-- Vitestなどのテスト実行結果やBiomeによるリント結果の出力をローカルインデックスに保持し、必要な部分だけをエージェントに参照させる。（README明記／根拠: Use cases）
-
-- DockerのコンテナログやTerraformのプラン結果の読み込み時に、膨大な出力をコンテキストウィンドウから圧迫しないようにする。（README明記／根拠: Use cases）
-
-
-### 最初に試すこと
-
-プラグインのインストールと導入の確認を行う
-
-1. agents installing this repo: read install.md
-
-
-成功の目安: インストール手順に従いプラグインが利用可能になること
-
-未確認: 具体的なCLIコマンドやQuick StartのコードスニペットがREADME本文中に直接記載されていないため、インストールの詳細コマンド。
-
-
-## 4. [openai/plugins](https://github.com/openai/plugins)
+## 3. [openai/plugins](https://github.com/openai/plugins)
 
 **概要:** openai/pluginsリポジトリは、Codexプラグインの厳選されたサンプル集を提供するプロジェクトです。各プラグインはmanifestや関連ファイルを同梱しています。
 
@@ -161,7 +127,120 @@ AI分析: 8/10件成功（gemini-3.5-flash-lite）
 未確認: 詳細なインストールコマンドや実行コマンドはREADMEに記載されていない。
 
 
-## 5. [langbot-app/LangBot](https://github.com/langbot-app/LangBot)
+## 4. [mksglu/context-mode](https://github.com/mksglu/context-mode)
+
+**概要:** Context Modeは、11種類のコーディングエージェントに対応する、無料かつローカル動作のプラグインです。ツール実行結果の全出力をエージェントのコンテキストウィンドウに入れず、ローカルのSQLiteデータベースにインデックス化することでコンテキストサイズを大幅に削減します。
+
+- 言語: JavaScript
+- 今週のスター: 6346
+- ライセンス: NOASSERTION
+- AI分析状態: ok
+
+### できること
+
+- ローカルのサンドボックス環境で処理を実行し、完全な出力をSQLiteインデックスに保持する（根拠: Why）
+
+- エージェントが短いスクリプトを記述することで、必要なデータのみをコンテキストに送信する（根拠: Why）
+
+- すべてのデータをローカルの `~/.context-mode` に保存し、テレメトリ情報を含まない（根拠: Security and privacy）
+
+
+### 利用例
+
+- GitHub CLIを使って大量のIssuesやPull Requestsの一覧を取得し、コンテキスト容量を削減する（README明記／根拠: Use cases）
+
+- Vitestなどのテスト実行結果の膨大なログをローカルに保持し、必要な部分だけをエージェントに渡す（README明記／根拠: Use cases）
+
+- ドキュメントページやブラウザのスクリーンショットの出力を外部に出さず、ローカルで検索可能にする（README明記／根拠: Use cases）
+
+
+### 最初に試すこと
+
+インストール手順を確認し、プラグインの利用を開始する
+
+1. READMEに記載されている install.md を参照してプラグインをインストールする
+
+2. 必要に応じて `context-mode doctor` コマンドを実行して環境を確認する
+
+
+成功の目安: プラグインがインストールされ、エラーなく動作確認ができること
+
+未確認: インストールに関する具体的なコマンドライン手順の詳細（install.mdの内容）
+
+
+## 5. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
+
+**概要:** claude-code-best-practiceは、Claude Codeを活用したエージェント型エンジニアリングのためのベストプラクティスや設定例（サブエージェント、コマンド、スキル、ワークフロー、MCPサーバーなど）をまとめたリポジトリです。
+
+- 言語: HTML
+- 今週のスター: 3360
+- ライセンス: MIT
+- AI分析状態: ok
+
+### できること
+
+- サブエージェント、コマンド、スキル、ワークフロー、MCPサーバーなどの概念や設定例を提供する（根拠: 🧠 CONCEPTS）
+
+
+### 利用例
+
+- Claude Codeの高度な機能やエージェント設定のベストプラクティスを学習・実装する（README明記／根拠: README冒頭）
+
+
+### 最初に試すこと
+
+リポジトリの構成を確認する
+
+1. リポジトリ内のCONCEPTSセクションを確認する
+
+
+成功の目安: CONCEPTSセクションに記載されている各機能の配置や関連リンクを把握できること
+
+未確認: 具体的なインストール手順やQuick StartコマンドはREADMEの提供範囲外のため記載されていない
+
+
+## 6. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
+
+**概要:** Argusは、RustとGPUI Kitをベースに構築された、高速で現代的なWindows向けのタスクマネージャーです。
+
+- 言語: Rust
+- 今週のスター: 11510
+- ライセンス: AGPL-3.0
+- AI分析状態: ok（キャッシュ）
+
+### できること
+
+- プロセス、パフォーマンス、ファイル占有、履歴回溯などの機能を備えています。（根拠: ✨ 特性）
+
+- システムタスクマネージャーと比較して、高速なページ切り替えや冷启动を実現しています。（根拠: ⚡ 与系统任务管理器对比）
+
+- Windows 10およびWindows 11に対応しています。（根拠: 💻 系统要求）
+
+
+### 利用例
+
+- 日常のシステム監視やプロセスの管理に使用する。（README明記／根拠: ✨ 特性）
+
+- ファイルやフォルダをドラッグして占用しているプロセスを調査する。（README明記／根拠: ✨ 特性）
+
+- AIクライアントからMCPを使用してプロセスや性能情報をクエリする。（README明記／根拠: ✨ 特性）
+
+
+### 最初に試すこと
+
+ソースコードから開発モードでビルドして起動する
+
+1. リポジトリのルートディレクトリでPowerShellを開く
+
+2. .\start.bat を実行する
+
+
+成功の目安: 開発モードでアプリケーションが起動し、変更が自動コンパイルされること
+
+未確認: 正確な内部実装の詳細や、AI連携機能の具体的なAPI仕様
+
+
+## 7. [langbot-app/LangBot](https://github.com/langbot-app/LangBot)
 
 **概要:** LangBotは、様々なチャットアプリにAIエージェントやワークフローを統合するためのオープンソースプラットフォームです。Discord、Slack、Telegram、WeChatなどのアプリに対応し、独自のモデルやDify、Coze、n8nなどの外部ツールと連携して、コミュニティの管理や定型業務の自動化を行うことができます。
 
@@ -204,156 +283,7 @@ Docker Composeを使用してLangBotをローカル環境で起動する
 未確認: 詳細な内部実装やコードの動作仕様／拡張機能マーケットプレイスで提供されるすべての個別プラグインの詳細
 
 
-## 6. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
-
-**概要:** Argusは、RustとGPUI Kitをベースに構築された、高速で現代的なWindows向けのタスクマネージャーです。
-
-- 言語: Rust
-- 今週のスター: 11510
-- ライセンス: AGPL-3.0
-- AI分析状態: ok
-
-### できること
-
-- プロセス、パフォーマンス、ファイル占有、履歴回溯などの機能を備えています。（根拠: ✨ 特性）
-
-- システムタスクマネージャーと比較して、高速なページ切り替えや冷启动を実現しています。（根拠: ⚡ 与系统任务管理器对比）
-
-- Windows 10およびWindows 11に対応しています。（根拠: 💻 系统要求）
-
-
-### 利用例
-
-- 日常のシステム監視やプロセスの管理に使用する。（README明記／根拠: ✨ 特性）
-
-- ファイルやフォルダをドラッグして占用しているプロセスを調査する。（README明記／根拠: ✨ 特性）
-
-- AIクライアントからMCPを使用してプロセスや性能情報をクエリする。（README明記／根拠: ✨ 特性）
-
-
-### 最初に試すこと
-
-ソースコードから開発モードでビルドして起動する
-
-1. リポジトリのルートディレクトリでPowerShellを開く
-
-2. .\start.bat を実行する
-
-
-成功の目安: 開発モードでアプリケーションが起動し、変更が自動コンパイルされること
-
-未確認: 正確な内部実装の詳細や、AI連携機能の具体的なAPI仕様
-
-
-## 7. [zed-industries/gpui](https://github.com/zed-industries/gpui)
-
-**概要:** GPUIは、Rust向けのGPU加速UIフレームワークであり、ネイティブアプリからブラウザ（WebAssembly）までマルチプラットフォームで動作します。ZedやDeltaの開発元によって作成され、生産環境での実績があります。
-
-- 言語: Rust
-- 今週のスター: 2593
-- ライセンス: NOASSERTION
-- AI分析状態: ok
-
-### できること
-
-- macOS、Windows、Linux、FreeBSD、およびWebAssemblyによるブラウザ対応、さらに実験的なiOSサポートを提供します。（根拠: What is GPUI?）
-
-- 各プラットフォームのグラフィックスAPI（Metal、DirectX 11、wgpu、WebAssembly）を使用して120fpsで直接描画します。（根拠: Design Goals）
-
-- Virtual DOMやフックを使わず、Reactのように状態から要素ツリーを構築する宣言的なビューと明示的な状態管理を採用しています。（根拠: Design Goals）
-
-
-### 利用例
-
-- ZedやDeltaといったデスクトップおよびWeb上のアプリケーションの構築（README明記／根拠: What is GPUI?）
-
-- 高速なグラフィックス描画を活かしたクロスプラットフォームのデスクトップ・Web向けUI開発（提案／根拠: Design Goals）
-
-
-### 最初に試すこと
-
-新規Rustプロジェクトを作成し、gpuiとgpui_platformを追加してデスクトップアプリの準備をする
-
-1. cargo new my-app
-
-2. cd my-app
-
-3. cargo add gpui gpui_platform --features gpui_platform/font-kit,gpui_platform/wayland,gpui_platform/x11
-
-
-成功の目安: 依存関係が追加され、main.rsを書き換えてcargo runを実行することでウィンドウを開く準備ができること
-
-未確認: 具体的な最小サポートRustバージョン（MSRV）の保証はありません
-
-
-## 8. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
-
-**概要:** claude-code-best-practiceは、Claude Codeを活用したエージェント的エンジニアリング（エージェント指向開発）のためのベストプラクティスや設定例、ワークフローなどを提供するリポジトリです。
-
-- 言語: HTML
-- 今週のスター: 3360
-- ライセンス: MIT
-- AI分析状態: ok
-
-### できること
-
-- サブエージェント、コマンド、スキル、ワークフロー、フック、MCPサーバー、プラグイン、設定といったClaude Codeの各種機能の構成例やベストプラクティスを提供しています。（根拠: 🧠 CONCEPTS）
-
-
-### 利用例
-
-- Claude Codeを用いたエージェント開発やワークフローの構築に活用する。（README明記／根拠: README冒頭）
-
-
-### 最初に試すこと
-
-リポジトリのCONCEPTSセクションを確認し、Claude Code向けの構成例を把握する。
-
-1. READMEのCONCEPTSセクションを参照する。
-
-
-成功の目安: Claude Codeの各種設定や構成要素の配置場所を確認できること。
-
-未確認: 具体的なインストール方法やクイックスタート手順は提供されていないため不明です。
-
-
-## 9. [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2)
-
-**概要:** 日本語分析は未完了です。
-
-- 言語: Lua
-- 今週のスター: 293
-- ライセンス: NOASSERTION
-- AI分析状態: api_error
-
-### できること
-
-- READMEから確認できませんでした。
-
-
-### 利用例
-
-- READMEから確認できませんでした。
-
-
-### 最初に試すこと
-
-未確認
-
-
-成功の目安: 未確認
-
-未確認: Gemini API HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-
-
-## 10. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
+## 8. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
 
 **概要:** Magnitudeは、GPU、RAM、SSDにモデルを分散させることで、日常的なMacやPC上で強力なオープンモデルを実行できるようにするオープンソースの推論エンジンです。
 
@@ -392,22 +322,116 @@ CLIをインストールしてMagnitudeを使い始める
 未確認: 詳細なパフォーマンスのベンチマーク数値／対応しているすべてのモデルファミリの完全なリスト
 
 
+## 9. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+
+**概要:** Hermes Agentは、Nous Researchが開発した自己改善型AIエージェントです。学習ループやスキル作成機能を備えており、TelegramやDiscordなどの多様なメッセージングプラットフォームやCLIから操作できます。
+
+- 言語: Python
+- 今週のスター: 3924
+- ライセンス: NOASSERTION
+- AI分析状態: ok
+
+### できること
+
+- 経験からスキルを自動作成し、使用中に自己改善する学習ループ機能を持っています。（根拠: README冒頭）
+
+- Telegram、Discord、Slack、WhatsApp、Signal、CLIなどの複数プラットフォームに単一のゲートウェイプロセスから対応しています。（根拠: README冒頭）
+
+- Cronスケジューラが組み込まれており、自然言語で定期的な自動化タスクを実行できます。（根拠: README冒頭）
+
+
+### 利用例
+
+- 日報の作成や夜間のバックアップ、週次監査などの定型作業を自動化する。（README明記／根拠: README冒頭）
+
+- ローカル環境だけでなく、低価格のVPSやクラウドVM上でエージェントを稼働させる。（README明記／根拠: README冒頭）
+
+
+### 最初に試すこと
+
+Hermes Agentのインストールを行い、インタラクティブなチャットを開始する。
+
+1. Linux、macOS、WSL2の場合は curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash を実行する（Windowsの場合はPowerShellで iex (irm https://hermes-agent.nousresearch.com/install.ps1) を実行する）。
+
+2. source ~/.bashrc または source ~/.zshrc でシェルを再読み込みする。
+
+3. hermes コマンドを実行してチャットを開始する。
+
+
+成功の目安: ターミナル上でHermes Agentが起動し、会話を始められること。
+
+未確認: 特定の独自プラグインの具体的な内部実装詳細／詳細なベンチマーク結果
+
+
+## 10. [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)
+
+**概要:** Kronosは金融市場のローソク足（Kライン）データに特化したオープンソースの基盤モデル（Foundation Model）であり、時系列データの予測や独自データに対するファインチューニングを行う機能を提供します。
+
+- 言語: Python
+- 今週のスター: 1406
+- ライセンス: MIT
+- AI分析状態: ok
+
+### できること
+
+- OHLCV等の連続的かつ多次元なKラインデータを階層的な離散トークンに量子化する専門のトークナイザーを備えています。（根拠: Introduction）
+
+- KronosPredictorクラスを使用して、単一データまたは複数データ（バッチ処理）に対する将来の予測を生成できます。（根拠: Making Forecasts）
+
+- Qlib等を用いた独自データに対するトークナイザーと予測モデルのファインチューニングやバックテストのパイプラインを提供しています。（根拠: Finetuning on Your Own Data (A-Share Market Example)）
+
+
+### 利用例
+
+- 金融市場のローソク足データに基づいた将来の価格や取引量の変動予測（README明記／根拠: Making Forecasts）
+
+- 中国A株市場等の独自データを用いたモデルのファインチューニングとバックテストによる戦略評価（README明記／根拠: Finetuning on Your Own Data (A-Share Market Example)）
+
+- ライブデモを通じたBTC/USDT取引ペアの24時間先予測結果の可視化の確認（README明記／根拠: Live Demo）
+
+
+### 最初に試すこと
+
+依存関係のインストールと予測の実行
+
+1. pip install -r requirements.txt
+
+2. Pythonスクリプト上でKronosTokenizerおよびKronosモデルをロードして予測を実行する
+
+
+成功の目安: 予測結果のDataFrameが出力され、エラーなく予測値が生成されること
+
+未確認: 実際の運用環境における詳細な利益率やリスク管理性能
+
+
 
 ## Zenn
 
-- [Rustでホットリロードを実現する仕組みを追う](https://zenn.dev/uniquevision/articles/e1509097c79e8d) — nakagawa-hayana
+- [Ceph から学ぶストレージ入門](https://zenn.dev/r4ynode/articles/ceph-storage-intro) — Ray
+
+- [M5Stack との蜜月を目指して](https://zenn.dev/micchiebear/articles/58f75b779194bb) — micchie
+
+- [人に見せるREADMEをもっとリッチにしよう](https://zenn.dev/9me/articles/a56f10b524878f) — kume
+
+- [Unityでニューラルシェーディングを実装してみた](https://zenn.dev/romgameclient/articles/f5058db7c280d6) — Rom
+
+- [Nano Banana 3のレイヤーでLive2Dバ美肉](https://zenn.dev/acntechjp/articles/zenn-nb3-live2d-babiniku) — Shinya Koike
+
+- [VPNをプロトコルレベルで理解する](https://zenn.dev/gorugoo/articles/fe963211a08f90) — GoRuGoo
+
+- [Cloudflare Workers で、VPC も API キーもなしに内部 API を閉じる](https://zenn.dev/yasuakiomokawa/articles/d0054769f4f69d) — Yasuaki Omokawa
 
 - [エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？](https://zenn.dev/karamage/books/bd6fad78f81c42) — karamage
 
 - [Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった](https://zenn.dev/atamaplus/articles/04f7cca0ef37b0) — yutake27
+
+- [新登場『Gemini Agent』を実機検証！自律実行・承認フロー・管理コンソールまで徹底解説](https://zenn.dev/softbank/articles/8263621ebd895d) — Yuto Nagayama
 
 - [AI駆動開発の認知負荷を下げるために自分がやっている工夫](https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips) — choimake
 
 - [ECS Fargate の踏み台に移行した話](https://zenn.dev/levtech/articles/99358abbdbb87f) — Gardener
 
 - [大規模言語モデル(Noetra-226B-A20)の開発：事後学習と生成の高速化](https://zenn.dev/noetra_techblog/articles/090c0938ed32b7) — Noetra開発戦略室
-
-- [大規模言語モデル(Noetra-110B)の開発：事前学習と長いコンテキストへの対応](https://zenn.dev/noetra_techblog/articles/8636c4606ff271) — Noetra開発戦略室
 
 - [「お前のそれは絶対に売れない」個人開発をリリースしたら営業職の友達に2時間説教された話](https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef) — ゆっきー。
 
@@ -417,23 +441,11 @@ CLIをインストールしてMagnitudeを使い始める
 
 - [ローカルLLMのコーディングエージェントを試してみた](https://zenn.dev/mediba/articles/bda41840a0f52f) — mdbr92
 
-- [Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる](https://zenn.dev/nanasess/articles/cloudflare-mcp-claude) — Kentaro Ohkouchi
-
 - [私の結婚披露宴と脅威分析とリスクマネジメント](https://zenn.dev/usuginu/articles/65cf9d5d3133e3) — うすぎぬ
 
 - [その個人情報、手放せます。住所を持たずに配送できる設計](https://zenn.dev/pandanoir/articles/payment-token-official-name) — クロパンダ
 
-- [自作RDBで学ぶストレージ管理](https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management) — スマサテ株式会社
-
-- [HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと](https://zenn.dev/aishift/articles/4cca1dab7c3ee6) — KEY60228
-
-- [GitHub の新機能 PR artifacts を色々試してみた](https://zenn.dev/peoplex_blog/articles/github-pr-artifacts) — Aki 🚀 Product Engineer @ PeopleX
-
 - [今年使ったGo周りの技術スタック](https://zenn.dev/aqyuki/articles/2026-go-tech-stack) — しろね
-
-- [E2EをAIに丸投げする前の整備](https://zenn.dev/levtech/articles/c022b2c9d5c019) — にんふ
-
-- [AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった](https://zenn.dev/genda_jp/articles/62d965b8a9fc1c) — なみき
 
 
 > AI分析はREADMEの要約であり、実行可否・安全性・正確性を保証しません。

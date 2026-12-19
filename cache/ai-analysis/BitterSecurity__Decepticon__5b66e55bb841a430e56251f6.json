@@ -1,0 +1,54 @@
+{
+  "summary_ja": "Decepticonは、自動化されたペネトレーションテストやレッドチーム演習を実行するためのオープンソースの自律型ハッキングエージェントです。Docker Composeなどを用いたターミナルCLI環境を通じて、現実的な攻撃チェーンの構築や専門的なエージェントによる検証をサポートします。",
+  "capabilities": [
+    {
+      "text": "16種類の専門的なエージェントによる偵察、悪用、権限昇格などのキルチェーンの実行",
+      "evidence_section": "Agents"
+    },
+    {
+      "text": "Kali Linuxサンドボックスによる安全なコマンド実行と隔離環境の提供",
+      "evidence_section": "Why Decepticon?"
+    },
+    {
+      "text": "対話型シェルにおける永続的なtmuxセッションと自動プロンプト検知",
+      "evidence_section": "Why Decepticon?"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "自律的なレッドチーム演習によるサイバーセキュリティの脆弱性検証",
+      "basis": "README明記",
+      "evidence_section": "What is Decepticon?"
+    },
+    {
+      "text": "SDKやライブラリとしての組み込みによるカスタムオーケストレーターの開発",
+      "basis": "README明記",
+      "evidence_section": "Use as a library (pip)"
+    }
+  ],
+  "first_trial": {
+    "goal": "DecepticonのOSSリリースをインストールし、インタラクティブなCLIを通じてセットアップと起動を行う",
+    "steps": [
+      "curl -fsSL https://decepticon.red/install | bash",
+      "decepticon onboard",
+      "decepticon"
+    ],
+    "success_criteria": "コアサービスが起動し、ターミナルCLIが正常に立ち上がること"
+  },
+  "evidence_sections": [
+    "What is Decepticon?",
+    "Why Decepticon?",
+    "Install",
+    "Use as a library (pip)",
+    "Agents"
+  ],
+  "unconfirmed": [
+    "Rustランタイムの詳細な実装状況や完全な動作仕様",
+    "未公開のデスクトップアプリおよびモバイルアプリの具体的なリリース時期"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "c35bada9a18eb414aa9490d11dfdfdfe4b7589be",
+  "generated_at": "2026-12-20T08:57:43.203104+09:00"
+}
