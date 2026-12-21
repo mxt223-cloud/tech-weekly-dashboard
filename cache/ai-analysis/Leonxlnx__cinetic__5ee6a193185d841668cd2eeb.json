@@ -1,0 +1,54 @@
+{
+  "summary_ja": "Cineticは、コーディングエージェント向けのモーションデザインおよびローンチムービー制作スキル（Cinetic v3）です。スクリプトの作成、アートワークのアニメーション、音楽の編集、エクスポートの確認などをエージェントに指示して実行できます。",
+  "capabilities": [
+    {
+      "text": "スクリプトの作成、アートワークのアニメーション、音楽の編集、エクスポート確認をエージェントに指示して実行できる",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "8種類の合成エフェクト（マスクやタイミングを含む実行可能なサンプル付き）を提供する",
+      "evidence_section": "Inside v3"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "新機能のデモや製品アップデート、説明用のローンチムービーをコードから作成する",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "翻訳ツールの機能紹介として、フォーマルな表現と親しい表現の変化を動画で示す",
+      "basis": "README明記",
+      "evidence_section": "Try a brief"
+    },
+    {
+      "text": "太陽食の仕組みについて、月の影の動きを用いて分かりやすく説明する動画を作る",
+      "basis": "README明記",
+      "evidence_section": "Try a brief"
+    }
+  ],
+  "first_trial": {
+    "goal": "スタンドアロンのスキルをターミナルからインストールする",
+    "steps": [
+      "npx skills add Leonxlnx/cinetic --skill cinetic-studio"
+    ],
+    "success_criteria": "エラーなくスキルが追加されること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Install Studio",
+    "Inside the launch film",
+    "Try a brief",
+    "Inside v3",
+    "Contributing",
+    "License"
+  ],
+  "unconfirmed": [
+    "詳細な依存関係やローカルレンダリングのPython環境構築における追加の前提条件"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "1a61ba4c23b157a970fbf8c444430a16fbc861a3",
+  "generated_at": "2026-12-21T09:37:19.166510+09:00"
+}

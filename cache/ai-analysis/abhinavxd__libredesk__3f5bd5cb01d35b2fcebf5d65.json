@@ -1,0 +1,67 @@
+{
+  "summary_ja": "libredeskは、メール、ライブチャット、WhatsAppに対応したオープンソースかつセルフホスト可能なカスタマーサポート向けソフトウェアです。単一のバイナリとして配布され、ヘルプセンターやAI機能も備えています。",
+  "capabilities": [
+    {
+      "text": "メール、ライブチャット、WhatsAppの会話を一つの場所で管理する共有受信トレイ機能を提供します。",
+      "evidence_section": "Inbox and channels"
+    },
+    {
+      "text": "ナレッジベースを使用したライブチャットでの質問への自動応答や、エージェントへの引き継ぎを行うAIアシスタント機能があります。",
+      "evidence_section": "Help center and AI"
+    },
+    {
+      "text": "ルール定義による自動割り当て、マクロ、SLA管理、CSATおよび分析機能などのワークフロー管理が可能です。",
+      "evidence_section": "Workflow and reporting"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "企業のカスタマーサポート窓口として、メールやチャット、WhatsAppからの問い合わせを一つの受信トレイで効率的に処理する。",
+      "basis": "README明記",
+      "evidence_section": "Inbox and channels"
+    },
+    {
+      "text": "検索可能で多言語対応のナレッジベース（ヘルプセンター）を公開し、顧客自身での問題解決を促す。",
+      "basis": "README明記",
+      "evidence_section": "Help center and AI"
+    },
+    {
+      "text": "Dockerを使用してローカル環境やサーバー上で迅速にサポートデスクシステムを構築し運用する。",
+      "basis": "README明記",
+      "evidence_section": "Docker"
+    }
+  ],
+  "first_trial": {
+    "goal": "Dockerを使用してlibredeskをローカル環境で起動し、システムユーザーのパスワードを設定する",
+    "steps": [
+      "curl -LO https://github.com/abhinavxd/libredesk/raw/main/docker-compose.yml",
+      "curl -LO https://github.com/abhinavxd/libredesk/raw/main/config.sample.toml",
+      "cp config.sample.toml config.toml",
+      "docker compose up -d",
+      "docker exec -it libredesk_app ./libredesk --set-system-user-password"
+    ],
+    "success_criteria": "http://localhost:9000 にアクセスし、ユーザー名 System と設定したパスワードでログインできること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Features",
+    "Inbox and channels",
+    "Help center and AI",
+    "Workflow and reporting",
+    "Administration and integrations",
+    "Installation",
+    "Docker",
+    "Binary",
+    "Developers",
+    "Translators"
+  ],
+  "unconfirmed": [
+    "詳細な外部API仕様や対応しているすべてのOIDCプロバイダーのリスト",
+    "具体的なAIモデルの種類やプロバイダーの詳細"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "62141b5bf6ab80d58eba9a952d1099036d0b6066",
+  "generated_at": "2026-12-21T09:37:24.698116+09:00"
+}

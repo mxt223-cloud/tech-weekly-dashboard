@@ -1,0 +1,43 @@
+{
+  "summary_ja": "Claude Codeを活用したエージェント開発やオーケストレーションワークフローの実装、ベストプラクティスをまとめたリポジトリです。",
+  "capabilities": [
+    {
+      "text": "サブエージェント、カスタムコマンド、スキルの定義と管理",
+      "evidence_section": "🧠 CONCEPTS"
+    },
+    {
+      "text": "ワークフロー、フック、MCPサーバー、設定ファイルの管理",
+      "evidence_section": "🧠 CONCEPTS"
+    },
+    {
+      "text": "プラグインのサポートとマーケットプレイスの活用",
+      "evidence_section": "🧠 CONCEPTS"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "Claude Codeを用いたエージェント型エンジニアリングやワークフローの構築",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "first_trial": {
+    "goal": "リポジトリの提供する構造を確認する",
+    "steps": [
+      "リポジトリのセクションやドキュメントを参照する"
+    ],
+    "success_criteria": "各種概念や設定ファイルの実装例を把握できる"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "🧠 CONCEPTS"
+  ],
+  "unconfirmed": [
+    "具体的なインストール手順やQuick Startのコマンド"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "8ef223194f80f56d6d46d6d003f410f13080d4a2",
+  "generated_at": "2026-12-21T09:37:10.917775+09:00"
+}

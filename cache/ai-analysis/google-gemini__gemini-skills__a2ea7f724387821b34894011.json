@@ -1,0 +1,45 @@
+{
+  "summary_ja": "google-gemini/gemini-skillsは、Gemini API、SDK、モデルインタラクションを活用するためのスキル（文脈追加のための軽量な技術）を提供するライブラリです。",
+  "capabilities": [
+    {
+      "text": "Gemini APIアプリ開発のためのスキル（テキスト生成、マルチターンチャット、ストリーミング、ファンクションコーリング、構造化出力など）を提供します。",
+      "evidence_section": "Skills in this repo"
+    },
+    {
+      "text": "シェルからGemini APIを呼び出すためのスキル（テキスト・メディア生成、ファイル・YouTube分析など）を提供します。",
+      "evidence_section": "Skills in this repo"
+    },
+    {
+      "text": "リアルタイムの双方向音声・動画ストリーミングアプリを構築するためのリアルタイムライブAPIスキルを提供します。",
+      "evidence_section": "Skills in this repo"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "Vercel skills CLIやContext7 skills CLI、各種コーディングアシスタントを使用してスキルをインストールし、AIエージェントにGemini APIの関連コンテキストを追加する。",
+      "basis": "README明記",
+      "evidence_section": "Installation"
+    }
+  ],
+  "first_trial": {
+    "goal": "Vercel skills CLIを使用してスキルをインタラクティブに参照およびインストールする",
+    "steps": [
+      "npx skills add google-gemini/gemini-skills --list"
+    ],
+    "success_criteria": "スキルがリスト表示され、インストールが実行できること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "About",
+    "Skills in this repo",
+    "Installation"
+  ],
+  "unconfirmed": [
+    "具体的なAPIキーの設定方法や、スキル内部の各ソースコードの動作詳細"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "b09f21a56f311ae4ee165c7c76b1d6d304917812",
+  "generated_at": "2026-12-21T09:37:27.693010+09:00"
+}

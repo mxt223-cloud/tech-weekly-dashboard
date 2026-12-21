@@ -1,0 +1,54 @@
+{
+  "summary_ja": "Context Modeは、11種類のコーディングエージェント向けに提供されている無料かつローカルなプラグインです。エージェントのコンテキストウィンドウにツール出力を直接入れないようにすることで、データ量を大幅に削減し、すべての使用データをローカルのSQLiteインデックスに保存します。",
+  "capabilities": [
+    {
+      "text": "ローカルのサンドボックスとSQLiteインデックスを使用して、ツールの完全な出力を保持し、エージェントが必要とする部分だけを渡す。",
+      "evidence_section": "Why"
+    },
+    {
+      "text": "プロジェクトごとに~/.context-mode内にデータベースを作成し、すべてのデータをローカルに保存する。",
+      "evidence_section": "Security and privacy"
+    },
+    {
+      "text": "使用データ、イベント、クラッシュレポートなどのテレメトリーを送信しない（ゼロ・テレメトリー）。",
+      "evidence_section": "Why"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "Chrome DevTools MCPのtake_snapshotを使用する際に、生データから必要な部分だけを抽出してコンテキストに含める。",
+      "basis": "README明記",
+      "evidence_section": "Use cases"
+    },
+    {
+      "text": "GitHub CLIのgh issue listやgh pr listの結果を外部化・インデックス化し、大量のデータをコンテキストから除外する。",
+      "basis": "README明記",
+      "evidence_section": "Use cases"
+    },
+    {
+      "text": "VitestやBiomeなどのテスト・リント実行時の大量の出力をローカルに保持し、やり取りのデータ量を削減する。",
+      "basis": "README明記",
+      "evidence_section": "Use cases"
+    }
+  ],
+  "first_trial": {
+    "goal": "インストール手順を確認し、対応するエージェントでContext Modeの利用を開始する",
+    "steps": [
+      "READMEに記載されている指示に従い、install.mdを参照してエージェントにリポジトリをインストールする。"
+    ],
+    "success_criteria": "エージェントにプラグインがインストールされ、ローカルでのデータ管理が有効になること。"
+  },
+  "evidence_sections": [
+    "Why",
+    "Use cases",
+    "Security and privacy"
+  ],
+  "unconfirmed": [
+    "具体的なインストールコマンドやQuick Startのコードスニペット（README本文からは省略されており、install.mdを参照する必要があるため）"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "6bf1b8155bf6f9e454cbc2cd6ad2edb10e562844",
+  "generated_at": "2026-12-21T09:37:21.715566+09:00"
+}
