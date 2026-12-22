@@ -1,0 +1,55 @@
+{
+  "summary_ja": "Decepticonは、偵察、悪用、権限昇格、横展開などの現実的な攻撃チェーンを自律的に実行するように設計された、レッドチーム向けの自律型ハッキングエージェントです。",
+  "capabilities": [
+    {
+      "text": "16の専門エージェントがキルチェーンのフェーズごとに分かれて、ターゲットに対する自律的な攻撃目標の達成を試みます。",
+      "evidence_section": "Agents"
+    },
+    {
+      "text": "Kali Linuxのサンドボックス環境および専用の独立したネットワーク内で、すべてのコマンドを隔離して実行します。",
+      "evidence_section": "Why Decepticon?"
+    },
+    {
+      "text": "複数の商用LLMプロバイダーやサブスクリプション認証に対応し、階層的なフォールバックチェーンを構築できます。",
+      "evidence_section": "Models & Providers"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "セキュリティ評価やペネトレーションテストにおいて、実際の攻撃者のようなキルチェーンのシミュレーションと攻撃パスの追跡を行うこと。",
+      "basis": "README明記",
+      "evidence_section": "What is Decepticon?"
+    },
+    {
+      "text": "カスタムオーケストレーターや研究用インテグレーションのクライアントSDKとして、エージェント機能やツールを組み込むこと。",
+      "basis": "README明記",
+      "evidence_section": "Use as a library (pip)"
+    }
+  ],
+  "first_trial": {
+    "goal": "OSSのリリース版をインストールし、対話型セットアップを経てターミナルCLIを起動する。",
+    "steps": [
+      "curl -fsSL https://decepticon.red/install | bash",
+      "decepticon onboard",
+      "decepticon"
+    ],
+    "success_criteria": "ローカルのコアサービスとDocker Composeのスタックが起動し、ターミナルCLIの画面が表示されること。"
+  },
+  "evidence_sections": [
+    "Install",
+    "What is Decepticon?",
+    "Why Decepticon?",
+    "Agents",
+    "Models & Providers",
+    "Use as a library (pip)"
+  ],
+  "unconfirmed": [
+    "Rustランタイムおよび量子エージェントランタイムへの完全移行の具体的なリリース時期",
+    "デスクトップアプリおよびモバイルアプリの正式なリリーススケジュール"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "7b35b2cc1dce1fa629cb40058befb720e459e921",
+  "generated_at": "2026-12-22T11:49:23.786006+09:00"
+}

@@ -1,0 +1,56 @@
+{
+  "summary_ja": "mattpocock/skills は、AIコーディングエージェント（Claude Code、Codex、GitHub Copilot、Gemini CLIなど）向けの、小さく適応しやすく構成可能なエンジニアリングスキル集です。開発の誤解を防ぐための詳細なヒアリングや、共有言語の構築、テスト駆動開発（TDD）、コードベースの設計改善などを支援します。",
+  "capabilities": [
+    {
+      "text": "Claude Code、Codex、GitHub Copilot、Gemini CLIなどの様々なエージェント環境へインストールし、プロジェクトにスキルファイルを追加できる",
+      "evidence_section": "Installation (30-second setup)"
+    },
+    {
+      "text": "詳細な質問やヒアリングを通じてAIとユーザーの認識のズレを解消するスキルを提供する",
+      "evidence_section": "#1: The Agent Didn't Do What I Want"
+    },
+    {
+      "text": "テスト駆動開発（TDD）やバグ診断、コードベースのアーキテクチャ改善などのエンジニアリング手法を実行する",
+      "evidence_section": "Reference"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "開発作業を始める前にAIから詳細な質問（グリーリング）を受け、作りたいものや仕様の認識を一致させる",
+      "basis": "README明記",
+      "evidence_section": "#1: The Agent Didn't Do What I Want"
+    },
+    {
+      "text": "プロジェクト固有の用語集や共有言語を作成し、エージェントが使用するコンテキストや専門用語の精度を高める",
+      "basis": "README明記",
+      "evidence_section": "#2: The Agent Is Way Too Verbose"
+    },
+    {
+      "text": "レッド・グリーン・リファクタリングのループを取り入れたテスト駆動開発によって、品質の高いコードを維持する",
+      "basis": "README明記",
+      "evidence_section": "#3: The Code Doesn't Work"
+    }
+  ],
+  "first_trial": {
+    "goal": "リポジトリにスキルをインストールし、初期セットアップコマンドを実行する",
+    "steps": [
+      "利用するエージェントに合わせてインストールコマンドを実行する（例: npx skills@latest add mattpocock/skills）",
+      "エージェント内で /setup-matt-pocock-skills コマンドをリポジトリごとに1回実行する"
+    ],
+    "success_criteria": "セットアップコマンドにより課題トラッカーの種類やラベル、ドキュメントの保存先などの初期設定が行われること"
+  },
+  "evidence_sections": [
+    "Installation (30-second setup)",
+    "#1: The Agent Didn't Do What I Want",
+    "#2: The Agent Is Way Too Verbose",
+    "#3: The Code Doesn't Work",
+    "#4: We Built A Ball Of Mud",
+    "Reference"
+  ],
+  "unconfirmed": [],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "ec29f5a0ef61c31fd2314f48378877b97708087a",
+  "generated_at": "2026-12-22T11:50:13.147054+09:00"
+}

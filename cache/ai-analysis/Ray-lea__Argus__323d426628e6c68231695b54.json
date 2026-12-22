@@ -1,0 +1,52 @@
+{
+  "summary_ja": "Argusは、RustとGPUI Kitをベースに構築された高速で現代的なWindows向けのタスクマネージャーです。",
+  "capabilities": [
+    {
+      "text": "プロセス、パフォーマンス、履歴回溯、ファイル占用、接続とポートなどを詳細に監視および管理できます。",
+      "evidence_section": "✨ 特性"
+    },
+    {
+      "text": "AIクライアントからのMCPを通じた読み取り専用クエリをサポートしています（デフォルトではオフ）。",
+      "evidence_section": "✨ 特性"
+    },
+    {
+      "text": "システムタスクマネージャーの置き換えとして機能し、Ctrl+Shift+Escに応答します。",
+      "evidence_section": "✨ 特性"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "Windowsの重いプロセスやリソース消費を高速に特定し、優先度の変更や終了を行う。",
+      "basis": "README明記",
+      "evidence_section": "✨ 特性"
+    },
+    {
+      "text": "ファイルやフォルダをウィンドウにドラッグして、それを占有しているプロセスを調べる。",
+      "basis": "README明記",
+      "evidence_section": "✨ 特性"
+    },
+    {
+      "text": "過去の特定の時間帯におけるリソース使用状況や最も忙しかったプロセスを履歴から遡って確認する。",
+      "basis": "README明記",
+      "evidence_section": "✨ 特性"
+    }
+  ],
+  "first_trial": {
+    "goal": "ソースコードから開発モードでアプリケーションを起動する",
+    "steps": [
+      "リポジトリのルートディレクトリでPowerShellを開く",
+      ".\\start.bat を実行する"
+    ],
+    "success_criteria": "開発モードでArgusがビルドされ、自動的に起動すること"
+  },
+  "evidence_sections": [
+    "✨ 特性",
+    "🔧 从源码构建"
+  ],
+  "unconfirmed": [],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "378996331648f244c4470bda88a57431ed1f2eba",
+  "generated_at": "2026-12-22T11:49:54.008207+09:00"
+}

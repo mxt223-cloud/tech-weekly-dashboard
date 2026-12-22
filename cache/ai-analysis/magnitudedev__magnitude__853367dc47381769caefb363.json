@@ -1,0 +1,52 @@
+{
+  "summary_ja": "Magnitudeは、GPU、RAM、SSDにモデルを分散させることで、通常のMacやPC上で強力なオープンモデルを実行できるようにするオープンソースの推論エンジンです。",
+  "capabilities": [
+    {
+      "text": "モデルをGPU、RAM、SSDに分散して配置し、GPUの容量を超えるサイズの大規模モデルを実行できる",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "Apple Silicon、NVIDIA、AMD、IntelのGPU、またはCPUのみの環境で動作する",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "Pi、OpenCode、Hermes、Codexなどの既存のAIエージェントに接続できる",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "手持ちの一般的なPCやMac環境で、VRAM容量を超える大規模なオープンモデルをローカル実行する",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "ワンクリックやCLIを使用して、既存のAIエージェントとローカルの推論エンジンを連携させる",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "first_trial": {
+    "goal": "CLIインストーラーを使用してMagnitudeをインストールする",
+    "steps": [
+      "curl -fsSL https://magnitude.dev/install.sh | sh",
+      "irm https://magnitude.dev/install.ps1 | iex"
+    ],
+    "success_criteria": "MagnitudeのCLIがシステムにインストールされ、サーバーセットアップの準備が整うこと"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Get started",
+    "Why Magnitude?",
+    "FAQ"
+  ],
+  "unconfirmed": [
+    "具体的な対応モデルの完全なリストや、詳細なベンチマークの数値",
+    "Dockerコンテナの具体的なインストール手順"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "61dca6274f3c55d190a852accd3d918b2559c29b",
+  "generated_at": "2026-12-22T11:50:16.283567+09:00"
+}
