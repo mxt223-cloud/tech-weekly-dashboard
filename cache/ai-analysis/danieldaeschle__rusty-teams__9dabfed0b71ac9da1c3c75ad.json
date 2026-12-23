@@ -1,0 +1,52 @@
+{
+  "summary_ja": "rusty-teamsは、RustとGPUIをベースに開発された高速でネイティブなMicrosoft Teamsチャットクライアントです。Windows、Linux、macOSに対応しています。",
+  "capabilities": [
+    {
+      "text": "チャットやチャンネル、ピン留め、フォルダ分け、オフラインでの全文検索が可能",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "1:1およびグループ通話、ミーティングへの参加、画面共有やライブキャプションなどの通話・会議機能を提供",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "Outlookカレンダーを表示でき、必要に応じてGoogleカレンダーアカウントと統合可能",
+      "evidence_section": "Features"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "公式アプリの代わりにネイティブ動作するMicrosoft Teamsクライアントとしてチャットや通話を行う",
+      "basis": "README明記",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "ローカルMCPサーバー機能を利用してコーディングエージェントCLIとメッセージを連携させる",
+      "basis": "README明記",
+      "evidence_section": "Features"
+    }
+  ],
+  "first_trial": {
+    "goal": "ソースコードからアプリケーションをビルドして実行する",
+    "steps": [
+      "cargo run --release -p app"
+    ],
+    "success_criteria": "アプリケーションが正常にビルドされ起動すること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Install",
+    "Features",
+    "Platforms",
+    "How it works",
+    "Build from source"
+  ],
+  "unconfirmed": [
+    "macOSのビルドにおけるIntel Macの公式サポート状況の変更有無"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "0d6b80f8e8e8b3f232c84920a6f3312ac1241fb3",
+  "generated_at": "2026-12-23T10:37:20.071364+09:00"
+}

@@ -1,120 +1,23 @@
 {
-  "generated_at": "2026-12-22T11:50:16.428153+09:00",
-  "week": "2026-12-22",
+  "generated_at": "2026-12-23T10:37:27.985798+09:00",
+  "week": "2026-12-23",
   "title": "Tech Daily",
   "github": [
     {
       "rank": 1,
-      "full_name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "stars_total": 21972,
-      "forks_total": 3699,
-      "stars_period": 8514,
-      "api": {
-        "default_branch": "main",
-        "license": "Apache-2.0",
-        "updated_at": "2026-12-22T02:48:51Z",
-        "pushed_at": "2026-12-21T19:35:24Z",
-        "open_issues": 84,
-        "archived": false,
-        "size_kb": 342531,
-        "topics": [
-          "agent",
-          "ai",
-          "ai-penetration-testing",
-          "aof",
-          "autonomous-exploit-testing",
-          "cybersecurity",
-          "generative-ai",
-          "hacking",
-          "langchain",
-          "langgraph",
-          "llm",
-          "pentest",
-          "pentesting"
-        ]
-      },
-      "readme": {
-        "status": "ok",
-        "sha": "7b35b2cc1dce1fa629cb40058befb720e459e921",
-        "path": "README.md",
-        "truncated": true,
-        "original_chars": 21901,
-        "used_chars": 20045
-      },
-      "analysis": {
-        "summary_ja": "Decepticonは、偵察、悪用、権限昇格、横展開などの現実的な攻撃チェーンを自律的に実行するように設計された、レッドチーム向けの自律型ハッキングエージェントです。",
-        "capabilities": [
-          {
-            "text": "16の専門エージェントがキルチェーンのフェーズごとに分かれて、ターゲットに対する自律的な攻撃目標の達成を試みます。",
-            "evidence_section": "Agents"
-          },
-          {
-            "text": "Kali Linuxのサンドボックス環境および専用の独立したネットワーク内で、すべてのコマンドを隔離して実行します。",
-            "evidence_section": "Why Decepticon?"
-          },
-          {
-            "text": "複数の商用LLMプロバイダーやサブスクリプション認証に対応し、階層的なフォールバックチェーンを構築できます。",
-            "evidence_section": "Models & Providers"
-          }
-        ],
-        "use_cases": [
-          {
-            "text": "セキュリティ評価やペネトレーションテストにおいて、実際の攻撃者のようなキルチェーンのシミュレーションと攻撃パスの追跡を行うこと。",
-            "basis": "README明記",
-            "evidence_section": "What is Decepticon?"
-          },
-          {
-            "text": "カスタムオーケストレーターや研究用インテグレーションのクライアントSDKとして、エージェント機能やツールを組み込むこと。",
-            "basis": "README明記",
-            "evidence_section": "Use as a library (pip)"
-          }
-        ],
-        "first_trial": {
-          "goal": "OSSのリリース版をインストールし、対話型セットアップを経てターミナルCLIを起動する。",
-          "steps": [
-            "curl -fsSL https://decepticon.red/install | bash",
-            "decepticon onboard",
-            "decepticon"
-          ],
-          "success_criteria": "ローカルのコアサービスとDocker Composeのスタックが起動し、ターミナルCLIの画面が表示されること。"
-        },
-        "evidence_sections": [
-          "Install",
-          "What is Decepticon?",
-          "Why Decepticon?",
-          "Agents",
-          "Models & Providers",
-          "Use as a library (pip)"
-        ],
-        "unconfirmed": [
-          "Rustランタイムおよび量子エージェントランタイムへの完全移行の具体的なリリース時期",
-          "デスクトップアプリおよびモバイルアプリの正式なリリーススケジュール"
-        ],
-        "status": "ok",
-        "model": "gemini-3.5-flash-lite",
-        "cached": false,
-        "readme_sha": "7b35b2cc1dce1fa629cb40058befb720e459e921",
-        "generated_at": "2026-12-22T11:49:23.786006+09:00"
-      }
-    },
-    {
-      "rank": 2,
       "full_name": "Leonxlnx/cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars_total": 9076,
-      "forks_total": 581,
-      "stars_period": 6203,
+      "stars_total": 10478,
+      "forks_total": 650,
+      "stars_period": 8028,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-12-22T02:49:11Z",
+        "updated_at": "2026-12-23T01:37:02Z",
         "pushed_at": "2026-12-19T21:40:49Z",
-        "open_issues": 39,
+        "open_issues": 59,
         "archived": false,
         "size_kb": 220223,
         "topics": [
@@ -190,22 +93,22 @@
       }
     },
     {
-      "rank": 3,
+      "rank": 2,
       "full_name": "openai/plugins",
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars_total": 12640,
-      "forks_total": 1482,
-      "stars_period": 3891,
+      "stars_total": 12795,
+      "forks_total": 1494,
+      "stars_period": 3920,
       "api": {
         "default_branch": "main",
         "license": null,
-        "updated_at": "2026-12-22T02:39:30Z",
-        "pushed_at": "2026-12-21T21:32:11Z",
-        "open_issues": 116,
+        "updated_at": "2026-12-23T01:32:42Z",
+        "pushed_at": "2026-12-22T21:11:29Z",
+        "open_issues": 117,
         "archived": false,
-        "size_kb": 119877,
+        "size_kb": 121002,
         "topics": []
       },
       "readme": {
@@ -270,22 +173,22 @@
       }
     },
     {
-      "rank": 4,
+      "rank": 3,
       "full_name": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars_total": 74869,
-      "forks_total": 7245,
-      "stars_period": 4857,
+      "stars_total": 75187,
+      "forks_total": 7277,
+      "stars_period": 5211,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-12-22T02:47:04Z",
-        "pushed_at": "2026-12-21T06:33:45Z",
-        "open_issues": 80,
+        "updated_at": "2026-12-23T01:33:02Z",
+        "pushed_at": "2026-12-22T06:32:15Z",
+        "open_issues": 79,
         "archived": false,
-        "size_kb": 85415,
+        "size_kb": 85303,
         "topics": [
           "agentic-ai",
           "agentic-coding",
@@ -311,151 +214,346 @@
       },
       "readme": {
         "status": "ok",
-        "sha": "b2e06969403bcb23eaac4f9d4679bb0295f96207",
+        "sha": "1feb2d96db9b8ed4e7ed27d692f93b86574cc1d7",
         "path": "README.md",
         "truncated": true,
         "original_chars": 75159,
         "used_chars": 4000
       },
       "analysis": {
-        "summary_ja": "claude-code-best-practiceは、Claude Codeを活用したエージェント開発やワークフロー構築のためのベストプラクティス、サブエージェント、コマンド、スキル、MCPサーバーなどの設定や実装例を提供するリポジトリです。",
+        "summary_ja": "claude-code-best-practiceは、Claude Codeを活用したエージェント的エンジニアリングやベストプラクティス、サブエージェント、コマンド、スキル、ワークフローなどの概念や実装をまとめたリポジトリです。",
         "capabilities": [
           {
-            "text": "Subagents、Commands、Skills、Workflows、Hooks、MCP Servers、Plugins、SettingsといったClaude Codeの機能や構成要素のベストプラクティスと実装例を提供しています。",
+            "text": "サブエージェント、コマンド、スキル、ワークフロー、フック、MCPサーバーなどの概念と構成ファイルを提供する。",
             "evidence_section": "🧠 CONCEPTS"
           }
         ],
         "use_cases": [
           {
-            "text": "Claude Codeを用いたエージェント的エンジニアリングやワークフローの構築に活用する。",
+            "text": "Claude Codeにおけるサブエージェントやカスタムコマンド、スキルを実践的に学習・導入する。",
             "basis": "README明記",
-            "evidence_section": "README冒頭"
+            "evidence_section": "🧠 CONCEPTS"
           }
         ],
         "first_trial": {
-          "goal": "リポジトリで提供されているCONCEPTSや構成を確認する",
+          "goal": "リポジトリで紹介されている機能や使い方を確認する",
           "steps": [
-            "READMEのCONCEPTSセクションを確認し、各機能の設定や実装先を把握する"
+            "READMEの「How to Use」セクションを参照する"
           ],
-          "success_criteria": "サブエージェント、コマンド、スキルなどの配置場所や関連ドキュメントを確認できること"
+          "success_criteria": "How to Useセクションを確認できること"
         },
         "evidence_sections": [
           "README冒頭",
           "🧠 CONCEPTS"
         ],
         "unconfirmed": [
-          "具体的なインストール手順やQuick StartコマンドはREADMEに記載されていません。"
+          "具体的なインストール手順やQuick Startコマンドは提供されていない"
         ],
         "status": "ok",
         "model": "gemini-3.5-flash-lite",
         "cached": false,
-        "readme_sha": "b2e06969403bcb23eaac4f9d4679bb0295f96207",
-        "generated_at": "2026-12-22T11:49:34.488025+09:00"
+        "readme_sha": "1feb2d96db9b8ed4e7ed27d692f93b86574cc1d7",
+        "generated_at": "2026-12-23T10:37:12.040569+09:00"
       }
     },
     {
-      "rank": 5,
-      "full_name": "twobirdsfly/Hentai-Park",
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "language": "TypeScript",
-      "stars_total": 23732,
-      "forks_total": 2331,
-      "stars_period": 9060,
+      "rank": 4,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars_total": 22672,
+      "forks_total": 3838,
+      "stars_period": 7614,
       "api": {
         "default_branch": "main",
-        "license": "AGPL-3.0",
-        "updated_at": "2026-12-22T02:48:14Z",
-        "pushed_at": "2026-12-22T01:54:53Z",
-        "open_issues": 36,
+        "license": "Apache-2.0",
+        "updated_at": "2026-12-23T01:36:39Z",
+        "pushed_at": "2026-12-23T00:54:56Z",
+        "open_issues": 85,
         "archived": false,
-        "size_kb": 28578,
-        "topics": []
+        "size_kb": 342457,
+        "topics": [
+          "agent",
+          "ai",
+          "ai-penetration-testing",
+          "aof",
+          "autonomous-exploit-testing",
+          "cybersecurity",
+          "generative-ai",
+          "hacking",
+          "langchain",
+          "langgraph",
+          "llm",
+          "pentest",
+          "pentesting"
+        ]
       },
       "readme": {
         "status": "ok",
-        "sha": "937f22e9746a3bb4f0d3e0e980b65e39a0fff208",
+        "sha": "b4df1832b5cb61c738fbb36e7993cec4e73c67d3",
         "path": "README.md",
         "truncated": true,
-        "original_chars": 4866,
-        "used_chars": 4408
+        "original_chars": 22284,
+        "used_chars": 20428
       },
       "analysis": {
-        "summary_ja": "Hentai-Parkは、画像、動画、音声、小説、ゲームなどの成人向けコンテンツをまとめて検索、閲覧、管理できるクロスプラットフォームのクライアントアプリです。",
+        "summary_ja": "Decepticonは、レッドチームのペネトレーションテストや攻撃チェーンの実行を自律的に行うためのオープンソースのAIエージェントです。",
         "capabilities": [
           {
-            "text": "二次元、三次元、メディア別の多站検索や、リンク・番号による作品の直達に対応しています。",
-            "evidence_section": "機能概览"
+            "text": "偵察、悪用、権限昇格、ラテラルムーブメントなどの現実的な攻撃チェーンを実行する",
+            "evidence_section": "What is Decepticon?"
           },
           {
-            "text": "漫画の閲覧、動画の再生、小説の朗読、オンラインでのウェブゲームプレイが可能です。",
-            "evidence_section": "機能概览"
+            "text": "インタラクティブなシェルを永続的なtmuxセッションと自動プロンプト検出で実行し、コマンドを自動送信する",
+            "evidence_section": "Why Decepticon?"
           },
           {
-            "text": "お気に入りのグループ分け、閲覧履歴の保持、新着チャプターの確認、作者やチャンネルのサブスクリプションが可能です。",
-            "evidence_section": "機能概览"
+            "text": "Dockerソケット経由で管理プレーンから分離されたカリLinuxサンドボックス上でコマンドを実行する",
+            "evidence_section": "Why Decepticon?"
           }
         ],
         "use_cases": [
           {
-            "text": "複数の成人向けコンテンツサイトの作品をまとめて検索し、お気に入りや追更管理を行いたい場合。",
+            "text": "自律的なレッドチーム演習やペネトレーションテストの自動化",
             "basis": "README明記",
-            "evidence_section": "機能概览"
+            "evidence_section": "What is Decepticon?"
           },
           {
-            "text": "お気に入りの漫画や動画、音声などのコンテンツをオフラインで楽しみたい場合。",
+            "text": "複数段階の攻撃パスや脆弱性の検証",
             "basis": "README明記",
-            "evidence_section": "機能概览"
+            "evidence_section": "Benchmark"
           },
           {
-            "text": "アプリロックや無痕閲覧、カバーのぼかしなどのプライバシー保護機能を活用したい場合。",
+            "text": "カスタムオーケストレーターやセキュリティ研究へのSDK・ライブラリとしての組み込み",
             "basis": "README明記",
-            "evidence_section": "機能概览"
+            "evidence_section": "Use as a library (pip)"
           }
         ],
         "first_trial": {
-          "goal": "アプリを起動して作品を検索し、閲覧・お気に入り登録を行う",
+          "goal": "DecepticonのOSSリリースをインストールし、初期設定とコアスタックの起動を行う",
           "steps": [
-            "「発見」タブを選択し、コンテンツカテゴリを選ぶか、作品名、タグ、リンク、番号で検索する。",
-            "作品を開いて閲覧または再生する。",
-            "作品を「お気に入り」に追加する。"
+            "curl -fsSL https://decepticon.red/install -o /tmp/decepticon-install.sh",
+            "less /tmp/decepticon-install.sh",
+            "bash /tmp/decepticon-install.sh",
+            "decepticon onboard",
+            "decepticon"
           ],
-          "success_criteria": "作品の検索および閲覧、お気に入りへの追加ができること。"
+          "success_criteria": "Docker Composeを使用したローカルコアサービスとターミナルCLIが起動し、インタラクティブな設定や操作が可能になること。"
         },
         "evidence_sections": [
-          "README冒頭",
-          "下载与平台",
-          "快速上手",
-          "功能概览",
-          "必要限制与常见问题"
+          "Install",
+          "What is Decepticon?",
+          "Why Decepticon?"
         ],
         "unconfirmed": [
-          "Android以外のプラットフォーム（iOS、Windows、Linux、Webなど）の正式な安定性や全機能の完全な動作状況"
+          "Rustランタイムの動作の完全な安定性や正式リリース時期",
+          "デスクトップアプリおよびモバイルアプリの具体的な一般公開時期"
         ],
         "status": "ok",
         "model": "gemini-3.5-flash-lite",
         "cached": false,
-        "readme_sha": "937f22e9746a3bb4f0d3e0e980b65e39a0fff208",
-        "generated_at": "2026-12-22T11:49:42.940244+09:00"
+        "readme_sha": "b4df1832b5cb61c738fbb36e7993cec4e73c67d3",
+        "generated_at": "2026-12-23T10:37:14.543175+09:00"
+      }
+    },
+    {
+      "rank": 5,
+      "full_name": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "stars_total": 12147,
+      "forks_total": 1292,
+      "stars_period": 1383,
+      "api": {
+        "default_branch": "vnext",
+        "license": "MIT",
+        "updated_at": "2026-12-23T01:36:24Z",
+        "pushed_at": "2026-12-21T10:01:44Z",
+        "open_issues": 236,
+        "archived": false,
+        "size_kb": 16471,
+        "topics": [
+          "ai-infra",
+          "distributed-file-system",
+          "erasure-coding",
+          "kvcache",
+          "rdma"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "2fa56366a65d1389e9c7d3207a6f093d10926342",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 16598,
+        "used_chars": 16143
+      },
+      "analysis": {
+        "summary_ja": "3FS (Fire-Flyer File System) は、AIの学習および推論ワークロードの課題に対処するために設計された、高性能な分散ファイルシステムです。最新のSSDとRDMAネットワークを活用し、大規模なスループットと一貫性を提供します。",
+        "capabilities": [
+          {
+            "text": "ディスアグリゲーション・アーキテクチャにより、数千台のSSDのスループットと数百台のストレージノードのネットワーク帯域を結合します。",
+            "evidence_section": "Performance and Usability"
+          },
+          {
+            "text": "CRAQ (Chain Replication with Apportioned Queries) による強一貫性を提供します。",
+            "evidence_section": "Performance and Usability"
+          },
+          {
+            "text": "FUSEおよびUSRBIO (ユーザー空間リングベースI/O) インターフェースを備えています。",
+            "evidence_section": "Performance and Usability"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "大規模なAI学習向けのハイパフォーマンスな並列チェックポイント作成のサポート。",
+            "basis": "README明記",
+            "evidence_section": "Diverse Workloads"
+          },
+          {
+            "text": "LLM推論の最適化におけるKVCacheの保存と高速な読み書き。",
+            "basis": "README明記",
+            "evidence_section": "2. KVCache"
+          },
+          {
+            "text": "データ分析パイプラインの出力を階層型ディレクトリ構造で整理し、多数の中間出力を効率的に管理するデータ準備。",
+            "basis": "README明記",
+            "evidence_section": "Diverse Workloads"
+          }
+        ],
+        "first_trial": {
+          "goal": "リポジトリのサブモジュールを更新し、Dockerビルド環境を使用してソースコードをビルドする",
+          "steps": [
+            "git submodule update --init --recursive",
+            "docker build -f docker/Dockerfile.build-env -t 3fs-build-env:dev docker",
+            "docker run --rm -it -v \"$PWD\":/workspace -w /workspace 3fs-build-env:dev bash",
+            "cmake -S . -B build -DCMAKE_CXX_COMPILER=clang++-18 -DCMAKE_C_COMPILER=clang-18 -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DHF3FS_DEPENDENCY_BUILD_JOBS=\"8\" -DHF3FS_SHUFFLE_METHOD=g++10",
+            "cmake --build build -j \"8\""
+          ],
+          "success_criteria": "ビルドが正常に完了し、バイナリが生成されること"
+        },
+        "evidence_sections": [
+          "README冒頭",
+          "Performance and Usability",
+          "Diverse Workloads",
+          "2. KVCache",
+          "Check out source code",
+          "Install dependencies",
+          "Docker build environment (recommended)",
+          "Build 3FS"
+        ],
+        "unconfirmed": [],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": false,
+        "readme_sha": "2fa56366a65d1389e9c7d3207a6f093d10926342",
+        "generated_at": "2026-12-23T10:37:17.693182+09:00"
       }
     },
     {
       "rank": 6,
+      "full_name": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars_total": 3777,
+      "forks_total": 410,
+      "stars_period": 2253,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2026-12-23T01:37:15Z",
+        "pushed_at": "2026-12-23T01:36:44Z",
+        "open_issues": 288,
+        "archived": false,
+        "size_kb": 64005,
+        "topics": [
+          "artcraft",
+          "gpui",
+          "ms-teams",
+          "rust"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "0d6b80f8e8e8b3f232c84920a6f3312ac1241fb3",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 17109,
+        "used_chars": 16462
+      },
+      "analysis": {
+        "summary_ja": "rusty-teamsは、RustとGPUIをベースに開発された高速でネイティブなMicrosoft Teamsチャットクライアントです。Windows、Linux、macOSに対応しています。",
+        "capabilities": [
+          {
+            "text": "チャットやチャンネル、ピン留め、フォルダ分け、オフラインでの全文検索が可能",
+            "evidence_section": "Features"
+          },
+          {
+            "text": "1:1およびグループ通話、ミーティングへの参加、画面共有やライブキャプションなどの通話・会議機能を提供",
+            "evidence_section": "Features"
+          },
+          {
+            "text": "Outlookカレンダーを表示でき、必要に応じてGoogleカレンダーアカウントと統合可能",
+            "evidence_section": "Features"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "公式アプリの代わりにネイティブ動作するMicrosoft Teamsクライアントとしてチャットや通話を行う",
+            "basis": "README明記",
+            "evidence_section": "Features"
+          },
+          {
+            "text": "ローカルMCPサーバー機能を利用してコーディングエージェントCLIとメッセージを連携させる",
+            "basis": "README明記",
+            "evidence_section": "Features"
+          }
+        ],
+        "first_trial": {
+          "goal": "ソースコードからアプリケーションをビルドして実行する",
+          "steps": [
+            "cargo run --release -p app"
+          ],
+          "success_criteria": "アプリケーションが正常にビルドされ起動すること"
+        },
+        "evidence_sections": [
+          "README冒頭",
+          "Install",
+          "Features",
+          "Platforms",
+          "How it works",
+          "Build from source"
+        ],
+        "unconfirmed": [
+          "macOSのビルドにおけるIntel Macの公式サポート状況の変更有無"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": false,
+        "readme_sha": "0d6b80f8e8e8b3f232c84920a6f3312ac1241fb3",
+        "generated_at": "2026-12-23T10:37:20.071364+09:00"
+      }
+    },
+    {
+      "rank": 7,
       "full_name": "Ray-lea/Argus",
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
-      "stars_total": 31258,
-      "forks_total": 1037,
-      "stars_period": 11237,
+      "stars_total": 32959,
+      "forks_total": 1090,
+      "stars_period": 11708,
       "api": {
         "default_branch": "main",
         "license": "AGPL-3.0",
-        "updated_at": "2026-12-22T02:49:15Z",
-        "pushed_at": "2026-12-21T15:50:55Z",
-        "open_issues": 216,
+        "updated_at": "2026-12-23T01:37:14Z",
+        "pushed_at": "2026-12-22T23:41:47Z",
+        "open_issues": 227,
         "archived": false,
-        "size_kb": 70178,
+        "size_kb": 69121,
         "topics": [
           "gpui",
           "process-manager",
@@ -468,78 +566,80 @@
       },
       "readme": {
         "status": "ok",
-        "sha": "378996331648f244c4470bda88a57431ed1f2eba",
+        "sha": "9b2e72f7f2cd72ef2207825ca57e6de4a65fd98a",
         "path": "README.md",
         "truncated": true,
-        "original_chars": 15857,
-        "used_chars": 12395
+        "original_chars": 15961,
+        "used_chars": 12499
       },
       "analysis": {
         "summary_ja": "Argusは、RustとGPUI Kitをベースに構築された高速で現代的なWindows向けのタスクマネージャーです。",
         "capabilities": [
           {
-            "text": "プロセス、パフォーマンス、履歴回溯、ファイル占用、接続とポートなどを詳細に監視および管理できます。",
-            "evidence_section": "✨ 特性"
+            "text": "プロセスの一覧表示、検索、ソート、優先度やCPUコアの調整、リソースリークの可能性があるプログラムの表示機能",
+            "evidence_section": "特性"
           },
           {
-            "text": "AIクライアントからのMCPを通じた読み取り専用クエリをサポートしています（デフォルトではオフ）。",
-            "evidence_section": "✨ 特性"
+            "text": "CPUのコア別周波数、温度、消費電力、ネットワーク速度、メモリ、ディスク、GPUのパフォーマンス詳細表示機能",
+            "evidence_section": "特性"
           },
           {
-            "text": "システムタスクマネージャーの置き換えとして機能し、Ctrl+Shift+Escに応答します。",
-            "evidence_section": "✨ 特性"
+            "text": "ファイルやフォルダをドラッグしてそれを占有しているプロセスをリストアップするファイル占有確認機能",
+            "evidence_section": "特性"
           }
         ],
         "use_cases": [
           {
-            "text": "Windowsの重いプロセスやリソース消費を高速に特定し、優先度の変更や終了を行う。",
+            "text": "システムの動作が重いときに、リソースを大量に消費しているプロセスやリソースリークのあるプログラムを素早く特定して停止する",
             "basis": "README明記",
-            "evidence_section": "✨ 特性"
+            "evidence_section": "特性"
           },
           {
-            "text": "ファイルやフォルダをウィンドウにドラッグして、それを占有しているプロセスを調べる。",
+            "text": "ファイルが別プロセスにロックされて削除できない場合に、原因となっているプロセスを特定して対処する",
             "basis": "README明記",
-            "evidence_section": "✨ 特性"
+            "evidence_section": "特性"
           },
           {
-            "text": "過去の特定の時間帯におけるリソース使用状況や最も忙しかったプロセスを履歴から遡って確認する。",
+            "text": "過去のパフォーマンス履歴のタイムラインから、特定の時刻に忙しかったプロセスを後から振り返る",
             "basis": "README明記",
-            "evidence_section": "✨ 特性"
+            "evidence_section": "特性"
           }
         ],
         "first_trial": {
-          "goal": "ソースコードから開発モードでアプリケーションを起動する",
+          "goal": "リポジトリのソースコードから開発モードでArgusを起動する",
           "steps": [
             "リポジトリのルートディレクトリでPowerShellを開く",
             ".\\start.bat を実行する"
           ],
-          "success_criteria": "開発モードでArgusがビルドされ、自動的に起動すること"
+          "success_criteria": "開発モードでアプリケーションが起動し、Rustやリソースファイルの変更時に自動コンパイルと再起動が行われること"
         },
         "evidence_sections": [
-          "✨ 特性",
-          "🔧 从源码构建"
+          "特性",
+          "从源码构建"
         ],
-        "unconfirmed": [],
+        "unconfirmed": [
+          "実際のビルドおよび実行時に依存する外部ハードウェアセンサーの詳細な動作状況"
+        ],
         "status": "ok",
         "model": "gemini-3.5-flash-lite",
         "cached": false,
-        "readme_sha": "378996331648f244c4470bda88a57431ed1f2eba",
-        "generated_at": "2026-12-22T11:49:54.008207+09:00"
+        "readme_sha": "9b2e72f7f2cd72ef2207825ca57e6de4a65fd98a",
+        "generated_at": "2026-12-23T10:37:22.788944+09:00"
       }
     },
     {
-      "rank": 7,
+      "rank": 8,
       "full_name": "google-gemini/gemini-skills",
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars_total": 7627,
-      "forks_total": 753,
-      "stars_period": 2247,
+      "stars_total": 7767,
+      "forks_total": 772,
+      "stars_period": 2379,
       "api": {
         "default_branch": "main",
         "license": "Apache-2.0",
-        "updated_at": "2026-12-22T02:47:09Z",
+        "updated_at": "2026-12-23T01:30:33Z",
         "pushed_at": "2026-12-18T16:38:38Z",
         "open_issues": 25,
         "archived": false,
@@ -605,41 +705,137 @@
       }
     },
     {
-      "rank": 8,
-      "full_name": "deepseek-ai/3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "language": "C++",
-      "stars_total": 11674,
-      "forks_total": 1267,
-      "stars_period": 830,
+      "rank": 9,
+      "full_name": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars_total": 24387,
+      "forks_total": 2373,
+      "stars_period": 7768,
       "api": {
-        "default_branch": "vnext",
-        "license": "MIT",
-        "updated_at": "2026-12-22T02:49:06Z",
-        "pushed_at": "2026-12-21T10:01:44Z",
-        "open_issues": 227,
+        "default_branch": "main",
+        "license": "AGPL-3.0",
+        "updated_at": "2026-12-23T01:36:40Z",
+        "pushed_at": "2026-12-22T18:11:45Z",
+        "open_issues": 55,
         "archived": false,
-        "size_kb": 16471,
+        "size_kb": 30316,
+        "topics": []
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "58f9ca47778d903992f2227191c0128ecf59db46",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 4867,
+        "used_chars": 4409
+      },
+      "analysis": {
+        "summary_ja": "Hentai-Parkは、図集、動画、音声、小説、ゲームなどの成人向けコンテンツを横断的に検索、閲覧、プレイ、管理できるクロスプラットフォームのクライアントアプリケーションです。",
+        "capabilities": [
+          {
+            "text": "二次元、三次元、メディアタイプに応じた複数サイトの横断検索、およびリンクや番号での作品直達",
+            "evidence_section": "機能概览"
+          },
+          {
+            "text": "漫画の閲覧、動画の再生、小説の読書、オンラインでのWebゲームプレイに対応",
+            "evidence_section": "機能概览"
+          },
+          {
+            "text": "お気に入りのグループ分け、進捗保存、更新確認、作者やキーワードのサブスクライブ機能",
+            "evidence_section": "機能概览"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "複数の成人向けコンテンツサイトから、横断検索やランキングを利用して目的の作品を見つける",
+            "basis": "README明記",
+            "evidence_section": "機能概览"
+          },
+          {
+            "text": "お気に入りの作品をコレクションに保存し、オフライン時に備えてダウンロードやエクスポートを行う",
+            "basis": "README明記",
+            "evidence_section": "機能概览"
+          },
+          {
+            "text": "アプリ内の機能を使って、インストール不要のWebゲームを全屏や仮想ボタンで手軽に遊ぶ",
+            "basis": "README明記",
+            "evidence_section": "機能概览"
+          }
+        ],
+        "first_trial": {
+          "goal": "アプリ内でコンテンツを検索し、閲覧・保存を始める",
+          "steps": [
+            "「発見」でコンテンツ分類を選択してサイトを閲覧するか、作品、タグ、リンク、番号で検索する",
+            "作品を開いて閲覧または再生し、必要に応じて「コレクション」に追加やダウンロードを行う",
+            "ホームの「つづきを見る」や「コレクション」の「更新」から続きや新着チャプターを確認する"
+          ],
+          "success_criteria": "作品の閲覧、再生、またはコレクションへの追加と更新確認ができること"
+        },
+        "evidence_sections": [
+          "下载与平台",
+          "产品演示",
+          "快速上手",
+          "功能概览",
+          "支持的站点与服务",
+          "必要限制与常见问题"
+        ],
+        "unconfirmed": [
+          "酒馆与世界书等AI相关功能的具体触发方式和详细参数",
+          "デスクトップ版やWeb版における各プラットフォーム固有のビルド手順や詳細なデプロイ方法"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": false,
+        "readme_sha": "58f9ca47778d903992f2227191c0128ecf59db46",
+        "generated_at": "2026-12-23T10:37:26.401713+09:00"
+      }
+    },
+    {
+      "rank": 10,
+      "full_name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars_total": 13281,
+      "forks_total": 1007,
+      "stars_period": 2823,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2026-12-23T01:36:46Z",
+        "pushed_at": "2026-12-23T00:54:43Z",
+        "open_issues": 60,
+        "archived": false,
+        "size_kb": 969249,
         "topics": [
-          "ai-infra",
-          "distributed-file-system",
-          "erasure-coding",
-          "kvcache",
-          "rdma"
+          "ai-notetaker",
+          "byok",
+          "gpui",
+          "local-first",
+          "mcp",
+          "meeting-notes",
+          "notetaking",
+          "open-source",
+          "privacy",
+          "rust",
+          "sqlite",
+          "typescript",
+          "whisper"
         ]
       },
       "readme": {
         "status": "ok",
-        "sha": "2fa56366a65d1389e9c7d3207a6f093d10926342",
+        "sha": "be917acd3efd7e64d15cda8007b1eb2eb9e8f9a0",
         "path": "README.md",
         "truncated": true,
-        "original_chars": 16598,
-        "used_chars": 16143
+        "original_chars": 21352,
+        "used_chars": 20609
       },
       "analysis": {
         "status": "api_error",
-        "summary_ja": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+        "summary_ja": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "capabilities": [],
         "use_cases": [],
         "first_trial": {
@@ -654,186 +850,92 @@
         "model": null,
         "cached": false
       }
-    },
-    {
-      "rank": 9,
-      "full_name": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "stars_total": 354734,
-      "forks_total": 30037,
-      "stars_period": 7815,
-      "api": {
-        "default_branch": "main",
-        "license": "MIT",
-        "updated_at": "2026-12-22T02:49:14Z",
-        "pushed_at": "2026-12-21T11:32:25Z",
-        "open_issues": 233,
-        "archived": false,
-        "size_kb": 2741,
-        "topics": []
-      },
-      "readme": {
-        "status": "ok",
-        "sha": "ec29f5a0ef61c31fd2314f48378877b97708087a",
-        "path": "README.md",
-        "truncated": true,
-        "original_chars": 16725,
-        "used_chars": 16595
-      },
-      "analysis": {
-        "summary_ja": "mattpocock/skills は、AIコーディングエージェント（Claude Code、Codex、GitHub Copilot、Gemini CLIなど）向けの、小さく適応しやすく構成可能なエンジニアリングスキル集です。開発の誤解を防ぐための詳細なヒアリングや、共有言語の構築、テスト駆動開発（TDD）、コードベースの設計改善などを支援します。",
-        "capabilities": [
-          {
-            "text": "Claude Code、Codex、GitHub Copilot、Gemini CLIなどの様々なエージェント環境へインストールし、プロジェクトにスキルファイルを追加できる",
-            "evidence_section": "Installation (30-second setup)"
-          },
-          {
-            "text": "詳細な質問やヒアリングを通じてAIとユーザーの認識のズレを解消するスキルを提供する",
-            "evidence_section": "#1: The Agent Didn't Do What I Want"
-          },
-          {
-            "text": "テスト駆動開発（TDD）やバグ診断、コードベースのアーキテクチャ改善などのエンジニアリング手法を実行する",
-            "evidence_section": "Reference"
-          }
-        ],
-        "use_cases": [
-          {
-            "text": "開発作業を始める前にAIから詳細な質問（グリーリング）を受け、作りたいものや仕様の認識を一致させる",
-            "basis": "README明記",
-            "evidence_section": "#1: The Agent Didn't Do What I Want"
-          },
-          {
-            "text": "プロジェクト固有の用語集や共有言語を作成し、エージェントが使用するコンテキストや専門用語の精度を高める",
-            "basis": "README明記",
-            "evidence_section": "#2: The Agent Is Way Too Verbose"
-          },
-          {
-            "text": "レッド・グリーン・リファクタリングのループを取り入れたテスト駆動開発によって、品質の高いコードを維持する",
-            "basis": "README明記",
-            "evidence_section": "#3: The Code Doesn't Work"
-          }
-        ],
-        "first_trial": {
-          "goal": "リポジトリにスキルをインストールし、初期セットアップコマンドを実行する",
-          "steps": [
-            "利用するエージェントに合わせてインストールコマンドを実行する（例: npx skills@latest add mattpocock/skills）",
-            "エージェント内で /setup-matt-pocock-skills コマンドをリポジトリごとに1回実行する"
-          ],
-          "success_criteria": "セットアップコマンドにより課題トラッカーの種類やラベル、ドキュメントの保存先などの初期設定が行われること"
-        },
-        "evidence_sections": [
-          "Installation (30-second setup)",
-          "#1: The Agent Didn't Do What I Want",
-          "#2: The Agent Is Way Too Verbose",
-          "#3: The Code Doesn't Work",
-          "#4: We Built A Ball Of Mud",
-          "Reference"
-        ],
-        "unconfirmed": [],
-        "status": "ok",
-        "model": "gemini-3.5-flash-lite",
-        "cached": false,
-        "readme_sha": "ec29f5a0ef61c31fd2314f48378877b97708087a",
-        "generated_at": "2026-12-22T11:50:13.147054+09:00"
-      }
-    },
-    {
-      "rank": 10,
-      "full_name": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "language": "Rust",
-      "stars_total": 23917,
-      "forks_total": 2003,
-      "stars_period": 4335,
-      "api": {
-        "default_branch": "main",
-        "license": "Apache-2.0",
-        "updated_at": "2026-12-22T02:43:31Z",
-        "pushed_at": "2026-12-22T01:01:36Z",
-        "open_issues": 161,
-        "archived": false,
-        "size_kb": 223338,
-        "topics": []
-      },
-      "readme": {
-        "status": "ok",
-        "sha": "61dca6274f3c55d190a852accd3d918b2559c29b",
-        "path": "README.md",
-        "truncated": true,
-        "original_chars": 6780,
-        "used_chars": 5505
-      },
-      "analysis": {
-        "summary_ja": "Magnitudeは、GPU、RAM、SSDにモデルを分散させることで、通常のMacやPC上で強力なオープンモデルを実行できるようにするオープンソースの推論エンジンです。",
-        "capabilities": [
-          {
-            "text": "モデルをGPU、RAM、SSDに分散して配置し、GPUの容量を超えるサイズの大規模モデルを実行できる",
-            "evidence_section": "README冒頭"
-          },
-          {
-            "text": "Apple Silicon、NVIDIA、AMD、IntelのGPU、またはCPUのみの環境で動作する",
-            "evidence_section": "README冒頭"
-          },
-          {
-            "text": "Pi、OpenCode、Hermes、Codexなどの既存のAIエージェントに接続できる",
-            "evidence_section": "README冒頭"
-          }
-        ],
-        "use_cases": [
-          {
-            "text": "手持ちの一般的なPCやMac環境で、VRAM容量を超える大規模なオープンモデルをローカル実行する",
-            "basis": "README明記",
-            "evidence_section": "README冒頭"
-          },
-          {
-            "text": "ワンクリックやCLIを使用して、既存のAIエージェントとローカルの推論エンジンを連携させる",
-            "basis": "README明記",
-            "evidence_section": "README冒頭"
-          }
-        ],
-        "first_trial": {
-          "goal": "CLIインストーラーを使用してMagnitudeをインストールする",
-          "steps": [
-            "curl -fsSL https://magnitude.dev/install.sh | sh",
-            "irm https://magnitude.dev/install.ps1 | iex"
-          ],
-          "success_criteria": "MagnitudeのCLIがシステムにインストールされ、サーバーセットアップの準備が整うこと"
-        },
-        "evidence_sections": [
-          "README冒頭",
-          "Get started",
-          "Why Magnitude?",
-          "FAQ"
-        ],
-        "unconfirmed": [
-          "具体的な対応モデルの完全なリストや、詳細なベンチマークの数値",
-          "Dockerコンテナの具体的なインストール手順"
-        ],
-        "status": "ok",
-        "model": "gemini-3.5-flash-lite",
-        "cached": false,
-        "readme_sha": "61dca6274f3c55d190a852accd3d918b2559c29b",
-        "generated_at": "2026-12-22T11:50:16.283567+09:00"
-      }
     }
   ],
   "zenn": [
     {
-      "title": "SPA のリフレッシュトークンを HttpOnly Cookie に置く構成の作り方と DBSC",
-      "url": "https://zenn.dev/yumemi_inc/articles/refresh-token-in-httponly-cookie",
-      "author": "mpyw",
-      "published": "Mon, 21 Dec 2026 22:56:20 GMT",
-      "summary": "SPA でアクセストークンを使いたいが，リフレッシュトークンは JavaScript に見せたくない。そんなときによく使われるのが，リフレッシュトークンを HttpOnly Cookie に入れ，アクセストークンだけを SPA のメモリに置く構成です。 対象読者: SPA + API の認証構成を設計・実装する立場の方々 ブラウザで使う資格情報は，「JavaScript が送るトークンか，ブラウザが自動で送る Cookie か」と「Bearer か，鍵に紐付けるか」の 2 つ"
+      "title": "さようならRails",
+      "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
+      "author": "iototaku",
+      "published": "Tue, 22 Dec 2026 09:10:40 GMT",
+      "summary": "13年間Railsで動かしてきた落し物ドットコムを、Codexに頼んでGoに書き換えた。 全面移行を指示してから本番で動くまでに約2時間半程度しかかからず、画面デザインの軽微な不具合も翌日までに解消された。 Webもバックグラウンド処理も、Fargateの最小構成（0.25 vCPU、512 MiB）のタスク1つに収まった。CPUとメモリの割り当てはともに80%減り、Savings Plansの単価で月に約4,570円分の削減になる。 移行前後の各8時間で比べると、平均メモリ"
+    },
+    {
+      "title": "AIには「失礼に頼んだほうがいい説」「専門家だと名乗らせた方がいい説」今のClaudeで確かめてみた",
+      "url": "https://zenn.dev/sdb_blog/articles/ai-politeness-persona",
+      "author": "yazaki0211",
+      "published": "Tue, 22 Dec 2026 09:00:06 GMT",
+      "summary": "こんにちは！SDBの矢崎です！ Social Databank Advent Calendar 2026 22日目です！ 皆さん、仕事でもプライベートでもAIを頻繁に使ってらっしゃると思いますが、頼み方ってどれくらい意識してますか？私は性格上、たとえAIでもどうしても人として扱ってしまうので、ほぼ必ず丁寧語で会話してます。でも、社内の他の人のAIへの頼み方を見てみると、かなり人によってまちまち、という感じでした。 その時ふと、「AIには失礼な口調で頼むと正答率が上がる」という"
+    },
+    {
+      "title": "技術ブログを「書いてみようかな」と思うために、私が意識していること",
+      "url": "https://zenn.dev/mossan06/articles/mossann-blog-motivate",
+      "author": "もっさん",
+      "published": "Tue, 22 Dec 2026 04:00:05 GMT",
+      "summary": "この記事は、3-shake Advent Calendar 2026 シリーズ2の22日目の記事です。 おはこんばんちは(挨拶) もっさん(@_mossann_t)です。 技術ブログを書いてみたい。でも、「こんなことを書いてもいいのかな」「すでに誰かが書いているしな」と考えて、手が止まってしまうことはありませんか？ 私はめっちゃあります。 そんなとき、私が「やっぱり書いてみようかな」と思うために、普段から意識していることがあります。この記事では、その考え方をいくつか紹介します"
+    },
+    {
+      "title": "PdMのロールを担いたいエンジニアがやるべきこと",
+      "url": "https://zenn.dev/my_vision/articles/62811e649f3912",
+      "author": "sukechannnn",
+      "published": "Tue, 22 Dec 2026 03:05:48 GMT",
+      "summary": "最近「プロダクトエンジニア」という言葉を聞く機会が増え、そういう動き方をしたい人も少しずつ増えている感覚があります。 プロダクトエンジニアは、一般的には「プロダクトの成果にまで責任を持つエンジニア」くらいの意味で使われることが多いと思います。ただ、中にはそこからさらに踏み込んで、PdMのロールまで担いたいという人もいます。この記事で扱うのは後者の話です。 プロダクトエンジニアになりたい理由としてよく聞くのは、以下のようなものです。 自分が開発する内容を自分で決められる 自分が"
+    },
+    {
+      "title": "Chatworkのタイムラインを全面刷新しました - 6.5万行をノールックマージするための仕組み",
+      "url": "https://zenn.dev/kubell/articles/af4c83ade8dc0a",
+      "author": "kentaro ishida",
+      "published": "Tue, 22 Dec 2026 03:00:05 GMT",
+      "summary": "この記事は kubell Advent Calendar 2026 の22日目の記事です。 こんにちは、株式会社 kubell でフロントエンドエンジニアをしている石田です。普段はブラウザ・デスクトップ版の Chatwork を作っています。 先日会社から Bedrock の予算が下りたので、Chatwork のタイムラインコンポーネントをゼロから作り直しました。差分はおよそ6.5万行（うち約4万行はテストコード）、450ファイルほどです。実装は全て AI（Claude Co"
+    },
+    {
+      "title": "越境が大事っぽいけどむずい",
+      "url": "https://zenn.dev/levtech/articles/0795f69b112afd",
+      "author": "kim_lvgs",
+      "published": "Tue, 22 Dec 2026 03:00:05 GMT",
+      "summary": "この記事は レバテック開発部 Advent Calendar 2026 22日目の記事です。 レバテック開発部の木村です！ レバテックフリーランスなどのサイトを開発するチームで、メンバーとして開発をしています。 エンジニアをやっていると、「越境することが大事」ってよく耳にすると思います。 自分も、今年の4月にレバテック開発部に異動してきてから、その大事さを痛感しています。 ありがたいことに、メンバーの立場でも担当の外に関わる機会をたくさんもらっていて、自分なりにいろいろ挑戦さ"
+    },
+    {
+      "title": "ローカルLLMエージェントを使って、Qualcomm IQ-9075上のGemma 4 26B-A4Bを高速化した話",
+      "url": "https://zenn.dev/fixstars/articles/qualcomm-qjrc-gemma4",
+      "author": "ykunimoto",
+      "published": "Tue, 22 Dec 2026 03:00:05 GMT",
+      "summary": "2026年12月1日に開催された Qualcomm Japan Robotics Center (QJRC) の開所式にて、Gemma 4 26B-A4B を Qualcomm Dragonwing IQ-9075 EVK 上で動かすデモを実施しました。この記事では、そのデモに向けて行った llama.cpp の最適化と、ローカルLLMエージェントを使って最適化作業をどう進めたかを紹介します。 ここでいうローカルLLMは、OpenCode のエージェントを動かすために社内で利"
+    },
+    {
+      "title": "マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
+      "url": "https://zenn.dev/moshjp/articles/95942e48e245bf",
+      "author": "Ryo Katsuma",
+      "published": "Tue, 22 Dec 2026 02:00:05 GMT",
+      "summary": "この記事は MOSH Advent Calendar 2026 の22日目の記事です。 プロダクト開発部の勝間（@ryo_katsuma）です。MOSHに入社して約1年半が経ちました。普段は開発チームのリードをしていて、マネジメント業務とエンジニアリング業務を1:1の時間配分で過ごしています。 昨年のアドベントカレンダーでは、転職して4ヶ月、開発チームのリードを任されてやってきたことという記事を書きましたが、今年はAIエージェントとの仕事の進め方について書こうと思います。 エ"
+    },
+    {
+      "title": "開発パイプラインと内製コーディングエージェントの現在",
+      "url": "https://zenn.dev/xtm_blog/articles/inhouse-coding-agent-now",
+      "author": "laiso",
+      "published": "Tue, 22 Dec 2026 01:51:59 GMT",
+      "summary": "この記事は「クロステック・マネジメント（京都芸術大学） Advent Calendar 2026」の22日目の記事です。 クロステック・マネジメントでは12月1日から25日まで、メンバーが日々の開発や業務を通じて得た技術的な知見、AI活用の取り組みなどを発信しています。他の記事もぜひご覧ください！ 9 月の記事「なぜエージェントハーネスで開発パイプラインを作っているのか」で、私たちがプロダクトを作るエージェントを内製する理由を書きました。エージェントにどの順番で何をやってもら"
+    },
+    {
+      "title": "homelabはじめました",
+      "url": "https://zenn.dev/hyuba7/articles/c347a4a03c4e58",
+      "author": "Yuba",
+      "published": "Tue, 22 Dec 2026 01:45:56 GMT",
+      "summary": "この記事は、GENDA Advent Calendar 2026 シリーズ 5 Day 22 の記事です。 家にサーバーやネットワーク機器を置いて、自分で動かす実験環境のことです。 仕事で使うようなインフラを家で組んでみて、壊したり直したりしながら覚えるのが主な目的です。ついでに自分用のサービスを動かしている人も多いです。使うのは中古の小型PCやお古のゲーミングPCが多くて、必ずしも本格的なサーバーではありません。 先に結論を書くと、インフラを手で触れるものとして理解したかっ"
+    },
+    {
+      "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
+      "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
+      "author": "まさぴょん🐱",
+      "published": "Mon, 21 Dec 2026 23:00:51 GMT",
+      "summary": "この記事は「エムニ アプリ開発アドベントカレンダー 2026」の12月22日の記事です。 エムニ社内のクラブ活動として開催しているアドベントカレンダーです。紹介するアプリは筆者が個人で開発し、個人で使っているもので、エムニの製品やサービスではありません。 こんにちは、株式会社エムニでPM兼、ソフトウェアエンジニア/LLMエンジニアをしている、まさぴょんです🐱 今回は、私が個人で開発している「業務改善くん (workflow-Improvement-kun)」をご紹介します🐱 "
     },
     {
       "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
       "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
       "author": "mpyw",
       "published": "Mon, 21 Dec 2026 22:56:18 GMT",
-      "summary": "DPoP（Demonstrating Proof of Possession，RFC 9449）は，OAuth 2.0 のトークンを「持っているだけでは使えない」ようにする拡張です。Auth0 などの IdP や認可サーバー製品にも，対応が広がってきました。 では，すでに IdP を使っている SPA で，DPoP を有効にすると何がどれだけ良くなるのか。DPoP はゼロコストではありません。クライアントは Proof を作り，API は Proof を検証し，nonce を"
+      "summary": "DPoP（Demonstrating Proof of Possession，RFC 9449）は，OAuth 2.0 のトークンを「持っているだけでは使えない」ようにする拡張です。Auth0 などの IdP や認可サーバー製品にも，対応が広がってきました。 この記事では，すでに IdP を使っている SPA で DPoP を有効にすると，何がどれだけ良くなるのかを考えます。DPoP を入れると，クライアントには Proof を作る処理が，API には Proof を検証する"
     },
     {
       "title": "止まらないプログレスバーの作り方",
@@ -843,32 +945,11 @@
       "summary": "この記事は LITALICO Advent Calendar 2026 の記事になります。 長い処理を待っているとき、プログレスバーが動かなくなると「固まった？」と不安になりがちです。UX の面でも、待っている間はバーが進んで見えるほうがよさそうです。UX の指針で知られる Nielsen Norman Group の記事（Response Times: The 3 Important Limits、Progress Indicators Make a Slow System"
     },
     {
-      "title": "WebブラウザでNostrのタイムラインを高速に読み込むための工夫",
-      "url": "https://zenn.dev/lkjsxc/articles/7fe7ebbf80f2f2",
-      "author": "lkjsxc",
-      "published": "Mon, 21 Dec 2026 14:45:03 GMT",
-      "summary": "本記事は Nostr Advent Calendar 2026 の参加記事です。 Nostrで複数のリレーを購読していると、タイムラインに表示されるのは1件の投稿でも、同じイベントが短時間に何度も届くことがあります。 このとき、別のリレーから同じイベントが届くたびに、署名の検証もやり直す必要があるでしょうか。では、同じアカウントの別のイベントが届いた場合はどうでしょうか。 私（lkjsxc）は現在、Nostrクライアント「lava89」のエンジンをもとに、Webブラウザ向けN"
-    },
-    {
-      "title": "Lean の vcgen で手続き的プログラムを検証する -- Boyer-Moore の多数決アルゴリズム --",
-      "url": "https://zenn.dev/rikitoro/articles/2b9c75102b4ca9",
-      "author": "rikitoro",
-      "published": "Mon, 21 Dec 2026 13:09:44 GMT",
-      "summary": "こちらは、Lean 定理証明支援系言語 Advent Calendar 2026 の 21 日目の記事です。 最近の Lean 界隈(?)では、数学の証明だけでなく、プログラムの形式検証も大変バズっております。 私も一度、プログラムの正しさを証明してみたいと思っていました。 今回は for ループを含む手続き的なプログラムを Lean の vcgen タクティクで検証してみます。 今回の題材は、票を先頭から順に 1 回読むだけで過半数候補を 1 人選ぶ Boyer–Moore"
-    },
-    {
       "title": "2026年のLLM系論文私的5選",
       "url": "https://zenn.dev/mkj/articles/d3a23f94d49e63",
       "author": "mikio",
       "published": "Mon, 21 Dec 2026 12:30:05 GMT",
       "summary": "松尾研究所シニアデータサイエンティストの太田です。 2026年も気づいたら終盤。本記事では今年読んで記憶に残った論文をご紹介して一年を振り返りたいと思います。 なお、私が普段LLMの事後学習に関連するプロジェクトに携わっていることから、LLM系の論文をメインでお届けしたいと思います。また今回の選択基準は、個人的に印象に残ったものであり、多くは自身の研究開発に影響を与えたものです。そのため、世間で影響度の高かった論文とはずれているかもしれない点にご留意ください。 私は社内でAg"
-    },
-    {
-      "title": "現役ゲームプログラマーが見て「おっ」となるポートフォリオ、ならないポートフォリオ",
-      "url": "https://zenn.dev/tanukiring/articles/80e320929ca19a",
-      "author": "たぬきりん堂",
-      "published": "Mon, 21 Dec 2026 09:18:55 GMT",
-      "summary": "ゲームプログラマー志望の学生さんに向けて、ポートフォリオの作り方を現場目線でまとめます。 ゲーム業界の採用は、ここ数年かなり厳しくなっています。そのため、作品の出来と同じくらい「どう見せるか」で差がつく場面が増えています。 この記事では、現役のゲームプログラマーとして「この人と働いてみたい」と感じるポートフォリオと、「もったいない…」と感じてしまうポートフォリオの違いを具体的に紹介します。 この記事の内容は筆者個人の見解です。所属企業の採用基準を示すものではありません。会社に"
     },
     {
       "title": "プロダクトエンジニアは、どこまで仕様を決めていいのか",
@@ -885,11 +966,11 @@
       "summary": "Ubie CTO の @yukukotani です。 前回の記事では、Ubie が内製しているクラウドエージェント基盤 Remoco と、その上で動くエンジニアリングエージェント Uvin を紹介しました。 その記事の最後に、進行中のテーマのひとつとして挙げていたのが Security Factory です。現在は、2つのシステムを運用しています。 フロンティアモデルや無検閲モデルを利用して自律的に侵入テストを行うシステム 侵入テストや外部のアドバイザリで明らかになった脆弱性"
     },
     {
-      "title": "パレート最適化で「通勤しやすく、家賃が安く、買い物や移動に困らない」理想の居住駅を探してみた",
-      "url": "https://zenn.dev/dalab/articles/bbe19ede6ee404",
-      "author": "Haruka Hayakawa",
-      "published": "Mon, 21 Dec 2026 01:00:05 GMT",
-      "summary": "データアナリティクスラボ株式会社 データソリューション事業部の早川です。 皆さんは住む駅をどのように探していますか？ 私事ですが、賃貸の更新時期が数か月後に迫っており、もっと住みやすい駅に引っ越そうかと検討しています。しかし、東京は交通網が発達しすぎていてどこに住んでもそれなりの時間で通勤できてしまうため、候補を絞り切れません。 会社の同僚や先輩に聞けば、通勤しやすくて住みやすい駅が確実に見つかります。しかし、休日にぼさぼさ・ノーメイク状態で会社の人に会う可能性におびえながら"
+      "title": "データエンジニアがお家データ分析基盤を構築してみた",
+      "url": "https://zenn.dev/kyami/books/682c24e6d59b67",
+      "author": "kyami（キャミ）",
+      "published": "Sun, 20 Dec 2026 13:05:34 GMT",
+      "summary": "Intel N100 のミニ PC 2台に、Kubernetes からデータパイプラインまでを一から構築する記録です。Ansible での k8s 構築、Argo CD による GitOps、Longhorn、RustFS、dbt、DuckLake、Dagster、Lightdash まで、手順だけでなく、技術を選んだ理由やハマったところも残します。"
     },
     {
       "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
@@ -899,78 +980,29 @@
       "summary": "※この記事は KDIX Advent Calendar 2026 20日の記事です。 こんにちは！ みなさん、ブラウザやモバイルアプリなどのパブリッククライアントでAPIを叩くときに思考停止でこう書いていませんか？ 脆弱だな〜！ って思いません？思いますよね！！思ってください！！！ いいですか？令和最新版の認可はこれです！ DPoPを使いましょう。 Bearerトークンはチュートリアルやドキュメント、技術記事でもよく見ますよね。ですが、Bearerトークンは盗まれてしまうとそ"
     },
     {
+      "title": "AI Agent駆動型数理最適化 ― 数理最適化ライフサイクルの外部操作体系の設計と検証",
+      "url": "https://zenn.dev/bellvine/books/4caa4ea1140334",
+      "author": "bellvine",
+      "published": "Sat, 19 Dec 2026 16:22:01 GMT",
+      "summary": "既存のAI Agent適用の多くが数理最適化の一部工程にとどまる中、本記事では数理最適化ライフサイクル全体を外部操作可能にする仕組みを設計・構築し、AI Agentに委任した際の実効性を検証した。この枠組みを支える求解過程の構造化・逐次出力機能を筆者が開発し、PySCIPOpt本体に採用された。検証に利用した実装はpyscipopt-lifecycle-mcpとして公開している。"
+    },
+    {
       "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
       "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
       "author": "ほげさん",
       "published": "Sat, 19 Dec 2026 14:50:47 GMT",
       "summary": "ミライトデザイン Advent Calendar です。 投稿日になってやっと「なに書こうかなぁ」なんて考えながらパソコン点けたら、Anthropic が新しい言語を作ったというポストがありました。 なんだかしらんがおもしろそう。 X 眺めてみたら大体こんな感じ。 Rust は死んだ！ ビルドが超速いのを目指しているらしい！ 数学的にバグがないことを AnTT で証明するらしい！ なるほど。なにもわからん。だからなに。 ふわふわしたことしかわからなかった。 というわけで、自分"
-    },
-    {
-      "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
-      "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
-      "author": "BpF_BitespotFactory_バイツポットファクトリー",
-      "published": "Sat, 19 Dec 2026 13:37:16 GMT",
-      "summary": "私共（BitespotFactory）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. Sync-Strata は, 大きな MoE のモデルを家庭のPC1台で動かすための, 個人開発のアプリです（GitHub）. コードのライセンスは MIT です. エンジンは Strata という別のエンジンを元にしていて, モデルもエンジンも独自"
-    },
-    {
-      "title": "複数プロジェクトを並行で回すときに意識していたこと",
-      "url": "https://zenn.dev/edash_tech_blog/articles/5f6726b16ffd0c",
-      "author": "imue",
-      "published": "Sat, 19 Dec 2026 11:41:33 GMT",
-      "summary": "こんにちは、e-dash エンジニアの imue です。 寒い季節がやってきました。皆さんはもう部屋の暖房をつけていますか？ お店でも鍋のコーナーが増えてきましたね。 先月まで、ESG データの収集・分析に関わるプロダクトの開発に携わっていました。 本記事では、このプロジェクトで学んだことを備忘録として残しておこうと思います。 開発プロセスはスクラム（本記事では「1 Sprint = 2 週間」と定義） 要件ドキュメントや実装の詳細設計は Markdown で GitHub "
-    },
-    {
-      "title": "デジタル庁「AI駆動開発実践ガイドブック」（DS-930）を整理する",
-      "url": "https://zenn.dev/gekal/articles/digital-agency-ai-driven-development-guidebook",
-      "author": "gekal",
-      "published": "Sat, 19 Dec 2026 04:40:12 GMT",
-      "summary": "2026 年 12 月 17 日、デジタル庁が 「AI駆動開発実践ガイドブック」（DS-930） を公表しました。政府情報システムを、AI コーディングエージェントを使って開発するときの考え方と具体的なやり方をまとめた文書です。 文書: DS-930 AI駆動開発実践ガイドブック（PDF） プレスリリース: デジタル庁 本文は A4 で 96 ページあります。この記事では、全体を読んで要点を整理しました。政府案件に関わらない人にも参考になる部分（品質保証の考え方、エージェント"
-    },
-    {
-      "title": "VPNをプロトコルレベルで理解する",
-      "url": "https://zenn.dev/gorugoo/articles/fe963211a08f90",
-      "author": "GoRuGoo",
-      "published": "Fri, 18 Dec 2026 15:00:05 GMT",
-      "summary": "この記事はC3 Advent Calendar 2026 の19日目の記事です。 みなさんこんにちは。GoRuGooです。 自分はちょっと前に自作VPNプロトコルプロジェクトというのを個人開発でやっていました。 最初はVPNは雰囲気ベースでしか知らなかった(~=ほぼわかっていない)のですが、内部構造を見ていくと面白い部分があったので今回の記事ではそれを共有したいと思います。 ではLet's go to the VPN World! この記事ではL3-VPNモードのOpenVP"
-    },
-    {
-      "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
-      "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
-      "author": "karamage",
-      "published": "Fri, 18 Dec 2026 08:40:17 GMT",
-      "summary": "「Leanがすごいらしい」と聞いてLeanの公式サイトを開いたものの、数学記号や型理論の用語を見てあまりの敷居の高さにそっとタブを閉じた経験はないでしょうか。\n\n本書は、TypeScriptやRust、Goなどで普段開発しているエンジニアのためのLean 4入門書です。純粋数学や圏論の知識は前提にしません。\n\nLeanは、プログラミング言語であると同時に、書いた主張が正しいことを機械的に確かめる「定理証明支援系」でもあるツールです。\n\nエンジニア向けにLeanをひとことで言う"
-    },
-    {
-      "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
-      "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-      "author": "yutake27",
-      "published": "Fri, 18 Dec 2026 08:03:09 GMT",
-      "summary": "こんにちは！ atama plusのtakeiです。 最近、Claude CodeのProjectsがTeamプランでも使えるようになりました。2週間ほど使ってみてとても気に入り、Claude Codeでの作業はすべてProjectsに移しました。ターミナルでClaude Codeを起動することもなくなりました。もともとクラウドセッション（Claude Code on the web）をよく使っていたのですが、Projectsのおかげでほぼすべての作業がクラウドでできるように"
-    },
-    {
-      "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
-      "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "author": "choimake",
-      "published": "Fri, 18 Dec 2026 04:25:45 GMT",
-      "summary": "こんにちは。今回は、AIを使ってソフトウェア開発を進める中で増え続ける「認知負荷」をどう下げているか、自分が実践している工夫や考え方について書いてみます。 この記事で想定しているのは、次のような開発現場です。 扱う情報の8割くらいがAIによって生成されており、人間が直接読むにはつらい量と粒度になっている タスクが常に100個ほど溜まっており、複数の実装やレビュー依頼を並列でさばかなければならない こうした「情報過多」かつ「高並列」な状況に対して、少しでも負荷を下げて耐えるため"
-    },
-    {
-      "title": "ECS Fargate の踏み台に移行した話",
-      "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
-      "author": "Gardener",
-      "published": "Fri, 18 Dec 2026 03:00:06 GMT",
-      "summary": "この記事は レバテック開発部 Advent Calendar 2026 24日目の記事です。 SREチーム業務委託の丹羽です。 「AL2 のサポートが終わるけど、踏み台どうしよう...」 弊社では、アプリケーションの実行基盤として ECS をメインに使っています。ただ、踏み台のようにサービスの外側で開発や運用を支えるサーバーには、EC2 のまま残っているものがいくつかありました。 そこで今回は、Amazon Linux 2（AL2）のサポート終了をきっかけに、環境ごとに分かれ"
     }
   ],
   "common_terms": [
+    "agent",
     "claude",
     "code",
-    "api",
     "llm",
     "rust",
+    "api",
     "system",
-    "anthropic",
-    "team"
+    "anthropic"
   ],
   "ai_analysis": {
     "enabled": true,

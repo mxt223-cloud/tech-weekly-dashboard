@@ -1,0 +1,61 @@
+{
+  "summary_ja": "3FS (Fire-Flyer File System) は、AIの学習および推論ワークロードの課題に対処するために設計された、高性能な分散ファイルシステムです。最新のSSDとRDMAネットワークを活用し、大規模なスループットと一貫性を提供します。",
+  "capabilities": [
+    {
+      "text": "ディスアグリゲーション・アーキテクチャにより、数千台のSSDのスループットと数百台のストレージノードのネットワーク帯域を結合します。",
+      "evidence_section": "Performance and Usability"
+    },
+    {
+      "text": "CRAQ (Chain Replication with Apportioned Queries) による強一貫性を提供します。",
+      "evidence_section": "Performance and Usability"
+    },
+    {
+      "text": "FUSEおよびUSRBIO (ユーザー空間リングベースI/O) インターフェースを備えています。",
+      "evidence_section": "Performance and Usability"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "大規模なAI学習向けのハイパフォーマンスな並列チェックポイント作成のサポート。",
+      "basis": "README明記",
+      "evidence_section": "Diverse Workloads"
+    },
+    {
+      "text": "LLM推論の最適化におけるKVCacheの保存と高速な読み書き。",
+      "basis": "README明記",
+      "evidence_section": "2. KVCache"
+    },
+    {
+      "text": "データ分析パイプラインの出力を階層型ディレクトリ構造で整理し、多数の中間出力を効率的に管理するデータ準備。",
+      "basis": "README明記",
+      "evidence_section": "Diverse Workloads"
+    }
+  ],
+  "first_trial": {
+    "goal": "リポジトリのサブモジュールを更新し、Dockerビルド環境を使用してソースコードをビルドする",
+    "steps": [
+      "git submodule update --init --recursive",
+      "docker build -f docker/Dockerfile.build-env -t 3fs-build-env:dev docker",
+      "docker run --rm -it -v \"$PWD\":/workspace -w /workspace 3fs-build-env:dev bash",
+      "cmake -S . -B build -DCMAKE_CXX_COMPILER=clang++-18 -DCMAKE_C_COMPILER=clang-18 -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DHF3FS_DEPENDENCY_BUILD_JOBS=\"8\" -DHF3FS_SHUFFLE_METHOD=g++10",
+      "cmake --build build -j \"8\""
+    ],
+    "success_criteria": "ビルドが正常に完了し、バイナリが生成されること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Performance and Usability",
+    "Diverse Workloads",
+    "2. KVCache",
+    "Check out source code",
+    "Install dependencies",
+    "Docker build environment (recommended)",
+    "Build 3FS"
+  ],
+  "unconfirmed": [],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "2fa56366a65d1389e9c7d3207a6f093d10926342",
+  "generated_at": "2026-12-23T10:37:17.693182+09:00"
+}

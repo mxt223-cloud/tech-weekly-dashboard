@@ -1,56 +1,15 @@
-# Tech Daily — 2026-12-22
+# Tech Daily — 2026-12-23
 
-生成日時: 2026-12-22T11:50:16.428153+09:00  
+生成日時: 2026-12-23T10:37:27.985798+09:00  
 AI分析: 9/10件成功（gemini-3.5-flash-lite）
 
 
-## 1. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
-
-**概要:** Decepticonは、偵察、悪用、権限昇格、横展開などの現実的な攻撃チェーンを自律的に実行するように設計された、レッドチーム向けの自律型ハッキングエージェントです。
-
-- 言語: Python
-- 今週のスター: 8514
-- ライセンス: Apache-2.0
-- AI分析状態: ok
-
-### できること
-
-- 16の専門エージェントがキルチェーンのフェーズごとに分かれて、ターゲットに対する自律的な攻撃目標の達成を試みます。（根拠: Agents）
-
-- Kali Linuxのサンドボックス環境および専用の独立したネットワーク内で、すべてのコマンドを隔離して実行します。（根拠: Why Decepticon?）
-
-- 複数の商用LLMプロバイダーやサブスクリプション認証に対応し、階層的なフォールバックチェーンを構築できます。（根拠: Models & Providers）
-
-
-### 利用例
-
-- セキュリティ評価やペネトレーションテストにおいて、実際の攻撃者のようなキルチェーンのシミュレーションと攻撃パスの追跡を行うこと。（README明記／根拠: What is Decepticon?）
-
-- カスタムオーケストレーターや研究用インテグレーションのクライアントSDKとして、エージェント機能やツールを組み込むこと。（README明記／根拠: Use as a library (pip)）
-
-
-### 最初に試すこと
-
-OSSのリリース版をインストールし、対話型セットアップを経てターミナルCLIを起動する。
-
-1. curl -fsSL https://decepticon.red/install | bash
-
-2. decepticon onboard
-
-3. decepticon
-
-
-成功の目安: ローカルのコアサービスとDocker Composeのスタックが起動し、ターミナルCLIの画面が表示されること。
-
-未確認: Rustランタイムおよび量子エージェントランタイムへの完全移行の具体的なリリース時期／デスクトップアプリおよびモバイルアプリの正式なリリーススケジュール
-
-
-## 2. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
+## 1. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
 
 **概要:** Cineticは、コーディングエージェント向けのモーションデザインおよびローンチムービー制作スキル（Cinetic v3）です。スクリプトの作成、アートワークのアニメーション、音楽の編集、エクスポートの確認などをエージェントに指示して実行できます。
 
 - 言語: TypeScript
-- 今週のスター: 6203
+- 今週のスター: 8028
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -82,12 +41,12 @@ OSSのリリース版をインストールし、対話型セットアップを�
 未確認: 詳細な依存関係やローカルレンダリングのPython環境構築における追加の前提条件
 
 
-## 3. [openai/plugins](https://github.com/openai/plugins)
+## 2. [openai/plugins](https://github.com/openai/plugins)
 
 **概要:** openai/pluginsリポジトリは、Codexプラグインの厳選されたサンプル集を提供するプロジェクトです。各プラグインはmanifestや関連ファイルを同梱しています。
 
 - 言語: JavaScript
-- 今週のスター: 3891
+- 今週のスター: 3920
 - ライセンス: 不明
 - AI分析状態: ok（キャッシュ）
 
@@ -121,127 +80,215 @@ OSSのリリース版をインストールし、対話型セットアップを�
 未確認: 詳細なインストールコマンドや実行コマンドはREADMEに記載されていない。
 
 
-## 4. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
+## 3. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
 
-**概要:** claude-code-best-practiceは、Claude Codeを活用したエージェント開発やワークフロー構築のためのベストプラクティス、サブエージェント、コマンド、スキル、MCPサーバーなどの設定や実装例を提供するリポジトリです。
+**概要:** claude-code-best-practiceは、Claude Codeを活用したエージェント的エンジニアリングやベストプラクティス、サブエージェント、コマンド、スキル、ワークフローなどの概念や実装をまとめたリポジトリです。
 
 - 言語: HTML
-- 今週のスター: 4857
+- 今週のスター: 5211
 - ライセンス: MIT
 - AI分析状態: ok
 
 ### できること
 
-- Subagents、Commands、Skills、Workflows、Hooks、MCP Servers、Plugins、SettingsといったClaude Codeの機能や構成要素のベストプラクティスと実装例を提供しています。（根拠: 🧠 CONCEPTS）
+- サブエージェント、コマンド、スキル、ワークフロー、フック、MCPサーバーなどの概念と構成ファイルを提供する。（根拠: 🧠 CONCEPTS）
 
 
 ### 利用例
 
-- Claude Codeを用いたエージェント的エンジニアリングやワークフローの構築に活用する。（README明記／根拠: README冒頭）
+- Claude Codeにおけるサブエージェントやカスタムコマンド、スキルを実践的に学習・導入する。（README明記／根拠: 🧠 CONCEPTS）
 
 
 ### 最初に試すこと
 
-リポジトリで提供されているCONCEPTSや構成を確認する
+リポジトリで紹介されている機能や使い方を確認する
 
-1. READMEのCONCEPTSセクションを確認し、各機能の設定や実装先を把握する
-
-
-成功の目安: サブエージェント、コマンド、スキルなどの配置場所や関連ドキュメントを確認できること
-
-未確認: 具体的なインストール手順やQuick StartコマンドはREADMEに記載されていません。
+1. READMEの「How to Use」セクションを参照する
 
 
-## 5. [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
+成功の目安: How to Useセクションを確認できること
 
-**概要:** Hentai-Parkは、画像、動画、音声、小説、ゲームなどの成人向けコンテンツをまとめて検索、閲覧、管理できるクロスプラットフォームのクライアントアプリです。
+未確認: 具体的なインストール手順やQuick Startコマンドは提供されていない
 
-- 言語: TypeScript
-- 今週のスター: 9060
-- ライセンス: AGPL-3.0
+
+## 4. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+
+**概要:** Decepticonは、レッドチームのペネトレーションテストや攻撃チェーンの実行を自律的に行うためのオープンソースのAIエージェントです。
+
+- 言語: Python
+- 今週のスター: 7614
+- ライセンス: Apache-2.0
 - AI分析状態: ok
 
 ### できること
 
-- 二次元、三次元、メディア別の多站検索や、リンク・番号による作品の直達に対応しています。（根拠: 機能概览）
+- 偵察、悪用、権限昇格、ラテラルムーブメントなどの現実的な攻撃チェーンを実行する（根拠: What is Decepticon?）
 
-- 漫画の閲覧、動画の再生、小説の朗読、オンラインでのウェブゲームプレイが可能です。（根拠: 機能概览）
+- インタラクティブなシェルを永続的なtmuxセッションと自動プロンプト検出で実行し、コマンドを自動送信する（根拠: Why Decepticon?）
 
-- お気に入りのグループ分け、閲覧履歴の保持、新着チャプターの確認、作者やチャンネルのサブスクリプションが可能です。（根拠: 機能概览）
+- Dockerソケット経由で管理プレーンから分離されたカリLinuxサンドボックス上でコマンドを実行する（根拠: Why Decepticon?）
 
 
 ### 利用例
 
-- 複数の成人向けコンテンツサイトの作品をまとめて検索し、お気に入りや追更管理を行いたい場合。（README明記／根拠: 機能概览）
+- 自律的なレッドチーム演習やペネトレーションテストの自動化（README明記／根拠: What is Decepticon?）
 
-- お気に入りの漫画や動画、音声などのコンテンツをオフラインで楽しみたい場合。（README明記／根拠: 機能概览）
+- 複数段階の攻撃パスや脆弱性の検証（README明記／根拠: Benchmark）
 
-- アプリロックや無痕閲覧、カバーのぼかしなどのプライバシー保護機能を活用したい場合。（README明記／根拠: 機能概览）
+- カスタムオーケストレーターやセキュリティ研究へのSDK・ライブラリとしての組み込み（README明記／根拠: Use as a library (pip)）
 
 
 ### 最初に試すこと
 
-アプリを起動して作品を検索し、閲覧・お気に入り登録を行う
+DecepticonのOSSリリースをインストールし、初期設定とコアスタックの起動を行う
 
-1. 「発見」タブを選択し、コンテンツカテゴリを選ぶか、作品名、タグ、リンク、番号で検索する。
+1. curl -fsSL https://decepticon.red/install -o /tmp/decepticon-install.sh
 
-2. 作品を開いて閲覧または再生する。
+2. less /tmp/decepticon-install.sh
 
-3. 作品を「お気に入り」に追加する。
+3. bash /tmp/decepticon-install.sh
+
+4. decepticon onboard
+
+5. decepticon
 
 
-成功の目安: 作品の検索および閲覧、お気に入りへの追加ができること。
+成功の目安: Docker Composeを使用したローカルコアサービスとターミナルCLIが起動し、インタラクティブな設定や操作が可能になること。
 
-未確認: Android以外のプラットフォーム（iOS、Windows、Linux、Webなど）の正式な安定性や全機能の完全な動作状況
+未確認: Rustランタイムの動作の完全な安定性や正式リリース時期／デスクトップアプリおよびモバイルアプリの具体的な一般公開時期
 
 
-## 6. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
+## 5. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
+
+**概要:** 3FS (Fire-Flyer File System) は、AIの学習および推論ワークロードの課題に対処するために設計された、高性能な分散ファイルシステムです。最新のSSDとRDMAネットワークを活用し、大規模なスループットと一貫性を提供します。
+
+- 言語: C++
+- 今週のスター: 1383
+- ライセンス: MIT
+- AI分析状態: ok
+
+### できること
+
+- ディスアグリゲーション・アーキテクチャにより、数千台のSSDのスループットと数百台のストレージノードのネットワーク帯域を結合します。（根拠: Performance and Usability）
+
+- CRAQ (Chain Replication with Apportioned Queries) による強一貫性を提供します。（根拠: Performance and Usability）
+
+- FUSEおよびUSRBIO (ユーザー空間リングベースI/O) インターフェースを備えています。（根拠: Performance and Usability）
+
+
+### 利用例
+
+- 大規模なAI学習向けのハイパフォーマンスな並列チェックポイント作成のサポート。（README明記／根拠: Diverse Workloads）
+
+- LLM推論の最適化におけるKVCacheの保存と高速な読み書き。（README明記／根拠: 2. KVCache）
+
+- データ分析パイプラインの出力を階層型ディレクトリ構造で整理し、多数の中間出力を効率的に管理するデータ準備。（README明記／根拠: Diverse Workloads）
+
+
+### 最初に試すこと
+
+リポジトリのサブモジュールを更新し、Dockerビルド環境を使用してソースコードをビルドする
+
+1. git submodule update --init --recursive
+
+2. docker build -f docker/Dockerfile.build-env -t 3fs-build-env:dev docker
+
+3. docker run --rm -it -v "$PWD":/workspace -w /workspace 3fs-build-env:dev bash
+
+4. cmake -S . -B build -DCMAKE_CXX_COMPILER=clang++-18 -DCMAKE_C_COMPILER=clang-18 -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DHF3FS_DEPENDENCY_BUILD_JOBS="8" -DHF3FS_SHUFFLE_METHOD=g++10
+
+5. cmake --build build -j "8"
+
+
+成功の目安: ビルドが正常に完了し、バイナリが生成されること
+
+
+
+
+## 6. [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)
+
+**概要:** rusty-teamsは、RustとGPUIをベースに開発された高速でネイティブなMicrosoft Teamsチャットクライアントです。Windows、Linux、macOSに対応しています。
+
+- 言語: Rust
+- 今週のスター: 2253
+- ライセンス: MIT
+- AI分析状態: ok
+
+### できること
+
+- チャットやチャンネル、ピン留め、フォルダ分け、オフラインでの全文検索が可能（根拠: Features）
+
+- 1:1およびグループ通話、ミーティングへの参加、画面共有やライブキャプションなどの通話・会議機能を提供（根拠: Features）
+
+- Outlookカレンダーを表示でき、必要に応じてGoogleカレンダーアカウントと統合可能（根拠: Features）
+
+
+### 利用例
+
+- 公式アプリの代わりにネイティブ動作するMicrosoft Teamsクライアントとしてチャットや通話を行う（README明記／根拠: Features）
+
+- ローカルMCPサーバー機能を利用してコーディングエージェントCLIとメッセージを連携させる（README明記／根拠: Features）
+
+
+### 最初に試すこと
+
+ソースコードからアプリケーションをビルドして実行する
+
+1. cargo run --release -p app
+
+
+成功の目安: アプリケーションが正常にビルドされ起動すること
+
+未確認: macOSのビルドにおけるIntel Macの公式サポート状況の変更有無
+
+
+## 7. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
 
 **概要:** Argusは、RustとGPUI Kitをベースに構築された高速で現代的なWindows向けのタスクマネージャーです。
 
 - 言語: Rust
-- 今週のスター: 11237
+- 今週のスター: 11708
 - ライセンス: AGPL-3.0
 - AI分析状態: ok
 
 ### できること
 
-- プロセス、パフォーマンス、履歴回溯、ファイル占用、接続とポートなどを詳細に監視および管理できます。（根拠: ✨ 特性）
+- プロセスの一覧表示、検索、ソート、優先度やCPUコアの調整、リソースリークの可能性があるプログラムの表示機能（根拠: 特性）
 
-- AIクライアントからのMCPを通じた読み取り専用クエリをサポートしています（デフォルトではオフ）。（根拠: ✨ 特性）
+- CPUのコア別周波数、温度、消費電力、ネットワーク速度、メモリ、ディスク、GPUのパフォーマンス詳細表示機能（根拠: 特性）
 
-- システムタスクマネージャーの置き換えとして機能し、Ctrl+Shift+Escに応答します。（根拠: ✨ 特性）
+- ファイルやフォルダをドラッグしてそれを占有しているプロセスをリストアップするファイル占有確認機能（根拠: 特性）
 
 
 ### 利用例
 
-- Windowsの重いプロセスやリソース消費を高速に特定し、優先度の変更や終了を行う。（README明記／根拠: ✨ 特性）
+- システムの動作が重いときに、リソースを大量に消費しているプロセスやリソースリークのあるプログラムを素早く特定して停止する（README明記／根拠: 特性）
 
-- ファイルやフォルダをウィンドウにドラッグして、それを占有しているプロセスを調べる。（README明記／根拠: ✨ 特性）
+- ファイルが別プロセスにロックされて削除できない場合に、原因となっているプロセスを特定して対処する（README明記／根拠: 特性）
 
-- 過去の特定の時間帯におけるリソース使用状況や最も忙しかったプロセスを履歴から遡って確認する。（README明記／根拠: ✨ 特性）
+- 過去のパフォーマンス履歴のタイムラインから、特定の時刻に忙しかったプロセスを後から振り返る（README明記／根拠: 特性）
 
 
 ### 最初に試すこと
 
-ソースコードから開発モードでアプリケーションを起動する
+リポジトリのソースコードから開発モードでArgusを起動する
 
 1. リポジトリのルートディレクトリでPowerShellを開く
 
 2. .\start.bat を実行する
 
 
-成功の目安: 開発モードでArgusがビルドされ、自動的に起動すること
+成功の目安: 開発モードでアプリケーションが起動し、Rustやリソースファイルの変更時に自動コンパイルと再起動が行われること
+
+未確認: 実際のビルドおよび実行時に依存する外部ハードウェアセンサーの詳細な動作状況
 
 
-
-
-## 7. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
+## 8. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
 
 **概要:** google-gemini/gemini-skillsは、Gemini API、SDK、モデルインタラクションを活用するためのスキル（文脈追加のための軽量な技術）を提供するライブラリです。
 
 - 言語: Python
-- 今週のスター: 2247
+- 今週のスター: 2379
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -271,12 +318,55 @@ Vercel skills CLIを使用してスキルをインタラクティブに参照お
 未確認: 具体的なAPIキーの設定方法や、スキル内部の各ソースコードの動作詳細
 
 
-## 8. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
+## 9. [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
 
-**概要:** A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
+**概要:** Hentai-Parkは、図集、動画、音声、小説、ゲームなどの成人向けコンテンツを横断的に検索、閲覧、プレイ、管理できるクロスプラットフォームのクライアントアプリケーションです。
 
-- 言語: C++
-- 今週のスター: 830
+- 言語: TypeScript
+- 今週のスター: 7768
+- ライセンス: AGPL-3.0
+- AI分析状態: ok
+
+### できること
+
+- 二次元、三次元、メディアタイプに応じた複数サイトの横断検索、およびリンクや番号での作品直達（根拠: 機能概览）
+
+- 漫画の閲覧、動画の再生、小説の読書、オンラインでのWebゲームプレイに対応（根拠: 機能概览）
+
+- お気に入りのグループ分け、進捗保存、更新確認、作者やキーワードのサブスクライブ機能（根拠: 機能概览）
+
+
+### 利用例
+
+- 複数の成人向けコンテンツサイトから、横断検索やランキングを利用して目的の作品を見つける（README明記／根拠: 機能概览）
+
+- お気に入りの作品をコレクションに保存し、オフライン時に備えてダウンロードやエクスポートを行う（README明記／根拠: 機能概览）
+
+- アプリ内の機能を使って、インストール不要のWebゲームを全屏や仮想ボタンで手軽に遊ぶ（README明記／根拠: 機能概览）
+
+
+### 最初に試すこと
+
+アプリ内でコンテンツを検索し、閲覧・保存を始める
+
+1. 「発見」でコンテンツ分類を選択してサイトを閲覧するか、作品、タグ、リンク、番号で検索する
+
+2. 作品を開いて閲覧または再生し、必要に応じて「コレクション」に追加やダウンロードを行う
+
+3. ホームの「つづきを見る」や「コレクション」の「更新」から続きや新着チャプターを確認する
+
+
+成功の目安: 作品の閲覧、再生、またはコレクションへの追加と更新確認ができること
+
+未確認: 酒馆与世界书等AI相关功能的具体触发方式和详细参数／デスクトップ版やWeb版における各プラットフォーム固有のビルド手順や詳細なデプロイ方法
+
+
+## 10. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
+
+**概要:** Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+
+- 言語: Rust
+- 今週のスター: 2823
 - ライセンス: MIT
 - AI分析状態: api_error
 
@@ -307,128 +397,48 @@ Vercel skills CLIを使用してスキルをインタラクティブに参照お
 
 
 
-## 9. [mattpocock/skills](https://github.com/mattpocock/skills)
-
-**概要:** mattpocock/skills は、AIコーディングエージェント（Claude Code、Codex、GitHub Copilot、Gemini CLIなど）向けの、小さく適応しやすく構成可能なエンジニアリングスキル集です。開発の誤解を防ぐための詳細なヒアリングや、共有言語の構築、テスト駆動開発（TDD）、コードベースの設計改善などを支援します。
-
-- 言語: Shell
-- 今週のスター: 7815
-- ライセンス: MIT
-- AI分析状態: ok
-
-### できること
-
-- Claude Code、Codex、GitHub Copilot、Gemini CLIなどの様々なエージェント環境へインストールし、プロジェクトにスキルファイルを追加できる（根拠: Installation (30-second setup)）
-
-- 詳細な質問やヒアリングを通じてAIとユーザーの認識のズレを解消するスキルを提供する（根拠: #1: The Agent Didn't Do What I Want）
-
-- テスト駆動開発（TDD）やバグ診断、コードベースのアーキテクチャ改善などのエンジニアリング手法を実行する（根拠: Reference）
-
-
-### 利用例
-
-- 開発作業を始める前にAIから詳細な質問（グリーリング）を受け、作りたいものや仕様の認識を一致させる（README明記／根拠: #1: The Agent Didn't Do What I Want）
-
-- プロジェクト固有の用語集や共有言語を作成し、エージェントが使用するコンテキストや専門用語の精度を高める（README明記／根拠: #2: The Agent Is Way Too Verbose）
-
-- レッド・グリーン・リファクタリングのループを取り入れたテスト駆動開発によって、品質の高いコードを維持する（README明記／根拠: #3: The Code Doesn't Work）
-
-
-### 最初に試すこと
-
-リポジトリにスキルをインストールし、初期セットアップコマンドを実行する
-
-1. 利用するエージェントに合わせてインストールコマンドを実行する（例: npx skills@latest add mattpocock/skills）
-
-2. エージェント内で /setup-matt-pocock-skills コマンドをリポジトリごとに1回実行する
-
-
-成功の目安: セットアップコマンドにより課題トラッカーの種類やラベル、ドキュメントの保存先などの初期設定が行われること
-
-
-
-
-## 10. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
-
-**概要:** Magnitudeは、GPU、RAM、SSDにモデルを分散させることで、通常のMacやPC上で強力なオープンモデルを実行できるようにするオープンソースの推論エンジンです。
-
-- 言語: Rust
-- 今週のスター: 4335
-- ライセンス: Apache-2.0
-- AI分析状態: ok
-
-### できること
-
-- モデルをGPU、RAM、SSDに分散して配置し、GPUの容量を超えるサイズの大規模モデルを実行できる（根拠: README冒頭）
-
-- Apple Silicon、NVIDIA、AMD、IntelのGPU、またはCPUのみの環境で動作する（根拠: README冒頭）
-
-- Pi、OpenCode、Hermes、Codexなどの既存のAIエージェントに接続できる（根拠: README冒頭）
-
-
-### 利用例
-
-- 手持ちの一般的なPCやMac環境で、VRAM容量を超える大規模なオープンモデルをローカル実行する（README明記／根拠: README冒頭）
-
-- ワンクリックやCLIを使用して、既存のAIエージェントとローカルの推論エンジンを連携させる（README明記／根拠: README冒頭）
-
-
-### 最初に試すこと
-
-CLIインストーラーを使用してMagnitudeをインストールする
-
-1. curl -fsSL https://magnitude.dev/install.sh | sh
-
-2. irm https://magnitude.dev/install.ps1 | iex
-
-
-成功の目安: MagnitudeのCLIがシステムにインストールされ、サーバーセットアップの準備が整うこと
-
-未確認: 具体的な対応モデルの完全なリストや、詳細なベンチマークの数値／Dockerコンテナの具体的なインストール手順
-
-
 
 ## Zenn
 
-- [SPA のリフレッシュトークンを HttpOnly Cookie に置く構成の作り方と DBSC](https://zenn.dev/yumemi_inc/articles/refresh-token-in-httponly-cookie) — mpyw
+- [さようならRails](https://zenn.dev/iototaku/articles/deb065a8ddb58a) — iototaku
+
+- [AIには「失礼に頼んだほうがいい説」「専門家だと名乗らせた方がいい説」今のClaudeで確かめてみた](https://zenn.dev/sdb_blog/articles/ai-politeness-persona) — yazaki0211
+
+- [技術ブログを「書いてみようかな」と思うために、私が意識していること](https://zenn.dev/mossan06/articles/mossann-blog-motivate) — もっさん
+
+- [PdMのロールを担いたいエンジニアがやるべきこと](https://zenn.dev/my_vision/articles/62811e649f3912) — sukechannnn
+
+- [Chatworkのタイムラインを全面刷新しました - 6.5万行をノールックマージするための仕組み](https://zenn.dev/kubell/articles/af4c83ade8dc0a) — kentaro ishida
+
+- [越境が大事っぽいけどむずい](https://zenn.dev/levtech/articles/0795f69b112afd) — kim_lvgs
+
+- [ローカルLLMエージェントを使って、Qualcomm IQ-9075上のGemma 4 26B-A4Bを高速化した話](https://zenn.dev/fixstars/articles/qualcomm-qjrc-gemma4) — ykunimoto
+
+- [マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話](https://zenn.dev/moshjp/articles/95942e48e245bf) — Ryo Katsuma
+
+- [開発パイプラインと内製コーディングエージェントの現在](https://zenn.dev/xtm_blog/articles/inhouse-coding-agent-now) — laiso
+
+- [homelabはじめました](https://zenn.dev/hyuba7/articles/c347a4a03c4e58) — Yuba
+
+- [Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った](https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli) — まさぴょん🐱
 
 - [本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？](https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop) — mpyw
 
 - [止まらないプログレスバーの作り方](https://zenn.dev/litalico/articles/57dffb4d44dd40) — ぽ。
 
-- [WebブラウザでNostrのタイムラインを高速に読み込むための工夫](https://zenn.dev/lkjsxc/articles/7fe7ebbf80f2f2) — lkjsxc
-
-- [Lean の vcgen で手続き的プログラムを検証する -- Boyer-Moore の多数決アルゴリズム --](https://zenn.dev/rikitoro/articles/2b9c75102b4ca9) — rikitoro
-
 - [2026年のLLM系論文私的5選](https://zenn.dev/mkj/articles/d3a23f94d49e63) — mikio
-
-- [現役ゲームプログラマーが見て「おっ」となるポートフォリオ、ならないポートフォリオ](https://zenn.dev/tanukiring/articles/80e320929ca19a) — たぬきりん堂
 
 - [プロダクトエンジニアは、どこまで仕様を決めていいのか](https://zenn.dev/moshjp/articles/588e00d307a531) — liao
 
 - [脆弱性対応を自律的に行うSecurity Factoryを構築する](https://zenn.dev/ubie_dev/articles/38c9bbda6bac75) — Yuku Kotani
 
-- [パレート最適化で「通勤しやすく、家賃が安く、買い物や移動に困らない」理想の居住駅を探してみた](https://zenn.dev/dalab/articles/bbe19ede6ee404) — Haruka Hayakawa
+- [データエンジニアがお家データ分析基盤を構築してみた](https://zenn.dev/kyami/books/682c24e6d59b67) — kyami（キャミ）
 
 - [Authorization: Bearer を書くのをやめて、DPoPを使おう](https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer) — yutotuy
 
+- [AI Agent駆動型数理最適化 ― 数理最適化ライフサイクルの外部操作体系の設計と検証](https://zenn.dev/bellvine/books/4caa4ea1140334) — bellvine
+
 - [Anthropic が発表した新言語 Rattle が気になったので覗いてみた](https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061) — ほげさん
-
-- [RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40](https://zenn.dev/bpf/articles/c226ce9dea6851) — BpF_BitespotFactory_バイツポットファクトリー
-
-- [複数プロジェクトを並行で回すときに意識していたこと](https://zenn.dev/edash_tech_blog/articles/5f6726b16ffd0c) — imue
-
-- [デジタル庁「AI駆動開発実践ガイドブック」（DS-930）を整理する](https://zenn.dev/gekal/articles/digital-agency-ai-driven-development-guidebook) — gekal
-
-- [VPNをプロトコルレベルで理解する](https://zenn.dev/gorugoo/articles/fe963211a08f90) — GoRuGoo
-
-- [エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？](https://zenn.dev/karamage/books/bd6fad78f81c42) — karamage
-
-- [Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった](https://zenn.dev/atamaplus/articles/04f7cca0ef37b0) — yutake27
-
-- [AI駆動開発の認知負荷を下げるために自分がやっている工夫](https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips) — choimake
-
-- [ECS Fargate の踏み台に移行した話](https://zenn.dev/levtech/articles/99358abbdbb87f) — Gardener
 
 
 > AI分析はREADMEの要約であり、実行可否・安全性・正確性を保証しません。

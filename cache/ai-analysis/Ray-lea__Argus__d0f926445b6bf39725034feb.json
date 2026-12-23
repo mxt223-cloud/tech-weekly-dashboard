@@ -1,0 +1,54 @@
+{
+  "summary_ja": "Argusは、RustとGPUI Kitをベースに構築された高速で現代的なWindows向けのタスクマネージャーです。",
+  "capabilities": [
+    {
+      "text": "プロセスの一覧表示、検索、ソート、優先度やCPUコアの調整、リソースリークの可能性があるプログラムの表示機能",
+      "evidence_section": "特性"
+    },
+    {
+      "text": "CPUのコア別周波数、温度、消費電力、ネットワーク速度、メモリ、ディスク、GPUのパフォーマンス詳細表示機能",
+      "evidence_section": "特性"
+    },
+    {
+      "text": "ファイルやフォルダをドラッグしてそれを占有しているプロセスをリストアップするファイル占有確認機能",
+      "evidence_section": "特性"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "システムの動作が重いときに、リソースを大量に消費しているプロセスやリソースリークのあるプログラムを素早く特定して停止する",
+      "basis": "README明記",
+      "evidence_section": "特性"
+    },
+    {
+      "text": "ファイルが別プロセスにロックされて削除できない場合に、原因となっているプロセスを特定して対処する",
+      "basis": "README明記",
+      "evidence_section": "特性"
+    },
+    {
+      "text": "過去のパフォーマンス履歴のタイムラインから、特定の時刻に忙しかったプロセスを後から振り返る",
+      "basis": "README明記",
+      "evidence_section": "特性"
+    }
+  ],
+  "first_trial": {
+    "goal": "リポジトリのソースコードから開発モードでArgusを起動する",
+    "steps": [
+      "リポジトリのルートディレクトリでPowerShellを開く",
+      ".\\start.bat を実行する"
+    ],
+    "success_criteria": "開発モードでアプリケーションが起動し、Rustやリソースファイルの変更時に自動コンパイルと再起動が行われること"
+  },
+  "evidence_sections": [
+    "特性",
+    "从源码构建"
+  ],
+  "unconfirmed": [
+    "実際のビルドおよび実行時に依存する外部ハードウェアセンサーの詳細な動作状況"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "9b2e72f7f2cd72ef2207825ca57e6de4a65fd98a",
+  "generated_at": "2026-12-23T10:37:22.788944+09:00"
+}

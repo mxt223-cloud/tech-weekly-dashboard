@@ -1,0 +1,59 @@
+{
+  "summary_ja": "Decepticonは、レッドチームのペネトレーションテストや攻撃チェーンの実行を自律的に行うためのオープンソースのAIエージェントです。",
+  "capabilities": [
+    {
+      "text": "偵察、悪用、権限昇格、ラテラルムーブメントなどの現実的な攻撃チェーンを実行する",
+      "evidence_section": "What is Decepticon?"
+    },
+    {
+      "text": "インタラクティブなシェルを永続的なtmuxセッションと自動プロンプト検出で実行し、コマンドを自動送信する",
+      "evidence_section": "Why Decepticon?"
+    },
+    {
+      "text": "Dockerソケット経由で管理プレーンから分離されたカリLinuxサンドボックス上でコマンドを実行する",
+      "evidence_section": "Why Decepticon?"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "自律的なレッドチーム演習やペネトレーションテストの自動化",
+      "basis": "README明記",
+      "evidence_section": "What is Decepticon?"
+    },
+    {
+      "text": "複数段階の攻撃パスや脆弱性の検証",
+      "basis": "README明記",
+      "evidence_section": "Benchmark"
+    },
+    {
+      "text": "カスタムオーケストレーターやセキュリティ研究へのSDK・ライブラリとしての組み込み",
+      "basis": "README明記",
+      "evidence_section": "Use as a library (pip)"
+    }
+  ],
+  "first_trial": {
+    "goal": "DecepticonのOSSリリースをインストールし、初期設定とコアスタックの起動を行う",
+    "steps": [
+      "curl -fsSL https://decepticon.red/install -o /tmp/decepticon-install.sh",
+      "less /tmp/decepticon-install.sh",
+      "bash /tmp/decepticon-install.sh",
+      "decepticon onboard",
+      "decepticon"
+    ],
+    "success_criteria": "Docker Composeを使用したローカルコアサービスとターミナルCLIが起動し、インタラクティブな設定や操作が可能になること。"
+  },
+  "evidence_sections": [
+    "Install",
+    "What is Decepticon?",
+    "Why Decepticon?"
+  ],
+  "unconfirmed": [
+    "Rustランタイムの動作の完全な安定性や正式リリース時期",
+    "デスクトップアプリおよびモバイルアプリの具体的な一般公開時期"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "b4df1832b5cb61c738fbb36e7993cec4e73c67d3",
+  "generated_at": "2026-12-23T10:37:14.543175+09:00"
+}
