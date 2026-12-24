@@ -1,0 +1,52 @@
+{
+  "summary_ja": "Decepticonは、レッドチーム向けの自律型ハッキングエージェントであり、実際の攻撃者のように偵察、悪用、権限昇格、横展開、C2などの現実的な攻撃チェーンを実行します。",
+  "capabilities": [
+    {
+      "text": "偵察から悪用、権限昇格、横展開、C2に至るまでの現実的な攻撃チェーンを実行する",
+      "evidence_section": "What is Decepticon?"
+    },
+    {
+      "text": "永続的なtmuxセッションと自動プロンプト検知によりインタラクティブなコマンド実行を行う",
+      "evidence_section": "Why Decepticon?"
+    },
+    {
+      "text": "管理プレーンから分離された専用の運用ネットワーク上でKali Linuxサンドボックスを稼働させる",
+      "evidence_section": "Why Decepticon?"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "オペレーターが承認したターゲットとルール（RoE）に基づいて、自律的な侵入テストやレッドチーム演習を実施する",
+      "basis": "README明記",
+      "evidence_section": "What is Decepticon?"
+    },
+    {
+      "text": "カスタムオーケストレーターや研究インテグレーションのためにPythonのクライアントSDKとして組み込む",
+      "basis": "README明記",
+      "evidence_section": "Use as a library (pip)"
+    }
+  ],
+  "first_trial": {
+    "goal": "OSS版のリリースをインストールし、Docker ComposeでローカルサービスとターミナルCLIを起動する",
+    "steps": [
+      "curl -fsSL https://decepticon.red/install -o /tmp/decepticon-install.sh",
+      "less /tmp/decepticon-install.sh",
+      "bash /tmp/decepticon-install.sh",
+      "decepticon onboard",
+      "decepticon"
+    ],
+    "success_criteria": "コアスタックが起動し、インタラクティブなターミナルCLIに接続できること"
+  },
+  "evidence_sections": [
+    "What is Decepticon?",
+    "Why Decepticon?",
+    "Install",
+    "Use as a library (pip)"
+  ],
+  "unconfirmed": [],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "04ea862dac6a128d7181ffa377e318e2f288bfd5",
+  "generated_at": "2026-12-24T10:44:06.999121+09:00"
+}

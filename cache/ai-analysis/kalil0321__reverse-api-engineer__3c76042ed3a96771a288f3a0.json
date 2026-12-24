@@ -1,0 +1,64 @@
+{
+  "summary_ja": "Reverse API Engineerは、任意のウェブサイトを閲覧またはAIエージェントに操作させることでトラフィックをHARファイルとしてキャプチャし、使用されているエンドポイントのクリーンで型付きのAPIクライアントを自動生成するツールです。",
+  "capabilities": [
+    {
+      "text": "ウェブサイトのネットワークトラフィックをHARファイルとしてキャプチャする",
+      "evidence_section": "How it works"
+    },
+    {
+      "text": "Python、JavaScript、TypeScript、Go、Java、C#、PHP、Ruby、C、PowerShellなど複数の言語でAPIクライアントを生成する",
+      "evidence_section": "How it works"
+    },
+    {
+      "text": "マニュアル操作、AIエージェントによる自動キャプチャ、過去のキャプチャからの再生成モードを備える",
+      "evidence_section": "Quick start"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "求人情報の検索ページなどのウェブサイトから、型付きのAPIクライアントを自動生成する",
+      "basis": "README明記",
+      "evidence_section": "Use it from your coding agent"
+    },
+    {
+      "text": "Airbnbなどの検索操作の記録から、価格や評価を含むデータを取得するPythonクライアントを生成する",
+      "basis": "README明記",
+      "evidence_section": "RAE Desktop preview"
+    },
+    {
+      "text": "ローカルのOllamaを使ったモデルと組み合わせ、機密データを隠蔽した状態で安全にAPIクライアントを生成する",
+      "basis": "提案",
+      "evidence_section": "Isolated runs"
+    }
+  ],
+  "first_trial": {
+    "goal": "コマンドラインから対話形式でAPIクライアントの生成を試す",
+    "steps": [
+      "reverse-api-engineer",
+      "fetch all apple jobs from their careers page"
+    ],
+    "success_criteria": "ブラウザが起動し、操作後にAPIクライアントのスクリプトが出力されること"
+  },
+  "evidence_sections": [
+    "How it works",
+    "RAE Desktop preview",
+    "Install",
+    "Use it from your coding agent",
+    "Quick start",
+    "Configuration",
+    "Isolated runs",
+    "CLI",
+    "Output locations",
+    "Caveats",
+    "Development",
+    "License"
+  ],
+  "unconfirmed": [
+    "サポートされていないプラットフォーム（Intel macOSや32ビットWindows）における暗号化依存関係の動作詳細"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "c39db3c6906b75e424c424cae016a9c5af5a5064",
+  "generated_at": "2026-12-24T10:44:13.877814+09:00"
+}

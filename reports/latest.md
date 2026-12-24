@@ -1,7 +1,7 @@
-# Tech Daily — 2026-12-23
+# Tech Daily — 2026-12-24
 
-生成日時: 2026-12-23T10:37:27.985798+09:00  
-AI分析: 9/10件成功（gemini-3.5-flash-lite）
+生成日時: 2026-12-24T10:44:16.620620+09:00  
+AI分析: 10/10件成功（gemini-3.5-flash-lite）
 
 
 ## 1. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
@@ -9,7 +9,7 @@ AI分析: 9/10件成功（gemini-3.5-flash-lite）
 **概要:** Cineticは、コーディングエージェント向けのモーションデザインおよびローンチムービー制作スキル（Cinetic v3）です。スクリプトの作成、アートワークのアニメーション、音楽の編集、エクスポートの確認などをエージェントに指示して実行できます。
 
 - 言語: TypeScript
-- 今週のスター: 8028
+- 今週のスター: 9219
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -46,7 +46,7 @@ AI分析: 9/10件成功（gemini-3.5-flash-lite）
 **概要:** openai/pluginsリポジトリは、Codexプラグインの厳選されたサンプル集を提供するプロジェクトです。各プラグインはmanifestや関連ファイルを同梱しています。
 
 - 言語: JavaScript
-- 今週のスター: 3920
+- 今週のスター: 3459
 - ライセンス: 不明
 - AI分析状態: ok（キャッシュ）
 
@@ -82,90 +82,43 @@ AI分析: 9/10件成功（gemini-3.5-flash-lite）
 
 ## 3. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
 
-**概要:** claude-code-best-practiceは、Claude Codeを活用したエージェント的エンジニアリングやベストプラクティス、サブエージェント、コマンド、スキル、ワークフローなどの概念や実装をまとめたリポジトリです。
+**概要:** claude-code-best-practiceは、Claude Codeを活用したエージェント的エンジニアリングやベストプラクティス、サブエージェント、コマンド、スキル、ワークフロー、MCPサーバーなどの概念や実装例を提供するリポジトリです。
 
 - 言語: HTML
-- 今週のスター: 5211
+- 今週のスター: 4733
 - ライセンス: MIT
 - AI分析状態: ok
 
 ### できること
 
-- サブエージェント、コマンド、スキル、ワークフロー、フック、MCPサーバーなどの概念と構成ファイルを提供する。（根拠: 🧠 CONCEPTS）
+- サブエージェント、コマンド、スキル、ワークフロー、フック、MCPサーバーなどの概念や設定例を提供する。（根拠: 🧠 CONCEPTS）
 
 
 ### 利用例
 
-- Claude Codeにおけるサブエージェントやカスタムコマンド、スキルを実践的に学習・導入する。（README明記／根拠: 🧠 CONCEPTS）
+- Claude Codeを用いたエージェント的エンジニアリングのベストプラクティスや設定方法を学ぶ。（README明記／根拠: README冒頭）
 
 
 ### 最初に試すこと
 
-リポジトリで紹介されている機能や使い方を確認する
+リポジトリの構成やドキュメントを確認する
 
-1. READMEの「How to Use」セクションを参照する
-
-
-成功の目安: How to Useセクションを確認できること
-
-未確認: 具体的なインストール手順やQuick Startコマンドは提供されていない
+1. READMEのCONCEPTSセクションを確認する
 
 
-## 4. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+成功の目安: 各機能のパスや関連ドキュメントのリンクを把握できる
 
-**概要:** Decepticonは、レッドチームのペネトレーションテストや攻撃チェーンの実行を自律的に行うためのオープンソースのAIエージェントです。
-
-- 言語: Python
-- 今週のスター: 7614
-- ライセンス: Apache-2.0
-- AI分析状態: ok
-
-### できること
-
-- 偵察、悪用、権限昇格、ラテラルムーブメントなどの現実的な攻撃チェーンを実行する（根拠: What is Decepticon?）
-
-- インタラクティブなシェルを永続的なtmuxセッションと自動プロンプト検出で実行し、コマンドを自動送信する（根拠: Why Decepticon?）
-
-- Dockerソケット経由で管理プレーンから分離されたカリLinuxサンドボックス上でコマンドを実行する（根拠: Why Decepticon?）
+未確認: 具体的なインストール手順やQuick Startのコマンド
 
 
-### 利用例
-
-- 自律的なレッドチーム演習やペネトレーションテストの自動化（README明記／根拠: What is Decepticon?）
-
-- 複数段階の攻撃パスや脆弱性の検証（README明記／根拠: Benchmark）
-
-- カスタムオーケストレーターやセキュリティ研究へのSDK・ライブラリとしての組み込み（README明記／根拠: Use as a library (pip)）
-
-
-### 最初に試すこと
-
-DecepticonのOSSリリースをインストールし、初期設定とコアスタックの起動を行う
-
-1. curl -fsSL https://decepticon.red/install -o /tmp/decepticon-install.sh
-
-2. less /tmp/decepticon-install.sh
-
-3. bash /tmp/decepticon-install.sh
-
-4. decepticon onboard
-
-5. decepticon
-
-
-成功の目安: Docker Composeを使用したローカルコアサービスとターミナルCLIが起動し、インタラクティブな設定や操作が可能になること。
-
-未確認: Rustランタイムの動作の完全な安定性や正式リリース時期／デスクトップアプリおよびモバイルアプリの具体的な一般公開時期
-
-
-## 5. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
+## 4. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
 
 **概要:** 3FS (Fire-Flyer File System) は、AIの学習および推論ワークロードの課題に対処するために設計された、高性能な分散ファイルシステムです。最新のSSDとRDMAネットワークを活用し、大規模なスループットと一貫性を提供します。
 
 - 言語: C++
-- 今週のスター: 1383
+- 今週のスター: 1847
 - ライセンス: MIT
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -205,51 +158,133 @@ DecepticonのOSSリリースをインストールし、初期設定とコアス�
 
 
 
-## 6. [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)
+## 5. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
 
-**概要:** rusty-teamsは、RustとGPUIをベースに開発された高速でネイティブなMicrosoft Teamsチャットクライアントです。Windows、Linux、macOSに対応しています。
+**概要:** anarlogは、ボットを会議に参加させずにデバイスの音声を取り込み、ローカルのSQLiteデータベースに保存するオープンソースのローカルファーストなAI会議用ノートパッドです。
 
 - 言語: Rust
-- 今週のスター: 2253
+- 今週のスター: 3416
 - ライセンス: MIT
 - AI分析状態: ok
 
 ### できること
 
-- チャットやチャンネル、ピン留め、フォルダ分け、オフラインでの全文検索が可能（根拠: Features）
+- 会議に通話参加用のボットを送らずに、デバイスの音声を直接キャプチャして文字起こしとノート作成を行います。（根拠: Why anarlog）
 
-- 1:1およびグループ通話、ミーティングへの参加、画面共有やライブキャプションなどの通話・会議機能を提供（根拠: Features）
+- RustとGPUIをベースにしたネイティブUIにより、軽量で高速な動作を実現しています。（根拠: Anarlog 2.0: rebuilt in GPUI）
 
-- Outlookカレンダーを表示でき、必要に応じてGoogleカレンダーアカウントと統合可能（根拠: Features）
+- ローカルのCLIおよびMCPサーバーとして動作し、外部へデータを送信せずにAIエージェントから会議情報を読み込めます。（根拠: CLI and MCP）
 
 
 ### 利用例
 
-- 公式アプリの代わりにネイティブ動作するMicrosoft Teamsクライアントとしてチャットや通話を行う（README明記／根拠: Features）
+- 参加者リストにボットを表示させずに、自分のデバイス音声だけでプライベートな会議の記録を取りたい場合（README明記／根拠: Why anarlog）
 
-- ローカルMCPサーバー機能を利用してコーディングエージェントCLIとメッセージを連携させる（README明記／根拠: Features）
+- 会議のノートや文字起こしデータをクラウドに保存せず、自身のローカル環境（SQLiteなど）で管理したい場合（README明記／根拠: Why anarlog）
+
+- 独自のAPIキーやローカルサーバー（OllamaやLM Studioなど）を組み合わせてAIによる要約やチャットを利用したい場合（README明記／根拠: Why anarlog）
 
 
 ### 最初に試すこと
 
-ソースコードからアプリケーションをビルドして実行する
+Mac環境でanarlogをHomebrewを使用してインストールする
 
-1. cargo run --release -p app
-
-
-成功の目安: アプリケーションが正常にビルドされ起動すること
-
-未確認: macOSのビルドにおけるIntel Macの公式サポート状況の変更有無
+1. brew install --cask anarlog
 
 
-## 7. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
+成功の目安: anarlogアプリケーションがインストールされ、起動できること
+
+未確認: Enterprise機能の具体的な商用ライセンスの詳細な制限事項／Anarlog Proにおける暗号化設定の詳細な内部処理フロー
+
+
+## 6. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
+
+**概要:** google-gemini/gemini-skillsは、Gemini API、SDK、モデルインタラクションを活用するためのスキル（文脈追加のための軽量な技術）を提供するライブラリです。
+
+- 言語: Python
+- 今週のスター: 2498
+- ライセンス: Apache-2.0
+- AI分析状態: ok（キャッシュ）
+
+### できること
+
+- Gemini APIアプリ開発のためのスキル（テキスト生成、マルチターンチャット、ストリーミング、ファンクションコーリング、構造化出力など）を提供します。（根拠: Skills in this repo）
+
+- シェルからGemini APIを呼び出すためのスキル（テキスト・メディア生成、ファイル・YouTube分析など）を提供します。（根拠: Skills in this repo）
+
+- リアルタイムの双方向音声・動画ストリーミングアプリを構築するためのリアルタイムライブAPIスキルを提供します。（根拠: Skills in this repo）
+
+
+### 利用例
+
+- Vercel skills CLIやContext7 skills CLI、各種コーディングアシスタントを使用してスキルをインストールし、AIエージェントにGemini APIの関連コンテキストを追加する。（README明記／根拠: Installation）
+
+
+### 最初に試すこと
+
+Vercel skills CLIを使用してスキルをインタラクティブに参照およびインストールする
+
+1. npx skills add google-gemini/gemini-skills --list
+
+
+成功の目安: スキルがリスト表示され、インストールが実行できること
+
+未確認: 具体的なAPIキーの設定方法や、スキル内部の各ソースコードの動作詳細
+
+
+## 7. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+
+**概要:** Decepticonは、レッドチーム向けの自律型ハッキングエージェントであり、実際の攻撃者のように偵察、悪用、権限昇格、横展開、C2などの現実的な攻撃チェーンを実行します。
+
+- 言語: Python
+- 今週のスター: 5794
+- ライセンス: Apache-2.0
+- AI分析状態: ok
+
+### できること
+
+- 偵察から悪用、権限昇格、横展開、C2に至るまでの現実的な攻撃チェーンを実行する（根拠: What is Decepticon?）
+
+- 永続的なtmuxセッションと自動プロンプト検知によりインタラクティブなコマンド実行を行う（根拠: Why Decepticon?）
+
+- 管理プレーンから分離された専用の運用ネットワーク上でKali Linuxサンドボックスを稼働させる（根拠: Why Decepticon?）
+
+
+### 利用例
+
+- オペレーターが承認したターゲットとルール（RoE）に基づいて、自律的な侵入テストやレッドチーム演習を実施する（README明記／根拠: What is Decepticon?）
+
+- カスタムオーケストレーターや研究インテグレーションのためにPythonのクライアントSDKとして組み込む（README明記／根拠: Use as a library (pip)）
+
+
+### 最初に試すこと
+
+OSS版のリリースをインストールし、Docker ComposeでローカルサービスとターミナルCLIを起動する
+
+1. curl -fsSL https://decepticon.red/install -o /tmp/decepticon-install.sh
+
+2. less /tmp/decepticon-install.sh
+
+3. bash /tmp/decepticon-install.sh
+
+4. decepticon onboard
+
+5. decepticon
+
+
+成功の目安: コアスタックが起動し、インタラクティブなターミナルCLIに接続できること
+
+
+
+
+## 8. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
 
 **概要:** Argusは、RustとGPUI Kitをベースに構築された高速で現代的なWindows向けのタスクマネージャーです。
 
 - 言語: Rust
-- 今週のスター: 11708
+- 今週のスター: 11651
 - ライセンス: AGPL-3.0
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -283,162 +318,124 @@ DecepticonのOSSリリースをインストールし、初期設定とコアス�
 未確認: 実際のビルドおよび実行時に依存する外部ハードウェアセンサーの詳細な動作状況
 
 
-## 8. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
+## 9. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
 
-**概要:** google-gemini/gemini-skillsは、Gemini API、SDK、モデルインタラクションを活用するためのスキル（文脈追加のための軽量な技術）を提供するライブラリです。
+**概要:** Reverse API Engineerは、任意のウェブサイトを閲覧またはAIエージェントに操作させることでトラフィックをHARファイルとしてキャプチャし、使用されているエンドポイントのクリーンで型付きのAPIクライアントを自動生成するツールです。
 
 - 言語: Python
-- 今週のスター: 2379
-- ライセンス: Apache-2.0
-- AI分析状態: ok（キャッシュ）
-
-### できること
-
-- Gemini APIアプリ開発のためのスキル（テキスト生成、マルチターンチャット、ストリーミング、ファンクションコーリング、構造化出力など）を提供します。（根拠: Skills in this repo）
-
-- シェルからGemini APIを呼び出すためのスキル（テキスト・メディア生成、ファイル・YouTube分析など）を提供します。（根拠: Skills in this repo）
-
-- リアルタイムの双方向音声・動画ストリーミングアプリを構築するためのリアルタイムライブAPIスキルを提供します。（根拠: Skills in this repo）
-
-
-### 利用例
-
-- Vercel skills CLIやContext7 skills CLI、各種コーディングアシスタントを使用してスキルをインストールし、AIエージェントにGemini APIの関連コンテキストを追加する。（README明記／根拠: Installation）
-
-
-### 最初に試すこと
-
-Vercel skills CLIを使用してスキルをインタラクティブに参照およびインストールする
-
-1. npx skills add google-gemini/gemini-skills --list
-
-
-成功の目安: スキルがリスト表示され、インストールが実行できること
-
-未確認: 具体的なAPIキーの設定方法や、スキル内部の各ソースコードの動作詳細
-
-
-## 9. [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
-
-**概要:** Hentai-Parkは、図集、動画、音声、小説、ゲームなどの成人向けコンテンツを横断的に検索、閲覧、プレイ、管理できるクロスプラットフォームのクライアントアプリケーションです。
-
-- 言語: TypeScript
-- 今週のスター: 7768
-- ライセンス: AGPL-3.0
+- 今週のスター: 2748
+- ライセンス: MIT
 - AI分析状態: ok
 
 ### できること
 
-- 二次元、三次元、メディアタイプに応じた複数サイトの横断検索、およびリンクや番号での作品直達（根拠: 機能概览）
+- ウェブサイトのネットワークトラフィックをHARファイルとしてキャプチャする（根拠: How it works）
 
-- 漫画の閲覧、動画の再生、小説の読書、オンラインでのWebゲームプレイに対応（根拠: 機能概览）
+- Python、JavaScript、TypeScript、Go、Java、C#、PHP、Ruby、C、PowerShellなど複数の言語でAPIクライアントを生成する（根拠: How it works）
 
-- お気に入りのグループ分け、進捗保存、更新確認、作者やキーワードのサブスクライブ機能（根拠: 機能概览）
+- マニュアル操作、AIエージェントによる自動キャプチャ、過去のキャプチャからの再生成モードを備える（根拠: Quick start）
 
 
 ### 利用例
 
-- 複数の成人向けコンテンツサイトから、横断検索やランキングを利用して目的の作品を見つける（README明記／根拠: 機能概览）
+- 求人情報の検索ページなどのウェブサイトから、型付きのAPIクライアントを自動生成する（README明記／根拠: Use it from your coding agent）
 
-- お気に入りの作品をコレクションに保存し、オフライン時に備えてダウンロードやエクスポートを行う（README明記／根拠: 機能概览）
+- Airbnbなどの検索操作の記録から、価格や評価を含むデータを取得するPythonクライアントを生成する（README明記／根拠: RAE Desktop preview）
 
-- アプリ内の機能を使って、インストール不要のWebゲームを全屏や仮想ボタンで手軽に遊ぶ（README明記／根拠: 機能概览）
+- ローカルのOllamaを使ったモデルと組み合わせ、機密データを隠蔽した状態で安全にAPIクライアントを生成する（提案／根拠: Isolated runs）
 
 
 ### 最初に試すこと
 
-アプリ内でコンテンツを検索し、閲覧・保存を始める
+コマンドラインから対話形式でAPIクライアントの生成を試す
 
-1. 「発見」でコンテンツ分類を選択してサイトを閲覧するか、作品、タグ、リンク、番号で検索する
+1. reverse-api-engineer
 
-2. 作品を開いて閲覧または再生し、必要に応じて「コレクション」に追加やダウンロードを行う
-
-3. ホームの「つづきを見る」や「コレクション」の「更新」から続きや新着チャプターを確認する
+2. fetch all apple jobs from their careers page
 
 
-成功の目安: 作品の閲覧、再生、またはコレクションへの追加と更新確認ができること
+成功の目安: ブラウザが起動し、操作後にAPIクライアントのスクリプトが出力されること
 
-未確認: 酒馆与世界书等AI相关功能的具体触发方式和详细参数／デスクトップ版やWeb版における各プラットフォーム固有のビルド手順や詳細なデプロイ方法
+未確認: サポートされていないプラットフォーム（Intel macOSや32ビットWindows）における暗号化依存関係の動作詳細
 
 
-## 10. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
+## 10. [commaai/openpilot](https://github.com/commaai/openpilot)
 
-**概要:** Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+**概要:** openpilotはロボット工学向けのオペレーティングシステムであり、325台以上の対応車種でドライバー支援システムをアップグレードします。
 
-- 言語: Rust
-- 今週のスター: 2823
+- 言語: Python
+- 今週のスター: 1937
 - ライセンス: MIT
-- AI分析状態: api_error
+- AI分析状態: ok
 
 ### できること
 
-- READMEから確認できませんでした。
+- 325台以上の対応車種において、ドライバー支援システムをアップグレードする機能（根拠: README冒頭）
+
+- 道路側のカメラ、CAN、GPS、IMU、磁力計、熱センサー、クラッシュ、OSログを記録する機能（根拠: User Data and comma Account）
 
 
 ### 利用例
 
-- READMEから確認できませんでした。
+- 対応車種に組み込んでドライバー支援システムを利用する（README明記／根拠: Using openpilot in a car）
+
+- 対応デバイスを通じてカスタムソフトウェアのURLを入力し、オープンソースの動作環境を構築する（README明記／根拠: Using openpilot in a car）
 
 
 ### 最初に試すこと
 
-未確認
+クイックスタート用のコマンドを実行して初期設定を行う
+
+1. bash <(curl -fsSL openpilot.comma.ai) を実行する
 
 
-成功の目安: 未確認
+成功の目安: インストール用スクリプトが正常に実行されること
 
-未確認: Gemini API HTTP 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
+未確認: 対応車種の具体的な車種リストの詳細／対応ハードウェアごとの詳細なセットアップ手順
 
 
 
 ## Zenn
 
+- [フロントエンドテストを速くしたいならVitestの設定を見直そう](https://zenn.dev/socialplus/articles/a06277d632f76d) — takubii
+
+- [将棋で「双方負け」になる局面があることをLean 4で証明する](https://zenn.dev/ymg_aq/articles/dd26b9afa43de4) — ymg_aq
+
+- [メタフレームワークと Hono](https://zenn.dev/morinokami/articles/hono-as-a-building-block-for-metaframeworks) — Shinya Fujino
+
+- [その処理 wasm で書く？ JS で書く？](https://zenn.dev/progate/articles/when-to-use-wasm) — Godai Hori
+
+- [Google Cloud の FDE について紹介](https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff) — Issei Nakamura
+
+- [git worktree friendly なローカル開発環境を構築した話](https://zenn.dev/knowledgework/articles/0cca970794f91c) — aita
+
+- [普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす](https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user) — yusuga
+
+- [セキュリティの一次調査を AWS Ops Agent で自動化させた話](https://zenn.dev/mixi/articles/90f6da7f10c25c) — Nagattyo
+
+- [データアナリストがAIを使って分析している所感（2026年12月バージョン）](https://zenn.dev/dmmdata/articles/6d5f2751d78780) — hanata
+
 - [さようならRails](https://zenn.dev/iototaku/articles/deb065a8ddb58a) — iototaku
 
 - [AIには「失礼に頼んだほうがいい説」「専門家だと名乗らせた方がいい説」今のClaudeで確かめてみた](https://zenn.dev/sdb_blog/articles/ai-politeness-persona) — yazaki0211
 
-- [技術ブログを「書いてみようかな」と思うために、私が意識していること](https://zenn.dev/mossan06/articles/mossann-blog-motivate) — もっさん
+- [型チェック・Lint・整形をRust製に替えたら、検査時間が6分から1分半になった話（tsrs・Oxlint・Oxfmt）](https://zenn.dev/zozotech/articles/015c191f0ae8b8) — さっと
 
-- [PdMのロールを担いたいエンジニアがやるべきこと](https://zenn.dev/my_vision/articles/62811e649f3912) — sukechannnn
-
-- [Chatworkのタイムラインを全面刷新しました - 6.5万行をノールックマージするための仕組み](https://zenn.dev/kubell/articles/af4c83ade8dc0a) — kentaro ishida
+- [Velo by Wix入門](https://zenn.dev/niibori/books/velobywix-beginner-book-0000) — Niibori
 
 - [越境が大事っぽいけどむずい](https://zenn.dev/levtech/articles/0795f69b112afd) — kim_lvgs
-
-- [ローカルLLMエージェントを使って、Qualcomm IQ-9075上のGemma 4 26B-A4Bを高速化した話](https://zenn.dev/fixstars/articles/qualcomm-qjrc-gemma4) — ykunimoto
 
 - [マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話](https://zenn.dev/moshjp/articles/95942e48e245bf) — Ryo Katsuma
 
 - [開発パイプラインと内製コーディングエージェントの現在](https://zenn.dev/xtm_blog/articles/inhouse-coding-agent-now) — laiso
 
-- [homelabはじめました](https://zenn.dev/hyuba7/articles/c347a4a03c4e58) — Yuba
-
 - [Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った](https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli) — まさぴょん🐱
 
 - [本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？](https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop) — mpyw
 
-- [止まらないプログレスバーの作り方](https://zenn.dev/litalico/articles/57dffb4d44dd40) — ぽ。
-
-- [2026年のLLM系論文私的5選](https://zenn.dev/mkj/articles/d3a23f94d49e63) — mikio
-
-- [プロダクトエンジニアは、どこまで仕様を決めていいのか](https://zenn.dev/moshjp/articles/588e00d307a531) — liao
-
 - [脆弱性対応を自律的に行うSecurity Factoryを構築する](https://zenn.dev/ubie_dev/articles/38c9bbda6bac75) — Yuku Kotani
 
 - [データエンジニアがお家データ分析基盤を構築してみた](https://zenn.dev/kyami/books/682c24e6d59b67) — kyami（キャミ）
-
-- [Authorization: Bearer を書くのをやめて、DPoPを使おう](https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer) — yutotuy
-
-- [AI Agent駆動型数理最適化 ― 数理最適化ライフサイクルの外部操作体系の設計と検証](https://zenn.dev/bellvine/books/4caa4ea1140334) — bellvine
-
-- [Anthropic が発表した新言語 Rattle が気になったので覗いてみた](https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061) — ほげさん
 
 
 > AI分析はREADMEの要約であり、実行可否・安全性・正確性を保証しません。

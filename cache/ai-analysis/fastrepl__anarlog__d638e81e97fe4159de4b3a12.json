@@ -1,0 +1,57 @@
+{
+  "summary_ja": "anarlogは、ボットを会議に参加させずにデバイスの音声を取り込み、ローカルのSQLiteデータベースに保存するオープンソースのローカルファーストなAI会議用ノートパッドです。",
+  "capabilities": [
+    {
+      "text": "会議に通話参加用のボットを送らずに、デバイスの音声を直接キャプチャして文字起こしとノート作成を行います。",
+      "evidence_section": "Why anarlog"
+    },
+    {
+      "text": "RustとGPUIをベースにしたネイティブUIにより、軽量で高速な動作を実現しています。",
+      "evidence_section": "Anarlog 2.0: rebuilt in GPUI"
+    },
+    {
+      "text": "ローカルのCLIおよびMCPサーバーとして動作し、外部へデータを送信せずにAIエージェントから会議情報を読み込めます。",
+      "evidence_section": "CLI and MCP"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "参加者リストにボットを表示させずに、自分のデバイス音声だけでプライベートな会議の記録を取りたい場合",
+      "basis": "README明記",
+      "evidence_section": "Why anarlog"
+    },
+    {
+      "text": "会議のノートや文字起こしデータをクラウドに保存せず、自身のローカル環境（SQLiteなど）で管理したい場合",
+      "basis": "README明記",
+      "evidence_section": "Why anarlog"
+    },
+    {
+      "text": "独自のAPIキーやローカルサーバー（OllamaやLM Studioなど）を組み合わせてAIによる要約やチャットを利用したい場合",
+      "basis": "README明記",
+      "evidence_section": "Why anarlog"
+    }
+  ],
+  "first_trial": {
+    "goal": "Mac環境でanarlogをHomebrewを使用してインストールする",
+    "steps": [
+      "brew install --cask anarlog"
+    ],
+    "success_criteria": "anarlogアプリケーションがインストールされ、起動できること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Install",
+    "Why anarlog",
+    "Anarlog 2.0: rebuilt in GPUI",
+    "CLI and MCP"
+  ],
+  "unconfirmed": [
+    "Enterprise機能の具体的な商用ライセンスの詳細な制限事項",
+    "Anarlog Proにおける暗号化設定の詳細な内部処理フロー"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "f4fdeba5731673fa904bb94e676e70dee427f5da",
+  "generated_at": "2026-12-24T10:44:04.016278+09:00"
+}

@@ -1,0 +1,48 @@
+{
+  "summary_ja": "openpilotはロボット工学向けのオペレーティングシステムであり、325台以上の対応車種でドライバー支援システムをアップグレードします。",
+  "capabilities": [
+    {
+      "text": "325台以上の対応車種において、ドライバー支援システムをアップグレードする機能",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "道路側のカメラ、CAN、GPS、IMU、磁力計、熱センサー、クラッシュ、OSログを記録する機能",
+      "evidence_section": "User Data and comma Account"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "対応車種に組み込んでドライバー支援システムを利用する",
+      "basis": "README明記",
+      "evidence_section": "Using openpilot in a car"
+    },
+    {
+      "text": "対応デバイスを通じてカスタムソフトウェアのURLを入力し、オープンソースの動作環境を構築する",
+      "basis": "README明記",
+      "evidence_section": "Using openpilot in a car"
+    }
+  ],
+  "first_trial": {
+    "goal": "クイックスタート用のコマンドを実行して初期設定を行う",
+    "steps": [
+      "bash <(curl -fsSL openpilot.comma.ai) を実行する"
+    ],
+    "success_criteria": "インストール用スクリプトが正常に実行されること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Using openpilot in a car",
+    "Branches",
+    "To start developing openpilot",
+    "Safety and Testing"
+  ],
+  "unconfirmed": [
+    "対応車種の具体的な車種リストの詳細",
+    "対応ハードウェアごとの詳細なセットアップ手順"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "ae850e51a2a814811a1443fb7fbb492915093ebc",
+  "generated_at": "2026-12-24T10:44:16.502429+09:00"
+}
