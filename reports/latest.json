@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T10:44:16.620620+09:00",
-  "week": "2026-12-24",
+  "generated_at": "2026-12-25T10:37:51.147485+09:00",
+  "week": "2026-12-25",
   "title": "Tech Daily",
   "github": [
     {
@@ -9,15 +9,15 @@
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars_total": 11659,
-      "forks_total": 725,
-      "stars_period": 9219,
+      "stars_total": 12342,
+      "forks_total": 768,
+      "stars_period": 9476,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-12-24T01:43:25Z",
+        "updated_at": "2026-12-25T01:37:06Z",
         "pushed_at": "2026-12-19T21:40:49Z",
-        "open_issues": 59,
+        "open_issues": 61,
         "archived": false,
         "size_kb": 220223,
         "topics": [
@@ -94,183 +94,19 @@
     },
     {
       "rank": 2,
-      "full_name": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "stars_total": 12940,
-      "forks_total": 1506,
-      "stars_period": 3459,
-      "api": {
-        "default_branch": "main",
-        "license": null,
-        "updated_at": "2026-12-24T01:30:47Z",
-        "pushed_at": "2026-12-23T20:18:15Z",
-        "open_issues": 117,
-        "archived": false,
-        "size_kb": 123677,
-        "topics": []
-      },
-      "readme": {
-        "status": "ok",
-        "sha": "e901b40b9d643a5f878157158759fa0a6d3e2909",
-        "path": "README.md",
-        "truncated": true,
-        "original_chars": 1283,
-        "used_chars": 1282
-      },
-      "analysis": {
-        "summary_ja": "openai/pluginsリポジトリは、Codexプラグインの厳選されたサンプル集を提供するプロジェクトです。各プラグインはmanifestや関連ファイルを同梱しています。",
-        "capabilities": [
-          {
-            "text": "プラグインの構成として必須のmanifestや、スキル、コマンド、フックなどの補助ファイルを配置できる。",
-            "evidence_section": "README冒頭"
-          },
-          {
-            "text": "マーケットプレイス定義ファイルを通じて標準のプラグインディレクトリやAPIキーログインユーザー向けの設定を行える。",
-            "evidence_section": "README冒頭"
-          },
-          {
-            "text": "Figma、Notion、iOS/macOS/Webアプリ開発、Expo、Netlifyなどの多様なプラグインサンプルが含まれている。",
-            "evidence_section": "README冒頭"
-          }
-        ],
-        "use_cases": [
-          {
-            "text": "Figmaプラグインを利用してデザインシステムやコード生成の連携を行う。",
-            "basis": "README明記",
-            "evidence_section": "README冒頭"
-          },
-          {
-            "text": "Notionプラグインを活用して計画立案やナレッジキャプチャを行う。",
-            "basis": "README明記",
-            "evidence_section": "README冒頭"
-          },
-          {
-            "text": "iOSやmacOS向けのアプリ開発においてSwiftUIの実装やデバッグ支援を受ける。",
-            "basis": "README明記",
-            "evidence_section": "README冒頭"
-          }
-        ],
-        "first_trial": {
-          "goal": "リポジトリの構造を確認する",
-          "steps": [
-            "リポジトリの内容をローカルにクローンまたは確認し、plugins/ディレクトリ以下の構成を眺める。"
-          ],
-          "success_criteria": "plugins/ディレクトリの中に各種プラグインのフォルダが存在することを確認できる。"
-        },
-        "evidence_sections": [
-          "README冒頭"
-        ],
-        "unconfirmed": [
-          "詳細なインストールコマンドや実行コマンドはREADMEに記載されていない。"
-        ],
-        "status": "ok",
-        "model": "gemini-3.5-flash-lite",
-        "cached": true,
-        "readme_sha": "e901b40b9d643a5f878157158759fa0a6d3e2909",
-        "generated_at": "2026-09-11T08:21:09.202737+09:00"
-      }
-    },
-    {
-      "rank": 3,
-      "full_name": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "language": "HTML",
-      "stars_total": 75460,
-      "forks_total": 7301,
-      "stars_period": 4733,
-      "api": {
-        "default_branch": "main",
-        "license": "MIT",
-        "updated_at": "2026-12-24T01:40:45Z",
-        "pushed_at": "2026-12-23T06:32:22Z",
-        "open_issues": 80,
-        "archived": false,
-        "size_kb": 85403,
-        "topics": [
-          "agentic-ai",
-          "agentic-coding",
-          "agentic-engineering",
-          "agentic-workflow",
-          "ai",
-          "ai-agents",
-          "anthropic",
-          "best-practices",
-          "boris",
-          "claude",
-          "claude-ai",
-          "claude-code",
-          "claude-code-agents",
-          "claude-code-best-practices",
-          "claude-code-commands",
-          "claude-code-skills",
-          "context-engineering",
-          "pakistan",
-          "pakistani-developer",
-          "vibe-coding"
-        ]
-      },
-      "readme": {
-        "status": "ok",
-        "sha": "18fb6a0ebfe9c6cdbcc60b63dfc9989a7f4725fd",
-        "path": "README.md",
-        "truncated": true,
-        "original_chars": 75159,
-        "used_chars": 4000
-      },
-      "analysis": {
-        "summary_ja": "claude-code-best-practiceは、Claude Codeを活用したエージェント的エンジニアリングやベストプラクティス、サブエージェント、コマンド、スキル、ワークフロー、MCPサーバーなどの概念や実装例を提供するリポジトリです。",
-        "capabilities": [
-          {
-            "text": "サブエージェント、コマンド、スキル、ワークフロー、フック、MCPサーバーなどの概念や設定例を提供する。",
-            "evidence_section": "🧠 CONCEPTS"
-          }
-        ],
-        "use_cases": [
-          {
-            "text": "Claude Codeを用いたエージェント的エンジニアリングのベストプラクティスや設定方法を学ぶ。",
-            "basis": "README明記",
-            "evidence_section": "README冒頭"
-          }
-        ],
-        "first_trial": {
-          "goal": "リポジトリの構成やドキュメントを確認する",
-          "steps": [
-            "READMEのCONCEPTSセクションを確認する"
-          ],
-          "success_criteria": "各機能のパスや関連ドキュメントのリンクを把握できる"
-        },
-        "evidence_sections": [
-          "README冒頭",
-          "🧠 CONCEPTS"
-        ],
-        "unconfirmed": [
-          "具体的なインストール手順やQuick Startのコマンド"
-        ],
-        "status": "ok",
-        "model": "gemini-3.5-flash-lite",
-        "cached": false,
-        "readme_sha": "18fb6a0ebfe9c6cdbcc60b63dfc9989a7f4725fd",
-        "generated_at": "2026-12-24T10:43:57.138379+09:00"
-      }
-    },
-    {
-      "rank": 4,
       "full_name": "deepseek-ai/3FS",
       "url": "https://github.com/deepseek-ai/3FS",
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
-      "stars_total": 12555,
-      "forks_total": 1318,
-      "stars_period": 1847,
+      "stars_total": 12701,
+      "forks_total": 1332,
+      "stars_period": 2094,
       "api": {
         "default_branch": "vnext",
         "license": "MIT",
-        "updated_at": "2026-12-24T01:41:02Z",
+        "updated_at": "2026-12-25T01:37:25Z",
         "pushed_at": "2026-12-23T07:09:17Z",
-        "open_issues": 239,
+        "open_issues": 241,
         "archived": false,
         "size_kb": 16481,
         "topics": [
@@ -352,22 +188,22 @@
       }
     },
     {
-      "rank": 5,
+      "rank": 3,
       "full_name": "fastrepl/anarlog",
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
-      "stars_total": 13820,
-      "forks_total": 1033,
-      "stars_period": 3416,
+      "stars_total": 14194,
+      "forks_total": 1053,
+      "stars_period": 3757,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-12-24T01:43:41Z",
-        "pushed_at": "2026-12-24T01:33:19Z",
-        "open_issues": 58,
+        "updated_at": "2026-12-25T01:37:19Z",
+        "pushed_at": "2026-12-25T00:20:35Z",
+        "open_issues": 59,
         "archived": false,
-        "size_kb": 969996,
+        "size_kb": 971803,
         "topics": [
           "ai-notetaker",
           "byok",
@@ -445,9 +281,184 @@
         ],
         "status": "ok",
         "model": "gemini-3.5-flash-lite",
-        "cached": false,
+        "cached": true,
         "readme_sha": "f4fdeba5731673fa904bb94e676e70dee427f5da",
         "generated_at": "2026-12-24T10:44:04.016278+09:00"
+      }
+    },
+    {
+      "rank": 4,
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars_total": 75690,
+      "forks_total": 7325,
+      "stars_period": 3798,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2026-12-25T01:37:31Z",
+        "pushed_at": "2026-12-24T06:32:19Z",
+        "open_issues": 81,
+        "archived": false,
+        "size_kb": 85525,
+        "topics": [
+          "agentic-ai",
+          "agentic-coding",
+          "agentic-engineering",
+          "agentic-workflow",
+          "ai",
+          "ai-agents",
+          "anthropic",
+          "best-practices",
+          "boris",
+          "claude",
+          "claude-ai",
+          "claude-code",
+          "claude-code-agents",
+          "claude-code-best-practices",
+          "claude-code-commands",
+          "claude-code-skills",
+          "context-engineering",
+          "pakistan",
+          "pakistani-developer",
+          "vibe-coding"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "6924a4429ead022652d559ace9bce0f8d47f362d",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 75159,
+        "used_chars": 4000
+      },
+      "analysis": {
+        "summary_ja": "claude-code-best-practiceは、Claude Codeを活用したエージェント型エンジニアリングやベストプラクティス、サブエージェント、コマンド、スキル、ワークフローなどの設定例を提供するリポジトリです。",
+        "capabilities": [
+          {
+            "text": "Subagents、Commands、Skills、Workflows、Hooks、MCP Servers、Plugins、SettingsといったClaude Codeの機能ごとのベストプラクティスや実装例を提供する。",
+            "evidence_section": "CONCEPTS"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "Claude Codeを用いたエージェント型エンジニアリングのワークフローや設定の参考に利用する。",
+            "basis": "README明記",
+            "evidence_section": "README冒頭"
+          }
+        ],
+        "first_trial": {
+          "goal": "リポジトリ内のCONCEPTSセクションを確認し、Claude Codeの設定や構成を把握する。",
+          "steps": [
+            "リポジトリのREADMEを開く",
+            "CONCEPTSセクションの表から各機能のパスやリンクを確認する"
+          ],
+          "success_criteria": "Claude Codeのサブエージェントやコマンドなどの設定場所を理解できること。"
+        },
+        "evidence_sections": [
+          "README冒頭",
+          "CONCEPTS"
+        ],
+        "unconfirmed": [
+          "具体的なインストール手順やQuick StartコマンドはREADME内に記載されていません。"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": false,
+        "readme_sha": "6924a4429ead022652d559ace9bce0f8d47f362d",
+        "generated_at": "2026-12-25T10:37:34.223292+09:00"
+      }
+    },
+    {
+      "rank": 5,
+      "full_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars_total": 10057,
+      "forks_total": 943,
+      "stars_period": 3416,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2026-12-25T01:37:14Z",
+        "pushed_at": "2026-12-24T21:03:44Z",
+        "open_issues": 6,
+        "archived": false,
+        "size_kb": 50861,
+        "topics": []
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "7cefe5ed9c1a8c667abe35ea086fe274fde5f6f9",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 27486,
+        "used_chars": 26848
+      },
+      "analysis": {
+        "summary_ja": "Reverse API Engineerは、任意のウェブサイトを閲覧またはAIエージェントに操作させることで通信をキャプチャし、クリーンで型付されたAPIクライアントを生成するツールです。",
+        "capabilities": [
+          {
+            "text": "ウェブサイトのネットワークトラフィックをHARファイルにキャプチャする",
+            "evidence_section": "How it works"
+          },
+          {
+            "text": "Python、JavaScript、TypeScript、Go、Java、C#、PHP、Ruby、C、PowerShellなどの多様な言語で動作するAPIクライアントを生成する",
+            "evidence_section": "How it works"
+          },
+          {
+            "text": "エージェントモード、マニュアルモード、エンジニアモードの間で切り替えが可能",
+            "evidence_section": "Quick start"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "求人ページなどの検索機能から型付きAPIクライアントを生成する",
+            "basis": "README明記",
+            "evidence_section": "Use it from your coding agent"
+          },
+          {
+            "text": "Airbnbの検索結果から価格や評価を含むデータを取得するPythonクライアントを生成する",
+            "basis": "README明記",
+            "evidence_section": "RAE Desktop preview"
+          },
+          {
+            "text": "複数のサイトを一括処理して求人情報などのリストデータを効率的に取得する",
+            "basis": "README明記",
+            "evidence_section": "CLI"
+          }
+        ],
+        "first_trial": {
+          "goal": "インタラクティブセッションを起動してウェブサイトからAPIクライアントを生成する",
+          "steps": [
+            "reverse-api-engineer"
+          ],
+          "success_criteria": "ブラウザが開き、操作後にクライアントスクリプトやREADMEが生成される"
+        },
+        "evidence_sections": [
+          "How it works",
+          "RAE Desktop preview",
+          "Install",
+          "Use it from your coding agent",
+          "Quick start",
+          "Configuration",
+          "CLI",
+          "Output locations",
+          "Caveats",
+          "Development",
+          "License"
+        ],
+        "unconfirmed": [
+          "対応モデルの動作詳細や一部の高度な設定における完全な挙動"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": false,
+        "readme_sha": "7cefe5ed9c1a8c667abe35ea086fe274fde5f6f9",
+        "generated_at": "2026-12-25T10:37:37.271358+09:00"
       }
     },
     {
@@ -456,15 +467,15 @@
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars_total": 7889,
-      "forks_total": 779,
-      "stars_period": 2498,
+      "stars_total": 8058,
+      "forks_total": 796,
+      "stars_period": 2406,
       "api": {
         "default_branch": "main",
         "license": "Apache-2.0",
-        "updated_at": "2026-12-24T01:38:42Z",
+        "updated_at": "2026-12-25T01:34:18Z",
         "pushed_at": "2026-12-18T16:38:38Z",
-        "open_issues": 26,
+        "open_issues": 27,
         "archived": false,
         "size_kb": 543,
         "topics": [
@@ -529,96 +540,82 @@
     },
     {
       "rank": 7,
-      "full_name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "stars_total": 23207,
-      "forks_total": 3941,
-      "stars_period": 5794,
+      "full_name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars_total": 13077,
+      "forks_total": 1520,
+      "stars_period": 2416,
       "api": {
         "default_branch": "main",
-        "license": "Apache-2.0",
-        "updated_at": "2026-12-24T01:20:02Z",
-        "pushed_at": "2026-12-23T23:43:37Z",
-        "open_issues": 108,
+        "license": null,
+        "updated_at": "2026-12-25T01:33:53Z",
+        "pushed_at": "2026-12-23T20:18:15Z",
+        "open_issues": 134,
         "archived": false,
-        "size_kb": 342987,
-        "topics": [
-          "agent",
-          "ai",
-          "ai-penetration-testing",
-          "aof",
-          "autonomous-exploit-testing",
-          "cybersecurity",
-          "generative-ai",
-          "hacking",
-          "langchain",
-          "langgraph",
-          "llm",
-          "pentest",
-          "pentesting"
-        ]
+        "size_kb": 123677,
+        "topics": []
       },
       "readme": {
         "status": "ok",
-        "sha": "04ea862dac6a128d7181ffa377e318e2f288bfd5",
+        "sha": "e901b40b9d643a5f878157158759fa0a6d3e2909",
         "path": "README.md",
         "truncated": true,
-        "original_chars": 25650,
-        "used_chars": 22910
+        "original_chars": 1283,
+        "used_chars": 1282
       },
       "analysis": {
-        "summary_ja": "Decepticonは、レッドチーム向けの自律型ハッキングエージェントであり、実際の攻撃者のように偵察、悪用、権限昇格、横展開、C2などの現実的な攻撃チェーンを実行します。",
+        "summary_ja": "openai/pluginsリポジトリは、Codexプラグインの厳選されたサンプル集を提供するプロジェクトです。各プラグインはmanifestや関連ファイルを同梱しています。",
         "capabilities": [
           {
-            "text": "偵察から悪用、権限昇格、横展開、C2に至るまでの現実的な攻撃チェーンを実行する",
-            "evidence_section": "What is Decepticon?"
+            "text": "プラグインの構成として必須のmanifestや、スキル、コマンド、フックなどの補助ファイルを配置できる。",
+            "evidence_section": "README冒頭"
           },
           {
-            "text": "永続的なtmuxセッションと自動プロンプト検知によりインタラクティブなコマンド実行を行う",
-            "evidence_section": "Why Decepticon?"
+            "text": "マーケットプレイス定義ファイルを通じて標準のプラグインディレクトリやAPIキーログインユーザー向けの設定を行える。",
+            "evidence_section": "README冒頭"
           },
           {
-            "text": "管理プレーンから分離された専用の運用ネットワーク上でKali Linuxサンドボックスを稼働させる",
-            "evidence_section": "Why Decepticon?"
+            "text": "Figma、Notion、iOS/macOS/Webアプリ開発、Expo、Netlifyなどの多様なプラグインサンプルが含まれている。",
+            "evidence_section": "README冒頭"
           }
         ],
         "use_cases": [
           {
-            "text": "オペレーターが承認したターゲットとルール（RoE）に基づいて、自律的な侵入テストやレッドチーム演習を実施する",
+            "text": "Figmaプラグインを利用してデザインシステムやコード生成の連携を行う。",
             "basis": "README明記",
-            "evidence_section": "What is Decepticon?"
+            "evidence_section": "README冒頭"
           },
           {
-            "text": "カスタムオーケストレーターや研究インテグレーションのためにPythonのクライアントSDKとして組み込む",
+            "text": "Notionプラグインを活用して計画立案やナレッジキャプチャを行う。",
             "basis": "README明記",
-            "evidence_section": "Use as a library (pip)"
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "iOSやmacOS向けのアプリ開発においてSwiftUIの実装やデバッグ支援を受ける。",
+            "basis": "README明記",
+            "evidence_section": "README冒頭"
           }
         ],
         "first_trial": {
-          "goal": "OSS版のリリースをインストールし、Docker ComposeでローカルサービスとターミナルCLIを起動する",
+          "goal": "リポジトリの構造を確認する",
           "steps": [
-            "curl -fsSL https://decepticon.red/install -o /tmp/decepticon-install.sh",
-            "less /tmp/decepticon-install.sh",
-            "bash /tmp/decepticon-install.sh",
-            "decepticon onboard",
-            "decepticon"
+            "リポジトリの内容をローカルにクローンまたは確認し、plugins/ディレクトリ以下の構成を眺める。"
           ],
-          "success_criteria": "コアスタックが起動し、インタラクティブなターミナルCLIに接続できること"
+          "success_criteria": "plugins/ディレクトリの中に各種プラグインのフォルダが存在することを確認できる。"
         },
         "evidence_sections": [
-          "What is Decepticon?",
-          "Why Decepticon?",
-          "Install",
-          "Use as a library (pip)"
+          "README冒頭"
         ],
-        "unconfirmed": [],
+        "unconfirmed": [
+          "詳細なインストールコマンドや実行コマンドはREADMEに記載されていない。"
+        ],
         "status": "ok",
         "model": "gemini-3.5-flash-lite",
-        "cached": false,
-        "readme_sha": "04ea862dac6a128d7181ffa377e318e2f288bfd5",
-        "generated_at": "2026-12-24T10:44:06.999121+09:00"
+        "cached": true,
+        "readme_sha": "e901b40b9d643a5f878157158759fa0a6d3e2909",
+        "generated_at": "2026-09-11T08:21:09.202737+09:00"
       }
     },
     {
@@ -627,17 +624,17 @@
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
-      "stars_total": 34708,
-      "forks_total": 1129,
-      "stars_period": 11651,
+      "stars_total": 36180,
+      "forks_total": 1174,
+      "stars_period": 11887,
       "api": {
         "default_branch": "main",
         "license": "AGPL-3.0",
-        "updated_at": "2026-12-24T01:43:38Z",
-        "pushed_at": "2026-12-23T13:32:36Z",
-        "open_issues": 228,
+        "updated_at": "2026-12-25T01:37:00Z",
+        "pushed_at": "2026-12-24T20:07:30Z",
+        "open_issues": 200,
         "archived": false,
-        "size_kb": 68875,
+        "size_kb": 70413,
         "topics": [
           "gpui",
           "process-manager",
@@ -650,241 +647,314 @@
       },
       "readme": {
         "status": "ok",
-        "sha": "9b2e72f7f2cd72ef2207825ca57e6de4a65fd98a",
+        "sha": "205d64184ad5fbf234a82cc8d1fc201b22940561",
         "path": "README.md",
         "truncated": true,
         "original_chars": 15961,
         "used_chars": 12499
       },
       "analysis": {
-        "summary_ja": "Argusは、RustとGPUI Kitをベースに構築された高速で現代的なWindows向けのタスクマネージャーです。",
+        "summary_ja": "Argusは、RustとGPUI Kitをベースに構築された、高速でモダンなWindows向けのタスクマネージャーです。",
         "capabilities": [
           {
-            "text": "プロセスの一覧表示、検索、ソート、優先度やCPUコアの調整、リソースリークの可能性があるプログラムの表示機能",
-            "evidence_section": "特性"
+            "text": "プロセス、性能、履歴、ファイル占有などを効率的に確認・管理できる。",
+            "evidence_section": "✨ 特性"
           },
           {
-            "text": "CPUのコア別周波数、温度、消費電力、ネットワーク速度、メモリ、ディスク、GPUのパフォーマンス詳細表示機能",
-            "evidence_section": "特性"
+            "text": "システム起動時に自動適用されるルールの設定や、接続とポートの確認ができる。",
+            "evidence_section": "✨ 特性"
           },
           {
-            "text": "ファイルやフォルダをドラッグしてそれを占有しているプロセスをリストアップするファイル占有確認機能",
-            "evidence_section": "特性"
+            "text": "AIアクセス機能により、MCPを通じてプロセスやパフォーマンス情報をクエリできる。",
+            "evidence_section": "✨ 特性"
           }
         ],
         "use_cases": [
           {
-            "text": "システムの動作が重いときに、リソースを大量に消費しているプロセスやリソースリークのあるプログラムを素早く特定して停止する",
+            "text": "ファイルやフォルダをウィンドウにドラッグして、それを占有しているプロセスを特定する。",
             "basis": "README明記",
-            "evidence_section": "特性"
+            "evidence_section": "✨ 特性"
           },
           {
-            "text": "ファイルが別プロセスにロックされて削除できない場合に、原因となっているプロセスを特定して対処する",
+            "text": "過去のリソース使用状況の履歴から、特定の時刻に最も負荷をかけていたプロセスを振り返る。",
             "basis": "README明記",
-            "evidence_section": "特性"
+            "evidence_section": "✨ 特性"
           },
           {
-            "text": "過去のパフォーマンス履歴のタイムラインから、特定の時刻に忙しかったプロセスを後から振り返る",
+            "text": "CPUの温度や功耗、ディスクの健康状態（SMART）などのハードウェア詳細を監視する。",
             "basis": "README明記",
-            "evidence_section": "特性"
+            "evidence_section": "✨ 特性"
           }
         ],
         "first_trial": {
-          "goal": "リポジトリのソースコードから開発モードでArgusを起動する",
+          "goal": "ソースコードから開発モードでアプリケーションを起動する",
           "steps": [
-            "リポジトリのルートディレクトリでPowerShellを開く",
+            "PowerShellを開く",
             ".\\start.bat を実行する"
           ],
-          "success_criteria": "開発モードでアプリケーションが起動し、Rustやリソースファイルの変更時に自動コンパイルと再起動が行われること"
+          "success_criteria": "開発モードでビルドが実行され、アプリケーションが起動すること"
         },
         "evidence_sections": [
-          "特性",
-          "从源码构建"
+          "README冒頭",
+          "⚡ 与系统任务管理器对比",
+          "✨ 特性",
+          "📦 下载",
+          "🔒 隐私政策",
+          "💻 系统要求",
+          "🔑 快捷键",
+          "📚 文档",
+          "💬 交流与反馈",
+          "🔧 从源码构建",
+          "🤝 参与贡献",
+          "🧭 路线图",
+          "🙏 致谢",
+          "⭐ Star 趋势与认可",
+          "📄 许可证"
         ],
         "unconfirmed": [
-          "実際のビルドおよび実行時に依存する外部ハードウェアセンサーの詳細な動作状況"
+          "AIアクセス機能の詳細な設定手順や対応している具体的なAIクライアント",
+          "リリース版の具体的なインストール手順"
         ],
         "status": "ok",
         "model": "gemini-3.5-flash-lite",
-        "cached": true,
-        "readme_sha": "9b2e72f7f2cd72ef2207825ca57e6de4a65fd98a",
-        "generated_at": "2026-12-23T10:37:22.788944+09:00"
+        "cached": false,
+        "readme_sha": "205d64184ad5fbf234a82cc8d1fc201b22940561",
+        "generated_at": "2026-12-25T10:37:42.246891+09:00"
       }
     },
     {
       "rank": 9,
-      "full_name": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "full_name": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
-      "stars_total": 8659,
-      "forks_total": 860,
-      "stars_period": 2748,
+      "stars_total": 43437,
+      "forks_total": 6836,
+      "stars_period": 3183,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-12-24T01:44:05Z",
-        "pushed_at": "2026-12-23T04:26:08Z",
-        "open_issues": 7,
+        "updated_at": "2026-12-25T01:33:33Z",
+        "pushed_at": "2026-12-24T16:55:41Z",
+        "open_issues": 105,
         "archived": false,
-        "size_kb": 49794,
-        "topics": []
-      },
-      "readme": {
-        "status": "ok",
-        "sha": "c39db3c6906b75e424c424cae016a9c5af5a5064",
-        "path": "README.md",
-        "truncated": true,
-        "original_chars": 21500,
-        "used_chars": 20862
-      },
-      "analysis": {
-        "summary_ja": "Reverse API Engineerは、任意のウェブサイトを閲覧またはAIエージェントに操作させることでトラフィックをHARファイルとしてキャプチャし、使用されているエンドポイントのクリーンで型付きのAPIクライアントを自動生成するツールです。",
-        "capabilities": [
-          {
-            "text": "ウェブサイトのネットワークトラフィックをHARファイルとしてキャプチャする",
-            "evidence_section": "How it works"
-          },
-          {
-            "text": "Python、JavaScript、TypeScript、Go、Java、C#、PHP、Ruby、C、PowerShellなど複数の言語でAPIクライアントを生成する",
-            "evidence_section": "How it works"
-          },
-          {
-            "text": "マニュアル操作、AIエージェントによる自動キャプチャ、過去のキャプチャからの再生成モードを備える",
-            "evidence_section": "Quick start"
-          }
-        ],
-        "use_cases": [
-          {
-            "text": "求人情報の検索ページなどのウェブサイトから、型付きのAPIクライアントを自動生成する",
-            "basis": "README明記",
-            "evidence_section": "Use it from your coding agent"
-          },
-          {
-            "text": "Airbnbなどの検索操作の記録から、価格や評価を含むデータを取得するPythonクライアントを生成する",
-            "basis": "README明記",
-            "evidence_section": "RAE Desktop preview"
-          },
-          {
-            "text": "ローカルのOllamaを使ったモデルと組み合わせ、機密データを隠蔽した状態で安全にAPIクライアントを生成する",
-            "basis": "提案",
-            "evidence_section": "Isolated runs"
-          }
-        ],
-        "first_trial": {
-          "goal": "コマンドラインから対話形式でAPIクライアントの生成を試す",
-          "steps": [
-            "reverse-api-engineer",
-            "fetch all apple jobs from their careers page"
-          ],
-          "success_criteria": "ブラウザが起動し、操作後にAPIクライアントのスクリプトが出力されること"
-        },
-        "evidence_sections": [
-          "How it works",
-          "RAE Desktop preview",
-          "Install",
-          "Use it from your coding agent",
-          "Quick start",
-          "Configuration",
-          "Isolated runs",
-          "CLI",
-          "Output locations",
-          "Caveats",
-          "Development",
-          "License"
-        ],
-        "unconfirmed": [
-          "サポートされていないプラットフォーム（Intel macOSや32ビットWindows）における暗号化依存関係の動作詳細"
-        ],
-        "status": "ok",
-        "model": "gemini-3.5-flash-lite",
-        "cached": false,
-        "readme_sha": "c39db3c6906b75e424c424cae016a9c5af5a5064",
-        "generated_at": "2026-12-24T10:44:13.877814+09:00"
-      }
-    },
-    {
-      "rank": 10,
-      "full_name": "commaai/openpilot",
-      "url": "https://github.com/commaai/openpilot",
-      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "language": "Python",
-      "stars_total": 66660,
-      "forks_total": 11703,
-      "stars_period": 1937,
-      "api": {
-        "default_branch": "master",
-        "license": "MIT",
-        "updated_at": "2026-12-24T01:43:54Z",
-        "pushed_at": "2026-12-24T01:19:15Z",
-        "open_issues": 246,
-        "archived": false,
-        "size_kb": 1954474,
+        "size_kb": 112738,
         "topics": [
-          "advanced-driver-assistance-systems",
-          "driver-assistance-systems",
-          "robotics"
+          "ai-agent",
+          "algorithmic-trading",
+          "backtesting",
+          "fintech",
+          "llm",
+          "mcp",
+          "multi-agent",
+          "python",
+          "quantitative-finance",
+          "trading"
         ]
       },
       "readme": {
         "status": "ok",
-        "sha": "ae850e51a2a814811a1443fb7fbb492915093ebc",
+        "sha": "642036d3197cb1f7d55f875e8722c64e28d2a401",
         "path": "README.md",
         "truncated": true,
-        "original_chars": 8018,
-        "used_chars": 7715
+        "original_chars": 135547,
+        "used_chars": 6199
       },
       "analysis": {
-        "summary_ja": "openpilotはロボット工学向けのオペレーティングシステムであり、325台以上の対応車種でドライバー支援システムをアップグレードします。",
+        "summary_ja": "Vibe-Tradingは、AIエージェントを活用して総合的なトレーディングやバックテスト、アルゴリズム取引を行うための個人用トレーディングエージェントです。",
         "capabilities": [
           {
-            "text": "325台以上の対応車種において、ドライバー支援システムをアップグレードする機能",
-            "evidence_section": "README冒頭"
+            "text": "自然言語によるバックテストの実行と買い持ちとの比較レポート作成",
+            "evidence_section": "⚡ Quick Example"
           },
           {
-            "text": "道路側のカメラ、CAN、GPS、IMU、磁力計、熱センサー、クラッシュ、OSログを記録する機能",
-            "evidence_section": "User Data and comma Account"
+            "text": "ターミナルを通じたインタラクティブなCLI操作とモデルプロバイダーの設定",
+            "evidence_section": "🚀 Quick Start"
+          },
+          {
+            "text": "株式の比較や取引履歴の分析、投資委員会の実行などのサンプル機能",
+            "evidence_section": "💡 Examples"
           }
         ],
         "use_cases": [
           {
-            "text": "対応車種に組み込んでドライバー支援システムを利用する",
+            "text": "BTC-USDTの移動平均クロスオーバーのバックテストを実施し、最大ドローダウンを報告する",
             "basis": "README明記",
-            "evidence_section": "Using openpilot in a car"
+            "evidence_section": "⚡ Quick Example"
           },
           {
-            "text": "対応デバイスを通じてカスタムソフトウェアのURLを入力し、オープンソースの動作環境を構築する",
+            "text": "AAPLとMSFTの株価パフォーマンスを比較し、リターンのギャップが大きい月を特定する",
             "basis": "README明記",
-            "evidence_section": "Using openpilot in a car"
+            "evidence_section": "💡 Examples"
+          },
+          {
+            "text": "エクスポートした取引履歴を分析して自身のトレードをレビューする",
+            "basis": "README明記",
+            "evidence_section": "💡 Examples"
           }
         ],
         "first_trial": {
-          "goal": "クイックスタート用のコマンドを実行して初期設定を行う",
+          "goal": "パッケージをインストールし、初期設定を行ってインタラクティブCLIを開くこと",
           "steps": [
-            "bash <(curl -fsSL openpilot.comma.ai) を実行する"
+            "pip install vibe-trading-ai",
+            "vibe-trading init",
+            "vibe-trading"
           ],
-          "success_criteria": "インストール用スクリプトが正常に実行されること"
+          "success_criteria": "インタラクティブCLIが起動し、エージェントを利用できる状態になること"
         },
         "evidence_sections": [
           "README冒頭",
-          "Using openpilot in a car",
-          "Branches",
-          "To start developing openpilot",
-          "Safety and Testing"
+          "📰 News",
+          "✨ Key Features",
+          "⚡ Quick Example",
+          "🚀 Quick Start",
+          "💡 Examples"
         ],
         "unconfirmed": [
-          "対応車種の具体的な車種リストの詳細",
-          "対応ハードウェアごとの詳細なセットアップ手順"
+          "Dockerを使ったWebアプリ起動の完全な手順（README内で途切れているため）"
         ],
         "status": "ok",
         "model": "gemini-3.5-flash-lite",
         "cached": false,
-        "readme_sha": "ae850e51a2a814811a1443fb7fbb492915093ebc",
-        "generated_at": "2026-12-24T10:44:16.502429+09:00"
+        "readme_sha": "642036d3197cb1f7d55f875e8722c64e28d2a401",
+        "generated_at": "2026-12-25T10:37:47.566871+09:00"
+      }
+    },
+    {
+      "rank": 10,
+      "full_name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars_total": 54919,
+      "forks_total": 7852,
+      "stars_period": 3231,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2026-12-25T01:25:25Z",
+        "pushed_at": "2026-12-24T19:20:31Z",
+        "open_issues": 22,
+        "archived": false,
+        "size_kb": 601062,
+        "topics": [
+          "agent-skills",
+          "agentic-skills",
+          "ai-agent-skills",
+          "ai-agents",
+          "ai-coding",
+          "ai-workflows",
+          "antigravity",
+          "antigravity-skills",
+          "claude-code",
+          "claude-code-skills",
+          "codex-cli",
+          "codex-skills",
+          "cursor",
+          "cursor-skills",
+          "developer-tools",
+          "gemini-cli",
+          "gemini-skills",
+          "kiro",
+          "mcp",
+          "skill-library"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "abbcafde621439c4fdbbb0a48a1908f79a6d7c45",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 195182,
+        "used_chars": 5835
+      },
+      "analysis": {
+        "summary_ja": "Agentic Awesome Skills (AAS) は、AIコーディングエージェント向けに3,946種類以上の導入可能なスキルを提供するライブラリです。各スキルファイルを通じて、プルリクエストのレビューやデータベース移行の計画など、タスクを遂行するための再現可能な手順をエージェントに与えることができます。",
+        "capabilities": [
+          {
+            "text": "3,946種類以上のAIコーディングエージェント向け導入可能スキルの提供",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "AAS Coreによるローカルカタログの探索、エージェント主導の選択、スタック検証、プランプレビューのサポート",
+            "evidence_section": "About the project"
+          },
+          {
+            "text": "Cursor、VS Code、Claude Code、CodexなどのリモートMCPクライアント接続によるフルカタログへの読み取り専用アクセス",
+            "evidence_section": "Start here"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "ウェブサイトのアクセシビリティ監査に適したスキルの選定と活用",
+            "basis": "README明記",
+            "evidence_section": "Start here"
+          },
+          {
+            "text": "プルリクエストのレビュー業務をAIエージェントに実行させるためのスキル適用",
+            "basis": "README明記",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "データベース移行計画の立案作業をAIエージェントに補助させるためのスキル利用",
+            "basis": "README明記",
+            "evidence_section": "README冒頭"
+          }
+        ],
+        "first_trial": {
+          "goal": "AAS Coreをローカルで実行またはリモートMCPクライアントに接続してカタログを利用する",
+          "steps": [
+            "リポジトリのリリースチェックアウトを準備する",
+            "Cursor、VS Code、Claude Code、CodexいずれかのリモートMCPクライアントを接続する"
+          ],
+          "success_criteria": "MCPクライアントやローカル環境からカタログにアクセスできるようになること"
+        },
+        "evidence_sections": [
+          "README冒頭",
+          "Start here",
+          "About the project",
+          "Installation"
+        ],
+        "unconfirmed": [
+          "具体的なCLIのインストールコマンドや実行コマンドの詳細な手順 (Installationセクション以降の記載が途切れているため)"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": false,
+        "readme_sha": "abbcafde621439c4fdbbb0a48a1908f79a6d7c45",
+        "generated_at": "2026-12-25T10:37:51.026035+09:00"
       }
     }
   ],
   "zenn": [
+    {
+      "title": "チームビルディングとしての雑談のすすめ",
+      "url": "https://zenn.dev/gonsee/articles/28b252377563f5",
+      "author": "gonsee",
+      "published": "Thu, 24 Dec 2026 03:21:08 GMT",
+      "summary": "これは TimeTree Advent Calendar 2026 の24日目の記事です。 最新恋愛リアリティーショーの紹介、エルデンリングの進捗、フリマで中身のわからないスーファミカセットを買った話、チャリで浜名湖一周、知らないアイドルの生誕祭に行った話、内窓施工の利点… これらはすべて弊社iOSチームの定例会議で最近出た話題です。 TimeTreeではカレンダー共有サービス「TimeTree」を開発・運用していますが、各メンバーはいくつもあるプロジェクトのどこかに所属して"
+    },
+    {
+      "title": "社内でローカルLLMを構築して使ってみた話",
+      "url": "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
+      "author": "kenshiro",
+      "published": "Thu, 24 Dec 2026 02:39:11 GMT",
+      "summary": "ど根性〜 VCRSTORY面白いですよね。 ケンシロウです。 この記事は \"株式会社GENDA アドベントカレンダー2026 24日目\" の記事です。 7月末にありました情シスSlack7周年でお話しした内容です。 1.背景 2.構築 3.使ってみた 4.まとめ 夏頃に、社内でいろんなモデルが使われてたころ、 「ローカルLLMって実際どうなんだ」みたいな話になりました。 当時は現在のようなテンペストや読み込ませるデータをどうするかみたいな話はあまり無かったのですが、今後のため"
+    },
+    {
+      "title": "コーディングエージェントとライブラリの進化",
+      "url": "https://zenn.dev/sisiodos/articles/25b075a80f269f",
+      "author": "sisiodos",
+      "published": "Thu, 24 Dec 2026 01:21:11 GMT",
+      "summary": "コーディングエージェントを使って複数のソフトウェアを並行して開発していると、興味深い問題に遭遇する。 エージェントは既存のライブラリを利用するよりも、直接実装することを選ぶ場合がある。 従来、ソフトウェア開発において、ライブラリによるコードの再利用には強い経済的な動機があった。同じ処理を何度も実装することには、人間の時間と労力が必要だったからだ。 しかし、コーディングエージェントによってコード生成の限界費用が低下すると、この前提が変わる。 既存ライブラリの仕様を調べ、制約を理"
+    },
+    {
+      "title": "暗黙知をAIで言語化する",
+      "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
+      "author": "ukita",
+      "published": "Wed, 23 Dec 2026 15:00:06 GMT",
+      "summary": "こんにちは、株式会社松尾研究所データサイエンティストディレクターの浮田です。本記事は、松尾研究所 Advent Calendar 2026の記事です。 Andrej Karpathyは2025年に、AIによる自動化の鍵は 検証可能性（Verifiability） にあると指摘しています。結果の良し悪しを低コストで繰り返し検証できるタスクほど、AIによる自動化が進みやすいという主張です。 一方、人間は良し悪しを判断できても、その判断基準をうまく言語化できないことが多々あります。"
+    },
     {
       "title": "フロントエンドテストを速くしたいならVitestの設定を見直そう",
       "url": "https://zenn.dev/socialplus/articles/a06277d632f76d",
@@ -935,32 +1005,11 @@
       "summary": "GitHub Actions の macOS runner は実行単価が高く、PR ごとにビルドやテストを回すと CI の費用がかさみます。ビルドやテストの頻度を維持しながら、CI の費用を抑える方法はないでしょうか。 普段使っている Mac で GitHub Actions の self-hosted runner を動かします。ただし、普段の開発で使う認証情報や作業ファイルを CI から分けるため、同じ Mac に CI 用のユーザを作り、そのユーザの権限でジョブを実行し"
     },
     {
-      "title": "セキュリティの一次調査を AWS Ops Agent で自動化させた話",
-      "url": "https://zenn.dev/mixi/articles/90f6da7f10c25c",
-      "author": "Nagattyo",
-      "published": "Tue, 22 Dec 2026 10:31:58 GMT",
-      "summary": "この記事は MIXI DEVELOPERS Advent Calendar 2026 の 19 日目の記事です。 ライブエクスペリエンス事業本部 企画推進部の @putcho01 です。 ライブエクスペリエンス事業本部は、MIXI のスポーツや音楽などのエンターテインメント領域のリアル体験およびデジタル事業を推進する組織です。 普段はエンジニアとしてスポーツクラブの公式アプリの開発をメインに行なっています。 担当している公式アプリの AWS アカウントでは、IAM ユーザーで"
-    },
-    {
-      "title": "データアナリストがAIを使って分析している所感（2026年12月バージョン）",
-      "url": "https://zenn.dev/dmmdata/articles/6d5f2751d78780",
-      "author": "hanata",
-      "published": "Tue, 22 Dec 2026 10:02:54 GMT",
-      "summary": "この記事はDMM Data Blog Advent Calendar 2026の22日目の記事です。 データアナリストとして仕事を始めて5年が経ちました。 入社当初はSQLの書き方を覚え、pandasを使ったデータ加工の方法を覚え、少しでもグラフの見栄えを良くしようとmatplotlibの使い方をひたすらググっていました。 ちょうど1年目の研修が終わる頃に、GitHub Copilotが出てきて、当時は「これでmatplotlibの使い方をいちいち覚えたり調べたりしなくて済む"
-    },
-    {
       "title": "さようならRails",
       "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
       "author": "iototaku",
       "published": "Tue, 22 Dec 2026 09:10:40 GMT",
       "summary": "13年間Railsで動かしてきた落し物ドットコムを、Codexに頼んでGoに書き換えた。 全面移行を指示してから本番で動くまでに約2時間半程度しかかからず、画面デザインの軽微な不具合も翌日までに解消された。 Webもバックグラウンド処理も、Fargateの最小構成（0.25 vCPU、512 MiB）のタスク1つに収まった。CPUとメモリの割り当てはともに80%減り、Savings Plansの単価で月に約4,570円分の削減になる。 移行前後の各8時間で比べると、平均メモリ"
-    },
-    {
-      "title": "AIには「失礼に頼んだほうがいい説」「専門家だと名乗らせた方がいい説」今のClaudeで確かめてみた",
-      "url": "https://zenn.dev/sdb_blog/articles/ai-politeness-persona",
-      "author": "yazaki0211",
-      "published": "Tue, 22 Dec 2026 09:00:06 GMT",
-      "summary": "こんにちは！SDBの矢崎です！ Social Databank Advent Calendar 2026 22日目です！ 皆さん、仕事でもプライベートでもAIを頻繁に使ってらっしゃると思いますが、頼み方ってどれくらい意識してますか？私は性格上、たとえAIでもどうしても人として扱ってしまうので、ほぼ必ず丁寧語で会話してます。でも、社内の他の人のAIへの頼み方を見てみると、かなり人によってまちまち、という感じでした。 その時ふと、「AIには失礼な口調で頼むと正答率が上がる」という"
     },
     {
       "title": "型チェック・Lint・整形をRust製に替えたら、検査時間が6分から1分半になった話（tsrs・Oxlint・Oxfmt）",
@@ -989,13 +1038,6 @@
       "author": "Ryo Katsuma",
       "published": "Tue, 22 Dec 2026 02:00:05 GMT",
       "summary": "この記事は MOSH Advent Calendar 2026 の22日目の記事です。 プロダクト開発部の勝間（@ryo_katsuma）です。MOSHに入社して約1年半が経ちました。普段は開発チームのリードをしていて、マネジメント業務とエンジニアリング業務を1:1の時間配分で過ごしています。 昨年のアドベントカレンダーでは、転職して4ヶ月、開発チームのリードを任されてやってきたことという記事を書きましたが、今年はAIエージェントとの仕事の進め方について書こうと思います。 エ"
-    },
-    {
-      "title": "開発パイプラインと内製コーディングエージェントの現在",
-      "url": "https://zenn.dev/xtm_blog/articles/inhouse-coding-agent-now",
-      "author": "laiso",
-      "published": "Tue, 22 Dec 2026 01:51:59 GMT",
-      "summary": "この記事は「クロステック・マネジメント（京都芸術大学） Advent Calendar 2026」の22日目の記事です。 クロステック・マネジメントでは12月1日から25日まで、メンバーが日々の開発や業務を通じて得た技術的な知見、AI活用の取り組みなどを発信しています。他の記事もぜひご覧ください！ 9 月の記事「なぜエージェントハーネスで開発パイプラインを作っているのか」で、私たちがプロダクトを作るエージェントを内製する理由を書きました。エージェントにどの順番で何をやってもら"
     },
     {
       "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
@@ -1027,15 +1069,14 @@
     }
   ],
   "common_terms": [
-    "claude",
     "code",
-    "agent",
+    "claude",
     "rust",
+    "codex",
     "engineer",
     "api",
-    "typescript",
-    "codex",
-    "llm"
+    "llm",
+    "typescript"
   ],
   "ai_analysis": {
     "enabled": true,

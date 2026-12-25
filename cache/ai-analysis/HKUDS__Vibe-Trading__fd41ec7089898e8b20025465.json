@@ -1,0 +1,59 @@
+{
+  "summary_ja": "Vibe-Tradingは、AIエージェントを活用して総合的なトレーディングやバックテスト、アルゴリズム取引を行うための個人用トレーディングエージェントです。",
+  "capabilities": [
+    {
+      "text": "自然言語によるバックテストの実行と買い持ちとの比較レポート作成",
+      "evidence_section": "⚡ Quick Example"
+    },
+    {
+      "text": "ターミナルを通じたインタラクティブなCLI操作とモデルプロバイダーの設定",
+      "evidence_section": "🚀 Quick Start"
+    },
+    {
+      "text": "株式の比較や取引履歴の分析、投資委員会の実行などのサンプル機能",
+      "evidence_section": "💡 Examples"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "BTC-USDTの移動平均クロスオーバーのバックテストを実施し、最大ドローダウンを報告する",
+      "basis": "README明記",
+      "evidence_section": "⚡ Quick Example"
+    },
+    {
+      "text": "AAPLとMSFTの株価パフォーマンスを比較し、リターンのギャップが大きい月を特定する",
+      "basis": "README明記",
+      "evidence_section": "💡 Examples"
+    },
+    {
+      "text": "エクスポートした取引履歴を分析して自身のトレードをレビューする",
+      "basis": "README明記",
+      "evidence_section": "💡 Examples"
+    }
+  ],
+  "first_trial": {
+    "goal": "パッケージをインストールし、初期設定を行ってインタラクティブCLIを開くこと",
+    "steps": [
+      "pip install vibe-trading-ai",
+      "vibe-trading init",
+      "vibe-trading"
+    ],
+    "success_criteria": "インタラクティブCLIが起動し、エージェントを利用できる状態になること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "📰 News",
+    "✨ Key Features",
+    "⚡ Quick Example",
+    "🚀 Quick Start",
+    "💡 Examples"
+  ],
+  "unconfirmed": [
+    "Dockerを使ったWebアプリ起動の完全な手順（README内で途切れているため）"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "642036d3197cb1f7d55f875e8722c64e28d2a401",
+  "generated_at": "2026-12-25T10:37:47.566871+09:00"
+}

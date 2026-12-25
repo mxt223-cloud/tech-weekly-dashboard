@@ -1,0 +1,62 @@
+{
+  "summary_ja": "Reverse API Engineerは、任意のウェブサイトを閲覧またはAIエージェントに操作させることで通信をキャプチャし、クリーンで型付されたAPIクライアントを生成するツールです。",
+  "capabilities": [
+    {
+      "text": "ウェブサイトのネットワークトラフィックをHARファイルにキャプチャする",
+      "evidence_section": "How it works"
+    },
+    {
+      "text": "Python、JavaScript、TypeScript、Go、Java、C#、PHP、Ruby、C、PowerShellなどの多様な言語で動作するAPIクライアントを生成する",
+      "evidence_section": "How it works"
+    },
+    {
+      "text": "エージェントモード、マニュアルモード、エンジニアモードの間で切り替えが可能",
+      "evidence_section": "Quick start"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "求人ページなどの検索機能から型付きAPIクライアントを生成する",
+      "basis": "README明記",
+      "evidence_section": "Use it from your coding agent"
+    },
+    {
+      "text": "Airbnbの検索結果から価格や評価を含むデータを取得するPythonクライアントを生成する",
+      "basis": "README明記",
+      "evidence_section": "RAE Desktop preview"
+    },
+    {
+      "text": "複数のサイトを一括処理して求人情報などのリストデータを効率的に取得する",
+      "basis": "README明記",
+      "evidence_section": "CLI"
+    }
+  ],
+  "first_trial": {
+    "goal": "インタラクティブセッションを起動してウェブサイトからAPIクライアントを生成する",
+    "steps": [
+      "reverse-api-engineer"
+    ],
+    "success_criteria": "ブラウザが開き、操作後にクライアントスクリプトやREADMEが生成される"
+  },
+  "evidence_sections": [
+    "How it works",
+    "RAE Desktop preview",
+    "Install",
+    "Use it from your coding agent",
+    "Quick start",
+    "Configuration",
+    "CLI",
+    "Output locations",
+    "Caveats",
+    "Development",
+    "License"
+  ],
+  "unconfirmed": [
+    "対応モデルの動作詳細や一部の高度な設定における完全な挙動"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "7cefe5ed9c1a8c667abe35ea086fe274fde5f6f9",
+  "generated_at": "2026-12-25T10:37:37.271358+09:00"
+}

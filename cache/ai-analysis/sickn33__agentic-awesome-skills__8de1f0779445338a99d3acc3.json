@@ -1,0 +1,56 @@
+{
+  "summary_ja": "Agentic Awesome Skills (AAS) は、AIコーディングエージェント向けに3,946種類以上の導入可能なスキルを提供するライブラリです。各スキルファイルを通じて、プルリクエストのレビューやデータベース移行の計画など、タスクを遂行するための再現可能な手順をエージェントに与えることができます。",
+  "capabilities": [
+    {
+      "text": "3,946種類以上のAIコーディングエージェント向け導入可能スキルの提供",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "AAS Coreによるローカルカタログの探索、エージェント主導の選択、スタック検証、プランプレビューのサポート",
+      "evidence_section": "About the project"
+    },
+    {
+      "text": "Cursor、VS Code、Claude Code、CodexなどのリモートMCPクライアント接続によるフルカタログへの読み取り専用アクセス",
+      "evidence_section": "Start here"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "ウェブサイトのアクセシビリティ監査に適したスキルの選定と活用",
+      "basis": "README明記",
+      "evidence_section": "Start here"
+    },
+    {
+      "text": "プルリクエストのレビュー業務をAIエージェントに実行させるためのスキル適用",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "データベース移行計画の立案作業をAIエージェントに補助させるためのスキル利用",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "first_trial": {
+    "goal": "AAS Coreをローカルで実行またはリモートMCPクライアントに接続してカタログを利用する",
+    "steps": [
+      "リポジトリのリリースチェックアウトを準備する",
+      "Cursor、VS Code、Claude Code、CodexいずれかのリモートMCPクライアントを接続する"
+    ],
+    "success_criteria": "MCPクライアントやローカル環境からカタログにアクセスできるようになること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Start here",
+    "About the project",
+    "Installation"
+  ],
+  "unconfirmed": [
+    "具体的なCLIのインストールコマンドや実行コマンドの詳細な手順 (Installationセクション以降の記載が途切れているため)"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "abbcafde621439c4fdbbb0a48a1908f79a6d7c45",
+  "generated_at": "2026-12-25T10:37:51.026035+09:00"
+}

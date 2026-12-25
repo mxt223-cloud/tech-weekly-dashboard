@@ -1,0 +1,68 @@
+{
+  "summary_ja": "Argusは、RustとGPUI Kitをベースに構築された、高速でモダンなWindows向けのタスクマネージャーです。",
+  "capabilities": [
+    {
+      "text": "プロセス、性能、履歴、ファイル占有などを効率的に確認・管理できる。",
+      "evidence_section": "✨ 特性"
+    },
+    {
+      "text": "システム起動時に自動適用されるルールの設定や、接続とポートの確認ができる。",
+      "evidence_section": "✨ 特性"
+    },
+    {
+      "text": "AIアクセス機能により、MCPを通じてプロセスやパフォーマンス情報をクエリできる。",
+      "evidence_section": "✨ 特性"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "ファイルやフォルダをウィンドウにドラッグして、それを占有しているプロセスを特定する。",
+      "basis": "README明記",
+      "evidence_section": "✨ 特性"
+    },
+    {
+      "text": "過去のリソース使用状況の履歴から、特定の時刻に最も負荷をかけていたプロセスを振り返る。",
+      "basis": "README明記",
+      "evidence_section": "✨ 特性"
+    },
+    {
+      "text": "CPUの温度や功耗、ディスクの健康状態（SMART）などのハードウェア詳細を監視する。",
+      "basis": "README明記",
+      "evidence_section": "✨ 特性"
+    }
+  ],
+  "first_trial": {
+    "goal": "ソースコードから開発モードでアプリケーションを起動する",
+    "steps": [
+      "PowerShellを開く",
+      ".\\start.bat を実行する"
+    ],
+    "success_criteria": "開発モードでビルドが実行され、アプリケーションが起動すること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "⚡ 与系统任务管理器对比",
+    "✨ 特性",
+    "📦 下载",
+    "🔒 隐私政策",
+    "💻 系统要求",
+    "🔑 快捷键",
+    "📚 文档",
+    "💬 交流与反馈",
+    "🔧 从源码构建",
+    "🤝 参与贡献",
+    "🧭 路线图",
+    "🙏 致谢",
+    "⭐ Star 趋势与认可",
+    "📄 许可证"
+  ],
+  "unconfirmed": [
+    "AIアクセス機能の詳細な設定手順や対応している具体的なAIクライアント",
+    "リリース版の具体的なインストール手順"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "205d64184ad5fbf234a82cc8d1fc201b22940561",
+  "generated_at": "2026-12-25T10:37:42.246891+09:00"
+}
