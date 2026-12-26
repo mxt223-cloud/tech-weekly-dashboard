@@ -1,0 +1,53 @@
+{
+  "summary_ja": "Agentic Awesome Skills (AAS) は、AIコーディングエージェント向けに3,967件以上の再利用可能なスキルを提供するライブラリです。AAS Coreにより、ローカルカタログの探索、エージェントによる選択、プランのプレビュー機能などが追加されます。",
+  "capabilities": [
+    {
+      "text": "プルリクエストのレビューやデータベース移行の計画など、AIエージェントに反復可能なタスク実行方法を提供するSKILL.mdファイル群",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "ローカルカタログの探索、エージェントによる選択、スタック検証、プランプレビューを行うAAS Core機能の提供",
+      "evidence_section": "Release and distribution details"
+    },
+    {
+      "text": "Cursor、VS Code、Claude Code、CodexなどのリモートMCPクライアントとの接続による、カタログへの読み取り専用アクセス",
+      "evidence_section": "Start here"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "Webサイトのアクセシビリティ監査に適したスキルの選定",
+      "basis": "README明記",
+      "evidence_section": "Start here"
+    },
+    {
+      "text": "AIコーディングエージェントを使用したプルリクエストのレビュー効率化",
+      "basis": "提案",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "first_trial": {
+    "goal": "AAS Coreのローカル実行またはカタログの参照を確認する",
+    "steps": [
+      "公式のカタログサイト（https://aaskills.tech/core/）にアクセスしてトピック別にカタログを閲覧する",
+      "リポジトリ内のCATALOG.mdからインデックスを確認する",
+      "docs/users/getting-started.mdを参照してリリースチェックアウトの準備を行う"
+    ],
+    "success_criteria": "カタログの参照方法やローカル実行の準備手順を確認できること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Start here",
+    "About the project",
+    "Release and distribution details",
+    "Installation"
+  ],
+  "unconfirmed": [
+    "具体的なインストールや実行のための完全なコマンドライン手順（Installationセクション以降が記述されていないため）"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "d27cae03a8943151ae79f3271886d833b163926d",
+  "generated_at": "2026-12-26T10:31:07.959465+09:00"
+}

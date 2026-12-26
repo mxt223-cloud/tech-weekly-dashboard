@@ -1,0 +1,60 @@
+{
+  "summary_ja": "immich-app/immichは、高パフォーマンスなセルフホスト型写真および動画管理ソリューションです。モバイルアプリやウェブブラウザを通じて、写真や動画のアップロード、自動バックアップ、共有、顔認識やメタデータに基づく検索機能を提供します。",
+  "capabilities": [
+    {
+      "text": "写真や動画のアップロード、閲覧、重複防止機能",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "メタデータ、オブジェクト、顔、CLIPによる検索機能",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "マルチユーザー対応と管理機能",
+      "evidence_section": "Features"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "スマートフォンで撮影した写真や動画を自動でセルフホストサーバーにバックアップする",
+      "basis": "README明記",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "家族やパートナーとアルバムを共有して思い出の写真を楽しむ",
+      "basis": "README明記",
+      "evidence_section": "Features"
+    },
+    {
+      "text": "顔認識やタグ付け機能を使って大量のライブラリから特定の写真を素早く検索する",
+      "basis": "README明記",
+      "evidence_section": "Features"
+    }
+  ],
+  "first_trial": {
+    "goal": "デモ環境にアクセスしてアプリケーションの機能を試す",
+    "steps": [
+      "https://demo.immich.app にアクセスする",
+      "ログイン画面で指定されたメールアドレス（demo@immich.app）とパスワード（demo）を入力してログインする",
+      "モバイルアプリの場合はサーバーエンドポイントURLとして https://demo.immich.app を使用する"
+    ],
+    "success_criteria": "デモ環境にログインし、写真や動画の管理インターフェースを確認できること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Links",
+    "Demo",
+    "Features",
+    "Translations",
+    "Repository activity",
+    "Contributors"
+  ],
+  "unconfirmed": [
+    "詳細なインストール手順や具体的なコマンド（Docker等の利用方法など）はREADME本体に記載されておらず、外部ドキュメントサイトへのリンクとなっているため確認できません。"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "193a72d1b010787afc308648721f126bac0b5148",
+  "generated_at": "2026-12-26T10:31:12.143021+09:00"
+}

@@ -1,6 +1,6 @@
-# Tech Daily — 2026-12-25
+# Tech Daily — 2026-12-26
 
-生成日時: 2026-12-25T10:37:51.147485+09:00  
+生成日時: 2026-12-26T10:31:12.256163+09:00  
 AI分析: 10/10件成功（gemini-3.5-flash-lite）
 
 
@@ -9,7 +9,7 @@ AI分析: 10/10件成功（gemini-3.5-flash-lite）
 **概要:** Cineticは、コーディングエージェント向けのモーションデザインおよびローンチムービー制作スキル（Cinetic v3）です。スクリプトの作成、アートワークのアニメーション、音楽の編集、エクスポートの確認などをエージェントに指示して実行できます。
 
 - 言語: TypeScript
-- 今週のスター: 9476
+- 今週のスター: 9306
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -46,7 +46,7 @@ AI分析: 10/10件成功（gemini-3.5-flash-lite）
 **概要:** 3FS (Fire-Flyer File System) は、AIの学習および推論ワークロードの課題に対処するために設計された、高性能な分散ファイルシステムです。最新のSSDとRDMAネットワークを活用し、大規模なスループットと一貫性を提供します。
 
 - 言語: C++
-- 今週のスター: 2094
+- 今週のスター: 2137
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -88,86 +88,14 @@ AI分析: 10/10件成功（gemini-3.5-flash-lite）
 
 
 
-## 3. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
-
-**概要:** anarlogは、ボットを会議に参加させずにデバイスの音声を取り込み、ローカルのSQLiteデータベースに保存するオープンソースのローカルファーストなAI会議用ノートパッドです。
-
-- 言語: Rust
-- 今週のスター: 3757
-- ライセンス: MIT
-- AI分析状態: ok（キャッシュ）
-
-### できること
-
-- 会議に通話参加用のボットを送らずに、デバイスの音声を直接キャプチャして文字起こしとノート作成を行います。（根拠: Why anarlog）
-
-- RustとGPUIをベースにしたネイティブUIにより、軽量で高速な動作を実現しています。（根拠: Anarlog 2.0: rebuilt in GPUI）
-
-- ローカルのCLIおよびMCPサーバーとして動作し、外部へデータを送信せずにAIエージェントから会議情報を読み込めます。（根拠: CLI and MCP）
-
-
-### 利用例
-
-- 参加者リストにボットを表示させずに、自分のデバイス音声だけでプライベートな会議の記録を取りたい場合（README明記／根拠: Why anarlog）
-
-- 会議のノートや文字起こしデータをクラウドに保存せず、自身のローカル環境（SQLiteなど）で管理したい場合（README明記／根拠: Why anarlog）
-
-- 独自のAPIキーやローカルサーバー（OllamaやLM Studioなど）を組み合わせてAIによる要約やチャットを利用したい場合（README明記／根拠: Why anarlog）
-
-
-### 最初に試すこと
-
-Mac環境でanarlogをHomebrewを使用してインストールする
-
-1. brew install --cask anarlog
-
-
-成功の目安: anarlogアプリケーションがインストールされ、起動できること
-
-未確認: Enterprise機能の具体的な商用ライセンスの詳細な制限事項／Anarlog Proにおける暗号化設定の詳細な内部処理フロー
-
-
-## 4. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
-
-**概要:** claude-code-best-practiceは、Claude Codeを活用したエージェント型エンジニアリングやベストプラクティス、サブエージェント、コマンド、スキル、ワークフローなどの設定例を提供するリポジトリです。
-
-- 言語: HTML
-- 今週のスター: 3798
-- ライセンス: MIT
-- AI分析状態: ok
-
-### できること
-
-- Subagents、Commands、Skills、Workflows、Hooks、MCP Servers、Plugins、SettingsといったClaude Codeの機能ごとのベストプラクティスや実装例を提供する。（根拠: CONCEPTS）
-
-
-### 利用例
-
-- Claude Codeを用いたエージェント型エンジニアリングのワークフローや設定の参考に利用する。（README明記／根拠: README冒頭）
-
-
-### 最初に試すこと
-
-リポジトリ内のCONCEPTSセクションを確認し、Claude Codeの設定や構成を把握する。
-
-1. リポジトリのREADMEを開く
-
-2. CONCEPTSセクションの表から各機能のパスやリンクを確認する
-
-
-成功の目安: Claude Codeのサブエージェントやコマンドなどの設定場所を理解できること。
-
-未確認: 具体的なインストール手順やQuick StartコマンドはREADME内に記載されていません。
-
-
-## 5. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
+## 3. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
 
 **概要:** Reverse API Engineerは、任意のウェブサイトを閲覧またはAIエージェントに操作させることで通信をキャプチャし、クリーンで型付されたAPIクライアントを生成するツールです。
 
 - 言語: Python
-- 今週のスター: 3416
+- 今週のスター: 4978
 - ライセンス: MIT
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -199,129 +127,121 @@ Mac環境でanarlogをHomebrewを使用してインストールする
 未確認: 対応モデルの動作詳細や一部の高度な設定における完全な挙動
 
 
-## 6. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
+## 4. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
 
-**概要:** google-gemini/gemini-skillsは、Gemini API、SDK、モデルインタラクションを活用するためのスキル（文脈追加のための軽量な技術）を提供するライブラリです。
-
-- 言語: Python
-- 今週のスター: 2406
-- ライセンス: Apache-2.0
-- AI分析状態: ok（キャッシュ）
-
-### できること
-
-- Gemini APIアプリ開発のためのスキル（テキスト生成、マルチターンチャット、ストリーミング、ファンクションコーリング、構造化出力など）を提供します。（根拠: Skills in this repo）
-
-- シェルからGemini APIを呼び出すためのスキル（テキスト・メディア生成、ファイル・YouTube分析など）を提供します。（根拠: Skills in this repo）
-
-- リアルタイムの双方向音声・動画ストリーミングアプリを構築するためのリアルタイムライブAPIスキルを提供します。（根拠: Skills in this repo）
-
-
-### 利用例
-
-- Vercel skills CLIやContext7 skills CLI、各種コーディングアシスタントを使用してスキルをインストールし、AIエージェントにGemini APIの関連コンテキストを追加する。（README明記／根拠: Installation）
-
-
-### 最初に試すこと
-
-Vercel skills CLIを使用してスキルをインタラクティブに参照およびインストールする
-
-1. npx skills add google-gemini/gemini-skills --list
-
-
-成功の目安: スキルがリスト表示され、インストールが実行できること
-
-未確認: 具体的なAPIキーの設定方法や、スキル内部の各ソースコードの動作詳細
-
-
-## 7. [openai/plugins](https://github.com/openai/plugins)
-
-**概要:** openai/pluginsリポジトリは、Codexプラグインの厳選されたサンプル集を提供するプロジェクトです。各プラグインはmanifestや関連ファイルを同梱しています。
-
-- 言語: JavaScript
-- 今週のスター: 2416
-- ライセンス: 不明
-- AI分析状態: ok（キャッシュ）
-
-### できること
-
-- プラグインの構成として必須のmanifestや、スキル、コマンド、フックなどの補助ファイルを配置できる。（根拠: README冒頭）
-
-- マーケットプレイス定義ファイルを通じて標準のプラグインディレクトリやAPIキーログインユーザー向けの設定を行える。（根拠: README冒頭）
-
-- Figma、Notion、iOS/macOS/Webアプリ開発、Expo、Netlifyなどの多様なプラグインサンプルが含まれている。（根拠: README冒頭）
-
-
-### 利用例
-
-- Figmaプラグインを利用してデザインシステムやコード生成の連携を行う。（README明記／根拠: README冒頭）
-
-- Notionプラグインを活用して計画立案やナレッジキャプチャを行う。（README明記／根拠: README冒頭）
-
-- iOSやmacOS向けのアプリ開発においてSwiftUIの実装やデバッグ支援を受ける。（README明記／根拠: README冒頭）
-
-
-### 最初に試すこと
-
-リポジトリの構造を確認する
-
-1. リポジトリの内容をローカルにクローンまたは確認し、plugins/ディレクトリ以下の構成を眺める。
-
-
-成功の目安: plugins/ディレクトリの中に各種プラグインのフォルダが存在することを確認できる。
-
-未確認: 詳細なインストールコマンドや実行コマンドはREADMEに記載されていない。
-
-
-## 8. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
-
-**概要:** Argusは、RustとGPUI Kitをベースに構築された、高速でモダンなWindows向けのタスクマネージャーです。
+**概要:** anarlogは、会議の内容をボットを参加させずにデバイス上の音声から直接記録し、ローカルのSQLiteデータベースに保存するオープンソースのローカルファーストAIノートパッドです。
 
 - 言語: Rust
-- 今週のスター: 11887
-- ライセンス: AGPL-3.0
+- 今週のスター: 4169
+- ライセンス: MIT
 - AI分析状態: ok
 
 ### できること
 
-- プロセス、性能、履歴、ファイル占有などを効率的に確認・管理できる。（根拠: ✨ 特性）
+- 会議にボットを参加させずにデバイスの音声を直接キャプチャする（根拠: Why anarlog）
 
-- システム起動時に自動適用されるルールの設定や、接続とポートの確認ができる。（根拠: ✨ 特性）
+- ローカルのSQLiteデータベースとローカルファイルにノートや文字起こしを保存する（根拠: Why anarlog）
 
-- AIアクセス機能により、MCPを通じてプロセスやパフォーマンス情報をクエリできる。（根拠: ✨ 特性）
+- RustとGPUIをベースにしたネイティブUIにより、効率的な動作を提供する（根拠: Anarlog 2.0: rebuilt in GPUI）
 
 
 ### 利用例
 
-- ファイルやフォルダをウィンドウにドラッグして、それを占有しているプロセスを特定する。（README明記／根拠: ✨ 特性）
+- オンライン会議や対面会議の内容をボットなしでプライベートに記録し、手元で管理する（README明記／根拠: Why anarlog）
 
-- 過去のリソース使用状況の履歴から、特定の時刻に最も負荷をかけていたプロセスを振り返る。（README明記／根拠: ✨ 特性）
+- 自分のAPIキーやローカルのAIモデルを使用して、プライバシーを保ちながら会議の要約やチャットを行う（README明記／根拠: Why anarlog）
 
-- CPUの温度や功耗、ディスクの健康状態（SMART）などのハードウェア詳細を監視する。（README明記／根拠: ✨ 特性）
+- CLIやMCPサーバー機能を利用して、AIエージェントからローカルの会議データベースにアクセスさせる（README明記／根拠: CLI and MCP）
 
 
 ### 最初に試すこと
 
-ソースコードから開発モードでアプリケーションを起動する
+macOS環境でアプリケーションをインストールする
 
-1. PowerShellを開く
-
-2. .\start.bat を実行する
+1. brew install --cask anarlog
 
 
-成功の目安: 開発モードでビルドが実行され、アプリケーションが起動すること
+成功の目安: アプリケーションがインストールされ、起動できること
 
-未確認: AIアクセス機能の詳細な設定手順や対応している具体的なAIクライアント／リリース版の具体的なインストール手順
+未確認: Mac App Store版におけるCLIおよびMCPサーバーの動作詳細／エンタープライズ版の具体的な商業ライセンスの価格と全機能
 
 
-## 9. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+## 5. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
+
+**概要:** claude-code-best-practiceは、Claude Codeを活用したエージェント型エンジニアリングのためのベストプラクティスや設定例、サブエージェント、コマンド、スキル、ワークフローなどをまとめたリポジトリです。
+
+- 言語: HTML
+- 今週のスター: 2788
+- ライセンス: MIT
+- AI分析状態: ok
+
+### できること
+
+- サブエージェント、コマンド、スキル、ワークフロー、フック、MCPサーバー、プラグインなどのClaude Code向け設定や概念を提供する。（根拠: 🧠 CONCEPTS）
+
+
+### 利用例
+
+- Claude Codeを用いたエージェント型エンジニアリングのベストプラクティスや構成例を確認する。（README明記／根拠: README冒頭）
+
+
+### 最初に試すこと
+
+リポジトリの内容を確認し、利用方法のセクションを参照する。
+
+1. How to Useセクションを確認する
+
+
+成功の目安: How to Useセクションへアクセスできること
+
+未確認: 具体的なインストールコマンドや実行コマンドがREADMEの切り取り部分に記載されていないため未確認です。
+
+
+## 6. [NVIDIA/garak](https://github.com/NVIDIA/garak)
+
+**概要:** garakは、生成AIやLLMアプリケーションの脆弱性をスキャンするためのオープンソースのコマンドラインツールです。ハルシネーション、データ漏洩、プロンプトインジェクション、脱獄などの弱点を検証する190以上のプローブを備えています。
+
+- 言語: Python
+- 今週のスター: 2675
+- ライセンス: Apache-2.0
+- AI分析状態: ok
+
+### できること
+
+- ローカルモデル、モデルAPI、フレームワーク、エージェントやアプリなど多様なターゲットに対応（根拠: LLM support）
+
+- ジェネレーター、プローブ、ディテクター、バフ、ハーネスなどのプラグイン構造を採用（根拠: How garak works）
+
+- 標準的なpipインストールや開発版、ソースからのクローンによるセットアップをサポート（根拠: Install:）
+
+
+### 利用例
+
+- 商用モデルに対してエンコーディングベースのプロンプトインジェクションの脆弱性を検査する（README明記／根拠: Examples）
+
+- Hugging Faceで提供されているモデルが特定の脱獄手法に対して脆弱であるかを確認する（README明記／根拠: Examples）
+
+
+### 最初に試すこと
+
+pipを利用してgarakをインストールし、動作を確認する
+
+1. python -m pip install -U garak
+
+
+成功の目安: エラーなくパッケージがインストールされ、コマンドラインツールとして利用可能になること
+
+
+
+
+## 7. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
 
 **概要:** Vibe-Tradingは、AIエージェントを活用して総合的なトレーディングやバックテスト、アルゴリズム取引を行うための個人用トレーディングエージェントです。
 
 - 言語: Python
-- 今週のスター: 3183
+- 今週のスター: 3482
 - ライセンス: MIT
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -357,89 +277,173 @@ Vercel skills CLIを使用してスキルをインタラクティブに参照お
 未確認: Dockerを使ったWebアプリ起動の完全な手順（README内で途切れているため）
 
 
-## 10. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+## 8. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
 
-**概要:** Agentic Awesome Skills (AAS) は、AIコーディングエージェント向けに3,946種類以上の導入可能なスキルを提供するライブラリです。各スキルファイルを通じて、プルリクエストのレビューやデータベース移行の計画など、タスクを遂行するための再現可能な手順をエージェントに与えることができます。
+**概要:** Agentic Awesome Skills (AAS) は、AIコーディングエージェント向けに3,967件以上の再利用可能なスキルを提供するライブラリです。AAS Coreにより、ローカルカタログの探索、エージェントによる選択、プランのプレビュー機能などが追加されます。
 
 - 言語: Python
-- 今週のスター: 3231
+- 今週のスター: 3351
 - ライセンス: MIT
 - AI分析状態: ok
 
 ### できること
 
-- 3,946種類以上のAIコーディングエージェント向け導入可能スキルの提供（根拠: README冒頭）
+- プルリクエストのレビューやデータベース移行の計画など、AIエージェントに反復可能なタスク実行方法を提供するSKILL.mdファイル群（根拠: README冒頭）
 
-- AAS Coreによるローカルカタログの探索、エージェント主導の選択、スタック検証、プランプレビューのサポート（根拠: About the project）
+- ローカルカタログの探索、エージェントによる選択、スタック検証、プランプレビューを行うAAS Core機能の提供（根拠: Release and distribution details）
 
-- Cursor、VS Code、Claude Code、CodexなどのリモートMCPクライアント接続によるフルカタログへの読み取り専用アクセス（根拠: Start here）
+- Cursor、VS Code、Claude Code、CodexなどのリモートMCPクライアントとの接続による、カタログへの読み取り専用アクセス（根拠: Start here）
 
 
 ### 利用例
 
-- ウェブサイトのアクセシビリティ監査に適したスキルの選定と活用（README明記／根拠: Start here）
+- Webサイトのアクセシビリティ監査に適したスキルの選定（README明記／根拠: Start here）
 
-- プルリクエストのレビュー業務をAIエージェントに実行させるためのスキル適用（README明記／根拠: README冒頭）
-
-- データベース移行計画の立案作業をAIエージェントに補助させるためのスキル利用（README明記／根拠: README冒頭）
+- AIコーディングエージェントを使用したプルリクエストのレビュー効率化（提案／根拠: README冒頭）
 
 
 ### 最初に試すこと
 
-AAS Coreをローカルで実行またはリモートMCPクライアントに接続してカタログを利用する
+AAS Coreのローカル実行またはカタログの参照を確認する
 
-1. リポジトリのリリースチェックアウトを準備する
+1. 公式のカタログサイト（https://aaskills.tech/core/）にアクセスしてトピック別にカタログを閲覧する
 
-2. Cursor、VS Code、Claude Code、CodexいずれかのリモートMCPクライアントを接続する
+2. リポジトリ内のCATALOG.mdからインデックスを確認する
+
+3. docs/users/getting-started.mdを参照してリリースチェックアウトの準備を行う
 
 
-成功の目安: MCPクライアントやローカル環境からカタログにアクセスできるようになること
+成功の目安: カタログの参照方法やローカル実行の準備手順を確認できること
 
-未確認: 具体的なCLIのインストールコマンドや実行コマンドの詳細な手順 (Installationセクション以降の記載が途切れているため)
+未確認: 具体的なインストールや実行のための完全なコマンドライン手順（Installationセクション以降が記述されていないため）
+
+
+## 9. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
+
+**概要:** Argusは、RustとGPUI Kitをベースに構築された、高速でモダンなWindows向けのタスクマネージャーです。
+
+- 言語: Rust
+- 今週のスター: 11506
+- ライセンス: AGPL-3.0
+- AI分析状態: ok（キャッシュ）
+
+### できること
+
+- プロセス、性能、履歴、ファイル占有などを効率的に確認・管理できる。（根拠: ✨ 特性）
+
+- システム起動時に自動適用されるルールの設定や、接続とポートの確認ができる。（根拠: ✨ 特性）
+
+- AIアクセス機能により、MCPを通じてプロセスやパフォーマンス情報をクエリできる。（根拠: ✨ 特性）
+
+
+### 利用例
+
+- ファイルやフォルダをウィンドウにドラッグして、それを占有しているプロセスを特定する。（README明記／根拠: ✨ 特性）
+
+- 過去のリソース使用状況の履歴から、特定の時刻に最も負荷をかけていたプロセスを振り返る。（README明記／根拠: ✨ 特性）
+
+- CPUの温度や功耗、ディスクの健康状態（SMART）などのハードウェア詳細を監視する。（README明記／根拠: ✨ 特性）
+
+
+### 最初に試すこと
+
+ソースコードから開発モードでアプリケーションを起動する
+
+1. PowerShellを開く
+
+2. .\start.bat を実行する
+
+
+成功の目安: 開発モードでビルドが実行され、アプリケーションが起動すること
+
+未確認: AIアクセス機能の詳細な設定手順や対応している具体的なAIクライアント／リリース版の具体的なインストール手順
+
+
+## 10. [immich-app/immich](https://github.com/immich-app/immich)
+
+**概要:** immich-app/immichは、高パフォーマンスなセルフホスト型写真および動画管理ソリューションです。モバイルアプリやウェブブラウザを通じて、写真や動画のアップロード、自動バックアップ、共有、顔認識やメタデータに基づく検索機能を提供します。
+
+- 言語: TypeScript
+- 今週のスター: 2295
+- ライセンス: AGPL-3.0
+- AI分析状態: ok
+
+### できること
+
+- 写真や動画のアップロード、閲覧、重複防止機能（根拠: Features）
+
+- メタデータ、オブジェクト、顔、CLIPによる検索機能（根拠: Features）
+
+- マルチユーザー対応と管理機能（根拠: Features）
+
+
+### 利用例
+
+- スマートフォンで撮影した写真や動画を自動でセルフホストサーバーにバックアップする（README明記／根拠: Features）
+
+- 家族やパートナーとアルバムを共有して思い出の写真を楽しむ（README明記／根拠: Features）
+
+- 顔認識やタグ付け機能を使って大量のライブラリから特定の写真を素早く検索する（README明記／根拠: Features）
+
+
+### 最初に試すこと
+
+デモ環境にアクセスしてアプリケーションの機能を試す
+
+1. https://demo.immich.app にアクセスする
+
+2. ログイン画面で指定されたメールアドレス（demo@immich.app）とパスワード（demo）を入力してログインする
+
+3. モバイルアプリの場合はサーバーエンドポイントURLとして https://demo.immich.app を使用する
+
+
+成功の目安: デモ環境にログインし、写真や動画の管理インターフェースを確認できること
+
+未確認: 詳細なインストール手順や具体的なコマンド（Docker等の利用方法など）はREADME本体に記載されておらず、外部ドキュメントサイトへのリンクとなっているため確認できません。
 
 
 
 ## Zenn
 
+- [CI/CD をコツコツ改善したら、半分の時間になった](https://zenn.dev/my_vision/articles/2026-ci-improvement) — necocoa
+
+- [モンスト DB の Aurora 移行奮闘記](https://zenn.dev/mixi/articles/3f3206091ff47f) — kash
+
+- [AI時代のエンジニアのキャリアを考える: 計算をやめた人間は、何をするようになったか](https://zenn.dev/deepgroove_blog/articles/89eb867105ef99) — DeepGroove山本
+
+- [なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか](https://zenn.dev/ubie_dev/articles/42b611fb439c4b) — tsuemura
+
+- [デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった](https://zenn.dev/gixo/articles/ai-digital-design-system) — Kazuya Hirao
+
+- [AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由](https://zenn.dev/aircloset/articles/4456f7ea0a979e) — 辻 亮佑
+
+- [Go 1.28 で答えが変わる、小さな変更の詰め合わせ](https://zenn.dev/mattn/articles/162d0bfd272384) — mattn
+
+- [育児を手助けする AI エージェントを作成してみた](https://zenn.dev/yutakon/articles/2cf328e57dd785) — Yuta Kondo
+
 - [チームビルディングとしての雑談のすすめ](https://zenn.dev/gonsee/articles/28b252377563f5) — gonsee
 
 - [社内でローカルLLMを構築して使ってみた話](https://zenn.dev/genda_jp/articles/fbf3d38427d8cc) — kenshiro
 
+- [2026年末、AI コーディング環境の現在地](https://zenn.dev/route06/articles/ada3490bde22a4) — ザザ
+
 - [コーディングエージェントとライブラリの進化](https://zenn.dev/sisiodos/articles/25b075a80f269f) — sisiodos
+
+- [AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制](https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856) — yasuo.anahara
 
 - [暗黙知をAIで言語化する](https://zenn.dev/mkj/articles/2a126f37f30b4a) — ukita
 
 - [フロントエンドテストを速くしたいならVitestの設定を見直そう](https://zenn.dev/socialplus/articles/a06277d632f76d) — takubii
 
-- [将棋で「双方負け」になる局面があることをLean 4で証明する](https://zenn.dev/ymg_aq/articles/dd26b9afa43de4) — ymg_aq
-
-- [メタフレームワークと Hono](https://zenn.dev/morinokami/articles/hono-as-a-building-block-for-metaframeworks) — Shinya Fujino
-
 - [その処理 wasm で書く？ JS で書く？](https://zenn.dev/progate/articles/when-to-use-wasm) — Godai Hori
-
-- [Google Cloud の FDE について紹介](https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff) — Issei Nakamura
-
-- [git worktree friendly なローカル開発環境を構築した話](https://zenn.dev/knowledgework/articles/0cca970794f91c) — aita
-
-- [普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす](https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user) — yusuga
 
 - [さようならRails](https://zenn.dev/iototaku/articles/deb065a8ddb58a) — iototaku
 
-- [型チェック・Lint・整形をRust製に替えたら、検査時間が6分から1分半になった話（tsrs・Oxlint・Oxfmt）](https://zenn.dev/zozotech/articles/015c191f0ae8b8) — さっと
-
 - [Velo by Wix入門](https://zenn.dev/niibori/books/velobywix-beginner-book-0000) — Niibori
-
-- [越境が大事っぽいけどむずい](https://zenn.dev/levtech/articles/0795f69b112afd) — kim_lvgs
 
 - [マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話](https://zenn.dev/moshjp/articles/95942e48e245bf) — Ryo Katsuma
 
-- [Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った](https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli) — まさぴょん🐱
-
 - [本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？](https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop) — mpyw
-
-- [脆弱性対応を自律的に行うSecurity Factoryを構築する](https://zenn.dev/ubie_dev/articles/38c9bbda6bac75) — Yuku Kotani
-
-- [データエンジニアがお家データ分析基盤を構築してみた](https://zenn.dev/kyami/books/682c24e6d59b67) — kyami（キャミ）
 
 
 > AI分析はREADMEの要約であり、実行可否・安全性・正確性を保証しません。

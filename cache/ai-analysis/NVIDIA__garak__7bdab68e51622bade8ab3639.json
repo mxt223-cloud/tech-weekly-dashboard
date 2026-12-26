@@ -1,0 +1,48 @@
+{
+  "summary_ja": "garakは、生成AIやLLMアプリケーションの脆弱性をスキャンするためのオープンソースのコマンドラインツールです。ハルシネーション、データ漏洩、プロンプトインジェクション、脱獄などの弱点を検証する190以上のプローブを備えています。",
+  "capabilities": [
+    {
+      "text": "ローカルモデル、モデルAPI、フレームワーク、エージェントやアプリなど多様なターゲットに対応",
+      "evidence_section": "LLM support"
+    },
+    {
+      "text": "ジェネレーター、プローブ、ディテクター、バフ、ハーネスなどのプラグイン構造を採用",
+      "evidence_section": "How garak works"
+    },
+    {
+      "text": "標準的なpipインストールや開発版、ソースからのクローンによるセットアップをサポート",
+      "evidence_section": "Install:"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "商用モデルに対してエンコーディングベースのプロンプトインジェクションの脆弱性を検査する",
+      "basis": "README明記",
+      "evidence_section": "Examples"
+    },
+    {
+      "text": "Hugging Faceで提供されているモデルが特定の脱獄手法に対して脆弱であるかを確認する",
+      "basis": "README明記",
+      "evidence_section": "Examples"
+    }
+  ],
+  "first_trial": {
+    "goal": "pipを利用してgarakをインストールし、動作を確認する",
+    "steps": [
+      "python -m pip install -U garak"
+    ],
+    "success_criteria": "エラーなくパッケージがインストールされ、コマンドラインツールとして利用可能になること"
+  },
+  "evidence_sections": [
+    "LLM support",
+    "How garak works",
+    "Install:",
+    "Examples"
+  ],
+  "unconfirmed": [],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "17369e5e32aa9d6fb5b89529020b836a359533bf",
+  "generated_at": "2026-12-26T10:31:05.122077+09:00"
+}
