@@ -1,0 +1,66 @@
+{
+  "summary_ja": "Reverse API Engineerは、任意のウェブサイトのトラフィックや操作から、型付きのAPIクライアント（Python、JavaScript、TypeScriptなど）を自動生成するツールです。",
+  "capabilities": [
+    {
+      "text": "エージェントまたは手動操作によるウェブサイトの閲覧とネットワークトラフィックのHARファイルへのキャプチャ",
+      "evidence_section": "How it works"
+    },
+    {
+      "text": "設定されたモデルを使用して、複数言語（Python、JavaScript、TypeScript、Goなど）で動作するAPIクライアントコードを自動生成",
+      "evidence_section": "How it works"
+    },
+    {
+      "text": "独立した環境での安全なエンジニアリングを行うための「アイソレートモード」の提供",
+      "evidence_section": "Isolated runs"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "キャリアページの求人情報検索など、特定のウェブサイトのAPIを自動解析して型付きクライアントを作成する",
+      "basis": "README明記",
+      "evidence_section": "Use it from your coding agent"
+    },
+    {
+      "text": "Airbnbなどの検索結果から価格や評価を含むデータを取得するスクリプトを生成する",
+      "basis": "README明記",
+      "evidence_section": "RAE Desktop preview"
+    },
+    {
+      "text": "複数のウェブサイトをバッチ処理で一括して並列処理し、APIデータを取得する",
+      "basis": "README明記",
+      "evidence_section": "CLI"
+    }
+  ],
+  "first_trial": {
+    "goal": "ツールをインストールして対話セッションを起動する",
+    "steps": [
+      "uv tool install reverse-api-engineer",
+      "reverse-api-engineer"
+    ],
+    "success_criteria": "ブラウザが開き、タスクの入力プロンプトが利用可能になること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "How it works",
+    "RAE Desktop preview",
+    "Install",
+    "Use it from your coding agent",
+    "Quick start",
+    "Configuration",
+    "Isolated runs",
+    "CLI",
+    "Output locations",
+    "Caveats",
+    "Development",
+    "License"
+  ],
+  "unconfirmed": [
+    "sandbox機能における特定のOSでの制限事項の完全な挙動",
+    "各種AIモデルの具体的なレスポンス速度や正確性"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "09d9b4537d27caf5ef6d0db32b82b2673e635c61",
+  "generated_at": "2026-12-27T09:59:27.503483+09:00"
+}

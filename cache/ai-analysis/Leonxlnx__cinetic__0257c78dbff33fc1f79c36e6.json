@@ -1,0 +1,62 @@
+{
+  "summary_ja": "Cinetic Studioは、コーディングエージェント向けのモーションデザイン用スキルです。ローンチフィルムや機能デモ、解説動画などのスクリプト作成、アニメーション、音声の編集、エクスポートの確認をエージェントに指示して実行できます。",
+  "capabilities": [
+    {
+      "text": "エージェントに指示してローンチフィルムや機能デモなどの動画のスクリプト作成やアニメーション制作、音楽との合わせ込みを行える。",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "テキストをパスに沿って曲げたり、文字の中に動画を配置したり、音声を単語ごとにタイミング調整できる。",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "Python環境やFFmpegを用いたローカルでのレンダリング、Pythonスクリプトによるグラフィックスタディやエフェクトのプレビュー生成が行える。",
+      "evidence_section": "Install Studio"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "翻訳ツール向けに、友人宛てと新しいクライアント宛てで招待文が変わる様子を示す20秒の機能紹介フィルムを作成する。",
+      "basis": "README明記",
+      "evidence_section": "Try a brief"
+    },
+    {
+      "text": "月の影の動きを示して、日食が毎月起きない理由を音声なしで明確に説明するアニメーションを作成する。",
+      "basis": "README明記",
+      "evidence_section": "Try a brief"
+    },
+    {
+      "text": "ページエディタのローンチフィルムを作成し、テキストのラップ機能がどのように動作するかをパンフレットの川を用いて示す。",
+      "basis": "README明記",
+      "evidence_section": "Try a brief"
+    }
+  ],
+  "first_trial": {
+    "goal": "Cinetic Studioスキルをターミナルから追加し、ローカル環境でプレビュー用のスクリプトを実行する。",
+    "steps": [
+      "npx skills add Leonxlnx/cinetic --skill cinetic-studio をターミナルで実行する。",
+      "python skills/cinetic-studio/scripts/graphic_study.py --font \"fonts/Medium.ttf\" --sheet out/Blue.png --movie out/Blue.mp4 を実行してスタディをレンダリングする。"
+    ],
+    "success_criteria": "指定したコマンドがエラーなく実行され、出力ファイルが生成されること。"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Install Studio",
+    "Inside the 3.1 update",
+    "Inside the original v3 launch film",
+    "Try a brief",
+    "Inside v3",
+    "See the effects in motion",
+    "Contributing",
+    "License"
+  ],
+  "unconfirmed": [
+    "サポートされているエージェントプラットフォームのClaude CodeおよびCodex CLI以外の詳細な対応環境",
+    "利用する音声カタログやフォントなどのサードパーティ製アセットの具体的なライセンス詳細"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "690f3e1e4d26ee53d61e71c1e2e9628b2f651025",
+  "generated_at": "2026-12-27T09:59:22.054887+09:00"
+}

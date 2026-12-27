@@ -1,0 +1,60 @@
+{
+  "summary_ja": "Thysrael/Horizonは、RSS、Hacker News、Reddit、Telegram、GitHubなどの多様なソースからニュースや情報を収集し、AIを活用してフィルタリング、重複排除、スコアリングを行った上で、多言語のデイリーニュースダイジェストを生成・配信するAIニュースレーダーです。",
+  "capabilities": [
+    {
+      "text": "RSS、Hacker News、Reddit、Telegram、X、GitHub、金融ニュースなどの多様なソースからの情報収集。",
+      "evidence_section": "Supported Sources"
+    },
+    {
+      "text": "カスタムプロフィールやスコアリング基準（0〜10点）を用いた情報の評価・フィルタリング、およびトピックの重複排除。",
+      "evidence_section": "Why Horizon?"
+    },
+    {
+      "text": "Markdownアーカイブの生成、GitHub Pagesへの公開、メール、WeChat、Webhookなどを通じた配信。",
+      "evidence_section": "Delivery Channels"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "RSSやテック系フォーラムなどの散在する情報をAIで集約し、自分専用のニュースダイジェストを作成する。",
+      "basis": "README明記",
+      "evidence_section": "Why Horizon?"
+    },
+    {
+      "text": "エンジニア向けの技術深掘り記事や金融ニュースなど、内容の性質に応じた編集ルールや出力構造をプロファイルで管理する。",
+      "basis": "README明記",
+      "evidence_section": "One Briefing, Different Ways to Read"
+    },
+    {
+      "text": "生成されたニュースのダイジェストをメールやWeChat、Webhookを通じて日常的に受け取る。",
+      "basis": "README明記",
+      "evidence_section": "Delivery Channels"
+    }
+  ],
+  "first_trial": {
+    "goal": "リポジトリをクローンして依存関係を同期し、対話型ウィザードで設定ファイルを作成してニュースダイジェストの生成を実行する。",
+    "steps": [
+      "git clone https://github.com/Thysrael/Horizon.git",
+      "cd Horizon",
+      "uv sync",
+      "uv run horizon-wizard",
+      "uv run horizon [OPTIONS]"
+    ],
+    "success_criteria": "設定ウィザードにより設定ファイルが作成され、コマンド実行によってダイジェストが生成されること。"
+  },
+  "evidence_sections": [
+    "Why Horizon?",
+    "One Briefing, Different Ways to Read",
+    "Supported Sources",
+    "Delivery Channels",
+    "Quick Start"
+  ],
+  "unconfirmed": [
+    "対応しているAIプロバイダーやモデルの全一覧（一部の例としてOpenAIやGeminiなどの言及はあるが、全対応モデルの網羅的な情報はREADME本体からは未確認）"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "460d01ec03c4491db12f668184dc02f26728df93",
+  "generated_at": "2026-12-27T09:59:43.964902+09:00"
+}

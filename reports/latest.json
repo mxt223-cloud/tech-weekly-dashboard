@@ -1,25 +1,116 @@
 {
-  "generated_at": "2026-12-26T10:31:12.256163+09:00",
-  "week": "2026-12-26",
+  "generated_at": "2026-12-27T09:59:44.700033+09:00",
+  "week": "2026-12-27",
   "title": "Tech Daily",
   "github": [
     {
       "rank": 1,
+      "full_name": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars_total": 10184,
+      "forks_total": 941,
+      "stars_period": 7764,
+      "api": {
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "updated_at": "2026-12-27T00:47:02Z",
+        "pushed_at": "2026-12-21T22:18:10Z",
+        "open_issues": 77,
+        "archived": false,
+        "size_kb": 387414,
+        "topics": [
+          "3dmm",
+          "digital-human",
+          "gnm",
+          "parametric-model"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "3ca96db0b31f819d49d0e70bddfb53f72d02b50c",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 8781,
+        "used_chars": 8780
+      },
+      "analysis": {
+        "summary_ja": "GNMは、高精度な3Dパラメトリック人体モデルおよび認識スタックを提供するオープンエコシステムです。NumPy、JAX、PyTorch、TensorFlowなどの複数フレームワークをサポートし、顔や全身のモデル形状構築や単眼画像からの3Dメッシュ推論・最適化を行えます。",
+        "capabilities": [
+          {
+            "text": "GNM Shapeによる、顔や目、歯、舌の形状、セマンティックパラメータサンプリングを備えた高精度な3D頭部統計モデル（GNM Head）および、全身・頭部・手を統合したモデル（GNM Body）の提供",
+            "evidence_section": "GNM Ecosystem Packages"
+          },
+          {
+            "text": "GNM Head Predictionによる、制約のないRGB画像や単眼動画から表現力豊かな3D GNM Headメッシュへの変換（推論および最適化）",
+            "evidence_section": "GNM Ecosystem Packages"
+          },
+          {
+            "text": "NumPy、JAX、PyTorch、TensorFlowの複数フレームワークのバックエンドサポート",
+            "evidence_section": "GNM Ecosystem Packages"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "コンピュータビジョンやコンピュータグラフィックス、生成AIにおける人体形状や外観の表現",
+            "basis": "README明記",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "単眼カメラで撮影された動画や画像からの3Dアバター生成やキャラクターのモデリング",
+            "basis": "提案",
+            "evidence_section": "GNM Ecosystem Packages"
+          }
+        ],
+        "first_trial": {
+          "goal": "リポジトリのクローンと開発環境の構築、およびパッケージのインストールを行う",
+          "steps": [
+            "mamba create -n gnm python=3.12",
+            "mamba activate gnm",
+            "git clone https://github.com/google/gnm.git",
+            "cd gnm",
+            "pip install -e \".[all]\""
+          ],
+          "success_criteria": "エラーなく仮想環境が作成され、GNMおよび関連パッケージがローカルにインストールされること"
+        },
+        "evidence_sections": [
+          "README冒頭",
+          "News",
+          "GNM Ecosystem Packages",
+          "Repository Structure",
+          "Installation",
+          "Citation",
+          "Contributing",
+          "License"
+        ],
+        "unconfirmed": [
+          "各サブパッケージ（gnm/shapeやgnm/predictionなど）の詳細な利用コードやPythonコード上の具体的なAPI実行例"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": false,
+        "readme_sha": "3ca96db0b31f819d49d0e70bddfb53f72d02b50c",
+        "generated_at": "2026-12-27T09:59:18.481451+09:00"
+      }
+    },
+    {
+      "rank": 2,
       "full_name": "Leonxlnx/cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars_total": 12950,
-      "forks_total": 802,
-      "stars_period": 9306,
+      "stars_total": 13732,
+      "forks_total": 865,
+      "stars_period": 8807,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-12-26T01:29:56Z",
-        "pushed_at": "2026-12-19T21:40:49Z",
-        "open_issues": 63,
+        "updated_at": "2026-12-27T00:57:52Z",
+        "pushed_at": "2026-12-26T18:28:23Z",
+        "open_issues": 69,
         "archived": false,
-        "size_kb": 220223,
+        "size_kb": 267068,
         "topics": [
           "agent-skills",
           "claude-code",
@@ -31,80 +122,182 @@
       },
       "readme": {
         "status": "ok",
-        "sha": "1a61ba4c23b157a970fbf8c444430a16fbc861a3",
+        "sha": "690f3e1e4d26ee53d61e71c1e2e9628b2f651025",
         "path": "README.md",
         "truncated": true,
-        "original_chars": 6883,
-        "used_chars": 6609
+        "original_chars": 10234,
+        "used_chars": 9971
       },
       "analysis": {
-        "summary_ja": "Cineticは、コーディングエージェント向けのモーションデザインおよびローンチムービー制作スキル（Cinetic v3）です。スクリプトの作成、アートワークのアニメーション、音楽の編集、エクスポートの確認などをエージェントに指示して実行できます。",
+        "summary_ja": "Cinetic Studioは、コーディングエージェント向けのモーションデザイン用スキルです。ローンチフィルムや機能デモ、解説動画などのスクリプト作成、アニメーション、音声の編集、エクスポートの確認をエージェントに指示して実行できます。",
         "capabilities": [
           {
-            "text": "スクリプトの作成、アートワークのアニメーション、音楽の編集、エクスポート確認をエージェントに指示して実行できる",
+            "text": "エージェントに指示してローンチフィルムや機能デモなどの動画のスクリプト作成やアニメーション制作、音楽との合わせ込みを行える。",
             "evidence_section": "README冒頭"
           },
           {
-            "text": "8種類の合成エフェクト（マスクやタイミングを含む実行可能なサンプル付き）を提供する",
-            "evidence_section": "Inside v3"
+            "text": "テキストをパスに沿って曲げたり、文字の中に動画を配置したり、音声を単語ごとにタイミング調整できる。",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "Python環境やFFmpegを用いたローカルでのレンダリング、Pythonスクリプトによるグラフィックスタディやエフェクトのプレビュー生成が行える。",
+            "evidence_section": "Install Studio"
           }
         ],
         "use_cases": [
           {
-            "text": "新機能のデモや製品アップデート、説明用のローンチムービーをコードから作成する",
-            "basis": "README明記",
-            "evidence_section": "README冒頭"
-          },
-          {
-            "text": "翻訳ツールの機能紹介として、フォーマルな表現と親しい表現の変化を動画で示す",
+            "text": "翻訳ツール向けに、友人宛てと新しいクライアント宛てで招待文が変わる様子を示す20秒の機能紹介フィルムを作成する。",
             "basis": "README明記",
             "evidence_section": "Try a brief"
           },
           {
-            "text": "太陽食の仕組みについて、月の影の動きを用いて分かりやすく説明する動画を作る",
+            "text": "月の影の動きを示して、日食が毎月起きない理由を音声なしで明確に説明するアニメーションを作成する。",
+            "basis": "README明記",
+            "evidence_section": "Try a brief"
+          },
+          {
+            "text": "ページエディタのローンチフィルムを作成し、テキストのラップ機能がどのように動作するかをパンフレットの川を用いて示す。",
             "basis": "README明記",
             "evidence_section": "Try a brief"
           }
         ],
         "first_trial": {
-          "goal": "スタンドアロンのスキルをターミナルからインストールする",
+          "goal": "Cinetic Studioスキルをターミナルから追加し、ローカル環境でプレビュー用のスクリプトを実行する。",
           "steps": [
-            "npx skills add Leonxlnx/cinetic --skill cinetic-studio"
+            "npx skills add Leonxlnx/cinetic --skill cinetic-studio をターミナルで実行する。",
+            "python skills/cinetic-studio/scripts/graphic_study.py --font \"fonts/Medium.ttf\" --sheet out/Blue.png --movie out/Blue.mp4 を実行してスタディをレンダリングする。"
           ],
-          "success_criteria": "エラーなくスキルが追加されること"
+          "success_criteria": "指定したコマンドがエラーなく実行され、出力ファイルが生成されること。"
         },
         "evidence_sections": [
           "README冒頭",
           "Install Studio",
-          "Inside the launch film",
+          "Inside the 3.1 update",
+          "Inside the original v3 launch film",
           "Try a brief",
           "Inside v3",
+          "See the effects in motion",
           "Contributing",
           "License"
         ],
         "unconfirmed": [
-          "詳細な依存関係やローカルレンダリングのPython環境構築における追加の前提条件"
+          "サポートされているエージェントプラットフォームのClaude CodeおよびCodex CLI以外の詳細な対応環境",
+          "利用する音声カタログやフォントなどのサードパーティ製アセットの具体的なライセンス詳細"
         ],
         "status": "ok",
         "model": "gemini-3.5-flash-lite",
-        "cached": true,
-        "readme_sha": "1a61ba4c23b157a970fbf8c444430a16fbc861a3",
-        "generated_at": "2026-12-21T09:37:19.166510+09:00"
+        "cached": false,
+        "readme_sha": "690f3e1e4d26ee53d61e71c1e2e9628b2f651025",
+        "generated_at": "2026-12-27T09:59:22.054887+09:00"
       }
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "full_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars_total": 12910,
+      "forks_total": 1188,
+      "stars_period": 6164,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2026-12-27T00:59:11Z",
+        "pushed_at": "2026-12-26T21:10:08Z",
+        "open_issues": 15,
+        "archived": false,
+        "size_kb": 51650,
+        "topics": []
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "09d9b4537d27caf5ef6d0db32b82b2673e635c61",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 28251,
+        "used_chars": 27613
+      },
+      "analysis": {
+        "summary_ja": "Reverse API Engineerは、任意のウェブサイトのトラフィックや操作から、型付きのAPIクライアント（Python、JavaScript、TypeScriptなど）を自動生成するツールです。",
+        "capabilities": [
+          {
+            "text": "エージェントまたは手動操作によるウェブサイトの閲覧とネットワークトラフィックのHARファイルへのキャプチャ",
+            "evidence_section": "How it works"
+          },
+          {
+            "text": "設定されたモデルを使用して、複数言語（Python、JavaScript、TypeScript、Goなど）で動作するAPIクライアントコードを自動生成",
+            "evidence_section": "How it works"
+          },
+          {
+            "text": "独立した環境での安全なエンジニアリングを行うための「アイソレートモード」の提供",
+            "evidence_section": "Isolated runs"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "キャリアページの求人情報検索など、特定のウェブサイトのAPIを自動解析して型付きクライアントを作成する",
+            "basis": "README明記",
+            "evidence_section": "Use it from your coding agent"
+          },
+          {
+            "text": "Airbnbなどの検索結果から価格や評価を含むデータを取得するスクリプトを生成する",
+            "basis": "README明記",
+            "evidence_section": "RAE Desktop preview"
+          },
+          {
+            "text": "複数のウェブサイトをバッチ処理で一括して並列処理し、APIデータを取得する",
+            "basis": "README明記",
+            "evidence_section": "CLI"
+          }
+        ],
+        "first_trial": {
+          "goal": "ツールをインストールして対話セッションを起動する",
+          "steps": [
+            "uv tool install reverse-api-engineer",
+            "reverse-api-engineer"
+          ],
+          "success_criteria": "ブラウザが開き、タスクの入力プロンプトが利用可能になること"
+        },
+        "evidence_sections": [
+          "README冒頭",
+          "How it works",
+          "RAE Desktop preview",
+          "Install",
+          "Use it from your coding agent",
+          "Quick start",
+          "Configuration",
+          "Isolated runs",
+          "CLI",
+          "Output locations",
+          "Caveats",
+          "Development",
+          "License"
+        ],
+        "unconfirmed": [
+          "sandbox機能における特定のOSでの制限事項の完全な挙動",
+          "各種AIモデルの具体的なレスポンス速度や正確性"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": false,
+        "readme_sha": "09d9b4537d27caf5ef6d0db32b82b2673e635c61",
+        "generated_at": "2026-12-27T09:59:27.503483+09:00"
+      }
+    },
+    {
+      "rank": 4,
       "full_name": "deepseek-ai/3FS",
       "url": "https://github.com/deepseek-ai/3FS",
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
-      "stars_total": 12809,
-      "forks_total": 1343,
-      "stars_period": 2137,
+      "stars_total": 12887,
+      "forks_total": 1349,
+      "stars_period": 2021,
       "api": {
         "default_branch": "vnext",
         "license": "MIT",
-        "updated_at": "2026-12-26T01:22:29Z",
+        "updated_at": "2026-12-27T00:03:58Z",
         "pushed_at": "2026-12-25T06:24:54Z",
         "open_issues": 247,
         "archived": false,
@@ -188,112 +381,22 @@
       }
     },
     {
-      "rank": 3,
-      "full_name": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "language": "Python",
-      "stars_total": 11574,
-      "forks_total": 1071,
-      "stars_period": 4978,
-      "api": {
-        "default_branch": "main",
-        "license": "MIT",
-        "updated_at": "2026-12-26T01:30:24Z",
-        "pushed_at": "2026-12-25T23:09:28Z",
-        "open_issues": 14,
-        "archived": false,
-        "size_kb": 51623,
-        "topics": []
-      },
-      "readme": {
-        "status": "ok",
-        "sha": "7cefe5ed9c1a8c667abe35ea086fe274fde5f6f9",
-        "path": "README.md",
-        "truncated": true,
-        "original_chars": 27486,
-        "used_chars": 26848
-      },
-      "analysis": {
-        "summary_ja": "Reverse API Engineerは、任意のウェブサイトを閲覧またはAIエージェントに操作させることで通信をキャプチャし、クリーンで型付されたAPIクライアントを生成するツールです。",
-        "capabilities": [
-          {
-            "text": "ウェブサイトのネットワークトラフィックをHARファイルにキャプチャする",
-            "evidence_section": "How it works"
-          },
-          {
-            "text": "Python、JavaScript、TypeScript、Go、Java、C#、PHP、Ruby、C、PowerShellなどの多様な言語で動作するAPIクライアントを生成する",
-            "evidence_section": "How it works"
-          },
-          {
-            "text": "エージェントモード、マニュアルモード、エンジニアモードの間で切り替えが可能",
-            "evidence_section": "Quick start"
-          }
-        ],
-        "use_cases": [
-          {
-            "text": "求人ページなどの検索機能から型付きAPIクライアントを生成する",
-            "basis": "README明記",
-            "evidence_section": "Use it from your coding agent"
-          },
-          {
-            "text": "Airbnbの検索結果から価格や評価を含むデータを取得するPythonクライアントを生成する",
-            "basis": "README明記",
-            "evidence_section": "RAE Desktop preview"
-          },
-          {
-            "text": "複数のサイトを一括処理して求人情報などのリストデータを効率的に取得する",
-            "basis": "README明記",
-            "evidence_section": "CLI"
-          }
-        ],
-        "first_trial": {
-          "goal": "インタラクティブセッションを起動してウェブサイトからAPIクライアントを生成する",
-          "steps": [
-            "reverse-api-engineer"
-          ],
-          "success_criteria": "ブラウザが開き、操作後にクライアントスクリプトやREADMEが生成される"
-        },
-        "evidence_sections": [
-          "How it works",
-          "RAE Desktop preview",
-          "Install",
-          "Use it from your coding agent",
-          "Quick start",
-          "Configuration",
-          "CLI",
-          "Output locations",
-          "Caveats",
-          "Development",
-          "License"
-        ],
-        "unconfirmed": [
-          "対応モデルの動作詳細や一部の高度な設定における完全な挙動"
-        ],
-        "status": "ok",
-        "model": "gemini-3.5-flash-lite",
-        "cached": true,
-        "readme_sha": "7cefe5ed9c1a8c667abe35ea086fe274fde5f6f9",
-        "generated_at": "2026-12-25T10:37:37.271358+09:00"
-      }
-    },
-    {
-      "rank": 4,
+      "rank": 5,
       "full_name": "fastrepl/anarlog",
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
-      "stars_total": 14463,
-      "forks_total": 1065,
-      "stars_period": 4169,
+      "stars_total": 14668,
+      "forks_total": 1077,
+      "stars_period": 3827,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-12-26T01:22:32Z",
-        "pushed_at": "2026-12-26T01:17:45Z",
-        "open_issues": 34,
+        "updated_at": "2026-12-27T00:49:36Z",
+        "pushed_at": "2026-12-27T00:57:34Z",
+        "open_issues": 30,
         "archived": false,
-        "size_kb": 970705,
+        "size_kb": 972221,
         "topics": [
           "ai-notetaker",
           "byok",
@@ -370,93 +473,9 @@
         ],
         "status": "ok",
         "model": "gemini-3.5-flash-lite",
-        "cached": false,
+        "cached": true,
         "readme_sha": "02d13b266794dceb660b93f6f70c30149c9b9beb",
         "generated_at": "2026-12-26T10:31:01.094648+09:00"
-      }
-    },
-    {
-      "rank": 5,
-      "full_name": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "language": "HTML",
-      "stars_total": 75909,
-      "forks_total": 7335,
-      "stars_period": 2788,
-      "api": {
-        "default_branch": "main",
-        "license": "MIT",
-        "updated_at": "2026-12-26T01:30:58Z",
-        "pushed_at": "2026-12-25T06:32:25Z",
-        "open_issues": 83,
-        "archived": false,
-        "size_kb": 85332,
-        "topics": [
-          "agentic-ai",
-          "agentic-coding",
-          "agentic-engineering",
-          "agentic-workflow",
-          "ai",
-          "ai-agents",
-          "anthropic",
-          "best-practices",
-          "boris",
-          "claude",
-          "claude-ai",
-          "claude-code",
-          "claude-code-agents",
-          "claude-code-best-practices",
-          "claude-code-commands",
-          "claude-code-skills",
-          "context-engineering",
-          "pakistan",
-          "pakistani-developer",
-          "vibe-coding"
-        ]
-      },
-      "readme": {
-        "status": "ok",
-        "sha": "2dbfaee9a1df0addd8dd272f86dcc1e2695f5cf7",
-        "path": "README.md",
-        "truncated": true,
-        "original_chars": 75159,
-        "used_chars": 4000
-      },
-      "analysis": {
-        "summary_ja": "claude-code-best-practiceは、Claude Codeを活用したエージェント型エンジニアリングのためのベストプラクティスや設定例、サブエージェント、コマンド、スキル、ワークフローなどをまとめたリポジトリです。",
-        "capabilities": [
-          {
-            "text": "サブエージェント、コマンド、スキル、ワークフロー、フック、MCPサーバー、プラグインなどのClaude Code向け設定や概念を提供する。",
-            "evidence_section": "🧠 CONCEPTS"
-          }
-        ],
-        "use_cases": [
-          {
-            "text": "Claude Codeを用いたエージェント型エンジニアリングのベストプラクティスや構成例を確認する。",
-            "basis": "README明記",
-            "evidence_section": "README冒頭"
-          }
-        ],
-        "first_trial": {
-          "goal": "リポジトリの内容を確認し、利用方法のセクションを参照する。",
-          "steps": [
-            "How to Useセクションを確認する"
-          ],
-          "success_criteria": "How to Useセクションへアクセスできること"
-        },
-        "evidence_sections": [
-          "README冒頭",
-          "🧠 CONCEPTS"
-        ],
-        "unconfirmed": [
-          "具体的なインストールコマンドや実行コマンドがREADMEの切り取り部分に記載されていないため未確認です。"
-        ],
-        "status": "ok",
-        "model": "gemini-3.5-flash-lite",
-        "cached": false,
-        "readme_sha": "2dbfaee9a1df0addd8dd272f86dcc1e2695f5cf7",
-        "generated_at": "2026-12-26T10:31:02.949937+09:00"
       }
     },
     {
@@ -465,15 +484,15 @@
       "url": "https://github.com/NVIDIA/garak",
       "description": "the LLM vulnerability scanner",
       "language": "Python",
-      "stars_total": 13245,
-      "forks_total": 1943,
-      "stars_period": 2675,
+      "stars_total": 13366,
+      "forks_total": 1960,
+      "stars_period": 2811,
       "api": {
         "default_branch": "main",
         "license": "Apache-2.0",
-        "updated_at": "2026-12-26T01:22:33Z",
+        "updated_at": "2026-12-27T00:29:12Z",
         "pushed_at": "2026-12-22T20:49:28Z",
-        "open_issues": 754,
+        "open_issues": 764,
         "archived": false,
         "size_kb": 21094,
         "topics": [
@@ -536,7 +555,7 @@
         "unconfirmed": [],
         "status": "ok",
         "model": "gemini-3.5-flash-lite",
-        "cached": false,
+        "cached": true,
         "readme_sha": "17369e5e32aa9d6fb5b89529020b836a359533bf",
         "generated_at": "2026-12-26T10:31:05.122077+09:00"
       }
@@ -547,17 +566,17 @@
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
-      "stars_total": 43739,
-      "forks_total": 6865,
-      "stars_period": 3482,
+      "stars_total": 43969,
+      "forks_total": 6904,
+      "stars_period": 3586,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-12-26T01:27:17Z",
-        "pushed_at": "2026-12-24T16:55:41Z",
-        "open_issues": 107,
+        "updated_at": "2026-12-27T00:50:52Z",
+        "pushed_at": "2026-12-26T12:54:43Z",
+        "open_issues": 125,
         "archived": false,
-        "size_kb": 112738,
+        "size_kb": 115087,
         "topics": [
           "ai-agent",
           "algorithmic-trading",
@@ -573,89 +592,78 @@
       },
       "readme": {
         "status": "ok",
-        "sha": "642036d3197cb1f7d55f875e8722c64e28d2a401",
+        "sha": "8a9f5d9cd002808c99211ffcb224502b3ae5d733",
         "path": "README.md",
         "truncated": true,
-        "original_chars": 135547,
+        "original_chars": 136591,
         "used_chars": 6199
       },
       "analysis": {
-        "summary_ja": "Vibe-Tradingは、AIエージェントを活用して総合的なトレーディングやバックテスト、アルゴリズム取引を行うための個人用トレーディングエージェントです。",
+        "summary_ja": "Vibe-Tradingは、包括的な取引機能をAIエージェントに持たせるための個人向けトレーディングエージェントです。自然言語によるバックテスト、市場調査、取引の比較や分析を行うことができます。",
         "capabilities": [
           {
-            "text": "自然言語によるバックテストの実行と買い持ちとの比較レポート作成",
+            "text": "自然言語を用いたバックテストの実行や、既存のアルファライブラリのベンチマーク比較が可能。",
             "evidence_section": "⚡ Quick Example"
           },
           {
-            "text": "ターミナルを通じたインタラクティブなCLI操作とモデルプロバイダーの設定",
-            "evidence_section": "🚀 Quick Start"
-          },
-          {
-            "text": "株式の比較や取引履歴の分析、投資委員会の実行などのサンプル機能",
+            "text": "株式の比較、取引履歴の分析、ルールベースの代替案との比較が可能。",
             "evidence_section": "💡 Examples"
           }
         ],
         "use_cases": [
           {
-            "text": "BTC-USDTの移動平均クロスオーバーのバックテストを実施し、最大ドローダウンを報告する",
+            "text": "BTC-USDTの移動平均線クロスオーバーのバックテストを行い、バイ・アンド・ホールドとの比較や最大ドローダウンのレポートを作成する。",
             "basis": "README明記",
             "evidence_section": "⚡ Quick Example"
           },
           {
-            "text": "AAPLとMSFTの株価パフォーマンスを比較し、リターンのギャップが大きい月を特定する",
-            "basis": "README明記",
-            "evidence_section": "💡 Examples"
-          },
-          {
-            "text": "エクスポートした取引履歴を分析して自身のトレードをレビューする",
+            "text": "2つの株式（AAPLとMSFTなど）の比較を行い、リターンのギャップが大きい月を特定する。",
             "basis": "README明記",
             "evidence_section": "💡 Examples"
           }
         ],
         "first_trial": {
-          "goal": "パッケージをインストールし、初期設定を行ってインタラクティブCLIを開くこと",
+          "goal": "パッケージをインストールし、初期化してCLIを起動する",
           "steps": [
             "pip install vibe-trading-ai",
             "vibe-trading init",
             "vibe-trading"
           ],
-          "success_criteria": "インタラクティブCLIが起動し、エージェントを利用できる状態になること"
+          "success_criteria": "インタラクティブなCLIが開き、エージェントの操作ができるようになること"
         },
         "evidence_sections": [
-          "README冒頭",
-          "📰 News",
-          "✨ Key Features",
           "⚡ Quick Example",
           "🚀 Quick Start",
           "💡 Examples"
         ],
         "unconfirmed": [
-          "Dockerを使ったWebアプリ起動の完全な手順（README内で途切れているため）"
+          "Webアプリ（Docker）の完全な起動手順および環境変数設定の全詳細",
+          "サポートされているすべてのLLMプロバイダーの詳細リスト"
         ],
         "status": "ok",
         "model": "gemini-3.5-flash-lite",
-        "cached": true,
-        "readme_sha": "642036d3197cb1f7d55f875e8722c64e28d2a401",
-        "generated_at": "2026-12-25T10:37:47.566871+09:00"
+        "cached": false,
+        "readme_sha": "8a9f5d9cd002808c99211ffcb224502b3ae5d733",
+        "generated_at": "2026-12-27T09:59:34.735719+09:00"
       }
     },
     {
       "rank": 8,
       "full_name": "sickn33/agentic-awesome-skills",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
-      "stars_total": 55065,
-      "forks_total": 7882,
-      "stars_period": 3351,
+      "stars_total": 55222,
+      "forks_total": 7908,
+      "stars_period": 3392,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-12-26T01:23:40Z",
-        "pushed_at": "2026-12-25T19:39:56Z",
-        "open_issues": 6,
+        "updated_at": "2026-12-27T00:51:52Z",
+        "pushed_at": "2026-12-27T00:40:58Z",
+        "open_issues": 15,
         "archived": false,
-        "size_kb": 596983,
+        "size_kb": 612446,
         "topics": [
           "agent-skills",
           "agentic-skills",
@@ -681,48 +689,47 @@
       },
       "readme": {
         "status": "ok",
-        "sha": "d27cae03a8943151ae79f3271886d833b163926d",
+        "sha": "e92f2f149e4cf449fbbde9884f74c809af440222",
         "path": "README.md",
         "truncated": true,
-        "original_chars": 196678,
+        "original_chars": 197330,
         "used_chars": 5835
       },
       "analysis": {
-        "summary_ja": "Agentic Awesome Skills (AAS) は、AIコーディングエージェント向けに3,967件以上の再利用可能なスキルを提供するライブラリです。AAS Coreにより、ローカルカタログの探索、エージェントによる選択、プランのプレビュー機能などが追加されます。",
+        "summary_ja": "Agentic Awesome Skillsは、AIコーディングエージェント向けに3,978件以上のインストール可能なスキル（SKILL.md）を提供するライブラリです。AAS Coreを通じてローカルカタログの探索やエージェント主導の選択、計画のプレビュー機能などを利用できます。",
         "capabilities": [
           {
-            "text": "プルリクエストのレビューやデータベース移行の計画など、AIエージェントに反復可能なタスク実行方法を提供するSKILL.mdファイル群",
+            "text": "プルリクエストのレビューからデータベース移行の計画まで、タスクを反復的に実行するためのSKILL.mdファイルをAIエージェントに提供します。",
             "evidence_section": "README冒頭"
           },
           {
-            "text": "ローカルカタログの探索、エージェントによる選択、スタック検証、プランプレビューを行うAAS Core機能の提供",
+            "text": "AAS Coreにより、ローカルカタログの探索、エージェント主導の選択、スタック検証、計画プレビューをサポートします。",
             "evidence_section": "Release and distribution details"
           },
           {
-            "text": "Cursor、VS Code、Claude Code、CodexなどのリモートMCPクライアントとの接続による、カタログへの読み取り専用アクセス",
+            "text": "Cursor、VS Code、Claude Code、CodexなどのリモートMCPクライアントに接続し、フルカタログへの読み取り専用アクセスを提供します。",
             "evidence_section": "Start here"
           }
         ],
         "use_cases": [
           {
-            "text": "Webサイトのアクセシビリティ監査に適したスキルの選定",
+            "text": "ウェブサイトのアクセシビリティ監査に適したスキルの選定など、チャット内でのスキル検索と比較を行います。",
             "basis": "README明記",
             "evidence_section": "Start here"
           },
           {
-            "text": "AIコーディングエージェントを使用したプルリクエストのレビュー効率化",
-            "basis": "提案",
+            "text": "AIコーディングエージェントに特定の開発作業（プルリクエストのレビュー等）を繰り返し実行させるための指示として組み込みます。",
+            "basis": "README明記",
             "evidence_section": "README冒頭"
           }
         ],
         "first_trial": {
-          "goal": "AAS Coreのローカル実行またはカタログの参照を確認する",
+          "goal": "リモートMCPクライアントを接続してカタログにアクセスする、または公式ドキュメントを参照して初期設定を行う。",
           "steps": [
-            "公式のカタログサイト（https://aaskills.tech/core/）にアクセスしてトピック別にカタログを閲覧する",
-            "リポジトリ内のCATALOG.mdからインデックスを確認する",
-            "docs/users/getting-started.mdを参照してリリースチェックアウトの準備を行う"
+            "公式のスタートガイド（https://aaskills.tech/core/ 等）を参照する",
+            "Cursor、VS Code、Claude Code、CodexのいずれかにリモートMCPクライアントを接続してカタログにアクセスする"
           ],
-          "success_criteria": "カタログの参照方法やローカル実行の準備手順を確認できること"
+          "success_criteria": "MCPクライアント経由でカタログにアクセスできること"
         },
         "evidence_sections": [
           "README冒頭",
@@ -732,117 +739,111 @@
           "Installation"
         ],
         "unconfirmed": [
-          "具体的なインストールや実行のための完全なコマンドライン手順（Installationセクション以降が記述されていないため）"
+          "詳細なインストールコマンドやQuick Startの具体的な実行コマンドがREADMEの切り出し部分に記載されていないため未確認です。"
         ],
         "status": "ok",
         "model": "gemini-3.5-flash-lite",
         "cached": false,
-        "readme_sha": "d27cae03a8943151ae79f3271886d833b163926d",
-        "generated_at": "2026-12-26T10:31:07.959465+09:00"
+        "readme_sha": "e92f2f149e4cf449fbbde9884f74c809af440222",
+        "generated_at": "2026-12-27T09:59:40.190479+09:00"
       }
     },
     {
       "rank": 9,
-      "full_name": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "language": "Rust",
-      "stars_total": 37377,
-      "forks_total": 1214,
-      "stars_period": 11506,
+      "full_name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars_total": 19617,
+      "forks_total": 2706,
+      "stars_period": 2691,
       "api": {
         "default_branch": "main",
-        "license": "AGPL-3.0",
-        "updated_at": "2026-12-26T01:29:43Z",
-        "pushed_at": "2026-12-25T22:27:37Z",
-        "open_issues": 214,
+        "license": "MIT",
+        "updated_at": "2026-12-27T00:58:57Z",
+        "pushed_at": "2026-12-27T00:02:01Z",
+        "open_issues": 30,
         "archived": false,
-        "size_kb": 71476,
+        "size_kb": 18943,
         "topics": [
-          "gpui",
-          "process-manager",
-          "rust",
-          "system-monitor",
-          "task-manager",
-          "windows",
-          "windows-11"
+          "aggregator",
+          "feishu-bot",
+          "llm",
+          "mcp",
+          "news",
+          "openclaw",
+          "personal-assistant",
+          "python",
+          "webhook"
         ]
       },
       "readme": {
         "status": "ok",
-        "sha": "205d64184ad5fbf234a82cc8d1fc201b22940561",
+        "sha": "460d01ec03c4491db12f668184dc02f26728df93",
         "path": "README.md",
         "truncated": true,
-        "original_chars": 15961,
-        "used_chars": 12499
+        "original_chars": 26575,
+        "used_chars": 25170
       },
       "analysis": {
-        "summary_ja": "Argusは、RustとGPUI Kitをベースに構築された、高速でモダンなWindows向けのタスクマネージャーです。",
+        "summary_ja": "Thysrael/Horizonは、RSS、Hacker News、Reddit、Telegram、GitHubなどの多様なソースからニュースや情報を収集し、AIを活用してフィルタリング、重複排除、スコアリングを行った上で、多言語のデイリーニュースダイジェストを生成・配信するAIニュースレーダーです。",
         "capabilities": [
           {
-            "text": "プロセス、性能、履歴、ファイル占有などを効率的に確認・管理できる。",
-            "evidence_section": "✨ 特性"
+            "text": "RSS、Hacker News、Reddit、Telegram、X、GitHub、金融ニュースなどの多様なソースからの情報収集。",
+            "evidence_section": "Supported Sources"
           },
           {
-            "text": "システム起動時に自動適用されるルールの設定や、接続とポートの確認ができる。",
-            "evidence_section": "✨ 特性"
+            "text": "カスタムプロフィールやスコアリング基準（0〜10点）を用いた情報の評価・フィルタリング、およびトピックの重複排除。",
+            "evidence_section": "Why Horizon?"
           },
           {
-            "text": "AIアクセス機能により、MCPを通じてプロセスやパフォーマンス情報をクエリできる。",
-            "evidence_section": "✨ 特性"
+            "text": "Markdownアーカイブの生成、GitHub Pagesへの公開、メール、WeChat、Webhookなどを通じた配信。",
+            "evidence_section": "Delivery Channels"
           }
         ],
         "use_cases": [
           {
-            "text": "ファイルやフォルダをウィンドウにドラッグして、それを占有しているプロセスを特定する。",
+            "text": "RSSやテック系フォーラムなどの散在する情報をAIで集約し、自分専用のニュースダイジェストを作成する。",
             "basis": "README明記",
-            "evidence_section": "✨ 特性"
+            "evidence_section": "Why Horizon?"
           },
           {
-            "text": "過去のリソース使用状況の履歴から、特定の時刻に最も負荷をかけていたプロセスを振り返る。",
+            "text": "エンジニア向けの技術深掘り記事や金融ニュースなど、内容の性質に応じた編集ルールや出力構造をプロファイルで管理する。",
             "basis": "README明記",
-            "evidence_section": "✨ 特性"
+            "evidence_section": "One Briefing, Different Ways to Read"
           },
           {
-            "text": "CPUの温度や功耗、ディスクの健康状態（SMART）などのハードウェア詳細を監視する。",
+            "text": "生成されたニュースのダイジェストをメールやWeChat、Webhookを通じて日常的に受け取る。",
             "basis": "README明記",
-            "evidence_section": "✨ 特性"
+            "evidence_section": "Delivery Channels"
           }
         ],
         "first_trial": {
-          "goal": "ソースコードから開発モードでアプリケーションを起動する",
+          "goal": "リポジトリをクローンして依存関係を同期し、対話型ウィザードで設定ファイルを作成してニュースダイジェストの生成を実行する。",
           "steps": [
-            "PowerShellを開く",
-            ".\\start.bat を実行する"
+            "git clone https://github.com/Thysrael/Horizon.git",
+            "cd Horizon",
+            "uv sync",
+            "uv run horizon-wizard",
+            "uv run horizon [OPTIONS]"
           ],
-          "success_criteria": "開発モードでビルドが実行され、アプリケーションが起動すること"
+          "success_criteria": "設定ウィザードにより設定ファイルが作成され、コマンド実行によってダイジェストが生成されること。"
         },
         "evidence_sections": [
-          "README冒頭",
-          "⚡ 与系统任务管理器对比",
-          "✨ 特性",
-          "📦 下载",
-          "🔒 隐私政策",
-          "💻 系统要求",
-          "🔑 快捷键",
-          "📚 文档",
-          "💬 交流与反馈",
-          "🔧 从源码构建",
-          "🤝 参与贡献",
-          "🧭 路线图",
-          "🙏 致谢",
-          "⭐ Star 趋势与认可",
-          "📄 许可证"
+          "Why Horizon?",
+          "One Briefing, Different Ways to Read",
+          "Supported Sources",
+          "Delivery Channels",
+          "Quick Start"
         ],
         "unconfirmed": [
-          "AIアクセス機能の詳細な設定手順や対応している具体的なAIクライアント",
-          "リリース版の具体的なインストール手順"
+          "対応しているAIプロバイダーやモデルの全一覧（一部の例としてOpenAIやGeminiなどの言及はあるが、全対応モデルの網羅的な情報はREADME本体からは未確認）"
         ],
         "status": "ok",
         "model": "gemini-3.5-flash-lite",
-        "cached": true,
-        "readme_sha": "205d64184ad5fbf234a82cc8d1fc201b22940561",
-        "generated_at": "2026-12-25T10:37:42.246891+09:00"
+        "cached": false,
+        "readme_sha": "460d01ec03c4491db12f668184dc02f26728df93",
+        "generated_at": "2026-12-27T09:59:43.964902+09:00"
       }
     },
     {
@@ -851,17 +852,17 @@
       "url": "https://github.com/immich-app/immich",
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
-      "stars_total": 124118,
-      "forks_total": 8092,
-      "stars_period": 2295,
+      "stars_total": 124309,
+      "forks_total": 8112,
+      "stars_period": 2331,
       "api": {
         "default_branch": "main",
         "license": "AGPL-3.0",
-        "updated_at": "2026-12-26T01:28:51Z",
-        "pushed_at": "2026-12-25T23:52:12Z",
-        "open_issues": 645,
+        "updated_at": "2026-12-27T00:55:06Z",
+        "pushed_at": "2026-12-26T23:51:55Z",
+        "open_issues": 661,
         "archived": false,
-        "size_kb": 335223,
+        "size_kb": 335357,
         "topics": [
           "backup-tool",
           "flutter",
@@ -945,13 +946,41 @@
         ],
         "status": "ok",
         "model": "gemini-3.5-flash-lite",
-        "cached": false,
+        "cached": true,
         "readme_sha": "193a72d1b010787afc308648721f126bac0b5148",
         "generated_at": "2026-12-26T10:31:12.143021+09:00"
       }
     }
   ],
   "zenn": [
+    {
+      "title": "ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました",
+      "url": "https://zenn.dev/bun913/articles/8445f7db219f2f",
+      "author": "bun913（ぶんさんとお呼びください）",
+      "published": "Sat, 26 Dec 2026 08:05:24 GMT",
+      "summary": "こんにちは。特撮熱が爆上がり中のbun913と申します。 私は以前 SDET（Software Development Engineer in Test）として仕事をしていて、今は QA エンジニアとして活動しています。その前は AWS エンジニアやソリューションアーキテクトなど、いろんなことをしてきました。 私は以前より、ISTQB という国際的なテスト資格の取得をしておりまして、以前はこのような試験を受けていました。 この記事にも書いていますが、自分の衝動に従って、なんか"
+    },
+    {
+      "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
+      "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
+      "author": "ito",
+      "published": "Fri, 25 Dec 2026 16:10:17 GMT",
+      "summary": "今年の後半戦はソフトウェアファクトリーという概念が流行りました。 何をやっているのか詳しくは知らないが、イケてる企業はこぞって自社の独自ファクトリーを作っている、DevinのようなSaaSではダメらしい。 Lauren Tan（通称 poteto）氏が言う事には、導入したら全自動でいい感じのプロダクトが完成する銀の弾丸があるわけじゃない、ソフトウェアエンジニアリングから逃げるな、AIがゴミを吐き出さなくなるための決定論的な仕組みと検証ループの話を私はしたかったんだ、と言いたい"
+    },
+    {
+      "title": "デザイナーとエンジニアは筋トレをしなさい",
+      "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
+      "author": "りん",
+      "published": "Fri, 25 Dec 2026 11:32:04 GMT",
+      "summary": "デザイナーとエンジニアは、筋トレをしてください。 「健康にいいから」だけではありません。座りっぱなしで、首と肩を酷使し、頭を使い続ける。この仕事の弱点を補ってくれるのが、筋トレだと思っているからです。 とはいえ僕も、最初は仕事のために始めたわけではありません。それでも4年続けた今、同じ仕事をしている人にこそすすめたいと思っています。 この記事では、次の5つを紹介します。 なぜデザイナーとエンジニアにこそ筋トレが必要なのか 筋トレで得られる5つのメリット 気をつけてほしいこと "
+    },
+    {
+      "title": "マネージャーからプレイヤーに転生した僕が、2027 年に向けて押さえておきたい Google Cloud の 4 つの技術領域",
+      "url": "https://zenn.dev/google_cloud_jp/articles/82a7572741c218",
+      "author": "Yasushi Takata",
+      "published": "Fri, 25 Dec 2026 09:26:38 GMT",
+      "summary": "みなさん、こんにちは！Google Cloud の高田です。 この記事は Google Cloud Japan Advent Calendar 2026 の 25 日目（最終日）の記事です。メリークリスマス！ということで、24 日の夜に、いそいそとブログを書いております。 ※この記事の内容は筆者個人の見解であり、所属組織の公式見解を代表するものではありません。 今年のアドベントカレンダーは、1 日目の「2027年、AI をどう捉えるか」から始まりました。モデル自体が前提の基盤"
+    },
     {
       "title": "CI/CD をコツコツ改善したら、半分の時間になった",
       "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
@@ -974,6 +1003,20 @@
       "summary": "この記事は Deep Groove Product & Tech アドベントカレンダー 2026 の25日目、最終日の記事です。 AI がコードを書くようになったいま、エンジニアはどんなキャリアを描けばよいのか。計算機の歴史を手がかりに考えます。 「コンピュータ」は、もともと機械の名前ではなく、計算をする人を指す言葉でした。 1940年代、NASA の前身の研究所には、航空研究の膨大なデータを手作業で計算する女性たちの部署がありました。その部署を率いたのが、数学者のドロシー・"
     },
     {
+      "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
+      "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
+      "author": "mayah",
+      "published": "Fri, 25 Dec 2026 03:26:07 GMT",
+      "summary": "※この記事は、KNOWLEDGE WORK Advent Calendar の 12/25 分の記事になります。 mayah です。ナレッジワークでは CTO をしています。直近はプロダクト全体のセキュリティ対策ばかりしています。 さて、この 1、2 年で、ソフトウェアエンジニアの仕事の進め方は大きく変わり、コードの多くは AI が書くようになりました。1、2 年前はなかなか信頼できなかった AI 生成のコードもかなりの部分は信頼できるようになり、もうコードを読んでないという"
+    },
+    {
+      "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
+      "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
+      "author": "スナガク",
+      "published": "Fri, 25 Dec 2026 02:21:41 GMT",
+      "summary": "2026年9月17日に Claude Project がアップデートされました。僕も普段から、個人開発している ToDo アプリのタスクを全部そのまま投げるくらいヘビーユースしています。概要と使い方、実際にサンプルのアプリを作った手順と感想をシェアします。 触っていて感じたのは、作業の振り分けや進捗管理を Claude がよしなにやってくれる機能になっているということです。 Claude のプロジェクト機能をまだ使ったことがないという方や、新しくなって何が変わったのかを知りた"
+    },
+    {
       "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
       "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
       "author": "tsuemura",
@@ -988,32 +1031,11 @@
       "summary": "デジタル庁デザインシステムは、2026年12月4日時点のサイト（v2.18.3）で確認しています。β版のため、内容は随時更新されます。 色はとても曖昧なもので、RGB の微妙な違いは見た目でなかなか気づけず、感覚的なところがあります。そのため、頼む側の指示は「もう少し濃く」「もう少し淡く」と抽象的になりがちで、それが続くと最後には「センスに任せます」となることもあります。 作る側なりに色を検討して見せても「なんか違う」と言われてしまうこともあり、どのくらい調整すればいいのかは"
     },
     {
-      "title": "AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由",
-      "url": "https://zenn.dev/aircloset/articles/4456f7ea0a979e",
-      "author": "辻 亮佑",
-      "published": "Thu, 24 Dec 2026 23:38:58 GMT",
-      "summary": "English Version is here みなさまこんにちは！エアークローゼットでCTOをしている辻です。 この記事はTiDB Advent Calendar 2026の25日目の記事です。 以前、社内向けのAI開発基盤のハーネスの話で、「ToCのプロダクトや、WMSのように停止が即Criticalになるシステムで同じことはできません。少しでも近づける動きは別途始めているので、それはまた別の機会に書きます。」と書きました。非エンジニアが本番にPRを出す話でも、toCのサ"
-    },
-    {
       "title": "Go 1.28 で答えが変わる、小さな変更の詰め合わせ",
       "url": "https://zenn.dev/mattn/articles/162d0bfd272384",
       "author": "mattn",
       "published": "Thu, 24 Dec 2026 15:00:06 GMT",
       "summary": "この記事は Go Advent Calendar 2026 の 25 日目の記事です。 Go 1.28 のリリースノートの下書きに、こんな 1 行がありました。 When Unquote is applied to a string containing a single-quoted rune literal, it now correctly returns the rune's UTF-8 encoding, even when the literal uses a h"
-    },
-    {
-      "title": "育児を手助けする AI エージェントを作成してみた",
-      "url": "https://zenn.dev/yutakon/articles/2cf328e57dd785",
-      "author": "Yuta Kondo",
-      "published": "Thu, 24 Dec 2026 07:08:37 GMT",
-      "summary": "昨年の「MEKIKI X AI ハッカソンもぐもぐ勉強会 Advent Calendar 2025」に続き、今年もアドベントカレンダー「AIハッカソン・もぐもぐ勉強会 X Tokenomics Advent Calendar 2026」を実施します。この記事は24日目の記事です！ まずは、メリークリスマス さて、 「赤ちゃんが寝たので、少しゲームをしてもいいだろうか？」 育児や家事の合間に、自分の時間を取りたいと思うことがあります。ただ、その判断には、赤ちゃんの様子だけでなく"
-    },
-    {
-      "title": "チームビルディングとしての雑談のすすめ",
-      "url": "https://zenn.dev/gonsee/articles/28b252377563f5",
-      "author": "gonsee",
-      "published": "Thu, 24 Dec 2026 03:21:08 GMT",
-      "summary": "これは TimeTree Advent Calendar 2026 の24日目の記事です。 最新恋愛リアリティーショーの紹介、エルデンリングの進捗、フリマで中身のわからないスーファミカセットを買った話、チャリで浜名湖一周、知らないアイドルの生誕祭に行った話、内窓施工の利点… これらはすべて弊社iOSチームの定例会議で最近出た話題です。 TimeTreeではカレンダー共有サービス「TimeTree」を開発・運用していますが、各メンバーはいくつもあるプロジェクトのどこかに所属して"
     },
     {
       "title": "社内でローカルLLMを構築して使ってみた話",
@@ -1037,25 +1059,11 @@
       "summary": "コーディングエージェントを使って複数のソフトウェアを並行して開発していると、興味深い問題に遭遇する。 エージェントは既存のライブラリを利用するよりも、直接実装することを選ぶ場合がある。 従来、ソフトウェア開発において、ライブラリによるコードの再利用には強い経済的な動機があった。同じ処理を何度も実装することには、人間の時間と労力が必要だったからだ。 しかし、コーディングエージェントによってコード生成の限界費用が低下すると、この前提が変わる。 既存ライブラリの仕様を調べ、制約を理"
     },
     {
-      "title": "AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制",
-      "url": "https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856",
-      "author": "yasuo.anahara",
-      "published": "Thu, 24 Dec 2026 00:00:07 GMT",
-      "summary": "こんにちは、SOMPO Digital Labの穴原です。SOMPOグループ内の損保ジャパンでは変革プロジェクト（SJ-R）を進めています。私はその中核的な取り組みである保険金サービス部門の変革で大規模開発の仕様策定とQAを担当しています。 私たちのチームでは実装するエンジニアのほとんどが仕様書も書いています。テストケースを作るエンジニアも増えてきました。この記事ではそうなるまでの経緯と変わったこと、そのうえで明らかになった課題を書きます。 先に要点だけ知りたい方へ。 エンジ"
-    },
-    {
       "title": "暗黙知をAIで言語化する",
       "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
       "author": "ukita",
       "published": "Wed, 23 Dec 2026 15:00:06 GMT",
       "summary": "こんにちは、株式会社松尾研究所データサイエンティストディレクターの浮田です。本記事は、松尾研究所 Advent Calendar 2026の記事です。 Andrej Karpathyは2025年に、AIによる自動化の鍵は 検証可能性（Verifiability） にあると指摘しています。結果の良し悪しを低コストで繰り返し検証できるタスクほど、AIによる自動化が進みやすいという主張です。 一方、人間は良し悪しを判断できても、その判断基準をうまく言語化できないことが多々あります。"
-    },
-    {
-      "title": "フロントエンドテストを速くしたいならVitestの設定を見直そう",
-      "url": "https://zenn.dev/socialplus/articles/a06277d632f76d",
-      "author": "takubii",
-      "published": "Wed, 23 Dec 2026 09:00:08 GMT",
-      "summary": "どうもこんにちは、たくびーです。 ローカルでもCIでもテストは速いほうが効率が上がりますよね？ 最近はテストの実行時間を削減することに注力しています。 今回はVitestを使ったフロントエンドのテストで大幅な時間短縮が実現したので、備忘録兼紹介として記事に残そうと思います。 テストの高速化自体は数ヶ月前に行ったものですが、現在でも通用する内容となっています。 いつも通り記事の内容はたくびー本人が書いたものです。 調査などにはAIを使用しています。 忙しい方向けに3行で vit"
     },
     {
       "title": "その処理 wasm で書く？ JS で書く？",
@@ -1079,13 +1087,6 @@
       "summary": "Wix Studioの魅力を引き出すために、ちょっとだけコードを。プログラミングに馴染みのない方を対象に、Veloの基本から実践的な活用方法まで、サンプルを通して解説します。"
     },
     {
-      "title": "マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
-      "url": "https://zenn.dev/moshjp/articles/95942e48e245bf",
-      "author": "Ryo Katsuma",
-      "published": "Tue, 22 Dec 2026 02:00:05 GMT",
-      "summary": "この記事は MOSH Advent Calendar 2026 の22日目の記事です。 プロダクト開発部の勝間（@ryo_katsuma）です。MOSHに入社して約1年半が経ちました。普段は開発チームのリードをしていて、マネジメント業務とエンジニアリング業務を1:1の時間配分で過ごしています。 昨年のアドベントカレンダーでは、転職して4ヶ月、開発チームのリードを任されてやってきたことという記事を書きましたが、今年はAIエージェントとの仕事の進め方について書こうと思います。 エ"
-    },
-    {
       "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
       "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
       "author": "mpyw",
@@ -1097,8 +1098,10 @@
     "code",
     "claude",
     "llm",
+    "google",
     "codex",
-    "api"
+    "api",
+    "engineer"
   ],
   "ai_analysis": {
     "enabled": true,

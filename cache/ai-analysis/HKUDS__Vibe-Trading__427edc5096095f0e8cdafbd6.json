@@ -1,0 +1,48 @@
+{
+  "summary_ja": "Vibe-Tradingは、包括的な取引機能をAIエージェントに持たせるための個人向けトレーディングエージェントです。自然言語によるバックテスト、市場調査、取引の比較や分析を行うことができます。",
+  "capabilities": [
+    {
+      "text": "自然言語を用いたバックテストの実行や、既存のアルファライブラリのベンチマーク比較が可能。",
+      "evidence_section": "⚡ Quick Example"
+    },
+    {
+      "text": "株式の比較、取引履歴の分析、ルールベースの代替案との比較が可能。",
+      "evidence_section": "💡 Examples"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "BTC-USDTの移動平均線クロスオーバーのバックテストを行い、バイ・アンド・ホールドとの比較や最大ドローダウンのレポートを作成する。",
+      "basis": "README明記",
+      "evidence_section": "⚡ Quick Example"
+    },
+    {
+      "text": "2つの株式（AAPLとMSFTなど）の比較を行い、リターンのギャップが大きい月を特定する。",
+      "basis": "README明記",
+      "evidence_section": "💡 Examples"
+    }
+  ],
+  "first_trial": {
+    "goal": "パッケージをインストールし、初期化してCLIを起動する",
+    "steps": [
+      "pip install vibe-trading-ai",
+      "vibe-trading init",
+      "vibe-trading"
+    ],
+    "success_criteria": "インタラクティブなCLIが開き、エージェントの操作ができるようになること"
+  },
+  "evidence_sections": [
+    "⚡ Quick Example",
+    "🚀 Quick Start",
+    "💡 Examples"
+  ],
+  "unconfirmed": [
+    "Webアプリ（Docker）の完全な起動手順および環境変数設定の全詳細",
+    "サポートされているすべてのLLMプロバイダーの詳細リスト"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "8a9f5d9cd002808c99211ffcb224502b3ae5d733",
+  "generated_at": "2026-12-27T09:59:34.735719+09:00"
+}

@@ -1,0 +1,58 @@
+{
+  "summary_ja": "GNMは、高精度な3Dパラメトリック人体モデルおよび認識スタックを提供するオープンエコシステムです。NumPy、JAX、PyTorch、TensorFlowなどの複数フレームワークをサポートし、顔や全身のモデル形状構築や単眼画像からの3Dメッシュ推論・最適化を行えます。",
+  "capabilities": [
+    {
+      "text": "GNM Shapeによる、顔や目、歯、舌の形状、セマンティックパラメータサンプリングを備えた高精度な3D頭部統計モデル（GNM Head）および、全身・頭部・手を統合したモデル（GNM Body）の提供",
+      "evidence_section": "GNM Ecosystem Packages"
+    },
+    {
+      "text": "GNM Head Predictionによる、制約のないRGB画像や単眼動画から表現力豊かな3D GNM Headメッシュへの変換（推論および最適化）",
+      "evidence_section": "GNM Ecosystem Packages"
+    },
+    {
+      "text": "NumPy、JAX、PyTorch、TensorFlowの複数フレームワークのバックエンドサポート",
+      "evidence_section": "GNM Ecosystem Packages"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "コンピュータビジョンやコンピュータグラフィックス、生成AIにおける人体形状や外観の表現",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "単眼カメラで撮影された動画や画像からの3Dアバター生成やキャラクターのモデリング",
+      "basis": "提案",
+      "evidence_section": "GNM Ecosystem Packages"
+    }
+  ],
+  "first_trial": {
+    "goal": "リポジトリのクローンと開発環境の構築、およびパッケージのインストールを行う",
+    "steps": [
+      "mamba create -n gnm python=3.12",
+      "mamba activate gnm",
+      "git clone https://github.com/google/gnm.git",
+      "cd gnm",
+      "pip install -e \".[all]\""
+    ],
+    "success_criteria": "エラーなく仮想環境が作成され、GNMおよび関連パッケージがローカルにインストールされること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "News",
+    "GNM Ecosystem Packages",
+    "Repository Structure",
+    "Installation",
+    "Citation",
+    "Contributing",
+    "License"
+  ],
+  "unconfirmed": [
+    "各サブパッケージ（gnm/shapeやgnm/predictionなど）の詳細な利用コードやPythonコード上の具体的なAPI実行例"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "3ca96db0b31f819d49d0e70bddfb53f72d02b50c",
+  "generated_at": "2026-12-27T09:59:18.481451+09:00"
+}

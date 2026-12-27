@@ -1,0 +1,52 @@
+{
+  "summary_ja": "Agentic Awesome Skillsは、AIコーディングエージェント向けに3,978件以上のインストール可能なスキル（SKILL.md）を提供するライブラリです。AAS Coreを通じてローカルカタログの探索やエージェント主導の選択、計画のプレビュー機能などを利用できます。",
+  "capabilities": [
+    {
+      "text": "プルリクエストのレビューからデータベース移行の計画まで、タスクを反復的に実行するためのSKILL.mdファイルをAIエージェントに提供します。",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "AAS Coreにより、ローカルカタログの探索、エージェント主導の選択、スタック検証、計画プレビューをサポートします。",
+      "evidence_section": "Release and distribution details"
+    },
+    {
+      "text": "Cursor、VS Code、Claude Code、CodexなどのリモートMCPクライアントに接続し、フルカタログへの読み取り専用アクセスを提供します。",
+      "evidence_section": "Start here"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "ウェブサイトのアクセシビリティ監査に適したスキルの選定など、チャット内でのスキル検索と比較を行います。",
+      "basis": "README明記",
+      "evidence_section": "Start here"
+    },
+    {
+      "text": "AIコーディングエージェントに特定の開発作業（プルリクエストのレビュー等）を繰り返し実行させるための指示として組み込みます。",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "first_trial": {
+    "goal": "リモートMCPクライアントを接続してカタログにアクセスする、または公式ドキュメントを参照して初期設定を行う。",
+    "steps": [
+      "公式のスタートガイド（https://aaskills.tech/core/ 等）を参照する",
+      "Cursor、VS Code、Claude Code、CodexのいずれかにリモートMCPクライアントを接続してカタログにアクセスする"
+    ],
+    "success_criteria": "MCPクライアント経由でカタログにアクセスできること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Start here",
+    "About the project",
+    "Release and distribution details",
+    "Installation"
+  ],
+  "unconfirmed": [
+    "詳細なインストールコマンドやQuick Startの具体的な実行コマンドがREADMEの切り出し部分に記載されていないため未確認です。"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "e92f2f149e4cf449fbbde9884f74c809af440222",
+  "generated_at": "2026-12-27T09:59:40.190479+09:00"
+}
