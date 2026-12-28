@@ -1,0 +1,59 @@
+{
+  "summary_ja": "OpenHackは、コードベースのセキュリティスキャンやWebアプリのペネトレーションテストを実行できるローカルAIセキュリティスキャナーです。",
+  "capabilities": [
+    {
+      "text": "ソースコードをマッピングし、AIを用いた集中的なレビューや証拠の検証を行って脆弱性候補を発見する",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "Dockerサンドボックスを使用して承認された稼働中のWebアプリのペネトレーションテストを実行する",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "ブラウザダッシュボードまたはターミナルから結果や発見事項を確認・管理できる",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "ローカル環境でコードベースのセキュリティ脆弱性をスキャンする",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "稼働中のWebアプリケーションに対するペネトレーションテストを行い、エクスプロイトを検証する",
+      "basis": "README明記",
+      "evidence_section": "Pentests"
+    }
+  ],
+  "first_trial": {
+    "goal": "OpenHackを起動し、ブラウザダッシュボードを開いてスキャンを開始する",
+    "steps": [
+      "openhack"
+    ],
+    "success_criteria": "ブラウザダッシュボードが http://127.0.0.1:6969 で開き、プロバイダーの接続やプロジェクトの選択画面が表示されること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Install",
+    "Quick start",
+    "Providers",
+    "Dashboard",
+    "Pentests",
+    "Terminal commands",
+    "Data and source handling",
+    "Updating",
+    "Telemetry",
+    "Development",
+    "License"
+  ],
+  "unconfirmed": [
+    "ネイティブWindowsダウンロードの具体的な公開時期",
+    "ホストされるメールボックス機能の正式リリース時期"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "848a56f0b401ea6c1578990ecb8a55bf6211716a",
+  "generated_at": "2026-12-28T10:31:12.205355+09:00"
+}

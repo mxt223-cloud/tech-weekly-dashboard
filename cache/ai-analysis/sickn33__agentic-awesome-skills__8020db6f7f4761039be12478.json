@@ -1,0 +1,56 @@
+{
+  "summary_ja": "Agentic Awesome Skills (AAS) は、Claude Code、Codex、Cursor、Gemini CLI などのAIコーディングエージェント向けに、4,009件以上の再利用可能なスキルを提供するライブラリです。各 SKILL.md ファイルにより、プルリクエストのレビューからデータベース移行の計画まで、エージェントがタスクを反復的に処理できるよう支援します。",
+  "capabilities": [
+    {
+      "text": "4,009件以上のインストール可能なAIエージェント向けスキル（SKILL.md）を提供",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "ローカルカタログの探索、エージェントによる選択、スタック検証、プランプレビュー機能を提供する AAS Core を搭載",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "Cursor、VS Code、Claude Code、CodexへのリモートMCPクライアント接続をサポート",
+      "evidence_section": "Start here"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "プルリクエストのレビューやデータベース移行の計画などをAIエージェントに実行させる",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "Webサイトのアクセシビリティ監査など、特定の目的に最適なスキルをチャットやカタログから探して活用する",
+      "basis": "README明記",
+      "evidence_section": "Start here"
+    },
+    {
+      "text": "リリースのチェックアウトを準備してローカル環境で AAS Core を実行する",
+      "basis": "README明記",
+      "evidence_section": "About the project"
+    }
+  ],
+  "first_trial": {
+    "goal": "リリースのチェックアウトを準備してローカルで AAS Core を動かす準備をする",
+    "steps": [
+      "公式ドキュメント（docs/users/getting-started.md#prepare-the-github-release-checkout）に沿ってリリースチェックアウトを準備する",
+      "必要に応じて AAS Core をローカル環境で実行する"
+    ],
+    "success_criteria": "AAS Core をローカル環境で実行し、ローカルカタログの探索やプランプレビューなどの機能を利用できる状態になること"
+  },
+  "evidence_sections": [
+    "README冒頭",
+    "Start here",
+    "About the project",
+    "Installation"
+  ],
+  "unconfirmed": [
+    "Installation セクション以降の具体的なインストールコマンドやコード例の詳細"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "57d605067e8fb3c55eeb3dbe171dc7fd6ff3c09b",
+  "generated_at": "2026-12-28T10:31:23.880643+09:00"
+}

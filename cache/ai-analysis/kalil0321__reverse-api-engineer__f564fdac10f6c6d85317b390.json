@@ -1,0 +1,49 @@
+{
+  "summary_ja": "APIのないウェブサイトをリバースエンジニアリングして型付きAPIクライアントを生成するツールです。Claude Code、Codex、Cursor、OpenCode、Copilotなどのエージェントと連携して動作します。",
+  "capabilities": [
+    {
+      "text": "ウェブサイトのページ背後にあるリクエストを読み取り、APIクライアントを生成して動作確認を行う",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "認識された認証情報をデフォルトでモデルから隠す",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "保存されたレコーディングや会話を削除する purge コマンドを提供する",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "APIが提供されていないウェブサイトから型付きのAPIクライアントを作成する",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    },
+    {
+      "text": "Claude CodeなどのAIエージェントと組み合わせてブラウジングやAPI解析を行う",
+      "basis": "README明記",
+      "evidence_section": "README冒頭"
+    }
+  ],
+  "first_trial": {
+    "goal": "ツールをインストールして実行する",
+    "steps": [
+      "uv tool install reverse-api-engineer",
+      "reverse-api-engineer"
+    ],
+    "success_criteria": "ツールがローカル環境で起動する"
+  },
+  "evidence_sections": [
+    "README冒頭"
+  ],
+  "unconfirmed": [
+    "詳細な設定ファイルや具体的なオプションの挙動",
+    "生成されるAPIクライアントの対応言語の種類"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "5cf4478fd8ab48b39a89275b0d8698c578cea820",
+  "generated_at": "2026-12-28T10:31:18.372979+09:00"
+}

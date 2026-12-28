@@ -1,0 +1,62 @@
+{
+  "summary_ja": "Horizonは、RSS、Hacker News、Reddit、Telegram、X、GitHubなどの多様なソースからニュースや情報を収集し、AIを活用してフィルタリングや重複排除を行った上で、多言語のデイリー要約を生成・配信するツールです。",
+  "capabilities": [
+    {
+      "text": "RSS、Hacker News、Reddit、Telegram、Twitter / X、Bluesky、GitHub、OpenBB、GDELT、Google Newsなどの多様なソースから情報を収集する機能",
+      "evidence_section": "Supported Sources"
+    },
+    {
+      "text": "プロファイルに基づいたスコアリング、閾値フィルタリング、重複排除、クォータ管理による情報の選別を行う機能",
+      "evidence_section": "How It Works"
+    },
+    {
+      "text": "Markdownアーカイブ、GitHub Pages、メール、WeChat、Webhook（Feishu、DingTalk、Slack、Discordなど）を介した配信機能",
+      "evidence_section": "Delivery Channels"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "最新の技術ニュースやエンジニア向けの詳細記事を独自の評価基準とプロファイルで自動的に要約・整理する",
+      "basis": "README明記",
+      "evidence_section": "One Briefing, Different Ways to Read"
+    },
+    {
+      "text": "金融ニュースやAI制作者向けの情報、フライトシミュレーションに関する最新動向を分野ごとにまとめて把握する",
+      "basis": "README明記",
+      "evidence_section": "One Briefing, Different Ways to Read"
+    },
+    {
+      "text": "日常的に確認している複数のフィードやSNS上の情報を一箇所に集約し、重要なトピックだけを効率的に受け取る",
+      "basis": "README明記",
+      "evidence_section": "Why Horizon?"
+    }
+  ],
+  "first_trial": {
+    "goal": "リポジトリをクローンして依存関係を同期し、インタラクティブウィザードまたはCLIを通じて設定と実行の最小手順を確認すること",
+    "steps": [
+      "git clone https://github.com/Thysrael/Horizon.git",
+      "cd Horizon",
+      "uv sync",
+      "uv run horizon-wizard",
+      "uv run horizon [OPTIONS]"
+    ],
+    "success_criteria": "設定ウィザードが正常に完了し、horizonコマンドによってデイリー要約の生成処理が実行されること"
+  },
+  "evidence_sections": [
+    "Why Horizon?",
+    "One Briefing, Different Ways to Read",
+    "How It Works",
+    "Supported Sources",
+    "Delivery Channels",
+    "Quick Start"
+  ],
+  "unconfirmed": [
+    "特定の環境における外部APIキーの有効性やAIモデルの具体的な応答内容",
+    "Docker環境での追加エクスの動作詳細"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "aa20b9427c6aa0b1384af742c88a3c25beffa95a",
+  "generated_at": "2026-12-28T10:31:15.805590+09:00"
+}

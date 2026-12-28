@@ -1,0 +1,59 @@
+{
+  "summary_ja": "MLflowは、エージェント、LLM、機械学習モデル向けのオープンソースAIエンジニアリングプラットフォームであり、本番品質のAIアプリケーションのデバッグ、評価、監視、最適化を支援します。",
+  "capabilities": [
+    {
+      "text": "OpenTelemetryに基づいた完全なトレースのキャプチャや、プロダクション品質、コスト、安全性の監視を提供するオブザーバビリティ機能",
+      "evidence_section": "LLMs & Agents"
+    },
+    {
+      "text": "50種類以上の組み込みメトリクスやLLMジャッジを使用した系統的な評価、品質メトリクスの追跡機能",
+      "evidence_section": "LLMs & Agents"
+    },
+    {
+      "text": "OpenAI互換のインターフェースを通じてリクエストのルーティングやレート制限の管理、コスト制御を行うAI Gateway機能",
+      "evidence_section": "LLMs & Agents"
+    }
+  ],
+  "use_cases": [
+    {
+      "text": "LLMアプリケーションやAIエージェントの挙動を深く洞察するために完全なトレースをキャプチャし、プロダクション品質やコスト、安全性を監視する",
+      "basis": "README明記",
+      "evidence_section": "LLMs & Agents"
+    },
+    {
+      "text": "本番稼働前に品質の低下を防ぐため、体系的な評価を実行して時間の経過に伴う品質メトリクスを追跡する",
+      "basis": "README明記",
+      "evidence_section": "LLMs & Agents"
+    },
+    {
+      "text": "AI Gatewayを使用して複数プロバイダへのリクエストを統合管理し、コストやモデルへのアクセスを制御する",
+      "basis": "README明記",
+      "evidence_section": "LLMs & Agents"
+    }
+  ],
+  "first_trial": {
+    "goal": "MLflowサーバーの起動とOpenAIの自動ログ記録によるトレーシングの開始",
+    "steps": [
+      "uvx mlflow server",
+      "Pythonスクリプト内でimport mlflowとmlflow.openai.autolog()を実行する"
+    ],
+    "success_criteria": "http://localhost:5000のMLflow UIでトレースやメトリクスを確認できること"
+  },
+  "evidence_sections": [
+    "Get Started in 3 Simple Steps",
+    "LLMs & Agents",
+    "Model Training",
+    "Integrations",
+    "Hosting MLflow",
+    "💭 Support",
+    "🤝 Contributing"
+  ],
+  "unconfirmed": [
+    "ローカル以外のクラウド環境における詳細なインフラ構築手順の具体的な設定ファイルやパラメータ"
+  ],
+  "status": "ok",
+  "model": "gemini-3.5-flash-lite",
+  "cached": false,
+  "readme_sha": "af43ac46e58bb5f59eebce8360d33985009d0ba9",
+  "generated_at": "2026-12-28T10:31:32.381542+09:00"
+}

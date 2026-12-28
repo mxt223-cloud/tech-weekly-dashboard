@@ -1,7 +1,7 @@
-# Tech Daily — 2026-12-27
+# Tech Daily — 2026-12-28
 
-生成日時: 2026-12-27T09:59:44.700033+09:00  
-AI分析: 10/10件成功（gemini-3.5-flash-lite）
+生成日時: 2026-12-28T10:31:32.509797+09:00  
+AI分析: 9/10件成功（gemini-3.5-flash-lite）
 
 
 ## 1. [google/GNM](https://github.com/google/GNM)
@@ -9,9 +9,9 @@ AI分析: 10/10件成功（gemini-3.5-flash-lite）
 **概要:** GNMは、高精度な3Dパラメトリック人体モデルおよび認識スタックを提供するオープンエコシステムです。NumPy、JAX、PyTorch、TensorFlowなどの複数フレームワークをサポートし、顔や全身のモデル形状構築や単眼画像からの3Dメッシュ推論・最適化を行えます。
 
 - 言語: Python
-- 今週のスター: 7764
+- 今週のスター: 6797
 - ライセンス: Apache-2.0
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -49,14 +49,51 @@ AI分析: 10/10件成功（gemini-3.5-flash-lite）
 未確認: 各サブパッケージ（gnm/shapeやgnm/predictionなど）の詳細な利用コードやPythonコード上の具体的なAPI実行例
 
 
-## 2. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
+## 2. [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
+
+**概要:** OpenHackは、コードベースのセキュリティスキャンやWebアプリのペネトレーションテストを実行できるローカルAIセキュリティスキャナーです。
+
+- 言語: TypeScript
+- 今週のスター: 3707
+- ライセンス: AGPL-3.0
+- AI分析状態: ok
+
+### できること
+
+- ソースコードをマッピングし、AIを用いた集中的なレビューや証拠の検証を行って脆弱性候補を発見する（根拠: README冒頭）
+
+- Dockerサンドボックスを使用して承認された稼働中のWebアプリのペネトレーションテストを実行する（根拠: README冒頭）
+
+- ブラウザダッシュボードまたはターミナルから結果や発見事項を確認・管理できる（根拠: README冒頭）
+
+
+### 利用例
+
+- ローカル環境でコードベースのセキュリティ脆弱性をスキャンする（README明記／根拠: README冒頭）
+
+- 稼働中のWebアプリケーションに対するペネトレーションテストを行い、エクスプロイトを検証する（README明記／根拠: Pentests）
+
+
+### 最初に試すこと
+
+OpenHackを起動し、ブラウザダッシュボードを開いてスキャンを開始する
+
+1. openhack
+
+
+成功の目安: ブラウザダッシュボードが http://127.0.0.1:6969 で開き、プロバイダーの接続やプロジェクトの選択画面が表示されること
+
+未確認: ネイティブWindowsダウンロードの具体的な公開時期／ホストされるメールボックス機能の正式リリース時期
+
+
+## 3. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
 
 **概要:** Cinetic Studioは、コーディングエージェント向けのモーションデザイン用スキルです。ローンチフィルムや機能デモ、解説動画などのスクリプト作成、アニメーション、音声の編集、エクスポートの確認をエージェントに指示して実行できます。
 
 - 言語: TypeScript
-- 今週のスター: 8807
+- 今週のスター: 8024
 - ライセンス: MIT
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -90,53 +127,59 @@ Cinetic Studioスキルをターミナルから追加し、ローカル環境で
 未確認: サポートされているエージェントプラットフォームのClaude CodeおよびCodex CLI以外の詳細な対応環境／利用する音声カタログやフォントなどのサードパーティ製アセットの具体的なライセンス詳細
 
 
-## 3. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
+## 4. [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
 
-**概要:** Reverse API Engineerは、任意のウェブサイトのトラフィックや操作から、型付きのAPIクライアント（Python、JavaScript、TypeScriptなど）を自動生成するツールです。
+**概要:** Horizonは、RSS、Hacker News、Reddit、Telegram、X、GitHubなどの多様なソースからニュースや情報を収集し、AIを活用してフィルタリングや重複排除を行った上で、多言語のデイリー要約を生成・配信するツールです。
 
 - 言語: Python
-- 今週のスター: 6164
+- 今週のスター: 4365
 - ライセンス: MIT
 - AI分析状態: ok
 
 ### できること
 
-- エージェントまたは手動操作によるウェブサイトの閲覧とネットワークトラフィックのHARファイルへのキャプチャ（根拠: How it works）
+- RSS、Hacker News、Reddit、Telegram、Twitter / X、Bluesky、GitHub、OpenBB、GDELT、Google Newsなどの多様なソースから情報を収集する機能（根拠: Supported Sources）
 
-- 設定されたモデルを使用して、複数言語（Python、JavaScript、TypeScript、Goなど）で動作するAPIクライアントコードを自動生成（根拠: How it works）
+- プロファイルに基づいたスコアリング、閾値フィルタリング、重複排除、クォータ管理による情報の選別を行う機能（根拠: How It Works）
 
-- 独立した環境での安全なエンジニアリングを行うための「アイソレートモード」の提供（根拠: Isolated runs）
+- Markdownアーカイブ、GitHub Pages、メール、WeChat、Webhook（Feishu、DingTalk、Slack、Discordなど）を介した配信機能（根拠: Delivery Channels）
 
 
 ### 利用例
 
-- キャリアページの求人情報検索など、特定のウェブサイトのAPIを自動解析して型付きクライアントを作成する（README明記／根拠: Use it from your coding agent）
+- 最新の技術ニュースやエンジニア向けの詳細記事を独自の評価基準とプロファイルで自動的に要約・整理する（README明記／根拠: One Briefing, Different Ways to Read）
 
-- Airbnbなどの検索結果から価格や評価を含むデータを取得するスクリプトを生成する（README明記／根拠: RAE Desktop preview）
+- 金融ニュースやAI制作者向けの情報、フライトシミュレーションに関する最新動向を分野ごとにまとめて把握する（README明記／根拠: One Briefing, Different Ways to Read）
 
-- 複数のウェブサイトをバッチ処理で一括して並列処理し、APIデータを取得する（README明記／根拠: CLI）
+- 日常的に確認している複数のフィードやSNS上の情報を一箇所に集約し、重要なトピックだけを効率的に受け取る（README明記／根拠: Why Horizon?）
 
 
 ### 最初に試すこと
 
-ツールをインストールして対話セッションを起動する
+リポジトリをクローンして依存関係を同期し、インタラクティブウィザードまたはCLIを通じて設定と実行の最小手順を確認すること
 
-1. uv tool install reverse-api-engineer
+1. git clone https://github.com/Thysrael/Horizon.git
 
-2. reverse-api-engineer
+2. cd Horizon
+
+3. uv sync
+
+4. uv run horizon-wizard
+
+5. uv run horizon [OPTIONS]
 
 
-成功の目安: ブラウザが開き、タスクの入力プロンプトが利用可能になること
+成功の目安: 設定ウィザードが正常に完了し、horizonコマンドによってデイリー要約の生成処理が実行されること
 
-未確認: sandbox機能における特定のOSでの制限事項の完全な挙動／各種AIモデルの具体的なレスポンス速度や正確性
+未確認: 特定の環境における外部APIキーの有効性やAIモデルの具体的な応答内容／Docker環境での追加エクスの動作詳細
 
 
-## 4. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
+## 5. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
 
 **概要:** 3FS (Fire-Flyer File System) は、AIの学習および推論ワークロードの課題に対処するために設計された、高性能な分散ファイルシステムです。最新のSSDとRDMAネットワークを活用し、大規模なスループットと一貫性を提供します。
 
 - 言語: C++
-- 今週のスター: 2021
+- 今週のスター: 2004
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -178,12 +221,51 @@ Cinetic Studioスキルをターミナルから追加し、ローカル環境で
 
 
 
-## 5. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
+## 6. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
+
+**概要:** APIのないウェブサイトをリバースエンジニアリングして型付きAPIクライアントを生成するツールです。Claude Code、Codex、Cursor、OpenCode、Copilotなどのエージェントと連携して動作します。
+
+- 言語: Python
+- 今週のスター: 7331
+- ライセンス: MIT
+- AI分析状態: ok
+
+### できること
+
+- ウェブサイトのページ背後にあるリクエストを読み取り、APIクライアントを生成して動作確認を行う（根拠: README冒頭）
+
+- 認識された認証情報をデフォルトでモデルから隠す（根拠: README冒頭）
+
+- 保存されたレコーディングや会話を削除する purge コマンドを提供する（根拠: README冒頭）
+
+
+### 利用例
+
+- APIが提供されていないウェブサイトから型付きのAPIクライアントを作成する（README明記／根拠: README冒頭）
+
+- Claude CodeなどのAIエージェントと組み合わせてブラウジングやAPI解析を行う（README明記／根拠: README冒頭）
+
+
+### 最初に試すこと
+
+ツールをインストールして実行する
+
+1. uv tool install reverse-api-engineer
+
+2. reverse-api-engineer
+
+
+成功の目安: ツールがローカル環境で起動する
+
+未確認: 詳細な設定ファイルや具体的なオプションの挙動／生成されるAPIクライアントの対応言語の種類
+
+
+## 7. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
 
 **概要:** anarlogは、会議の内容をボットを参加させずにデバイス上の音声から直接記録し、ローカルのSQLiteデータベースに保存するオープンソースのローカルファーストAIノートパッドです。
 
 - 言語: Rust
-- 今週のスター: 3827
+- 今週のスター: 3474
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -217,213 +299,136 @@ macOS環境でアプリケーションをインストールする
 未確認: Mac App Store版におけるCLIおよびMCPサーバーの動作詳細／エンタープライズ版の具体的な商業ライセンスの価格と全機能
 
 
-## 6. [NVIDIA/garak](https://github.com/NVIDIA/garak)
-
-**概要:** garakは、生成AIやLLMアプリケーションの脆弱性をスキャンするためのオープンソースのコマンドラインツールです。ハルシネーション、データ漏洩、プロンプトインジェクション、脱獄などの弱点を検証する190以上のプローブを備えています。
-
-- 言語: Python
-- 今週のスター: 2811
-- ライセンス: Apache-2.0
-- AI分析状態: ok（キャッシュ）
-
-### できること
-
-- ローカルモデル、モデルAPI、フレームワーク、エージェントやアプリなど多様なターゲットに対応（根拠: LLM support）
-
-- ジェネレーター、プローブ、ディテクター、バフ、ハーネスなどのプラグイン構造を採用（根拠: How garak works）
-
-- 標準的なpipインストールや開発版、ソースからのクローンによるセットアップをサポート（根拠: Install:）
-
-
-### 利用例
-
-- 商用モデルに対してエンコーディングベースのプロンプトインジェクションの脆弱性を検査する（README明記／根拠: Examples）
-
-- Hugging Faceで提供されているモデルが特定の脱獄手法に対して脆弱であるかを確認する（README明記／根拠: Examples）
-
-
-### 最初に試すこと
-
-pipを利用してgarakをインストールし、動作を確認する
-
-1. python -m pip install -U garak
-
-
-成功の目安: エラーなくパッケージがインストールされ、コマンドラインツールとして利用可能になること
-
-
-
-
-## 7. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
-
-**概要:** Vibe-Tradingは、包括的な取引機能をAIエージェントに持たせるための個人向けトレーディングエージェントです。自然言語によるバックテスト、市場調査、取引の比較や分析を行うことができます。
-
-- 言語: Python
-- 今週のスター: 3586
-- ライセンス: MIT
-- AI分析状態: ok
-
-### できること
-
-- 自然言語を用いたバックテストの実行や、既存のアルファライブラリのベンチマーク比較が可能。（根拠: ⚡ Quick Example）
-
-- 株式の比較、取引履歴の分析、ルールベースの代替案との比較が可能。（根拠: 💡 Examples）
-
-
-### 利用例
-
-- BTC-USDTの移動平均線クロスオーバーのバックテストを行い、バイ・アンド・ホールドとの比較や最大ドローダウンのレポートを作成する。（README明記／根拠: ⚡ Quick Example）
-
-- 2つの株式（AAPLとMSFTなど）の比較を行い、リターンのギャップが大きい月を特定する。（README明記／根拠: 💡 Examples）
-
-
-### 最初に試すこと
-
-パッケージをインストールし、初期化してCLIを起動する
-
-1. pip install vibe-trading-ai
-
-2. vibe-trading init
-
-3. vibe-trading
-
-
-成功の目安: インタラクティブなCLIが開き、エージェントの操作ができるようになること
-
-未確認: Webアプリ（Docker）の完全な起動手順および環境変数設定の全詳細／サポートされているすべてのLLMプロバイダーの詳細リスト
-
-
 ## 8. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
 
-**概要:** Agentic Awesome Skillsは、AIコーディングエージェント向けに3,978件以上のインストール可能なスキル（SKILL.md）を提供するライブラリです。AAS Coreを通じてローカルカタログの探索やエージェント主導の選択、計画のプレビュー機能などを利用できます。
+**概要:** Agentic Awesome Skills (AAS) は、Claude Code、Codex、Cursor、Gemini CLI などのAIコーディングエージェント向けに、4,009件以上の再利用可能なスキルを提供するライブラリです。各 SKILL.md ファイルにより、プルリクエストのレビューからデータベース移行の計画まで、エージェントがタスクを反復的に処理できるよう支援します。
 
 - 言語: Python
-- 今週のスター: 3392
+- 今週のスター: 2930
 - ライセンス: MIT
 - AI分析状態: ok
 
 ### できること
 
-- プルリクエストのレビューからデータベース移行の計画まで、タスクを反復的に実行するためのSKILL.mdファイルをAIエージェントに提供します。（根拠: README冒頭）
+- 4,009件以上のインストール可能なAIエージェント向けスキル（SKILL.md）を提供（根拠: README冒頭）
 
-- AAS Coreにより、ローカルカタログの探索、エージェント主導の選択、スタック検証、計画プレビューをサポートします。（根拠: Release and distribution details）
+- ローカルカタログの探索、エージェントによる選択、スタック検証、プランプレビュー機能を提供する AAS Core を搭載（根拠: README冒頭）
 
-- Cursor、VS Code、Claude Code、CodexなどのリモートMCPクライアントに接続し、フルカタログへの読み取り専用アクセスを提供します。（根拠: Start here）
+- Cursor、VS Code、Claude Code、CodexへのリモートMCPクライアント接続をサポート（根拠: Start here）
 
 
 ### 利用例
 
-- ウェブサイトのアクセシビリティ監査に適したスキルの選定など、チャット内でのスキル検索と比較を行います。（README明記／根拠: Start here）
+- プルリクエストのレビューやデータベース移行の計画などをAIエージェントに実行させる（README明記／根拠: README冒頭）
 
-- AIコーディングエージェントに特定の開発作業（プルリクエストのレビュー等）を繰り返し実行させるための指示として組み込みます。（README明記／根拠: README冒頭）
+- Webサイトのアクセシビリティ監査など、特定の目的に最適なスキルをチャットやカタログから探して活用する（README明記／根拠: Start here）
+
+- リリースのチェックアウトを準備してローカル環境で AAS Core を実行する（README明記／根拠: About the project）
 
 
 ### 最初に試すこと
 
-リモートMCPクライアントを接続してカタログにアクセスする、または公式ドキュメントを参照して初期設定を行う。
+リリースのチェックアウトを準備してローカルで AAS Core を動かす準備をする
 
-1. 公式のスタートガイド（https://aaskills.tech/core/ 等）を参照する
+1. 公式ドキュメント（docs/users/getting-started.md#prepare-the-github-release-checkout）に沿ってリリースチェックアウトを準備する
 
-2. Cursor、VS Code、Claude Code、CodexのいずれかにリモートMCPクライアントを接続してカタログにアクセスする
-
-
-成功の目安: MCPクライアント経由でカタログにアクセスできること
-
-未確認: 詳細なインストールコマンドやQuick Startの具体的な実行コマンドがREADMEの切り出し部分に記載されていないため未確認です。
+2. 必要に応じて AAS Core をローカル環境で実行する
 
 
-## 9. [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
+成功の目安: AAS Core をローカル環境で実行し、ローカルカタログの探索やプランプレビューなどの機能を利用できる状態になること
 
-**概要:** Thysrael/Horizonは、RSS、Hacker News、Reddit、Telegram、GitHubなどの多様なソースからニュースや情報を収集し、AIを活用してフィルタリング、重複排除、スコアリングを行った上で、多言語のデイリーニュースダイジェストを生成・配信するAIニュースレーダーです。
+未確認: Installation セクション以降の具体的なインストールコマンドやコード例の詳細
+
+
+## 9. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+
+**概要:** "Vibe-Trading: Your Personal Trading Agent"
 
 - 言語: Python
-- 今週のスター: 2691
+- 今週のスター: 3217
 - ライセンス: MIT
+- AI分析状態: api_error
+
+### できること
+
+- READMEから確認できませんでした。
+
+
+### 利用例
+
+- READMEから確認できませんでした。
+
+
+### 最初に試すこと
+
+未確認
+
+
+成功の目安: 未確認
+
+未確認: Gemini API HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+
+
+## 10. [mlflow/mlflow](https://github.com/mlflow/mlflow)
+
+**概要:** MLflowは、エージェント、LLM、機械学習モデル向けのオープンソースAIエンジニアリングプラットフォームであり、本番品質のAIアプリケーションのデバッグ、評価、監視、最適化を支援します。
+
+- 言語: Python
+- 今週のスター: 1320
+- ライセンス: Apache-2.0
 - AI分析状態: ok
 
 ### できること
 
-- RSS、Hacker News、Reddit、Telegram、X、GitHub、金融ニュースなどの多様なソースからの情報収集。（根拠: Supported Sources）
+- OpenTelemetryに基づいた完全なトレースのキャプチャや、プロダクション品質、コスト、安全性の監視を提供するオブザーバビリティ機能（根拠: LLMs & Agents）
 
-- カスタムプロフィールやスコアリング基準（0〜10点）を用いた情報の評価・フィルタリング、およびトピックの重複排除。（根拠: Why Horizon?）
+- 50種類以上の組み込みメトリクスやLLMジャッジを使用した系統的な評価、品質メトリクスの追跡機能（根拠: LLMs & Agents）
 
-- Markdownアーカイブの生成、GitHub Pagesへの公開、メール、WeChat、Webhookなどを通じた配信。（根拠: Delivery Channels）
-
-
-### 利用例
-
-- RSSやテック系フォーラムなどの散在する情報をAIで集約し、自分専用のニュースダイジェストを作成する。（README明記／根拠: Why Horizon?）
-
-- エンジニア向けの技術深掘り記事や金融ニュースなど、内容の性質に応じた編集ルールや出力構造をプロファイルで管理する。（README明記／根拠: One Briefing, Different Ways to Read）
-
-- 生成されたニュースのダイジェストをメールやWeChat、Webhookを通じて日常的に受け取る。（README明記／根拠: Delivery Channels）
-
-
-### 最初に試すこと
-
-リポジトリをクローンして依存関係を同期し、対話型ウィザードで設定ファイルを作成してニュースダイジェストの生成を実行する。
-
-1. git clone https://github.com/Thysrael/Horizon.git
-
-2. cd Horizon
-
-3. uv sync
-
-4. uv run horizon-wizard
-
-5. uv run horizon [OPTIONS]
-
-
-成功の目安: 設定ウィザードにより設定ファイルが作成され、コマンド実行によってダイジェストが生成されること。
-
-未確認: 対応しているAIプロバイダーやモデルの全一覧（一部の例としてOpenAIやGeminiなどの言及はあるが、全対応モデルの網羅的な情報はREADME本体からは未確認）
-
-
-## 10. [immich-app/immich](https://github.com/immich-app/immich)
-
-**概要:** immich-app/immichは、高パフォーマンスなセルフホスト型写真および動画管理ソリューションです。モバイルアプリやウェブブラウザを通じて、写真や動画のアップロード、自動バックアップ、共有、顔認識やメタデータに基づく検索機能を提供します。
-
-- 言語: TypeScript
-- 今週のスター: 2331
-- ライセンス: AGPL-3.0
-- AI分析状態: ok（キャッシュ）
-
-### できること
-
-- 写真や動画のアップロード、閲覧、重複防止機能（根拠: Features）
-
-- メタデータ、オブジェクト、顔、CLIPによる検索機能（根拠: Features）
-
-- マルチユーザー対応と管理機能（根拠: Features）
+- OpenAI互換のインターフェースを通じてリクエストのルーティングやレート制限の管理、コスト制御を行うAI Gateway機能（根拠: LLMs & Agents）
 
 
 ### 利用例
 
-- スマートフォンで撮影した写真や動画を自動でセルフホストサーバーにバックアップする（README明記／根拠: Features）
+- LLMアプリケーションやAIエージェントの挙動を深く洞察するために完全なトレースをキャプチャし、プロダクション品質やコスト、安全性を監視する（README明記／根拠: LLMs & Agents）
 
-- 家族やパートナーとアルバムを共有して思い出の写真を楽しむ（README明記／根拠: Features）
+- 本番稼働前に品質の低下を防ぐため、体系的な評価を実行して時間の経過に伴う品質メトリクスを追跡する（README明記／根拠: LLMs & Agents）
 
-- 顔認識やタグ付け機能を使って大量のライブラリから特定の写真を素早く検索する（README明記／根拠: Features）
+- AI Gatewayを使用して複数プロバイダへのリクエストを統合管理し、コストやモデルへのアクセスを制御する（README明記／根拠: LLMs & Agents）
 
 
 ### 最初に試すこと
 
-デモ環境にアクセスしてアプリケーションの機能を試す
+MLflowサーバーの起動とOpenAIの自動ログ記録によるトレーシングの開始
 
-1. https://demo.immich.app にアクセスする
+1. uvx mlflow server
 
-2. ログイン画面で指定されたメールアドレス（demo@immich.app）とパスワード（demo）を入力してログインする
-
-3. モバイルアプリの場合はサーバーエンドポイントURLとして https://demo.immich.app を使用する
+2. Pythonスクリプト内でimport mlflowとmlflow.openai.autolog()を実行する
 
 
-成功の目安: デモ環境にログインし、写真や動画の管理インターフェースを確認できること
+成功の目安: http://localhost:5000のMLflow UIでトレースやメトリクスを確認できること
 
-未確認: 詳細なインストール手順や具体的なコマンド（Docker等の利用方法など）はREADME本体に記載されておらず、外部ドキュメントサイトへのリンクとなっているため確認できません。
+未確認: ローカル以外のクラウド環境における詳細なインフラ構築手順の具体的な設定ファイルやパラメータ
 
 
 
 ## Zenn
+
+- [パスキーだから安全だとは思うなよ](https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf) — いばらき
+
+- [ping はもう setuid されていないし、raw socket も使ってない](https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264) — かりやみつる
+
+- [RTX4090で日本語LLMはフルスクラッチできるのか](https://zenn.dev/kiakiraki/articles/4f2592ebe1c6bc) — あきらき
+
+- [投資界隈の「逆神」を数理モデルで考えてみた](https://zenn.dev/ageonsen/articles/d1a97a62989d29) — pegion_HOLE
+
+- [さよならローカルCLI、Claude Projectsへようこそ](https://zenn.dev/karamage/articles/0ef44d8437e7b7) — karamage
 
 - [ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました](https://zenn.dev/bun913/articles/8445f7db219f2f) — bun913（ぶんさんとお呼びください）
 
@@ -447,21 +452,11 @@ pipを利用してgarakをインストールし、動作を確認する
 
 - [デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった](https://zenn.dev/gixo/articles/ai-digital-design-system) — Kazuya Hirao
 
-- [Go 1.28 で答えが変わる、小さな変更の詰め合わせ](https://zenn.dev/mattn/articles/162d0bfd272384) — mattn
-
-- [社内でローカルLLMを構築して使ってみた話](https://zenn.dev/genda_jp/articles/fbf3d38427d8cc) — kenshiro
-
 - [2026年末、AI コーディング環境の現在地](https://zenn.dev/route06/articles/ada3490bde22a4) — ザザ
-
-- [コーディングエージェントとライブラリの進化](https://zenn.dev/sisiodos/articles/25b075a80f269f) — sisiodos
 
 - [暗黙知をAIで言語化する](https://zenn.dev/mkj/articles/2a126f37f30b4a) — ukita
 
-- [その処理 wasm で書く？ JS で書く？](https://zenn.dev/progate/articles/when-to-use-wasm) — Godai Hori
-
 - [さようならRails](https://zenn.dev/iototaku/articles/deb065a8ddb58a) — iototaku
-
-- [Velo by Wix入門](https://zenn.dev/niibori/books/velobywix-beginner-book-0000) — Niibori
 
 - [本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？](https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop) — mpyw
 
