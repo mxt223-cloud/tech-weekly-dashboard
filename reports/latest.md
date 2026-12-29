@@ -1,15 +1,61 @@
-# Tech Daily — 2026-12-28
+# Tech Daily — 2026-12-29
 
-生成日時: 2026-12-28T10:31:32.509797+09:00  
-AI分析: 9/10件成功（gemini-3.5-flash-lite）
+生成日時: 2026-12-29T12:55:00.110960+09:00  
+AI分析: 6/10件成功（gemini-3.5-flash-lite）
 
 
-## 1. [google/GNM](https://github.com/google/GNM)
+## 1. [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
+
+**概要:** 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
+
+- 言語: Python
+- 今週のスター: 6163
+- ライセンス: MIT
+- AI分析状態: api_error
+
+### できること
+
+- READMEから確認できませんでした。
+
+
+### 利用例
+
+- READMEから確認できませんでした。
+
+
+### 最初に試すこと
+
+未確認
+
+
+成功の目安: 未確認
+
+未確認: Gemini API HTTP 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        
+
+
+## 2. [google/GNM](https://github.com/google/GNM)
 
 **概要:** GNMは、高精度な3Dパラメトリック人体モデルおよび認識スタックを提供するオープンエコシステムです。NumPy、JAX、PyTorch、TensorFlowなどの複数フレームワークをサポートし、顔や全身のモデル形状構築や単眼画像からの3Dメッシュ推論・最適化を行えます。
 
 - 言語: Python
-- 今週のスター: 6797
+- 今週のスター: 5340
 - ライセンス: Apache-2.0
 - AI分析状態: ok（キャッシュ）
 
@@ -49,49 +95,58 @@ AI分析: 9/10件成功（gemini-3.5-flash-lite）
 未確認: 各サブパッケージ（gnm/shapeやgnm/predictionなど）の詳細な利用コードやPythonコード上の具体的なAPI実行例
 
 
-## 2. [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
+## 3. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
 
-**概要:** OpenHackは、コードベースのセキュリティスキャンやWebアプリのペネトレーションテストを実行できるローカルAIセキュリティスキャナーです。
+**概要:** Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
 
-- 言語: TypeScript
-- 今週のスター: 3707
-- ライセンス: AGPL-3.0
-- AI分析状態: ok
+- 言語: Python
+- 今週のスター: 7825
+- ライセンス: MIT
+- AI分析状態: api_error
 
 ### できること
 
-- ソースコードをマッピングし、AIを用いた集中的なレビューや証拠の検証を行って脆弱性候補を発見する（根拠: README冒頭）
-
-- Dockerサンドボックスを使用して承認された稼働中のWebアプリのペネトレーションテストを実行する（根拠: README冒頭）
-
-- ブラウザダッシュボードまたはターミナルから結果や発見事項を確認・管理できる（根拠: README冒頭）
+- READMEから確認できませんでした。
 
 
 ### 利用例
 
-- ローカル環境でコードベースのセキュリティ脆弱性をスキャンする（README明記／根拠: README冒頭）
-
-- 稼働中のWebアプリケーションに対するペネトレーションテストを行い、エクスプロイトを検証する（README明記／根拠: Pentests）
+- READMEから確認できませんでした。
 
 
 ### 最初に試すこと
 
-OpenHackを起動し、ブラウザダッシュボードを開いてスキャンを開始する
-
-1. openhack
+未確認
 
 
-成功の目安: ブラウザダッシュボードが http://127.0.0.1:6969 で開き、プロバイダーの接続やプロジェクトの選択画面が表示されること
+成功の目安: 未確認
 
-未確認: ネイティブWindowsダウンロードの具体的な公開時期／ホストされるメールボックス機能の正式リリース時期
+未確認: Gemini API HTTP 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        
 
 
-## 3. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
+## 4. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
 
 **概要:** Cinetic Studioは、コーディングエージェント向けのモーションデザイン用スキルです。ローンチフィルムや機能デモ、解説動画などのスクリプト作成、アニメーション、音声の編集、エクスポートの確認をエージェントに指示して実行できます。
 
 - 言語: TypeScript
-- 今週のスター: 8024
+- 今週のスター: 6968
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -127,59 +182,12 @@ Cinetic Studioスキルをターミナルから追加し、ローカル環境で
 未確認: サポートされているエージェントプラットフォームのClaude CodeおよびCodex CLI以外の詳細な対応環境／利用する音声カタログやフォントなどのサードパーティ製アセットの具体的なライセンス詳細
 
 
-## 4. [Thysrael/Horizon](https://github.com/Thysrael/Horizon)
-
-**概要:** Horizonは、RSS、Hacker News、Reddit、Telegram、X、GitHubなどの多様なソースからニュースや情報を収集し、AIを活用してフィルタリングや重複排除を行った上で、多言語のデイリー要約を生成・配信するツールです。
-
-- 言語: Python
-- 今週のスター: 4365
-- ライセンス: MIT
-- AI分析状態: ok
-
-### できること
-
-- RSS、Hacker News、Reddit、Telegram、Twitter / X、Bluesky、GitHub、OpenBB、GDELT、Google Newsなどの多様なソースから情報を収集する機能（根拠: Supported Sources）
-
-- プロファイルに基づいたスコアリング、閾値フィルタリング、重複排除、クォータ管理による情報の選別を行う機能（根拠: How It Works）
-
-- Markdownアーカイブ、GitHub Pages、メール、WeChat、Webhook（Feishu、DingTalk、Slack、Discordなど）を介した配信機能（根拠: Delivery Channels）
-
-
-### 利用例
-
-- 最新の技術ニュースやエンジニア向けの詳細記事を独自の評価基準とプロファイルで自動的に要約・整理する（README明記／根拠: One Briefing, Different Ways to Read）
-
-- 金融ニュースやAI制作者向けの情報、フライトシミュレーションに関する最新動向を分野ごとにまとめて把握する（README明記／根拠: One Briefing, Different Ways to Read）
-
-- 日常的に確認している複数のフィードやSNS上の情報を一箇所に集約し、重要なトピックだけを効率的に受け取る（README明記／根拠: Why Horizon?）
-
-
-### 最初に試すこと
-
-リポジトリをクローンして依存関係を同期し、インタラクティブウィザードまたはCLIを通じて設定と実行の最小手順を確認すること
-
-1. git clone https://github.com/Thysrael/Horizon.git
-
-2. cd Horizon
-
-3. uv sync
-
-4. uv run horizon-wizard
-
-5. uv run horizon [OPTIONS]
-
-
-成功の目安: 設定ウィザードが正常に完了し、horizonコマンドによってデイリー要約の生成処理が実行されること
-
-未確認: 特定の環境における外部APIキーの有効性やAIモデルの具体的な応答内容／Docker環境での追加エクスの動作詳細
-
-
 ## 5. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
 
 **概要:** 3FS (Fire-Flyer File System) は、AIの学習および推論ワークロードの課題に対処するために設計された、高性能な分散ファイルシステムです。最新のSSDとRDMAネットワークを活用し、大規模なスループットと一貫性を提供します。
 
 - 言語: C++
-- 今週のスター: 2004
+- 今週のスター: 1672
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -221,43 +229,41 @@ Cinetic Studioスキルをターミナルから追加し、ローカル環境で
 
 
 
-## 6. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
+## 6. [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
 
-**概要:** APIのないウェブサイトをリバースエンジニアリングして型付きAPIクライアントを生成するツールです。Claude Code、Codex、Cursor、OpenCode、Copilotなどのエージェントと連携して動作します。
+**概要:** OpenHackは、コードベースのセキュリティスキャンやWebアプリのペネトレーションテストを実行できるローカルAIセキュリティスキャナーです。
 
-- 言語: Python
-- 今週のスター: 7331
-- ライセンス: MIT
-- AI分析状態: ok
+- 言語: TypeScript
+- 今週のスター: 2828
+- ライセンス: AGPL-3.0
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
-- ウェブサイトのページ背後にあるリクエストを読み取り、APIクライアントを生成して動作確認を行う（根拠: README冒頭）
+- ソースコードをマッピングし、AIを用いた集中的なレビューや証拠の検証を行って脆弱性候補を発見する（根拠: README冒頭）
 
-- 認識された認証情報をデフォルトでモデルから隠す（根拠: README冒頭）
+- Dockerサンドボックスを使用して承認された稼働中のWebアプリのペネトレーションテストを実行する（根拠: README冒頭）
 
-- 保存されたレコーディングや会話を削除する purge コマンドを提供する（根拠: README冒頭）
+- ブラウザダッシュボードまたはターミナルから結果や発見事項を確認・管理できる（根拠: README冒頭）
 
 
 ### 利用例
 
-- APIが提供されていないウェブサイトから型付きのAPIクライアントを作成する（README明記／根拠: README冒頭）
+- ローカル環境でコードベースのセキュリティ脆弱性をスキャンする（README明記／根拠: README冒頭）
 
-- Claude CodeなどのAIエージェントと組み合わせてブラウジングやAPI解析を行う（README明記／根拠: README冒頭）
+- 稼働中のWebアプリケーションに対するペネトレーションテストを行い、エクスプロイトを検証する（README明記／根拠: Pentests）
 
 
 ### 最初に試すこと
 
-ツールをインストールして実行する
+OpenHackを起動し、ブラウザダッシュボードを開いてスキャンを開始する
 
-1. uv tool install reverse-api-engineer
-
-2. reverse-api-engineer
+1. openhack
 
 
-成功の目安: ツールがローカル環境で起動する
+成功の目安: ブラウザダッシュボードが http://127.0.0.1:6969 で開き、プロバイダーの接続やプロジェクトの選択画面が表示されること
 
-未確認: 詳細な設定ファイルや具体的なオプションの挙動／生成されるAPIクライアントの対応言語の種類
+未確認: ネイティブWindowsダウンロードの具体的な公開時期／ホストされるメールボックス機能の正式リリース時期
 
 
 ## 7. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
@@ -265,7 +271,7 @@ Cinetic Studioスキルをターミナルから追加し、ローカル環境で
 **概要:** anarlogは、会議の内容をボットを参加させずにデバイス上の音声から直接記録し、ローカルのSQLiteデータベースに保存するオープンソースのローカルファーストAIノートパッドです。
 
 - 言語: Rust
-- 今週のスター: 3474
+- 今週のスター: 2923
 - ライセンス: MIT
 - AI分析状態: ok（キャッシュ）
 
@@ -299,53 +305,12 @@ macOS環境でアプリケーションをインストールする
 未確認: Mac App Store版におけるCLIおよびMCPサーバーの動作詳細／エンタープライズ版の具体的な商業ライセンスの価格と全機能
 
 
-## 8. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
-
-**概要:** Agentic Awesome Skills (AAS) は、Claude Code、Codex、Cursor、Gemini CLI などのAIコーディングエージェント向けに、4,009件以上の再利用可能なスキルを提供するライブラリです。各 SKILL.md ファイルにより、プルリクエストのレビューからデータベース移行の計画まで、エージェントがタスクを反復的に処理できるよう支援します。
-
-- 言語: Python
-- 今週のスター: 2930
-- ライセンス: MIT
-- AI分析状態: ok
-
-### できること
-
-- 4,009件以上のインストール可能なAIエージェント向けスキル（SKILL.md）を提供（根拠: README冒頭）
-
-- ローカルカタログの探索、エージェントによる選択、スタック検証、プランプレビュー機能を提供する AAS Core を搭載（根拠: README冒頭）
-
-- Cursor、VS Code、Claude Code、CodexへのリモートMCPクライアント接続をサポート（根拠: Start here）
-
-
-### 利用例
-
-- プルリクエストのレビューやデータベース移行の計画などをAIエージェントに実行させる（README明記／根拠: README冒頭）
-
-- Webサイトのアクセシビリティ監査など、特定の目的に最適なスキルをチャットやカタログから探して活用する（README明記／根拠: Start here）
-
-- リリースのチェックアウトを準備してローカル環境で AAS Core を実行する（README明記／根拠: About the project）
-
-
-### 最初に試すこと
-
-リリースのチェックアウトを準備してローカルで AAS Core を動かす準備をする
-
-1. 公式ドキュメント（docs/users/getting-started.md#prepare-the-github-release-checkout）に沿ってリリースチェックアウトを準備する
-
-2. 必要に応じて AAS Core をローカル環境で実行する
-
-
-成功の目安: AAS Core をローカル環境で実行し、ローカルカタログの探索やプランプレビューなどの機能を利用できる状態になること
-
-未確認: Installation セクション以降の具体的なインストールコマンドやコード例の詳細
-
-
-## 9. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+## 8. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
 
 **概要:** "Vibe-Trading: Your Personal Trading Agent"
 
 - 言語: Python
-- 今週のスター: 3217
+- 今週のスター: 3228
 - ライセンス: MIT
 - AI分析状態: api_error
 
@@ -366,14 +331,70 @@ macOS環境でアプリケーションをインストールする
 
 成功の目安: 未確認
 
-未確認: Gemini API HTTP 503: {
+未確認: Gemini API HTTP 400: {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        
 
+
+## 9. [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)
+
+**概要:** real time face swap and one-click video deepfake with only a single image
+
+- 言語: Python
+- 今週のスター: 2978
+- ライセンス: AGPL-3.0
+- AI分析状態: api_error
+
+### できること
+
+- READMEから確認できませんでした。
+
+
+### 利用例
+
+- READMEから確認できませんでした。
+
+
+### 最初に試すこと
+
+未確認
+
+
+成功の目安: 未確認
+
+未確認: Gemini API HTTP 400: {
+  "error": {
+    "code": 400,
+    "message": "API key not valid. Please pass a valid API key.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "API_KEY_INVALID",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "generativelanguage.googleapis.com"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        
 
 
 ## 10. [mlflow/mlflow](https://github.com/mlflow/mlflow)
@@ -381,9 +402,9 @@ macOS環境でアプリケーションをインストールする
 **概要:** MLflowは、エージェント、LLM、機械学習モデル向けのオープンソースAIエンジニアリングプラットフォームであり、本番品質のAIアプリケーションのデバッグ、評価、監視、最適化を支援します。
 
 - 言語: Python
-- 今週のスター: 1320
+- 今週のスター: 1426
 - ライセンス: Apache-2.0
-- AI分析状態: ok
+- AI分析状態: ok（キャッシュ）
 
 ### できること
 
@@ -420,33 +441,37 @@ MLflowサーバーの起動とOpenAIの自動ログ記録によるトレーシ�
 
 ## Zenn
 
+- [妻のアイスを勝手に食べてしまう問題を、CとRustのメモリ管理で説明する](https://zenn.dev/kndtolilly/articles/mtwtom-ice-ownership-c-rust) — mtwtom
+
+- [守りは基本動作から：IPAのAIセキュリティ短信が紹介する3つの対策で、自チームのアプリを見直した](https://zenn.dev/tikedash/articles/3b46fbb542f949) — ikeda
+
+- [WebView アプリの音楽が、画面を消すと 2 曲目から止まる。Android と iOS で原因は別だった](https://zenn.dev/herosoundiy/articles/96fcd2c266f74b) — サウン｜herosoundiy
+
+- [重い腰を上げてAIを勉強する - LocalLLMを立ち上げてSKILL.mdを作らせる](https://zenn.dev/fujishu/articles/331aae2596d568) — fujishu
+
+- [SNSの隅に小さな広場を作った話](https://zenn.dev/betoneto/articles/1b889f15b82c84) — betoneto
+
+- [LLMを使って自分専用の推薦システムを作る](https://zenn.dev/catatsuy/articles/ae2dcf867e7404) — catatsuy
+
+- [検索レコメンドの事業貢献をどうやって実感してもらうか](https://zenn.dev/dmmdata/articles/854ae68ba526d9) — issei2029
+
+- [AI駆動開発を行うためのタスク管理方針](https://zenn.dev/matsunaopen/articles/ai-agent-task-management) — MatsuNaoPen
+
 - [パスキーだから安全だとは思うなよ](https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf) — いばらき
 
 - [ping はもう setuid されていないし、raw socket も使ってない](https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264) — かりやみつる
 
-- [RTX4090で日本語LLMはフルスクラッチできるのか](https://zenn.dev/kiakiraki/articles/4f2592ebe1c6bc) — あきらき
-
-- [投資界隈の「逆神」を数理モデルで考えてみた](https://zenn.dev/ageonsen/articles/d1a97a62989d29) — pegion_HOLE
-
 - [さよならローカルCLI、Claude Projectsへようこそ](https://zenn.dev/karamage/articles/0ef44d8437e7b7) — karamage
-
-- [ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました](https://zenn.dev/bun913/articles/8445f7db219f2f) — bun913（ぶんさんとお呼びください）
 
 - [ダークファクトリーを作るためのメンタルモデルと実装例](https://zenn.dev/ito/articles/a1631a5b666a67) — ito
 
 - [デザイナーとエンジニアは筋トレをしなさい](https://zenn.dev/appleworld/articles/53a1b755ef810c) — りん
 
-- [マネージャーからプレイヤーに転生した僕が、2027 年に向けて押さえておきたい Google Cloud の 4 つの技術領域](https://zenn.dev/google_cloud_jp/articles/82a7572741c218) — Yasushi Takata
-
 - [CI/CD をコツコツ改善したら、半分の時間になった](https://zenn.dev/my_vision/articles/2026-ci-improvement) — necocoa
 
 - [モンスト DB の Aurora 移行奮闘記](https://zenn.dev/mixi/articles/3f3206091ff47f) — kash
 
-- [AI時代のエンジニアのキャリアを考える: 計算をやめた人間は、何をするようになったか](https://zenn.dev/deepgroove_blog/articles/89eb867105ef99) — DeepGroove山本
-
 - [AI 時代のソフトウェアエンジニアの生き方と学び方](https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2) — mayah
-
-- [Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方](https://zenn.dev/gemcook/articles/claude-projects-intro) — スナガク
 
 - [なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか](https://zenn.dev/ubie_dev/articles/42b611fb439c4b) — tsuemura
 
@@ -455,10 +480,6 @@ MLflowサーバーの起動とOpenAIの自動ログ記録によるトレーシ�
 - [2026年末、AI コーディング環境の現在地](https://zenn.dev/route06/articles/ada3490bde22a4) — ザザ
 
 - [暗黙知をAIで言語化する](https://zenn.dev/mkj/articles/2a126f37f30b4a) — ukita
-
-- [さようならRails](https://zenn.dev/iototaku/articles/deb065a8ddb58a) — iototaku
-
-- [本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？](https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop) — mpyw
 
 
 > AI分析はREADMEの要約であり、実行可否・安全性・正確性を保証しません。
