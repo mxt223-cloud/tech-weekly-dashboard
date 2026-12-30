@@ -1,0 +1,892 @@
+{
+  "generated_at": "2026-12-30T11:05:06.246943+09:00",
+  "week": "2026-12-30",
+  "title": "Tech Daily",
+  "github": [
+    {
+      "rank": 1,
+      "full_name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars_total": 23861,
+      "forks_total": 3079,
+      "stars_period": 7285,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2026-12-30T02:04:04Z",
+        "pushed_at": "2026-12-30T00:01:23Z",
+        "open_issues": 61,
+        "archived": false,
+        "size_kb": 19760,
+        "topics": [
+          "aggregator",
+          "feishu-bot",
+          "llm",
+          "mcp",
+          "news",
+          "openclaw",
+          "personal-assistant",
+          "python",
+          "webhook"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "85724ae4378ffb1e8cfeacf36e3d054d3e8025c1",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 27994,
+        "used_chars": 26263
+      },
+      "analysis": {
+        "status": "api_error",
+        "summary_ja": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+        "capabilities": [],
+        "use_cases": [],
+        "first_trial": {
+          "goal": "未確認",
+          "steps": [],
+          "success_criteria": "未確認"
+        },
+        "evidence_sections": [],
+        "unconfirmed": [
+          "Gemini API HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
+        ],
+        "model": null,
+        "cached": false
+      }
+    },
+    {
+      "rank": 2,
+      "full_name": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "stars_total": 14530,
+      "forks_total": 1307,
+      "stars_period": 7007,
+      "api": {
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "updated_at": "2026-12-30T02:01:32Z",
+        "pushed_at": "2026-12-29T20:53:22Z",
+        "open_issues": 125,
+        "archived": false,
+        "size_kb": 95672,
+        "topics": []
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "f6356a4eb498487c78a91bd8b96bd8d78aa1f36a",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 18181,
+        "used_chars": 17815
+      },
+      "analysis": {
+        "status": "api_error",
+        "summary_ja": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+        "capabilities": [],
+        "use_cases": [],
+        "first_trial": {
+          "goal": "未確認",
+          "steps": [],
+          "success_criteria": "未確認"
+        },
+        "evidence_sections": [],
+        "unconfirmed": [
+          "Gemini API HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
+        ],
+        "model": null,
+        "cached": false
+      }
+    },
+    {
+      "rank": 3,
+      "full_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars_total": 15434,
+      "forks_total": 1445,
+      "stars_period": 8120,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2026-12-30T02:04:24Z",
+        "pushed_at": "2026-12-28T15:27:28Z",
+        "open_issues": 20,
+        "archived": false,
+        "size_kb": 53732,
+        "topics": []
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "3baafc1e3311d92b5dfbe5ad622e9d261c777b75",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 1889,
+        "used_chars": 1554
+      },
+      "analysis": {
+        "status": "api_error",
+        "summary_ja": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "capabilities": [],
+        "use_cases": [],
+        "first_trial": {
+          "goal": "未確認",
+          "steps": [],
+          "success_criteria": "未確認"
+        },
+        "evidence_sections": [],
+        "unconfirmed": [
+          "Gemini API HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
+        ],
+        "model": null,
+        "cached": false
+      }
+    },
+    {
+      "rank": 4,
+      "full_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars_total": 13162,
+      "forks_total": 1079,
+      "stars_period": 5225,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2026-12-30T02:04:42Z",
+        "pushed_at": "2026-12-29T21:19:52Z",
+        "open_issues": 17,
+        "archived": false,
+        "size_kb": 195134,
+        "topics": [
+          "agent-skills",
+          "antigravity",
+          "claude-code",
+          "codex",
+          "gemini",
+          "grok",
+          "grok-build",
+          "pixel-art",
+          "sprite-generator"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "18be42dfd89b9454e53cf4924ee77991e85c9623",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 22550,
+        "used_chars": 15644
+      },
+      "analysis": {
+        "status": "api_error",
+        "summary_ja": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "capabilities": [],
+        "use_cases": [],
+        "first_trial": {
+          "goal": "未確認",
+          "steps": [],
+          "success_criteria": "未確認"
+        },
+        "evidence_sections": [],
+        "unconfirmed": [
+          "Gemini API HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
+        ],
+        "model": null,
+        "cached": false
+      }
+    },
+    {
+      "rank": 5,
+      "full_name": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "stars_total": 103256,
+      "forks_total": 14968,
+      "stars_period": 2906,
+      "api": {
+        "default_branch": "main",
+        "license": "AGPL-3.0",
+        "updated_at": "2026-12-30T02:02:25Z",
+        "pushed_at": "2026-12-27T06:15:11Z",
+        "open_issues": 63,
+        "archived": false,
+        "size_kb": 156397,
+        "topics": [
+          "ai",
+          "ai-deep-fake",
+          "ai-face",
+          "ai-webcam",
+          "artificial-intelligence",
+          "deep-fake",
+          "deepfake",
+          "deepfake-webcam",
+          "faceswap",
+          "fake-webcam",
+          "gan",
+          "real-time-deepfake",
+          "realtime",
+          "realtime-deepfake",
+          "realtime-face-changer",
+          "video-deepfake",
+          "webcam",
+          "webcamera"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "92892c01fa751f06106a81b0e01ac41a3e52e240",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 18354,
+        "used_chars": 17237
+      },
+      "analysis": {
+        "status": "api_error",
+        "summary_ja": "real time face swap and one-click video deepfake with only a single image",
+        "capabilities": [],
+        "use_cases": [],
+        "first_trial": {
+          "goal": "未確認",
+          "steps": [],
+          "success_criteria": "未確認"
+        },
+        "evidence_sections": [],
+        "unconfirmed": [
+          "Gemini API HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
+        ],
+        "model": null,
+        "cached": false
+      }
+    },
+    {
+      "rank": 6,
+      "full_name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars_total": 15813,
+      "forks_total": 1016,
+      "stars_period": 5743,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2026-12-30T02:04:21Z",
+        "pushed_at": "2026-12-26T18:28:23Z",
+        "open_issues": 72,
+        "archived": false,
+        "size_kb": 267068,
+        "topics": [
+          "agent-skills",
+          "claude-code",
+          "claude-skills",
+          "launch-video",
+          "motion-design",
+          "remotion"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "690f3e1e4d26ee53d61e71c1e2e9628b2f651025",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 10234,
+        "used_chars": 9971
+      },
+      "analysis": {
+        "summary_ja": "Cinetic Studioは、コーディングエージェント向けのモーションデザイン用スキルです。ローンチフィルムや機能デモ、解説動画などのスクリプト作成、アニメーション、音声の編集、エクスポートの確認をエージェントに指示して実行できます。",
+        "capabilities": [
+          {
+            "text": "エージェントに指示してローンチフィルムや機能デモなどの動画のスクリプト作成やアニメーション制作、音楽との合わせ込みを行える。",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "テキストをパスに沿って曲げたり、文字の中に動画を配置したり、音声を単語ごとにタイミング調整できる。",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "Python環境やFFmpegを用いたローカルでのレンダリング、Pythonスクリプトによるグラフィックスタディやエフェクトのプレビュー生成が行える。",
+            "evidence_section": "Install Studio"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "翻訳ツール向けに、友人宛てと新しいクライアント宛てで招待文が変わる様子を示す20秒の機能紹介フィルムを作成する。",
+            "basis": "README明記",
+            "evidence_section": "Try a brief"
+          },
+          {
+            "text": "月の影の動きを示して、日食が毎月起きない理由を音声なしで明確に説明するアニメーションを作成する。",
+            "basis": "README明記",
+            "evidence_section": "Try a brief"
+          },
+          {
+            "text": "ページエディタのローンチフィルムを作成し、テキストのラップ機能がどのように動作するかをパンフレットの川を用いて示す。",
+            "basis": "README明記",
+            "evidence_section": "Try a brief"
+          }
+        ],
+        "first_trial": {
+          "goal": "Cinetic Studioスキルをターミナルから追加し、ローカル環境でプレビュー用のスクリプトを実行する。",
+          "steps": [
+            "npx skills add Leonxlnx/cinetic --skill cinetic-studio をターミナルで実行する。",
+            "python skills/cinetic-studio/scripts/graphic_study.py --font \"fonts/Medium.ttf\" --sheet out/Blue.png --movie out/Blue.mp4 を実行してスタディをレンダリングする。"
+          ],
+          "success_criteria": "指定したコマンドがエラーなく実行され、出力ファイルが生成されること。"
+        },
+        "evidence_sections": [
+          "README冒頭",
+          "Install Studio",
+          "Inside the 3.1 update",
+          "Inside the original v3 launch film",
+          "Try a brief",
+          "Inside v3",
+          "See the effects in motion",
+          "Contributing",
+          "License"
+        ],
+        "unconfirmed": [
+          "サポートされているエージェントプラットフォームのClaude CodeおよびCodex CLI以外の詳細な対応環境",
+          "利用する音声カタログやフォントなどのサードパーティ製アセットの具体的なライセンス詳細"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": true,
+        "readme_sha": "690f3e1e4d26ee53d61e71c1e2e9628b2f651025",
+        "generated_at": "2026-12-27T09:59:22.054887+09:00"
+      }
+    },
+    {
+      "rank": 7,
+      "full_name": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars_total": 11406,
+      "forks_total": 1054,
+      "stars_period": 3589,
+      "api": {
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "updated_at": "2026-12-30T02:04:34Z",
+        "pushed_at": "2026-12-29T16:35:07Z",
+        "open_issues": 87,
+        "archived": false,
+        "size_kb": 387431,
+        "topics": [
+          "3dmm",
+          "digital-human",
+          "gnm",
+          "parametric-model"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "3ca96db0b31f819d49d0e70bddfb53f72d02b50c",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 8781,
+        "used_chars": 8780
+      },
+      "analysis": {
+        "summary_ja": "GNMは、高精度な3Dパラメトリック人体モデルおよび認識スタックを提供するオープンエコシステムです。NumPy、JAX、PyTorch、TensorFlowなどの複数フレームワークをサポートし、顔や全身のモデル形状構築や単眼画像からの3Dメッシュ推論・最適化を行えます。",
+        "capabilities": [
+          {
+            "text": "GNM Shapeによる、顔や目、歯、舌の形状、セマンティックパラメータサンプリングを備えた高精度な3D頭部統計モデル（GNM Head）および、全身・頭部・手を統合したモデル（GNM Body）の提供",
+            "evidence_section": "GNM Ecosystem Packages"
+          },
+          {
+            "text": "GNM Head Predictionによる、制約のないRGB画像や単眼動画から表現力豊かな3D GNM Headメッシュへの変換（推論および最適化）",
+            "evidence_section": "GNM Ecosystem Packages"
+          },
+          {
+            "text": "NumPy、JAX、PyTorch、TensorFlowの複数フレームワークのバックエンドサポート",
+            "evidence_section": "GNM Ecosystem Packages"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "コンピュータビジョンやコンピュータグラフィックス、生成AIにおける人体形状や外観の表現",
+            "basis": "README明記",
+            "evidence_section": "README冒頭"
+          },
+          {
+            "text": "単眼カメラで撮影された動画や画像からの3Dアバター生成やキャラクターのモデリング",
+            "basis": "提案",
+            "evidence_section": "GNM Ecosystem Packages"
+          }
+        ],
+        "first_trial": {
+          "goal": "リポジトリのクローンと開発環境の構築、およびパッケージのインストールを行う",
+          "steps": [
+            "mamba create -n gnm python=3.12",
+            "mamba activate gnm",
+            "git clone https://github.com/google/gnm.git",
+            "cd gnm",
+            "pip install -e \".[all]\""
+          ],
+          "success_criteria": "エラーなく仮想環境が作成され、GNMおよび関連パッケージがローカルにインストールされること"
+        },
+        "evidence_sections": [
+          "README冒頭",
+          "News",
+          "GNM Ecosystem Packages",
+          "Repository Structure",
+          "Installation",
+          "Citation",
+          "Contributing",
+          "License"
+        ],
+        "unconfirmed": [
+          "各サブパッケージ（gnm/shapeやgnm/predictionなど）の詳細な利用コードやPythonコード上の具体的なAPI実行例"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": true,
+        "readme_sha": "3ca96db0b31f819d49d0e70bddfb53f72d02b50c",
+        "generated_at": "2026-12-27T09:59:18.481451+09:00"
+      }
+    },
+    {
+      "rank": 8,
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars_total": 175838,
+      "forks_total": 18188,
+      "stars_period": 8920,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2026-12-30T02:04:30Z",
+        "pushed_at": "2026-12-29T04:06:52Z",
+        "open_issues": 256,
+        "archived": false,
+        "size_kb": 9370,
+        "topics": [
+          "ai-skills",
+          "antigravity",
+          "claude",
+          "claude-code",
+          "codex",
+          "command-line",
+          "copilot",
+          "cursor-ai",
+          "html5",
+          "kiro",
+          "landing-page",
+          "mobile-ui",
+          "qoder",
+          "react",
+          "tailwindcss",
+          "trae",
+          "ui-design",
+          "uikit",
+          "windsurf-ai"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "d51dd0e849aa060dad3ccc994635e62755dac468",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 45229,
+        "used_chars": 5409
+      },
+      "analysis": {
+        "status": "api_error",
+        "summary_ja": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "capabilities": [],
+        "use_cases": [],
+        "first_trial": {
+          "goal": "未確認",
+          "steps": [],
+          "success_criteria": "未確認"
+        },
+        "evidence_sections": [],
+        "unconfirmed": [
+          "Gemini API HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
+        ],
+        "model": null,
+        "cached": false
+      }
+    },
+    {
+      "rank": 9,
+      "full_name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "language": "Python",
+      "stars_total": 30864,
+      "forks_total": 6871,
+      "stars_period": 1505,
+      "api": {
+        "default_branch": "master",
+        "license": "Apache-2.0",
+        "updated_at": "2026-12-30T02:04:39Z",
+        "pushed_at": "2026-12-30T01:21:01Z",
+        "open_issues": 1317,
+        "archived": false,
+        "size_kb": 1544088,
+        "topics": [
+          "agentops",
+          "agents",
+          "ai",
+          "ai-governance",
+          "apache-spark",
+          "evaluation",
+          "langchain",
+          "llm-evaluation",
+          "llm-observability",
+          "llmops",
+          "machine-learning",
+          "mlflow",
+          "mlops",
+          "model-management",
+          "observability",
+          "open-source",
+          "openai",
+          "prompt-engineering",
+          "self-hosted",
+          "tracing"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "af43ac46e58bb5f59eebce8360d33985009d0ba9",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 33513,
+        "used_chars": 22940
+      },
+      "analysis": {
+        "summary_ja": "MLflowは、エージェント、LLM、機械学習モデル向けのオープンソースAIエンジニアリングプラットフォームであり、本番品質のAIアプリケーションのデバッグ、評価、監視、最適化を支援します。",
+        "capabilities": [
+          {
+            "text": "OpenTelemetryに基づいた完全なトレースのキャプチャや、プロダクション品質、コスト、安全性の監視を提供するオブザーバビリティ機能",
+            "evidence_section": "LLMs & Agents"
+          },
+          {
+            "text": "50種類以上の組み込みメトリクスやLLMジャッジを使用した系統的な評価、品質メトリクスの追跡機能",
+            "evidence_section": "LLMs & Agents"
+          },
+          {
+            "text": "OpenAI互換のインターフェースを通じてリクエストのルーティングやレート制限の管理、コスト制御を行うAI Gateway機能",
+            "evidence_section": "LLMs & Agents"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "LLMアプリケーションやAIエージェントの挙動を深く洞察するために完全なトレースをキャプチャし、プロダクション品質やコスト、安全性を監視する",
+            "basis": "README明記",
+            "evidence_section": "LLMs & Agents"
+          },
+          {
+            "text": "本番稼働前に品質の低下を防ぐため、体系的な評価を実行して時間の経過に伴う品質メトリクスを追跡する",
+            "basis": "README明記",
+            "evidence_section": "LLMs & Agents"
+          },
+          {
+            "text": "AI Gatewayを使用して複数プロバイダへのリクエストを統合管理し、コストやモデルへのアクセスを制御する",
+            "basis": "README明記",
+            "evidence_section": "LLMs & Agents"
+          }
+        ],
+        "first_trial": {
+          "goal": "MLflowサーバーの起動とOpenAIの自動ログ記録によるトレーシングの開始",
+          "steps": [
+            "uvx mlflow server",
+            "Pythonスクリプト内でimport mlflowとmlflow.openai.autolog()を実行する"
+          ],
+          "success_criteria": "http://localhost:5000のMLflow UIでトレースやメトリクスを確認できること"
+        },
+        "evidence_sections": [
+          "Get Started in 3 Simple Steps",
+          "LLMs & Agents",
+          "Model Training",
+          "Integrations",
+          "Hosting MLflow",
+          "💭 Support",
+          "🤝 Contributing"
+        ],
+        "unconfirmed": [
+          "ローカル以外のクラウド環境における詳細なインフラ構築手順の具体的な設定ファイルやパラメータ"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": true,
+        "readme_sha": "af43ac46e58bb5f59eebce8360d33985009d0ba9",
+        "generated_at": "2026-12-28T10:31:32.381542+09:00"
+      }
+    },
+    {
+      "rank": 10,
+      "full_name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars_total": 15358,
+      "forks_total": 1116,
+      "stars_period": 2379,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2026-12-30T02:01:51Z",
+        "pushed_at": "2026-12-30T02:02:48Z",
+        "open_issues": 57,
+        "archived": false,
+        "size_kb": 1060105,
+        "topics": [
+          "ai-notetaker",
+          "byok",
+          "gpui",
+          "local-first",
+          "mcp",
+          "meeting-notes",
+          "notetaking",
+          "open-source",
+          "privacy",
+          "rust",
+          "sqlite",
+          "typescript",
+          "whisper"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "02d13b266794dceb660b93f6f70c30149c9b9beb",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 21812,
+        "used_chars": 21132
+      },
+      "analysis": {
+        "summary_ja": "anarlogは、会議の内容をボットを参加させずにデバイス上の音声から直接記録し、ローカルのSQLiteデータベースに保存するオープンソースのローカルファーストAIノートパッドです。",
+        "capabilities": [
+          {
+            "text": "会議にボットを参加させずにデバイスの音声を直接キャプチャする",
+            "evidence_section": "Why anarlog"
+          },
+          {
+            "text": "ローカルのSQLiteデータベースとローカルファイルにノートや文字起こしを保存する",
+            "evidence_section": "Why anarlog"
+          },
+          {
+            "text": "RustとGPUIをベースにしたネイティブUIにより、効率的な動作を提供する",
+            "evidence_section": "Anarlog 2.0: rebuilt in GPUI"
+          }
+        ],
+        "use_cases": [
+          {
+            "text": "オンライン会議や対面会議の内容をボットなしでプライベートに記録し、手元で管理する",
+            "basis": "README明記",
+            "evidence_section": "Why anarlog"
+          },
+          {
+            "text": "自分のAPIキーやローカルのAIモデルを使用して、プライバシーを保ちながら会議の要約やチャットを行う",
+            "basis": "README明記",
+            "evidence_section": "Why anarlog"
+          },
+          {
+            "text": "CLIやMCPサーバー機能を利用して、AIエージェントからローカルの会議データベースにアクセスさせる",
+            "basis": "README明記",
+            "evidence_section": "CLI and MCP"
+          }
+        ],
+        "first_trial": {
+          "goal": "macOS環境でアプリケーションをインストールする",
+          "steps": [
+            "brew install --cask anarlog"
+          ],
+          "success_criteria": "アプリケーションがインストールされ、起動できること"
+        },
+        "evidence_sections": [
+          "Why anarlog",
+          "Anarlog 2.0: rebuilt in GPUI",
+          "CLI and MCP",
+          "Install"
+        ],
+        "unconfirmed": [
+          "Mac App Store版におけるCLIおよびMCPサーバーの動作詳細",
+          "エンタープライズ版の具体的な商業ライセンスの価格と全機能"
+        ],
+        "status": "ok",
+        "model": "gemini-3.5-flash-lite",
+        "cached": true,
+        "readme_sha": "02d13b266794dceb660b93f6f70c30149c9b9beb",
+        "generated_at": "2026-12-26T10:31:01.094648+09:00"
+      }
+    }
+  ],
+  "zenn": [
+    {
+      "title": "生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと",
+      "url": "https://zenn.dev/izm/articles/c3be71d879f65e",
+      "author": "izm",
+      "published": "Tue, 29 Dec 2026 12:06:37 GMT",
+      "summary": "やあやあ、まさか5年もタイムスリップしちゃうとは驚きますね。 でもまあ、人生何が起きるかわからないので、このメモを見ながらキャッチアップしておくといいです。 これは長くなるので詳細を省くと、自分の代わりに指示を出せばコードを書いてくれる部下が3人ついた感じが今の世の中ってことです。いや、別に僕が出世して部下が増えたわけじゃないんだけどね… それは今のPMやリードエンジニアと何が違うのかっていうと大体変わらないんだけど、大事なのはその部下は3人あわせて月10万円で雇える上に、領"
+    },
+    {
+      "title": "2026年 AIハーネスの学びをまとめてみた",
+      "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
+      "author": "Kamo Tomoki",
+      "published": "Tue, 29 Dec 2026 12:00:05 GMT",
+      "summary": "2026年、AI と開発しまくって学んだハーネスの知見をまとめていきます。 AGENTS.md に決まりを書いても、AI は読んだうえで破ることがあります。 こちらは決まりのつもりでも、AI にとってはお願い程度です。 そこで、お願いをやめて hooks で止めることにしました。 公式ドキュメントも、決まりを確実に守らせたいなら hook を勧めています。 強調しても守られない決まりは、hook に移すサインです。 Codex にも hooks があります。 ただし公式ドキュ"
+    },
+    {
+      "title": "オープンウェイトモデルはClaudeの代わりになるか：QwenとMuseを動かし、50問で比べた",
+      "url": "https://zenn.dev/mediiiiium/articles/open-weights-vs-claude-50-questions",
+      "author": "medium_cbsc",
+      "published": "Tue, 29 Dec 2026 07:03:41 GMT",
+      "summary": "オープンウェイトモデルを気軽に手元で試してみて、ふだん使っている米国のフロンティアモデルなみに使えるのかを確かめました。 ベンチマークテストはいろいろありますが、スコアだけでなく実感を持ちたかったので、自分でも小さくテストしてみました。 1枚か2枚のGPUで動く大きさのモデルをいくつか動かし、Claude Opus 5.6と同じ50問を解かせて比べました。主に試したのは、2026年12月に出たAlibabaのQwen4-35B-A3Bと、MetaのMuse Glimmer 1"
+    },
+    {
+      "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
+      "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
+      "author": "Takashi Yoneyama",
+      "published": "Tue, 29 Dec 2026 05:06:29 GMT",
+      "summary": "2026年は本当にAIの進化がすごかった。 正直、すごく疲れた。AI前提の開発はしんどい。 AIの大量のアウトプットを捌かないといけない。AI前提の短い納期を守らないといけない。 このままでは生き残っていけない…！と思ったので、色々と工夫してみた。その結果、だいぶ楽になったので、一通り紹介してみる。 いきなり身も蓋もない話なんだけど、ClaudeのMaxプランに加入した。要は、課金額を増やした。月額110ドルだ。 これまではProプランに加入していた。Codexの同じ価格帯の"
+    },
+    {
+      "title": "AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する",
+      "url": "https://zenn.dev/myatti/articles/155b888b556ff0",
+      "author": "みゃっちー",
+      "published": "Tue, 29 Dec 2026 00:28:32 GMT",
+      "summary": "2026年の秋は、サイバー攻撃による個人情報の漏えいが相次ぎ、対応に追われた企業も多かったと思います。JPCERT/CCも10月に注意喚起を出し、対策の1つとして次の項目を挙げています。 サービスの利用地域が限定される場合は、アクセス元の地域を制限する 出典：直近で相次いでいる国内組織における不正アクセスに関する注意喚起（JPCERT/CC） ユーザーが日本国内に限られるサイトなら、国外からのアクセスをブロックして、不正なリクエストの絶対数を減らすのが1つの方法です。 ただ、"
+    },
+    {
+      "title": "Haskellで競プロを1年ちょっとやっての雑感",
+      "url": "https://zenn.dev/ltksk/articles/3dcf2e103a7ffa",
+      "author": "かよいじ",
+      "published": "Tue, 29 Dec 2026 00:20:14 GMT",
+      "summary": "Haskellで競プロに取り組んで1年ちょい、緑色になるまでやったので雑感をまとめておこうと思う。書いておかないと忘れてしまうので。 これやって緑になりました！という話ではなくHaskell実際どう？という話を書きたいと思う。 精進のログは以下。 自分はWebアプリ開発が主な仕事で、普段はTypeScriptを使っている。 型システムについて勉強していると関数型言語ではより高度な型が使えて云々という言説をよく見かける。 Haskellはそのモチベーションで学習しようと思って始"
+    },
+    {
+      "title": "妻のアイスを勝手に食べてしまう問題を、CとRustのメモリ管理で説明する",
+      "url": "https://zenn.dev/kndtolilly/articles/mtwtom-ice-ownership-c-rust",
+      "author": "mtwtom",
+      "published": "Mon, 28 Dec 2026 23:00:05 GMT",
+      "summary": "私は約10年間、主にC言語で開発をしてきた。現在は、Rustを勉強している。 Rustを学ぶうちに、身近な問題を思い出した。私が妻のアイスを勝手に食べてしまう問題である。 本記事では、この出来事にある2つの問題をたどりながら、CとRustのメモリ管理とエラー報告の違いを説明する。 本記事のソースコードは、単体でコンパイルして動作を確認できるように、一部を簡略化している。実際の開発で使うコードとは異なる。 ことの発端と時系列は、以下のとおりである。 アイスとメモリの対応は、次の"
+    },
+    {
+      "title": "RTX 3060 12GB の Muse Glimmer 1.5 30B：公式GGUFで約21分半の返事が, 2bit＋下書き役で約79秒に",
+      "url": "https://zenn.dev/bpf/articles/85034f5e11c30e",
+      "author": "BpF_BitespotFactory_バイツポットファクトリー",
+      "published": "Mon, 28 Dec 2026 19:34:40 GMT",
+      "summary": "私共（BitespotFactory）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. Muse Glimmer 1.5 30B は, Meta が重みを公開した約30B のモデルです（Apache 2.0）. 一部だけを使って計算を減らす MoE ではなく, 毎回すべての重みを使う作りなので, VRAM に載りきるかどうかが速さに直結"
+    },
+    {
+      "title": "今度こそクラウド環境に移行しよう",
+      "url": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
+      "author": "にっしー",
+      "published": "Mon, 28 Dec 2026 18:53:37 GMT",
+      "summary": "こんにちは、株式会社Byteflare という会社を経営していて、企業向けに AI 導入支援をしているにっしー（@cutsome）です。 最近、AI エージェント用のクラウド開発環境を本気で整備しました。 手元の Mac で複数のエージェントに並列タスクをガンガン振っていると、すぐ CPU もメモリも限界が来てファンが唸り始めます。 一方、クラウド環境なら独立した専用スペック（通常は4vCPU, 15GiB前後のRAM）のコンテナがそのまま手に入ります。 複数タスクの並列実行"
+    },
+    {
+      "title": "FFT のアルゴリズムを数学的に改善した話",
+      "url": "https://zenn.dev/genf740/articles/ef51af57052140",
+      "author": "gen740",
+      "published": "Mon, 28 Dec 2026 16:48:04 GMT",
+      "summary": "2のべき乗の点数を持つ複素FFT（高速フーリエ変換）の演算回数を、Linzer & Feig (1993) の から に改善しました。 計算オーダーを改善したわけでもなく、先頭の係数を 8/3 から 7/3 に改善しただけですが、調べたかぎり、もしかしたら1993年以来33年ぶりの更新かもしれません。 FMAを1演算と数える計算機モデルなので、通常のFLOP数は改善していませんが、実際にFFTWにパッチを当てたところ、AArch64、x86-64の両方で高速化を確認できました"
+    },
+    {
+      "title": "AI駆動開発を行うためのタスク管理方針",
+      "url": "https://zenn.dev/matsunaopen/articles/ai-agent-task-management",
+      "author": "MatsuNaoPen",
+      "published": "Sun, 27 Dec 2026 15:00:00 GMT",
+      "summary": "AIコーディングエージェントのセッションを複数立ち上げれば、別々のタスクを並行して進められます。個人で進めている3Dモデルの開発でも、Claude Codeのセッションを複数開き、あるいは別のAIエージェントを立ち上げて、次の作業を同時に任せています。 モデルの制作 モデルをカメラの映像として投影する仕組みの追加 モデルのプレビュー機能の実装 ところがセッションが増えると、どのタスクが今動いていて、どれとどれが同じファイルを触るのかを人の頭で追い切れなくなります。要件だけを書"
+    },
+    {
+      "title": "パスキーだから安全だとは思うなよ",
+      "url": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
+      "author": "いばらき",
+      "published": "Sun, 27 Dec 2026 09:00:08 GMT",
+      "summary": "この記事は、2026/12/27時点で調査した情報に基づき作成しています。実は半年ほど前にも一度調べたのですが、その時と状況が変わっている部分もありました。 この記事を読むのが数カ月後、数年後であれば、内容を鵜呑みにせずに自分で調べることをお勧めします。 パスキーだから安全と言える世界線になっているかもしれません。頼むからなっていてくれ。 パスキーもだいぶ浸透してきたので、パスキーでの認証を経験したことがある方は多いと思いますが、どういったものか明確には分かっていない人もまだ"
+    },
+    {
+      "title": "ping はもう setuid されていないし、raw socket も使ってない",
+      "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
+      "author": "かりやみつる",
+      "published": "Sun, 27 Dec 2026 07:43:48 GMT",
+      "summary": "ping と言えば setuid されたプログラムの代表格である。ICMP を送るには raw socket が必要で、raw socket を使うには特権が必要で、だから ping には setuid が付いている。そう思っていた。 いや、さすがに今は setuid じゃなくて Capability の CAP_NET_RAW を付けてるんだよね？ぐらいまでは知識をアップデートできていたのだが、ある時 AlmaLinux の ping にはどちらも付いていないことに気付いて"
+    },
+    {
+      "title": "さよならローカルCLI、Claude Projectsへようこそ",
+      "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
+      "author": "karamage",
+      "published": "Sat, 26 Dec 2026 08:42:17 GMT",
+      "summary": "Boris氏の現在の開発スタイルが話題 ターミナルでCLIでClaude Codeに指示出すのやめたよ 普段ターミナルでclaudeをCLIで叩いている人ほど「んっ！？」となる 1/ 自分の仕事の95%はProjectsで完結していて、残りの5%はSlackでのメンションにあたるTagだ。 ローカルCLIで複数タブを開く運用も、複数worktreeを並べるやり方もやめたらしい。 起きているのは「単なるCLIからGUIへの乗り換え」ではなく エンジニアが扱う抽象レベルが、個々の"
+    },
+    {
+      "title": "デザイナーとエンジニアは筋トレをしなさい",
+      "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
+      "author": "りん",
+      "published": "Fri, 25 Dec 2026 11:32:04 GMT",
+      "summary": "デザイナーとエンジニアは、筋トレをしてください。 「健康にいいから」だけではありません。座りっぱなしで、首と肩を酷使し、頭を使い続ける。この仕事の弱点を補ってくれるのが、筋トレだと思っているからです。 とはいえ僕も、最初は仕事のために始めたわけではありません。それでも4年続けた今、同じ仕事をしている人にこそすすめたいと思っています。 この記事では、次の5つを紹介します。 なぜデザイナーとエンジニアにこそ筋トレが必要なのか 筋トレで得られる5つのメリット 気をつけてほしいこと "
+    },
+    {
+      "title": "モンスト DB の Aurora 移行奮闘記",
+      "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
+      "author": "kash",
+      "published": "Fri, 25 Dec 2026 07:01:38 GMT",
+      "summary": "オンプレミスで運用されていたモンストの MariaDB サーバーを、4回に分けて Aurora に移行しました データの移行及び検証には AWS DMS（FullLoad + CDC + Validation）を使い、問題があった場合の切り戻しも AWS DMS を使って準備をしました DMS に問題が発生した場合に備え、代替のデータ修正・検証方法として percona toolkit を採用し、手順を整備しました リハーサルを重ねても、本番では次のような問題が起きました オ"
+    },
+    {
+      "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
+      "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
+      "author": "mayah",
+      "published": "Fri, 25 Dec 2026 03:26:07 GMT",
+      "summary": "※この記事は、KNOWLEDGE WORK Advent Calendar の 12/25 分の記事になります。 mayah です。ナレッジワークでは CTO をしています。直近はプロダクト全体のセキュリティ対策ばかりしています。 さて、この 1、2 年で、ソフトウェアエンジニアの仕事の進め方は大きく変わり、コードの多くは AI が書くようになりました。1、2 年前はなかなか信頼できなかった AI 生成のコードもかなりの部分は信頼できるようになり、もうコードを読んでないという"
+    },
+    {
+      "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
+      "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
+      "author": "tsuemura",
+      "published": "Fri, 25 Dec 2026 01:08:34 GMT",
+      "summary": "この記事は2026年の e2e Advent Calendar の25日目です。 このところ「単体テストは捨てろ、全部E2Eでやれ」というやや過激な発言を見ることが増えてきました。あんまり経緯を知らなかったんですが、Thorsten Ballのツイート が火種だったらしいです（とこの記事を読んで知りました）。 別に無理して単体テストを殺す必要もないですが、E2Eテストは軽んじられているとずっと思っていたので個人的には最近の潮流にウキウキしています。われわれはもっとE2Eテスト"
+    },
+    {
+      "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
+      "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
+      "author": "Kazuya Hirao",
+      "published": "Fri, 25 Dec 2026 01:06:59 GMT",
+      "summary": "デジタル庁デザインシステムは、2026年12月4日時点のサイト（v2.18.3）で確認しています。β版のため、内容は随時更新されます。 色はとても曖昧なもので、RGB の微妙な違いは見た目でなかなか気づけず、感覚的なところがあります。そのため、頼む側の指示は「もう少し濃く」「もう少し淡く」と抽象的になりがちで、それが続くと最後には「センスに任せます」となることもあります。 作る側なりに色を検討して見せても「なんか違う」と言われてしまうこともあり、どのくらい調整すればいいのかは"
+    },
+    {
+      "title": "2026年末、AI コーディング環境の現在地",
+      "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
+      "author": "ザザ",
+      "published": "Thu, 24 Dec 2026 02:23:26 GMT",
+      "summary": "2026年もたくさんのツールを試しました。AI コーディングのワークフローも作っては捨ての繰り返しでした。移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。 Rex は tmux のようにサーバー上にセッションを残しておける機能をアプリ標準に組み込んでくれています。専用のキーバインドを覚えたり、アタッチやデタッチを意識したりしなくても、普段のターミナルと同じ感覚で tmux の恩恵を受けられます。 Re"
+    }
+  ],
+  "common_terms": [
+    "claude",
+    "code",
+    "cli",
+    "rust",
+    "codex",
+    "typescript"
+  ],
+  "ai_analysis": {
+    "enabled": true,
+    "model": "gemini-3.5-flash-lite",
+    "successful": 4,
+    "total": 10
+  },
+  "verification": {
+    "mode": "metadata-and-readme-analysis",
+    "completed": 0,
+    "pending": 10,
+    "note": "AI分析はREADMEの要約であり、実行検証や安全性保証ではありません。"
+  }
+}
