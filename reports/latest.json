@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T10:51:40.730175+09:00",
-  "week": "2026-12-31",
+  "generated_at": "2027-01-01T11:00:17.481031+09:00",
+  "week": "2027-01-01",
   "title": "Tech Daily",
   "github": [
     {
@@ -9,17 +9,17 @@
       "url": "https://github.com/Thysrael/Horizon",
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars_total": 24587,
-      "forks_total": 3166,
-      "stars_period": 8288,
+      "stars_total": 24985,
+      "forks_total": 3203,
+      "stars_period": 8402,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-12-31T01:49:25Z",
-        "pushed_at": "2026-12-31T00:02:23Z",
-        "open_issues": 21,
+        "updated_at": "2027-01-01T01:57:59Z",
+        "pushed_at": "2027-01-01T00:02:17Z",
+        "open_issues": 31,
         "archived": false,
-        "size_kb": 20398,
+        "size_kb": 20103,
         "topics": [
           "aggregator",
           "feishu-bot",
@@ -64,17 +64,17 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
-      "stars_total": 14838,
-      "forks_total": 1191,
-      "stars_period": 7338,
+      "stars_total": 15982,
+      "forks_total": 1295,
+      "stars_period": 8531,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-12-31T01:49:59Z",
-        "pushed_at": "2026-12-29T21:19:52Z",
-        "open_issues": 30,
+        "updated_at": "2027-01-01T01:55:58Z",
+        "pushed_at": "2026-12-31T19:33:36Z",
+        "open_issues": 7,
         "archived": false,
-        "size_kb": 195134,
+        "size_kb": 215761,
         "topics": [
           "agent-skills",
           "antigravity",
@@ -89,11 +89,11 @@
       },
       "readme": {
         "status": "ok",
-        "sha": "18be42dfd89b9454e53cf4924ee77991e85c9623",
+        "sha": "4479ae177119a0d1d85c9486fbd21fb880f5b7e6",
         "path": "README.md",
         "truncated": true,
-        "original_chars": 22550,
-        "used_chars": 15644
+        "original_chars": 26289,
+        "used_chars": 17826
       },
       "analysis": {
         "status": "api_error",
@@ -119,15 +119,15 @@
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
-      "stars_total": 16129,
-      "forks_total": 1493,
-      "stars_period": 7506,
+      "stars_total": 17365,
+      "forks_total": 1604,
+      "stars_period": 7424,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-12-31T01:50:31Z",
+        "updated_at": "2027-01-01T01:59:37Z",
         "pushed_at": "2026-12-28T15:27:28Z",
-        "open_issues": 24,
+        "open_issues": 28,
         "archived": false,
         "size_kb": 53732,
         "topics": []
@@ -160,34 +160,53 @@
     },
     {
       "rank": 4,
-      "full_name": "NVIDIA/NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "full_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
-      "stars_total": 14991,
-      "forks_total": 1365,
-      "stars_period": 4788,
+      "stars_total": 90615,
+      "forks_total": 7272,
+      "stars_period": 4706,
       "api": {
-        "default_branch": "main",
-        "license": "Apache-2.0",
-        "updated_at": "2026-12-31T01:50:17Z",
-        "pushed_at": "2026-12-30T23:34:16Z",
-        "open_issues": 130,
+        "default_branch": "master",
+        "license": "NOASSERTION",
+        "updated_at": "2027-01-01T01:59:14Z",
+        "pushed_at": "2027-01-01T00:40:21Z",
+        "open_issues": 14,
         "archived": false,
-        "size_kb": 96123,
-        "topics": []
+        "size_kb": 258215,
+        "topics": [
+          "ai4science",
+          "document-analysis",
+          "docx",
+          "extract-data",
+          "iwork",
+          "layout-analysis",
+          "ocr",
+          "parser",
+          "pdf",
+          "pdf-converter",
+          "pdf-extractor-llm",
+          "pdf-extractor-pretrain",
+          "pdf-extractor-rag",
+          "pdf-parser",
+          "pptx",
+          "python",
+          "wps",
+          "xlsx"
+        ]
       },
       "readme": {
         "status": "ok",
-        "sha": "f6356a4eb498487c78a91bd8b96bd8d78aa1f36a",
+        "sha": "15e79ec24cc2e4cb768502a864bfd59c850b176b",
         "path": "README.md",
         "truncated": true,
-        "original_chars": 18181,
-        "used_chars": 17815
+        "original_chars": 29760,
+        "used_chars": 21092
       },
       "analysis": {
         "status": "api_error",
-        "summary_ja": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+        "summary_ja": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
         "capabilities": [],
         "use_cases": [],
         "first_trial": {
@@ -205,19 +224,141 @@
     },
     {
       "rank": 5,
+      "full_name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "stars_total": 131790,
+      "forks_total": 11827,
+      "stars_period": 8475,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2027-01-01T01:55:46Z",
+        "pushed_at": "2026-12-28T09:25:09Z",
+        "open_issues": 337,
+        "archived": false,
+        "size_kb": 3625,
+        "topics": [
+          "agent-infrastructure",
+          "ai-agent",
+          "ai-search",
+          "automation",
+          "bilibili",
+          "claude-code",
+          "cli",
+          "cursor",
+          "free-api",
+          "llm-tools",
+          "mcp",
+          "python",
+          "reddit-scraper",
+          "twitter-scraper",
+          "web-scraper",
+          "xiaohongshu",
+          "youtube-transcript"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "9e166cbbd3a1555b627639c1b199c49ba2b45507",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 12653,
+        "used_chars": 10936
+      },
+      "analysis": {
+        "status": "api_error",
+        "summary_ja": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+        "capabilities": [],
+        "use_cases": [],
+        "first_trial": {
+          "goal": "未確認",
+          "steps": [],
+          "success_criteria": "未確認"
+        },
+        "evidence_sections": [],
+        "unconfirmed": [
+          "Gemini API HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
+        ],
+        "model": null,
+        "cached": false
+      }
+    },
+    {
+      "rank": 6,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars_total": 33220,
+      "forks_total": 5865,
+      "stars_period": 9499,
+      "api": {
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "updated_at": "2027-01-01T01:56:16Z",
+        "pushed_at": "2027-01-01T01:56:25Z",
+        "open_issues": 98,
+        "archived": false,
+        "size_kb": 369015,
+        "topics": [
+          "agent",
+          "ai",
+          "ai-penetration-testing",
+          "aof",
+          "autonomous-exploit-testing",
+          "cybersecurity",
+          "generative-ai",
+          "hacking",
+          "langchain",
+          "langgraph",
+          "llm",
+          "pentest",
+          "pentesting"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "fc87634ba423b0baeca37ea79b4a6344c0e40357",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 24339,
+        "used_chars": 20338
+      },
+      "analysis": {
+        "status": "api_error",
+        "summary_ja": "Autonomous Hacking Agent for Red Team",
+        "capabilities": [],
+        "use_cases": [],
+        "first_trial": {
+          "goal": "未確認",
+          "steps": [],
+          "success_criteria": "未確認"
+        },
+        "evidence_sections": [],
+        "unconfirmed": [
+          "Gemini API HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
+        ],
+        "model": null,
+        "cached": false
+      }
+    },
+    {
+      "rank": 7,
       "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
-      "stars_total": 176686,
-      "forks_total": 18254,
-      "stars_period": 8594,
+      "stars_total": 177383,
+      "forks_total": 18312,
+      "stars_period": 8164,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-12-31T01:48:57Z",
+        "updated_at": "2027-01-01T01:53:42Z",
         "pushed_at": "2026-12-29T04:06:52Z",
-        "open_issues": 268,
+        "open_issues": 307,
         "archived": false,
         "size_kb": 9370,
         "topics": [
@@ -269,53 +410,54 @@
       }
     },
     {
-      "rank": 6,
-      "full_name": "Panniantong/Agent-Reach",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "language": "Python",
-      "stars_total": 131277,
-      "forks_total": 11770,
-      "stars_period": 8092,
+      "rank": 8,
+      "full_name": "anhao/ai-pose-gallery-zh",
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+      "language": "TypeScript",
+      "stars_total": 13735,
+      "forks_total": 3447,
+      "stars_period": 2643,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-12-31T01:49:42Z",
-        "pushed_at": "2026-12-28T09:25:09Z",
-        "open_issues": 329,
+        "updated_at": "2027-01-01T02:00:07Z",
+        "pushed_at": "2026-12-29T09:32:45Z",
+        "open_issues": 28,
         "archived": false,
-        "size_kb": 3625,
+        "size_kb": 1509624,
         "topics": [
-          "agent-infrastructure",
-          "ai-agent",
-          "ai-search",
-          "automation",
-          "bilibili",
-          "claude-code",
-          "cli",
-          "cursor",
-          "free-api",
-          "llm-tools",
-          "mcp",
-          "python",
-          "reddit-scraper",
-          "twitter-scraper",
-          "web-scraper",
-          "xiaohongshu",
-          "youtube-transcript"
+          "ai-art",
+          "character-design",
+          "character-reference",
+          "character-sheet",
+          "chinese",
+          "cloudflare-pages",
+          "cloudflare-workers",
+          "comfyui",
+          "gallery",
+          "gemini",
+          "gpt-image",
+          "i18n",
+          "openai",
+          "pose",
+          "react",
+          "reference-images",
+          "static-site",
+          "typescript"
         ]
       },
       "readme": {
         "status": "ok",
-        "sha": "9e166cbbd3a1555b627639c1b199c49ba2b45507",
+        "sha": "78a0f1e2ea10050a12eb4621cbd8fde9d35b68fb",
         "path": "README.md",
         "truncated": true,
-        "original_chars": 12653,
-        "used_chars": 10936
+        "original_chars": 21973,
+        "used_chars": 21971
       },
       "analysis": {
         "status": "api_error",
-        "summary_ja": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+        "summary_ja": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
         "capabilities": [],
         "use_cases": [],
         "first_trial": {
@@ -332,82 +474,18 @@
       }
     },
     {
-      "rank": 7,
-      "full_name": "opendatalab/MinerU",
-      "url": "https://github.com/opendatalab/MinerU",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "language": "Python",
-      "stars_total": 89787,
-      "forks_total": 7232,
-      "stars_period": 3770,
-      "api": {
-        "default_branch": "master",
-        "license": "NOASSERTION",
-        "updated_at": "2026-12-31T01:51:35Z",
-        "pushed_at": "2026-12-31T00:35:16Z",
-        "open_issues": 11,
-        "archived": false,
-        "size_kb": 258308,
-        "topics": [
-          "ai4science",
-          "document-analysis",
-          "docx",
-          "extract-data",
-          "iwork",
-          "layout-analysis",
-          "ocr",
-          "parser",
-          "pdf",
-          "pdf-converter",
-          "pdf-extractor-llm",
-          "pdf-extractor-pretrain",
-          "pdf-extractor-rag",
-          "pdf-parser",
-          "pptx",
-          "python",
-          "wps",
-          "xlsx"
-        ]
-      },
-      "readme": {
-        "status": "ok",
-        "sha": "15e79ec24cc2e4cb768502a864bfd59c850b176b",
-        "path": "README.md",
-        "truncated": true,
-        "original_chars": 29760,
-        "used_chars": 21092
-      },
-      "analysis": {
-        "status": "api_error",
-        "summary_ja": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-        "capabilities": [],
-        "use_cases": [],
-        "first_trial": {
-          "goal": "未確認",
-          "steps": [],
-          "success_criteria": "未確認"
-        },
-        "evidence_sections": [],
-        "unconfirmed": [
-          "Gemini API HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
-        ],
-        "model": null,
-        "cached": false
-      }
-    },
-    {
-      "rank": 8,
+      "rank": 9,
       "full_name": "sergebulaev/linkedin-skills",
       "url": "https://github.com/sergebulaev/linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
-      "stars_total": 9625,
-      "forks_total": 1230,
-      "stars_period": 2790,
+      "stars_total": 9795,
+      "forks_total": 1243,
+      "stars_period": 2947,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2026-12-31T01:44:45Z",
+        "updated_at": "2027-01-01T01:41:54Z",
         "pushed_at": "2026-12-29T11:04:26Z",
         "open_issues": 32,
         "archived": false,
@@ -462,118 +540,55 @@
       }
     },
     {
-      "rank": 9,
-      "full_name": "hacksider/Deep-Live-Cam",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "description": "real time face swap and one-click video deepfake with only a single image",
-      "language": "Python",
-      "stars_total": 103574,
-      "forks_total": 14990,
-      "stars_period": 2399,
-      "api": {
-        "default_branch": "main",
-        "license": "AGPL-3.0",
-        "updated_at": "2026-12-31T01:50:56Z",
-        "pushed_at": "2026-12-27T06:15:11Z",
-        "open_issues": 66,
-        "archived": false,
-        "size_kb": 156397,
-        "topics": [
-          "ai",
-          "ai-deep-fake",
-          "ai-face",
-          "ai-webcam",
-          "artificial-intelligence",
-          "deep-fake",
-          "deepfake",
-          "deepfake-webcam",
-          "faceswap",
-          "fake-webcam",
-          "gan",
-          "real-time-deepfake",
-          "realtime",
-          "realtime-deepfake",
-          "realtime-face-changer",
-          "video-deepfake",
-          "webcam",
-          "webcamera"
-        ]
-      },
-      "readme": {
-        "status": "ok",
-        "sha": "92892c01fa751f06106a81b0e01ac41a3e52e240",
-        "path": "README.md",
-        "truncated": true,
-        "original_chars": 18354,
-        "used_chars": 17237
-      },
-      "analysis": {
-        "status": "api_error",
-        "summary_ja": "real time face swap and one-click video deepfake with only a single image",
-        "capabilities": [],
-        "use_cases": [],
-        "first_trial": {
-          "goal": "未確認",
-          "steps": [],
-          "success_criteria": "未確認"
-        },
-        "evidence_sections": [],
-        "unconfirmed": [
-          "Gemini API HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
-        ],
-        "model": null,
-        "cached": false
-      }
-    },
-    {
       "rank": 10,
-      "full_name": "anhao/ai-pose-gallery-zh",
-      "url": "https://github.com/anhao/ai-pose-gallery-zh",
-      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+      "full_name": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "language": "TypeScript",
-      "stars_total": 13397,
-      "forks_total": 3393,
-      "stars_period": 2377,
+      "stars_total": 9614,
+      "forks_total": 689,
+      "stars_period": 2488,
       "api": {
         "default_branch": "main",
-        "license": "MIT",
-        "updated_at": "2026-12-31T01:51:13Z",
-        "pushed_at": "2026-12-29T09:32:45Z",
-        "open_issues": 29,
+        "license": "NOASSERTION",
+        "updated_at": "2027-01-01T01:59:56Z",
+        "pushed_at": "2026-12-31T22:55:41Z",
+        "open_issues": 20,
         "archived": false,
-        "size_kb": 1509624,
+        "size_kb": 167686,
         "topics": [
-          "ai-art",
-          "character-design",
-          "character-reference",
-          "character-sheet",
-          "chinese",
-          "cloudflare-pages",
-          "cloudflare-workers",
-          "comfyui",
-          "gallery",
-          "gemini",
-          "gpt-image",
-          "i18n",
-          "openai",
-          "pose",
+          "3d",
+          "agent-skills",
+          "ai-agents",
+          "ai-video",
+          "bevy",
+          "claude-code",
+          "game-engine",
+          "gpu",
+          "linux",
+          "macos",
+          "motion-design",
+          "motion-graphics",
           "react",
-          "reference-images",
-          "static-site",
-          "typescript"
+          "rust",
+          "typescript",
+          "video-editing",
+          "video-rendering",
+          "wgpu",
+          "windows"
         ]
       },
       "readme": {
         "status": "ok",
-        "sha": "78a0f1e2ea10050a12eb4621cbd8fde9d35b68fb",
+        "sha": "1ebbca6e78460570592a74489fa55912f2dd5cf9",
         "path": "README.md",
         "truncated": true,
-        "original_chars": 21973,
-        "used_chars": 21971
+        "original_chars": 7767,
+        "used_chars": 6816
       },
       "analysis": {
         "status": "api_error",
-        "summary_ja": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+        "summary_ja": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
         "capabilities": [],
         "use_cases": [],
         "first_trial": {
@@ -592,32 +607,67 @@
   ],
   "zenn": [
     {
-      "title": "自動テストで Cloudflare のチャレンジページをどう扱うか",
-      "url": "https://zenn.dev/kaptra/articles/e8a33b77c75f9c",
-      "author": "Kaptra",
-      "published": "Thu, 31 Dec 2026 01:28:02 GMT",
-      "summary": "自分たちが管理しているサイト、または自動テストを実行する許可を得ている環境が対象です。他人のサイトに無断でアクセスする話ではありません。 Turnstile、reCAPTCHA v2 に続く三本目です。 最初にここを整理します。どちらも Cloudflare が出すものですが、仕組みも対処法も違います。 つまり Turnstile を通しても、チャレンジページは別途通す必要があります。逆も同じです。E2E テストで「ログインフォームは通ったのに次のページで止まる」という場合、"
+      "title": "AIエージェントの記憶基盤の設計と実装｜Agent Architecture（2/4）",
+      "url": "https://zenn.dev/y8dectir/articles/c14aa08333c8fe",
+      "author": "ニコ",
+      "published": "Thu, 31 Dec 2026 10:02:05 GMT",
+      "summary": "手法探索エージェントの全体像と連載目次 · 第2回／全4回 第1回では、実際にエージェントが生成した研究の初稿を紹介しました。その中に、こんな一文がありました。 GOLD-1#4とGOLD-16#4の知見を使い、これらを取引のない日も含む共通期間で比較します。 この2つの知見を参照するように、あらかじめSkillに書いておいたわけではありません。このときの実行記録を見ると、2つの知見は別々の経路で初稿に届いていました。 過去の研究から何を記憶し、必要なタイミングでどう取り出す"
     },
     {
-      "title": "Supabaseの最大接続数は200なのに、なぜ15本で上限に達したのか",
-      "url": "https://zenn.dev/akashi92511017/articles/d9d83b48481f80",
-      "author": "あかし",
-      "published": "Thu, 31 Dec 2026 01:25:14 GMT",
-      "summary": "AIが下書きを作成しました。私が記載内容を決定し、公開前にレビューを行いました。 Cloud Runで動かしている注文APIに負荷をかけたところ、約3分で HTTP 500が39,814件 発生しました。Supabaseの画面で確認した Max client connections は200。ところが、アプリのログに出ていた上限は15でした。 アプリとPostgreSQLの間には、接続を管理する「Supavisor」があります。今回の上限は、アプリからSupavisorまでが"
+      "title": "自己改善型AIエージェントの設計思想と全体像｜Agent Architecture（1/4）",
+      "url": "https://zenn.dev/y8dectir/articles/61e0756987b143",
+      "author": "ニコ",
+      "published": "Thu, 31 Dec 2026 10:01:53 GMT",
+      "summary": "OpenAIのAgent Improvement Loopでは、実行履歴とフィードバックから評価テストを作り、改善案をCodexに引き渡すまでの流れが紹介されています。AnthropicのDreaming with a dynamic workflowでは、終了したセッションから得た知見をWiki形式にまとめ、次のセッションで参照できるようにしています。 こうした流れを受けて、金融市場の取引手法を探索するエージェントを作り、日々の研究に使っています。 Agent Archit"
     },
     {
-      "title": "とあるプロジェクトのバックエンド開発振り返り②開発プロセスとAPI設計編",
-      "url": "https://zenn.dev/ncdc/articles/7fe346b2a75c9b",
-      "author": "むーさん",
-      "published": "Thu, 31 Dec 2026 00:34:47 GMT",
-      "summary": "これは数ヶ月、数年先に自分で見返すための備忘録だ。 2026年に経験したとある開発プロジェクトを技術的な観点で振り返ってみる。 よくあるバックエンドのAPIの開発だ。 今回はテストやレビューといった開発の進め方とAPIの設計について、振り返りや気づき、学びを書き溜めておくことにする。 DB周りの振り返りは以下記事に書いた。 PJ固有すぎる内容は書けないので、そこはご了承ください。 チームメンバーのSkillセットからExpress.js（TypeScript）でバックエンドの"
+      "title": "詳解 筑波大学学園祭を支えた生配信インフラの全貌",
+      "url": "https://zenn.dev/sohosai/articles/9701b483ebd0e0",
+      "author": "nukanoto",
+      "published": "Thu, 31 Dec 2026 08:38:19 GMT",
+      "summary": "この記事はjsys･kosen-2 Advent Calendarの13日目です。異次元の大遅刻をしています、アドベント失敗、ごめんなさい。前日はみょーーん (@_myo___n_) さんの「書きたいなの気持ち」、明日はsudy (@sudy_super) さんの「ベストバイ2026」です。まだどちらも投稿されていませんね、、、(私が言えたことではない) 今年のアドカレは同じ学園祭実行委員会の広報宣伝局(通称kosen)と合同で行った結果、3つ(1・2・3)も生えていてかなり"
     },
     {
-      "title": "廃止した決まりが1行残った確認役は、試験で12回中12回まちがえた｜サブエージェントの指示の点検",
-      "url": "https://zenn.dev/aijitsuyolab/articles/02c3168b8204e7",
-      "author": "AI実用ラボ",
-      "published": "Thu, 31 Dec 2026 00:33:53 GMT",
-      "summary": "ネットでの物販と記事の販売をしている小さな会社で、報告を出す前の確かめを、Claude Code のサブエージェントに任せています。読むだけの確認役です。 その確認役の指示に、もう廃止した決まりが1行残っていました。12月25日に架空の報告2種類で6回ずつ試したところ、その1行のせいで、合格のはずの品を12回中12回「基準に届かない」と指摘しました。資料に新しい決まりを書いておいたほうの試験でも、6回中6回でした。 この記事では、試し方と結果、なぜ「資料が先」と書いてあったの"
+      "title": "IT備品の交換・貸与を「iPadで受け取るだけ」にした話（Slackワークフロー × Notion × AWS Lambda）",
+      "url": "https://zenn.dev/walnut_963/articles/16ddb36e146045",
+      "author": "クルミ",
+      "published": "Thu, 31 Dec 2026 08:30:48 GMT",
+      "summary": "突然ですが、あなたの会社ではどんなものを貸してくれますか！？ 弊社では、基本的なもの（PC・社用携帯、充電器、モバイルルーターなど）のほかに、 PCの覗き防止フィルターは必須貸与、 ヘッドセットやマウスは希望があれば貸与していますし、 （今回の仕組みではスコープ外ですが）有線キーボードも貸与可能です。 社用携帯の保護フィルムが割れたりしたら新しいものをお渡ししているし、 ケースも劣化すれば交換しています。 今年4月に今の会社に入社して、「情シスが管理してる貸与品多くない！？」"
+    },
+    {
+      "title": "2026年、オンプレミスLLMは実務で使えるまでに進化した",
+      "url": "https://zenn.dev/neoai/articles/2832d92c146f4b",
+      "author": "Masaki Otsuki",
+      "published": "Thu, 31 Dec 2026 08:23:38 GMT",
+      "summary": "株式会社neoAIの大槻です。 2026年は、社内のGPUで動かせるLLMが大きく進化した一年でした。 企業が生成AIを活用するうえでは、サイバー攻撃への備えや個人情報の保護に加え、利用量に応じて膨らむトークン費用の管理も課題になります。こうした背景から、企業でもオープンモデルの導入に向けた検討が進んでいます。 そこで今回は、この1年でオープンモデルがどれくらい進化したのか、ベンチマークのスコアと実際の出力を見ながら振り返ってみようと思います。半年前にクラウドで使えたGPT-"
+    },
+    {
+      "title": "mise が便利だからみんなで使おう",
+      "url": "https://zenn.dev/kariya_mitsuru/articles/14191a1da5b253",
+      "author": "かりやみつる",
+      "published": "Thu, 31 Dec 2026 07:42:46 GMT",
+      "summary": "mise が便利なので、みんなで使おう。以上。 出オチ。言いたいことは以上なのだが、これだけだと記事にならないのでもうちょっとだけ続くんじゃ。 mise（「ミーズ」と読む。この頃流行りの女の子ぬいとはちょっと違う。）は、開発ツールのバージョン管理、環境変数の設定、タスクランナーを 1 つにまとめた Rust 製のツールである。まぁ割とありがちなツールのようではあるが、ズボラなオレが推したい理由はコレ。 各種ツールのインストール・バージョンアップが楽 え？asdf との違いが分"
+    },
+    {
+      "title": "大学生エンジニアが2026年を振り返った",
+      "url": "https://zenn.dev/takapom/articles/d223cdb10e5c00",
+      "author": "takapom",
+      "published": "Thu, 31 Dec 2026 04:23:24 GMT",
+      "summary": "2026年も残り1日もないですね。 現在、大学4回生の情報学部に所属しているたかぽんです。 2025年の5月からエンジニアを始めてから約1年半となりました。 今回は年末年始に2026年のエンジニア活動を振り返っていた中でふとzennに残したいと思い、書きました。 長年のエンジニア経験の方には刺さりづらいかもですが、学生でエンジニアをしている方や、これから就活を迎えるエンジニアの方に少しでもモチベーションになればと思い、書きました。 日本語やブログとしての質が低いことは多めに見"
+    },
+    {
+      "title": "2027年に来るとされるAgent SwarmでOSSを作ってみた話",
+      "url": "https://zenn.dev/holy_fox/articles/agent-swarm-message-board",
+      "author": "ほーりーふぉっくす",
+      "published": "Thu, 31 Dec 2026 02:57:49 GMT",
+      "summary": "こんにちは！AIを使って開発してますか？自分としても2026年はより高度に自立したエージェントで開発を行うやり方が一般化してきた年だとも感じます。（寝ている間もAIに開発を進めさせてる人も多いかなと思います。） また、ここ数ヶ月はAIによるソフトウェア開発の任せ方が、一つのセッションで全工程を行う形から、複数のエージェントで分担する形へ広がってきたとも感じています。ただ、自分もサブエージェントなどを効率的に使っている一方でデメリットなども感じることが多くなってきました。例を挙"
+    },
+    {
+      "title": "神の存在証明に学ぶLeanの活用と限界について",
+      "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
+      "author": "uzuraming",
+      "published": "Thu, 31 Dec 2026 01:02:40 GMT",
+      "summary": "※哲学の専門家でもLeanの専門家でもないです、ほんわかレス推奨です 昨今Leanという言語をよく耳にします。 何やら論理的に矛盾がないかを型の判定で機械が調べてくれる言語らしく、興味を持っております。 というのも現在、お仕事ではAI駆動開発とBDDを組み合わせています。Gherkinを使って振る舞いを自然言語で定義し、それと対になる実装と試験を書く進め方です。 品質は担保しやすくなりましたが、自然言語は曖昧だし、論理構造に矛盾があったとしても、私には検知できる自信がありませ"
     },
     {
       "title": "開発環境現状確認 2026/12",
@@ -632,13 +682,6 @@
       "author": "むーさん",
       "published": "Wed, 30 Dec 2026 08:27:30 GMT",
       "summary": "これは数ヶ月、数年先に自分で見返すための備忘録だ。 2026年に経験したとある開発プロジェクトを技術的な観点で振り返ってみる。 よくあるバックエンドのAPIの開発だ。 今回はDB周りに焦点を当てて、振り返りや気づき、学びを書き溜めておくことにする。 開発プロセスやAPI設計に関しては、以下で書いた。 PJ固有すぎる内容は書けないので、そこはご了承ください。 チームで開発するにあたって、設計や実装の基準を揃えるために、各種ガイドラインを作ることとなった。 その中で私が作ったもの"
-    },
-    {
-      "title": "CYCOMPE 2026 で優勝した話",
-      "url": "https://zenn.dev/risu729/articles/92737987abb92c",
-      "author": "りす",
-      "published": "Wed, 30 Dec 2026 05:45:50 GMT",
-      "summary": "優勝！66人中1位、600,800点でした！ありがとうございます！賞品楽しみに待ってます！！！ 賞品はM5 StackChanみたいなのがもらえるらしいです、家を転々としているのであんまり使い道思いついてませんが届いたら使ってみます。museに渡すのがいいんだろうけど、なんかいい使い道知ってる人いたら教えてください！ あと投稿が遅くなってすいません。久しぶりに書いたら思ったより難しかったです、Geminiで直してあるのでslopぽいかも… 全体の結果としては、2位との差 45"
     },
     {
       "title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
@@ -683,13 +726,6 @@
       "summary": "2026年は本当にAIの進化がすごかった。 正直、すごく疲れた。AI前提の開発はしんどい。 AIの大量のアウトプットを捌かないといけない。AI前提の短い納期を守らないといけない。 このままでは生き残っていけない…！と思ったので、色々と工夫してみた。その結果、だいぶ楽になったので、一通り紹介してみる。 いきなり身も蓋もない話なんだけど、ClaudeのMaxプランに加入した。要は、課金額を増やした。月額110ドルだ。 これまではProプランに加入していた。Codexの同じ価格帯の"
     },
     {
-      "title": "RTX 3060 12GB の Muse Glimmer 1.5 30B：公式GGUFで約21分半の返事が, 2bit＋下書き役で約79秒に",
-      "url": "https://zenn.dev/bpf/articles/85034f5e11c30e",
-      "author": "BpF_BitespotFactory_バイツポットファクトリー",
-      "published": "Mon, 28 Dec 2026 19:34:40 GMT",
-      "summary": "私共（BitespotFactory）は 専門知識ゼロの状態から クラウドAIとのチャットだけを頼りにローカルAI環境を構築しています. VRAM 12GB の普通の家庭用PCで, 新しいモデルを実際に試した結果をお届けします. Muse Glimmer 1.5 30B は, Meta が重みを公開した約30B のモデルです（Apache 2.0）. 一部だけを使って計算を減らす MoE ではなく, 毎回すべての重みを使う作りなので, VRAM に載りきるかどうかが速さに直結"
-    },
-    {
       "title": "今度こそクラウド環境に移行しよう",
       "url": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
       "author": "にっしー",
@@ -704,43 +740,26 @@
       "summary": "以下の記事はアイデアの中核の部分しか説明できていないので深く理解したい人は、 こちらを参照ください。まだ急拵えで論理や書き方に飛躍はあるかもしれませんがご了承ください。 Lean の形式化 も行なっています FFTW のパッチはこちらです。 fftw のコードレットに組み込んでいる最中なので、この記事書かれている計測値とは若干異なりますが、GCP で回したベンチマークでは高速化されていました。 随時 update していきます 2のべき乗の点数を持つ複素FFT（高速フーリエ変"
     },
     {
-      "title": "ping はもう setuid されていないし、raw socket も使ってない",
-      "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
-      "author": "かりやみつる",
-      "published": "Sun, 27 Dec 2026 07:43:48 GMT",
-      "summary": "ping と言えば setuid されたプログラムの代表格である。ICMP を送るには raw socket が必要で、raw socket を使うには特権が必要で、だから ping には setuid が付いている。そう思っていた。 いや、さすがに今は setuid じゃなくて Capability の CAP_NET_RAW を付けてるんだよね？ぐらいまでは知識をアップデートできていたのだが、ある時 AlmaLinux の ping にはどちらも付いていないことに気付いて"
-    },
-    {
       "title": "さよならローカルCLI、Claude Projectsへようこそ",
       "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
       "author": "karamage",
       "published": "Sat, 26 Dec 2026 08:42:17 GMT",
       "summary": "Boris氏の現在の開発スタイルが話題 ターミナルでCLIでClaude Codeに指示出すのやめたよ 普段ターミナルでclaudeをCLIで叩いている人ほど「んっ！？」となる 1/ 自分の仕事の95%はProjectsで完結していて、残りの5%はSlackでのメンションにあたるTagだ。 ローカルCLIで複数タブを開く運用も、複数worktreeを並べるやり方もやめたらしい。 起きているのは「単なるCLIからGUIへの乗り換え」ではなく エンジニアが扱う抽象レベルが、個々の"
-    },
-    {
-      "title": "デザイナーとエンジニアは筋トレをしなさい",
-      "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
-      "author": "りん",
-      "published": "Fri, 25 Dec 2026 11:32:04 GMT",
-      "summary": "デザイナーとエンジニアは、筋トレをしてください。 「健康にいいから」だけではありません。座りっぱなしで、首と肩を酷使し、頭を使い続ける。この仕事の弱点を補ってくれるのが、筋トレだと思っているからです。 とはいえ僕も、最初は仕事のために始めたわけではありません。それでも4年続けた今、同じ仕事をしている人にこそすすめたいと思っています。 この記事では、次の5つを紹介します。 なぜデザイナーとエンジニアにこそ筋トレが必要なのか 筋トレで得られる5つのメリット 気をつけてほしいこと "
-    },
-    {
-      "title": "モンスト DB の Aurora 移行奮闘記",
-      "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
-      "author": "kash",
-      "published": "Fri, 25 Dec 2026 07:01:38 GMT",
-      "summary": "オンプレミスで運用されていたモンストの MariaDB サーバーを、4回に分けて Aurora に移行しました データの移行及び検証には AWS DMS（FullLoad + CDC + Validation）を使い、問題があった場合の切り戻しも AWS DMS を使って準備をしました DMS に問題が発生した場合に備え、代替のデータ修正・検証方法として percona toolkit を採用し、手順を整備しました リハーサルを重ねても、本番では次のような問題が起きました オ"
     }
   ],
   "common_terms": [
-    "claude",
+    "agent",
     "skill",
     "code",
+    "claude",
     "cli",
+    "llm",
     "api",
     "codex",
-    "gemini",
-    "typescript"
+    "gpu",
+    "openai",
+    "anthropic",
+    "rust"
   ],
   "ai_analysis": {
     "enabled": true,
