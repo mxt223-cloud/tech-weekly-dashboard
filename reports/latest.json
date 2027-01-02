@@ -1,25 +1,90 @@
 {
-  "generated_at": "2027-01-01T11:00:17.481031+09:00",
-  "week": "2027-01-01",
+  "generated_at": "2027-01-02T11:08:53.314848+09:00",
+  "week": "2027-01-02",
   "title": "Tech Daily",
   "github": [
     {
       "rank": 1,
+      "full_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
+      "language": "Python",
+      "stars_total": 16736,
+      "forks_total": 1352,
+      "stars_period": 9273,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2027-01-02T02:06:14Z",
+        "pushed_at": "2027-01-01T20:25:28Z",
+        "open_issues": 7,
+        "archived": false,
+        "size_kb": 215864,
+        "topics": [
+          "2d-game",
+          "agent-skills",
+          "antigravity",
+          "claude-code",
+          "claude-skills",
+          "codex",
+          "game-assets",
+          "game-development",
+          "gamedev",
+          "gemini",
+          "godot",
+          "grok",
+          "grok-build",
+          "pixel-art",
+          "sprite-animation",
+          "sprite-generator",
+          "spritesheet",
+          "tilemap",
+          "unity"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "a0a36fb49d2d6c073d57f2f47bc9583f1dd79644",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 30139,
+        "used_chars": 18727
+      },
+      "analysis": {
+        "status": "api_error",
+        "summary_ja": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
+        "capabilities": [],
+        "use_cases": [],
+        "first_trial": {
+          "goal": "未確認",
+          "steps": [],
+          "success_criteria": "未確認"
+        },
+        "evidence_sections": [],
+        "unconfirmed": [
+          "Gemini API HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
+        ],
+        "model": null,
+        "cached": false
+      }
+    },
+    {
+      "rank": 2,
       "full_name": "Thysrael/Horizon",
       "url": "https://github.com/Thysrael/Horizon",
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars_total": 24985,
-      "forks_total": 3203,
-      "stars_period": 8402,
+      "stars_total": 25290,
+      "forks_total": 3241,
+      "stars_period": 7767,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2027-01-01T01:57:59Z",
-        "pushed_at": "2027-01-01T00:02:17Z",
-        "open_issues": 31,
+        "updated_at": "2027-01-02T02:08:29Z",
+        "pushed_at": "2027-01-02T01:35:07Z",
+        "open_issues": 21,
         "archived": false,
-        "size_kb": 20103,
+        "size_kb": 20423,
         "topics": [
           "aggregator",
           "feishu-bot",
@@ -34,11 +99,11 @@
       },
       "readme": {
         "status": "ok",
-        "sha": "aafcd663cb9afc4ad0cce29e15aa4241f2a7ae89",
+        "sha": "06e13cd04e349b8ff6b79f9f8d3563cf81ac9030",
         "path": "README.md",
         "truncated": true,
-        "original_chars": 29122,
-        "used_chars": 27391
+        "original_chars": 29365,
+        "used_chars": 27634
       },
       "analysis": {
         "status": "api_error",
@@ -59,122 +124,22 @@
       }
     },
     {
-      "rank": 2,
-      "full_name": "0x0funky/agent-sprite-forge",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "language": "Python",
-      "stars_total": 15982,
-      "forks_total": 1295,
-      "stars_period": 8531,
-      "api": {
-        "default_branch": "main",
-        "license": "MIT",
-        "updated_at": "2027-01-01T01:55:58Z",
-        "pushed_at": "2026-12-31T19:33:36Z",
-        "open_issues": 7,
-        "archived": false,
-        "size_kb": 215761,
-        "topics": [
-          "agent-skills",
-          "antigravity",
-          "claude-code",
-          "codex",
-          "gemini",
-          "grok",
-          "grok-build",
-          "pixel-art",
-          "sprite-generator"
-        ]
-      },
-      "readme": {
-        "status": "ok",
-        "sha": "4479ae177119a0d1d85c9486fbd21fb880f5b7e6",
-        "path": "README.md",
-        "truncated": true,
-        "original_chars": 26289,
-        "used_chars": 17826
-      },
-      "analysis": {
-        "status": "api_error",
-        "summary_ja": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-        "capabilities": [],
-        "use_cases": [],
-        "first_trial": {
-          "goal": "未確認",
-          "steps": [],
-          "success_criteria": "未確認"
-        },
-        "evidence_sections": [],
-        "unconfirmed": [
-          "Gemini API HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
-        ],
-        "model": null,
-        "cached": false
-      }
-    },
-    {
       "rank": 3,
-      "full_name": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "language": "Python",
-      "stars_total": 17365,
-      "forks_total": 1604,
-      "stars_period": 7424,
-      "api": {
-        "default_branch": "main",
-        "license": "MIT",
-        "updated_at": "2027-01-01T01:59:37Z",
-        "pushed_at": "2026-12-28T15:27:28Z",
-        "open_issues": 28,
-        "archived": false,
-        "size_kb": 53732,
-        "topics": []
-      },
-      "readme": {
-        "status": "ok",
-        "sha": "3baafc1e3311d92b5dfbe5ad622e9d261c777b75",
-        "path": "README.md",
-        "truncated": true,
-        "original_chars": 1889,
-        "used_chars": 1554
-      },
-      "analysis": {
-        "status": "api_error",
-        "summary_ja": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-        "capabilities": [],
-        "use_cases": [],
-        "first_trial": {
-          "goal": "未確認",
-          "steps": [],
-          "success_criteria": "未確認"
-        },
-        "evidence_sections": [],
-        "unconfirmed": [
-          "Gemini API HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
-        ],
-        "model": null,
-        "cached": false
-      }
-    },
-    {
-      "rank": 4,
       "full_name": "opendatalab/MinerU",
       "url": "https://github.com/opendatalab/MinerU",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
-      "stars_total": 90615,
-      "forks_total": 7272,
-      "stars_period": 4706,
+      "stars_total": 91026,
+      "forks_total": 7309,
+      "stars_period": 5320,
       "api": {
         "default_branch": "master",
         "license": "NOASSERTION",
-        "updated_at": "2027-01-01T01:59:14Z",
-        "pushed_at": "2027-01-01T00:40:21Z",
-        "open_issues": 14,
+        "updated_at": "2027-01-02T02:08:36Z",
+        "pushed_at": "2027-01-02T00:34:47Z",
+        "open_issues": 17,
         "archived": false,
-        "size_kb": 258215,
+        "size_kb": 258240,
         "topics": [
           "ai4science",
           "document-analysis",
@@ -223,20 +188,124 @@
       }
     },
     {
+      "rank": 4,
+      "full_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars_total": 18428,
+      "forks_total": 1691,
+      "stars_period": 7012,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2027-01-02T02:05:02Z",
+        "pushed_at": "2027-01-01T21:51:03Z",
+        "open_issues": 20,
+        "archived": false,
+        "size_kb": 52892,
+        "topics": []
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "3baafc1e3311d92b5dfbe5ad622e9d261c777b75",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 1889,
+        "used_chars": 1554
+      },
+      "analysis": {
+        "status": "api_error",
+        "summary_ja": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "capabilities": [],
+        "use_cases": [],
+        "first_trial": {
+          "goal": "未確認",
+          "steps": [],
+          "success_criteria": "未確認"
+        },
+        "evidence_sections": [],
+        "unconfirmed": [
+          "Gemini API HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
+        ],
+        "model": null,
+        "cached": false
+      }
+    },
+    {
       "rank": 5,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars_total": 34310,
+      "forks_total": 6068,
+      "stars_period": 9949,
+      "api": {
+        "default_branch": "main",
+        "license": "Apache-2.0",
+        "updated_at": "2027-01-02T02:05:54Z",
+        "pushed_at": "2027-01-02T02:06:02Z",
+        "open_issues": 40,
+        "archived": false,
+        "size_kb": 380320,
+        "topics": [
+          "agent",
+          "ai",
+          "ai-penetration-testing",
+          "aof",
+          "autonomous-exploit-testing",
+          "cybersecurity",
+          "generative-ai",
+          "hacking",
+          "langchain",
+          "langgraph",
+          "llm",
+          "pentest",
+          "pentesting"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "c3a3d21d6a4f5579e0c7c1038bbbd26630447ab8",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 26650,
+        "used_chars": 21812
+      },
+      "analysis": {
+        "status": "api_error",
+        "summary_ja": "Autonomous Hacking Agent for Red Team",
+        "capabilities": [],
+        "use_cases": [],
+        "first_trial": {
+          "goal": "未確認",
+          "steps": [],
+          "success_criteria": "未確認"
+        },
+        "evidence_sections": [],
+        "unconfirmed": [
+          "Gemini API HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
+        ],
+        "model": null,
+        "cached": false
+      }
+    },
+    {
+      "rank": 6,
       "full_name": "Panniantong/Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
-      "stars_total": 131790,
-      "forks_total": 11827,
-      "stars_period": 8475,
+      "stars_total": 132225,
+      "forks_total": 11873,
+      "stars_period": 8655,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2027-01-01T01:55:46Z",
+        "updated_at": "2027-01-02T02:06:43Z",
         "pushed_at": "2026-12-28T09:25:09Z",
-        "open_issues": 337,
+        "open_issues": 340,
         "archived": false,
         "size_kb": 3625,
         "topics": [
@@ -286,142 +355,18 @@
       }
     },
     {
-      "rank": 6,
-      "full_name": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "stars_total": 33220,
-      "forks_total": 5865,
-      "stars_period": 9499,
-      "api": {
-        "default_branch": "main",
-        "license": "Apache-2.0",
-        "updated_at": "2027-01-01T01:56:16Z",
-        "pushed_at": "2027-01-01T01:56:25Z",
-        "open_issues": 98,
-        "archived": false,
-        "size_kb": 369015,
-        "topics": [
-          "agent",
-          "ai",
-          "ai-penetration-testing",
-          "aof",
-          "autonomous-exploit-testing",
-          "cybersecurity",
-          "generative-ai",
-          "hacking",
-          "langchain",
-          "langgraph",
-          "llm",
-          "pentest",
-          "pentesting"
-        ]
-      },
-      "readme": {
-        "status": "ok",
-        "sha": "fc87634ba423b0baeca37ea79b4a6344c0e40357",
-        "path": "README.md",
-        "truncated": true,
-        "original_chars": 24339,
-        "used_chars": 20338
-      },
-      "analysis": {
-        "status": "api_error",
-        "summary_ja": "Autonomous Hacking Agent for Red Team",
-        "capabilities": [],
-        "use_cases": [],
-        "first_trial": {
-          "goal": "未確認",
-          "steps": [],
-          "success_criteria": "未確認"
-        },
-        "evidence_sections": [],
-        "unconfirmed": [
-          "Gemini API HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
-        ],
-        "model": null,
-        "cached": false
-      }
-    },
-    {
       "rank": 7,
-      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "language": "Python",
-      "stars_total": 177383,
-      "forks_total": 18312,
-      "stars_period": 8164,
-      "api": {
-        "default_branch": "main",
-        "license": "MIT",
-        "updated_at": "2027-01-01T01:53:42Z",
-        "pushed_at": "2026-12-29T04:06:52Z",
-        "open_issues": 307,
-        "archived": false,
-        "size_kb": 9370,
-        "topics": [
-          "ai-skills",
-          "antigravity",
-          "claude",
-          "claude-code",
-          "codex",
-          "command-line",
-          "copilot",
-          "cursor-ai",
-          "html5",
-          "kiro",
-          "landing-page",
-          "mobile-ui",
-          "qoder",
-          "react",
-          "tailwindcss",
-          "trae",
-          "ui-design",
-          "uikit",
-          "windsurf-ai"
-        ]
-      },
-      "readme": {
-        "status": "ok",
-        "sha": "d51dd0e849aa060dad3ccc994635e62755dac468",
-        "path": "README.md",
-        "truncated": true,
-        "original_chars": 45229,
-        "used_chars": 5409
-      },
-      "analysis": {
-        "status": "api_error",
-        "summary_ja": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-        "capabilities": [],
-        "use_cases": [],
-        "first_trial": {
-          "goal": "未確認",
-          "steps": [],
-          "success_criteria": "未確認"
-        },
-        "evidence_sections": [],
-        "unconfirmed": [
-          "Gemini API HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
-        ],
-        "model": null,
-        "cached": false
-      }
-    },
-    {
-      "rank": 8,
       "full_name": "anhao/ai-pose-gallery-zh",
       "url": "https://github.com/anhao/ai-pose-gallery-zh",
       "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
       "language": "TypeScript",
-      "stars_total": 13735,
-      "forks_total": 3447,
-      "stars_period": 2643,
+      "stars_total": 14018,
+      "forks_total": 3500,
+      "stars_period": 2851,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2027-01-01T02:00:07Z",
+        "updated_at": "2027-01-02T01:57:51Z",
         "pushed_at": "2026-12-29T09:32:45Z",
         "open_issues": 28,
         "archived": false,
@@ -474,20 +419,150 @@
       }
     },
     {
+      "rank": 8,
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars_total": 178011,
+      "forks_total": 18378,
+      "stars_period": 6816,
+      "api": {
+        "default_branch": "main",
+        "license": "MIT",
+        "updated_at": "2027-01-02T02:07:33Z",
+        "pushed_at": "2027-01-01T22:04:35Z",
+        "open_issues": 341,
+        "archived": false,
+        "size_kb": 9468,
+        "topics": [
+          "ai-skills",
+          "antigravity",
+          "claude",
+          "claude-code",
+          "codex",
+          "command-line",
+          "copilot",
+          "cursor-ai",
+          "html5",
+          "kiro",
+          "landing-page",
+          "mobile-ui",
+          "qoder",
+          "react",
+          "tailwindcss",
+          "trae",
+          "ui-design",
+          "uikit",
+          "windsurf-ai"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "d51dd0e849aa060dad3ccc994635e62755dac468",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 45229,
+        "used_chars": 5409
+      },
+      "analysis": {
+        "status": "api_error",
+        "summary_ja": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "capabilities": [],
+        "use_cases": [],
+        "first_trial": {
+          "goal": "未確認",
+          "steps": [],
+          "success_criteria": "未確認"
+        },
+        "evidence_sections": [],
+        "unconfirmed": [
+          "Gemini API HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
+        ],
+        "model": null,
+        "cached": false
+      }
+    },
+    {
       "rank": 9,
+      "full_name": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "stars_total": 10338,
+      "forks_total": 734,
+      "stars_period": 3557,
+      "api": {
+        "default_branch": "main",
+        "license": "NOASSERTION",
+        "updated_at": "2027-01-02T02:04:17Z",
+        "pushed_at": "2027-01-01T21:24:12Z",
+        "open_issues": 27,
+        "archived": false,
+        "size_kb": 175188,
+        "topics": [
+          "3d",
+          "agent-skills",
+          "ai-agents",
+          "ai-video",
+          "bevy",
+          "claude-code",
+          "game-engine",
+          "gpu",
+          "linux",
+          "macos",
+          "motion-design",
+          "motion-graphics",
+          "react",
+          "rust",
+          "typescript",
+          "video-editing",
+          "video-rendering",
+          "wgpu",
+          "windows"
+        ]
+      },
+      "readme": {
+        "status": "ok",
+        "sha": "c67ab1655ecb97ed147c27a00d2a3f0f9a0c7f9e",
+        "path": "README.md",
+        "truncated": true,
+        "original_chars": 8482,
+        "used_chars": 7531
+      },
+      "analysis": {
+        "status": "api_error",
+        "summary_ja": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+        "capabilities": [],
+        "use_cases": [],
+        "first_trial": {
+          "goal": "未確認",
+          "steps": [],
+          "success_criteria": "未確認"
+        },
+        "evidence_sections": [],
+        "unconfirmed": [
+          "Gemini API HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
+        ],
+        "model": null,
+        "cached": false
+      }
+    },
+    {
+      "rank": 10,
       "full_name": "sergebulaev/linkedin-skills",
       "url": "https://github.com/sergebulaev/linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
-      "stars_total": 9795,
-      "forks_total": 1243,
-      "stars_period": 2947,
+      "stars_total": 9970,
+      "forks_total": 1247,
+      "stars_period": 3072,
       "api": {
         "default_branch": "main",
         "license": "MIT",
-        "updated_at": "2027-01-01T01:41:54Z",
+        "updated_at": "2027-01-02T01:55:39Z",
         "pushed_at": "2026-12-29T11:04:26Z",
-        "open_issues": 32,
+        "open_issues": 34,
         "archived": false,
         "size_kb": 2327,
         "topics": [
@@ -538,87 +613,64 @@
         "model": null,
         "cached": false
       }
-    },
-    {
-      "rank": 10,
-      "full_name": "shinyobjectz/raea",
-      "url": "https://github.com/shinyobjectz/raea",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "language": "TypeScript",
-      "stars_total": 9614,
-      "forks_total": 689,
-      "stars_period": 2488,
-      "api": {
-        "default_branch": "main",
-        "license": "NOASSERTION",
-        "updated_at": "2027-01-01T01:59:56Z",
-        "pushed_at": "2026-12-31T22:55:41Z",
-        "open_issues": 20,
-        "archived": false,
-        "size_kb": 167686,
-        "topics": [
-          "3d",
-          "agent-skills",
-          "ai-agents",
-          "ai-video",
-          "bevy",
-          "claude-code",
-          "game-engine",
-          "gpu",
-          "linux",
-          "macos",
-          "motion-design",
-          "motion-graphics",
-          "react",
-          "rust",
-          "typescript",
-          "video-editing",
-          "video-rendering",
-          "wgpu",
-          "windows"
-        ]
-      },
-      "readme": {
-        "status": "ok",
-        "sha": "1ebbca6e78460570592a74489fa55912f2dd5cf9",
-        "path": "README.md",
-        "truncated": true,
-        "original_chars": 7767,
-        "used_chars": 6816
-      },
-      "analysis": {
-        "status": "api_error",
-        "summary_ja": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-        "capabilities": [],
-        "use_cases": [],
-        "first_trial": {
-          "goal": "未確認",
-          "steps": [],
-          "success_criteria": "未確認"
-        },
-        "evidence_sections": [],
-        "unconfirmed": [
-          "Gemini API HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"API_KEY_INVALID\",\n        \"domain\": \"googleapis.com\",\n        \"metadata\": {\n          \"service\": \"generativelanguage.googleapis.com\"\n        }\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.LocalizedMessage\",\n        \"locale\": \"en-US\",\n        "
-        ],
-        "model": null,
-        "cached": false
-      }
     }
   ],
   "zenn": [
     {
-      "title": "AIエージェントの記憶基盤の設計と実装｜Agent Architecture（2/4）",
-      "url": "https://zenn.dev/y8dectir/articles/c14aa08333c8fe",
-      "author": "ニコ",
-      "published": "Thu, 31 Dec 2026 10:02:05 GMT",
-      "summary": "手法探索エージェントの全体像と連載目次 · 第2回／全4回 第1回では、実際にエージェントが生成した研究の初稿を紹介しました。その中に、こんな一文がありました。 GOLD-1#4とGOLD-16#4の知見を使い、これらを取引のない日も含む共通期間で比較します。 この2つの知見を参照するように、あらかじめSkillに書いておいたわけではありません。このときの実行記録を見ると、2つの知見は別々の経路で初稿に届いていました。 過去の研究から何を記憶し、必要なタイミングでどう取り出す"
+      "title": "2027 年は Applied AI と Anything Factory の元年になる",
+      "url": "https://zenn.dev/riita10069/articles/applied-ai-anything-factory-2027",
+      "author": "りいた",
+      "published": "Fri, 01 Jan 2027 16:42:30 GMT",
+      "summary": "記事の内容は個人の見解であり、所属組織を代表するものではありません。 あけましておめでとうございます。 2027 年もよろしくお願いします。 2026 年のうちに、Software Factory は実際の仕事で使える水準に達しましたね。 もちろん完全無人とはいきませんが、自律的にかなり高いクオリティで業務がこなせるようになっています。 私自身、日々の仕事の多くを、クラウド上で動く AI Agent に任せています。 私は EKS の上に Software Factory を"
     },
     {
-      "title": "自己改善型AIエージェントの設計思想と全体像｜Agent Architecture（1/4）",
-      "url": "https://zenn.dev/y8dectir/articles/61e0756987b143",
-      "author": "ニコ",
-      "published": "Thu, 31 Dec 2026 10:01:53 GMT",
-      "summary": "OpenAIのAgent Improvement Loopでは、実行履歴とフィードバックから評価テストを作り、改善案をCodexに引き渡すまでの流れが紹介されています。AnthropicのDreaming with a dynamic workflowでは、終了したセッションから得た知見をWiki形式にまとめ、次のセッションで参照できるようにしています。 こうした流れを受けて、金融市場の取引手法を探索するエージェントを作り、日々の研究に使っています。 Agent Archit"
+      "title": "データアナリストの仕事と生成AI時代の立ち回り方",
+      "url": "https://zenn.dev/hawkymisc/articles/data-analyst-genai-era",
+      "author": "ほーきー(Hawkie)",
+      "published": "Fri, 01 Jan 2027 15:18:13 GMT",
+      "summary": "望むと望まざるとに関わらず『データアナリスト』という職はなくなっていくのだろうな……という認識で過ごしているので、そのあたりの話をまとめました。 そもそも『データアナリスト』は何をする人か？といえば、ビジネスの問いにデータで答えを出す人です。 （諸説ある気がしますが、今回はこういう定義でいかせてくださいお願いします） データ分析では、まずビジネス上の問いを定義し、データで解ける問題設定へと落とし込みます。 この問題設定は、「この仮説が真であるならば、ある指標はこうなっているは"
+    },
+    {
+      "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
+      "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
+      "author": "Tatsunori Nakano",
+      "published": "Fri, 01 Jan 2027 14:43:55 GMT",
+      "summary": "この関数型ドメインモデリングを教わって約 2 年 いろんなプロジェクトで採用したけど、今の AI 駆動の時代でさらに良いというか流れが来ているなと感じている 1 年半前くらいに社内で「CLINE と関数型ドメインモデリングはたぶん相性がいい」という LT をしたが、それが今確信に変わりつつあるのでゆるく布教していきたい。 最近「ドキュメントはすぐ腐るから、コードベースを唯一の正（Single Source of Truth）にしよう」という話をよく見かけるが、普通のコードは業"
+    },
+    {
+      "title": "今年の生成AIのテーマは「局所と大域」である",
+      "url": "https://zenn.dev/tesla/articles/574a35a0f75b0e",
+      "author": "tesla",
+      "published": "Fri, 01 Jan 2027 01:38:39 GMT",
+      "summary": "2026年、AIエージェントは「幅（並列化）」と「深さ（長時間の自律実行）」を手に入れ、1つのコンテキストに収まる仕事、すなわち「局所」を解く能力が大きく向上した。 しかし、局所の合理性を積み上げても、大域の望ましさは保証されない。一方、大域についての知識を持つことで、同じ局所の観測から引き出せる情報量が変わる。 世界モデルをもとに何を試すかを決め、試した結果からその前提を見直す。2027年は、局所と大域を往復しながら、自己やプロダクトの世界モデルそのものを更新していく年にな"
+    },
+    {
+      "title": "開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境",
+      "url": "https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace",
+      "author": "ぱご",
+      "published": "Fri, 01 Jan 2027 01:32:34 GMT",
+      "summary": "T3 Codeと1台のVPSを中心に、開発・情報収集・知識管理を行う個人用AI環境を構築しました。 スマホからCodexに開発を依頼し、Claude Codeにレビューしてもらえます。AIエージェント間で過去の会話や判断理由を共有し、日々の情報収集の結果やプロジェクトの進捗は、自分専用のWebサイトで確認できます。 複数のAIエージェントに作業を依頼し、会話や差分を確認するのがT3 Codeです。Linux VPSにT3 Codeサーバーと、Pythonやngspiceなどの"
+    },
+    {
+      "title": "2027年のエンジニアの生き残り戦略を考えてみた",
+      "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
+      "author": "poly_soft",
+      "published": "Fri, 01 Jan 2027 00:14:42 GMT",
+      "summary": "こんにちは。雑食系エンジニアの勝又です。 今回は、2026年のフリーランス市場の大幅な縮小と、AIによる開発業務の変化を踏まえて、2027年にエンジニアが生き残っていくための戦略について書いてみたいと思います。 先に結論から述べてしまうと、人間によるレビューが省略できないバックエンドやインフラの高度な専門性を持った上で、フルスタックに上流工程を担当できるエンジニアになっていくことが、AI時代に生き残りやすいエンジニアの具体像ということになるのかなというのが私の見立てです。 フ"
+    },
+    {
+      "title": "サーバが侵害されても「誰が何を承認したか」を偽れない記録は作れるか",
+      "url": "https://zenn.dev/task4233/articles/approval-record-tamper-resistance",
+      "author": "task4233",
+      "published": "Thu, 31 Dec 2026 22:05:06 GMT",
+      "summary": "こんばんは。@task4233です。 突然ですが、送金の承認、権限の付与、契約の締結のような重要な操作では、後から「誰が何を承認したか」を説明できる必要があります。そのために使われるのが監査ログです。しかし、サーバ自体が攻撃者に侵害された場合、その記録は信じて良いのでしょうか？ このトピックについて今考えたい理由は、サーバの侵害という脅威が、攻撃者の AI 活用によって、さらに現実的になりつつあるためです。一例として、Anthropic は 2025 年 11 月に、約 30"
+    },
+    {
+      "title": "Copilot code reviewの課金先が12月30日から組織に変わった、休み明けに確認する設定と予算",
+      "url": "https://zenn.dev/headwaters/articles/copilot-code-review-billing-organization",
+      "author": "こばやし うきょう",
+      "published": "Thu, 31 Dec 2026 10:48:00 GMT",
+      "summary": "参考: 2026年12月30日に、Copilot code reviewの課金先の初期設定が変わりました。 課金先を選んでいない組織では、Copilotのライセンスを持つメンバーのレビューが、リポジトリを所有するOrganizationに課金されます。 12月29日までは、メンバー本人のCopilotの利用枠が使われていました。 対象はCopilot BusinessとCopilot Enterpriseです。 設定を触っていなくても変わるので、年明けの請求で初めて気づくこと"
     },
     {
       "title": "詳解 筑波大学学園祭を支えた生配信インフラの全貌",
@@ -628,20 +680,6 @@
       "summary": "この記事はjsys･kosen-2 Advent Calendarの13日目です。異次元の大遅刻をしています、アドベント失敗、ごめんなさい。前日はみょーーん (@_myo___n_) さんの「書きたいなの気持ち」、明日はsudy (@sudy_super) さんの「ベストバイ2026」です。まだどちらも投稿されていませんね、、、(私が言えたことではない) 今年のアドカレは同じ学園祭実行委員会の広報宣伝局(通称kosen)と合同で行った結果、3つ(1・2・3)も生えていてかなり"
     },
     {
-      "title": "IT備品の交換・貸与を「iPadで受け取るだけ」にした話（Slackワークフロー × Notion × AWS Lambda）",
-      "url": "https://zenn.dev/walnut_963/articles/16ddb36e146045",
-      "author": "クルミ",
-      "published": "Thu, 31 Dec 2026 08:30:48 GMT",
-      "summary": "突然ですが、あなたの会社ではどんなものを貸してくれますか！？ 弊社では、基本的なもの（PC・社用携帯、充電器、モバイルルーターなど）のほかに、 PCの覗き防止フィルターは必須貸与、 ヘッドセットやマウスは希望があれば貸与していますし、 （今回の仕組みではスコープ外ですが）有線キーボードも貸与可能です。 社用携帯の保護フィルムが割れたりしたら新しいものをお渡ししているし、 ケースも劣化すれば交換しています。 今年4月に今の会社に入社して、「情シスが管理してる貸与品多くない！？」"
-    },
-    {
-      "title": "2026年、オンプレミスLLMは実務で使えるまでに進化した",
-      "url": "https://zenn.dev/neoai/articles/2832d92c146f4b",
-      "author": "Masaki Otsuki",
-      "published": "Thu, 31 Dec 2026 08:23:38 GMT",
-      "summary": "株式会社neoAIの大槻です。 2026年は、社内のGPUで動かせるLLMが大きく進化した一年でした。 企業が生成AIを活用するうえでは、サイバー攻撃への備えや個人情報の保護に加え、利用量に応じて膨らむトークン費用の管理も課題になります。こうした背景から、企業でもオープンモデルの導入に向けた検討が進んでいます。 そこで今回は、この1年でオープンモデルがどれくらい進化したのか、ベンチマークのスコアと実際の出力を見ながら振り返ってみようと思います。半年前にクラウドで使えたGPT-"
-    },
-    {
       "title": "mise が便利だからみんなで使おう",
       "url": "https://zenn.dev/kariya_mitsuru/articles/14191a1da5b253",
       "author": "かりやみつる",
@@ -649,11 +687,11 @@
       "summary": "mise が便利なので、みんなで使おう。以上。 出オチ。言いたいことは以上なのだが、これだけだと記事にならないのでもうちょっとだけ続くんじゃ。 mise（「ミーズ」と読む。この頃流行りの女の子ぬいとはちょっと違う。）は、開発ツールのバージョン管理、環境変数の設定、タスクランナーを 1 つにまとめた Rust 製のツールである。まぁ割とありがちなツールのようではあるが、ズボラなオレが推したい理由はコレ。 各種ツールのインストール・バージョンアップが楽 え？asdf との違いが分"
     },
     {
-      "title": "大学生エンジニアが2026年を振り返った",
-      "url": "https://zenn.dev/takapom/articles/d223cdb10e5c00",
-      "author": "takapom",
-      "published": "Thu, 31 Dec 2026 04:23:24 GMT",
-      "summary": "2026年も残り1日もないですね。 現在、大学4回生の情報学部に所属しているたかぽんです。 2025年の5月からエンジニアを始めてから約1年半となりました。 今回は年末年始に2026年のエンジニア活動を振り返っていた中でふとzennに残したいと思い、書きました。 長年のエンジニア経験の方には刺さりづらいかもですが、学生でエンジニアをしている方や、これから就活を迎えるエンジニアの方に少しでもモチベーションになればと思い、書きました。 日本語やブログとしての質が低いことは多めに見"
+      "title": "AWSで通知しておくべきセキュリティ設定",
+      "url": "https://zenn.dev/hiyanger/articles/1b07db2e85f6da",
+      "author": "hiyanger",
+      "published": "Thu, 31 Dec 2026 07:29:02 GMT",
+      "summary": "AWSの主要なセキュリティ対策である、Security Hub CSPM、GuardDuty、Inspectorあたりを主軸にSlack通知の設定をします🛡️ Config、GuardDuty、Inspectorの3つを起点に、Security Hubに集約させ、EventBridge、SNS、Amazon Q Developer（旧Chatbot）を経由してSlackに通知させます。 SNS（Amazon Q Developer）はLambdaやStep Functions"
     },
     {
       "title": "2027年に来るとされるAgent SwarmでOSSを作ってみた話",
@@ -698,13 +736,6 @@
       "summary": "この記事は毎週必ず記事がでるテックブログ Loglass Tech Blog Sprint の176週目の記事です！ 4年間連続達成まで残り36週となりました！ パスキーは登録したサイトのドメインを表す Relying Party ID（RP ID）に結びつくので、別のドメインの偽サイトではブラウザが止める RP ID を上位のドメインにすると同じドメインの別ページはブラウザを通り、止まるのはサーバーが送信元のページ（origin）を絞っている場合だけ 手入力するワンタイムパ"
     },
     {
-      "title": "振る舞いを保証するテストツールの比較",
-      "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
-      "author": "shoudai",
-      "published": "Wed, 30 Dec 2026 00:53:30 GMT",
-      "summary": "こんにちは。業務共通開発部の田中です。 みなさんは、Javaのテストにどのようなツールを使っていますか？ 私は前職で、テストコードを書く際にSpockを使っていました。 JavaのテストフレームワークとしてはJUnitが定番ですが、SpockにもJUnitとは異なる魅力があります。 実際に使ってみて、私はSpockには次のような良さがあると感じています。 前提条件と期待する結果を、テストコードの中で区別して書ける テストパターンを、表のように整理できる テストの前提や期待する"
-    },
-    {
       "title": "生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと",
       "url": "https://zenn.dev/izm/articles/c3be71d879f65e",
       "author": "izm",
@@ -724,41 +755,20 @@
       "author": "Takashi Yoneyama",
       "published": "Tue, 29 Dec 2026 05:06:29 GMT",
       "summary": "2026年は本当にAIの進化がすごかった。 正直、すごく疲れた。AI前提の開発はしんどい。 AIの大量のアウトプットを捌かないといけない。AI前提の短い納期を守らないといけない。 このままでは生き残っていけない…！と思ったので、色々と工夫してみた。その結果、だいぶ楽になったので、一通り紹介してみる。 いきなり身も蓋もない話なんだけど、ClaudeのMaxプランに加入した。要は、課金額を増やした。月額110ドルだ。 これまではProプランに加入していた。Codexの同じ価格帯の"
-    },
-    {
-      "title": "今度こそクラウド環境に移行しよう",
-      "url": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
-      "author": "にっしー",
-      "published": "Mon, 28 Dec 2026 18:53:37 GMT",
-      "summary": "こんにちは、株式会社Byteflare という会社を経営していて、企業向けに AI 導入支援をしているにっしー（@cutsome）です。 最近、AI エージェント用のクラウド開発環境を本気で整備しました。 手元の Mac で複数のエージェントに並列タスクをガンガン振っていると、すぐ CPU もメモリも限界が来てファンが唸り始めます。 一方、クラウド環境なら独立した専用スペック（通常は4vCPU, 15GiB前後のRAM）のコンテナがそのまま手に入ります。 複数タスクの並列実行"
-    },
-    {
-      "title": "FFT のアルゴリズムを数学的に改善した話",
-      "url": "https://zenn.dev/genf740/articles/ef51af57052140",
-      "author": "gen740",
-      "published": "Mon, 28 Dec 2026 16:48:04 GMT",
-      "summary": "以下の記事はアイデアの中核の部分しか説明できていないので深く理解したい人は、 こちらを参照ください。まだ急拵えで論理や書き方に飛躍はあるかもしれませんがご了承ください。 Lean の形式化 も行なっています FFTW のパッチはこちらです。 fftw のコードレットに組み込んでいる最中なので、この記事書かれている計測値とは若干異なりますが、GCP で回したベンチマークでは高速化されていました。 随時 update していきます 2のべき乗の点数を持つ複素FFT（高速フーリエ変"
-    },
-    {
-      "title": "さよならローカルCLI、Claude Projectsへようこそ",
-      "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
-      "author": "karamage",
-      "published": "Sat, 26 Dec 2026 08:42:17 GMT",
-      "summary": "Boris氏の現在の開発スタイルが話題 ターミナルでCLIでClaude Codeに指示出すのやめたよ 普段ターミナルでclaudeをCLIで叩いている人ほど「んっ！？」となる 1/ 自分の仕事の95%はProjectsで完結していて、残りの5%はSlackでのメンションにあたるTagだ。 ローカルCLIで複数タブを開く運用も、複数worktreeを並べるやり方もやめたらしい。 起きているのは「単なるCLIからGUIへの乗り換え」ではなく エンジニアが扱う抽象レベルが、個々の"
     }
   ],
   "common_terms": [
+    "code",
     "agent",
     "skill",
-    "code",
     "claude",
-    "cli",
-    "llm",
-    "api",
     "codex",
-    "gpu",
-    "openai",
+    "copilot",
+    "api",
+    "python",
+    "linux",
     "anthropic",
+    "anything",
     "rust"
   ],
   "ai_analysis": {
